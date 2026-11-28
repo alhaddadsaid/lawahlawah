@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -89544.47812031687,
+   "cash": -89597.70186325052,
    "open": [
     {
      "id": 4098,
@@ -23,21 +23,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4100,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CEO",
-     "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
-     "side": 1,
-     "opened": 1795907713.2329473,
-     "entry": 0.0003361,
-     "stop": 0.00026888,
-     "target": 0.0004705399999999999,
-     "size": 595060.9937518596,
-     "deadline": 1795914913.2329478,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4101,
      "desk": "control",
      "market": "meme",
@@ -51,28 +36,48 @@
      "size": 1151410.4778353483,
      "deadline": 1795915878.1511796,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4102,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "XRP1000",
+     "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+     "side": 1,
+     "opened": 1795909609.789238,
+     "entry": 7.421e-05,
+     "stop": 5.9368000000000005e-05,
+     "target": 0.00010389399999999999,
+     "size": 2695054.574855141,
+     "deadline": 1795916809.7892382,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4102,
+ "next_id": 4103,
  "runs": 145,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1795908810.2251985,
-  "seen:ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": 1795908810.2251985,
-  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795908810.2251985,
-  "seen:H8c9Nv87Fc4LpeC9wZEQZ5cH74dqxvUnXaEtF1jjibeF": 1795909217.342279,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1795909217.342279,
-  "seen:i55ZCTBHhTAXBuY4KVALn38um97npqS7UETspZ6pump": 1795909217.342279,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795909217.342279,
-  "seen:ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump": 1795909386.1753447,
-  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795909386.1753447,
-  "seen:fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump": 1795909386.1753447,
-  "seen:HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": 1795909386.1753447,
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1795909386.1753447,
-  "seen:6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump": 1795909578.0625882,
-  "control:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795909578.1511831
+  "seen:BoDgYL6eW2ntmneEkTzwEDKEZsE9ry3HDBCS9TFGp4V5": 1795909725.6504107,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1795909725.6504107,
+  "seen:ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": 1795909725.6504107,
+  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795909725.6504107,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1795909920.7908883,
+  "seen:H8c9Nv87Fc4LpeC9wZEQZ5cH74dqxvUnXaEtF1jjibeF": 1795910132.6443107,
+  "seen:DwTW8hyUXoBNNC79uPMQAkDiUoLPqzUbprfaUNd7Pwu4": 1795910132.6443107,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1795910132.6443107,
+  "seen:i55ZCTBHhTAXBuY4KVALn38um97npqS7UETspZ6pump": 1795910132.6443107,
+  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1795910132.6443107,
+  "seen:ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump": 1795910132.6443107,
+  "seen:ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump": 1795910345.2339668,
+  "seen:8LgtRAv5dwZz6vMdn57rTPvGwYyFbaVKmyRYZgSJpump": 1795910345.2339668,
+  "seen:7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump": 1795910345.2339668,
+  "seen:fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump": 1795910345.2339668,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1795910345.2339668,
+  "seen:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1795910345.2339668,
+  "seen:7oufqZ3TdiP8rixSZiZPNSQLX5BEYYEKr3gMK13tDz5U": 1795910509.7433848,
+  "control:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1795910509.7892423
  },
  "talks": {
   "2026-10-21": 109
@@ -111,16 +116,16 @@
    "instructions": "Before any trade, check the hypothesis against the journal and costs. Reject any idea without a pre-registered entry, stop, target, max hold and expected net edge. Track hit rate and net P&L per hypothesis."
   }
  ],
- "last_review": 1795823025.0961003,
+ "last_review": 1795909445.2525406,
  "news": {
-  "t": 1795908486.194837,
+  "t": 1795909445.3040729,
   "crypto": [
-   "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization (4h ago)",
-   "Tether adds $10 million in Bitdeer stock after holding through an 87% drop (7h ago)",
-   "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it. (9h ago)",
+   "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization (5h ago)",
+   "Tether adds $10 million in Bitdeer stock after holding through an 87% drop (8h ago)",
+   "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it. (10h ago)",
    "Here\u2019s what happened in crypto today (10h ago)",
    "Justin Sun calls for Trump family-linked WLFI token to be delisted (10h ago)",
-   "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value (10h ago)",
+   "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value (11h ago)",
    "ASEAN+3 agrees on initiative to explore crypto payments cooperation (13h ago)",
    "Trump-linked crypto token WLFI plunges 50% to record lows (14h ago)",
    "Binance plans Asia hub in Bhutan, receives preliminary approval (16h ago)",
