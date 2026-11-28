@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -89474.34373818645,
+   "cash": -89544.47812031687,
    "open": [
-    {
-     "id": 4090,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PAID",
-     "mint": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
-     "side": 1,
-     "opened": 1795901315.3781593,
-     "entry": 0.001155,
-     "stop": 0.0009240000000000001,
-     "target": 0.001617,
-     "size": 173160.17316017317,
-     "deadline": 1795908515.3781595,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4097,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "STEADY",
-     "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-     "side": 1,
-     "opened": 1795905743.6618698,
-     "entry": 0.0002271,
-     "stop": 0.00018167999999999998,
-     "target": 0.00031793999999999995,
-     "size": 880669.3086745928,
-     "deadline": 1795912943.66187,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4098,
      "desk": "control",
@@ -66,32 +36,43 @@
      "size": 595060.9937518596,
      "deadline": 1795914913.2329478,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4101,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STEADY",
+     "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+     "side": 1,
+     "opened": 1795908678.1511793,
+     "entry": 0.0001737,
+     "stop": 0.00013896,
+     "target": 0.00024317999999999999,
+     "size": 1151410.4778353483,
+     "deadline": 1795915878.1511796,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4101,
+ "next_id": 4102,
  "runs": 145,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump": 1795908459.6137629,
-  "seen:7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump": 1795908459.6137629,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1795908459.6137629,
-  "seen:HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": 1795908459.6137629,
-  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1795908459.6137629,
-  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795908459.6137629,
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1795908459.6137629,
-  "seen:ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump": 1795908459.6137629,
-  "seen:C5D6RNiz9zLwPQY6SAKz2U8qy4haHoLwN6f9gJ7kpump": 1795908613.1856668,
-  "seen:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1795908613.1856668,
-  "control:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1795908613.2329507,
   "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1795908810.2251985,
   "seen:ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": 1795908810.2251985,
   "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795908810.2251985,
   "seen:H8c9Nv87Fc4LpeC9wZEQZ5cH74dqxvUnXaEtF1jjibeF": 1795909217.342279,
   "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1795909217.342279,
   "seen:i55ZCTBHhTAXBuY4KVALn38um97npqS7UETspZ6pump": 1795909217.342279,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795909217.342279
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795909217.342279,
+  "seen:ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump": 1795909386.1753447,
+  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795909386.1753447,
+  "seen:fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump": 1795909386.1753447,
+  "seen:HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": 1795909386.1753447,
+  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1795909386.1753447,
+  "seen:6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump": 1795909578.0625882,
+  "control:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795909578.1511831
  },
  "talks": {
   "2026-10-21": 109
@@ -132,17 +113,17 @@
  ],
  "last_review": 1795823025.0961003,
  "news": {
-  "t": 1795907559.6328244,
+  "t": 1795908486.194837,
   "crypto": [
    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization (4h ago)",
    "Tether adds $10 million in Bitdeer stock after holding through an 87% drop (7h ago)",
    "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it. (9h ago)",
-   "Here\u2019s what happened in crypto today (9h ago)",
+   "Here\u2019s what happened in crypto today (10h ago)",
    "Justin Sun calls for Trump family-linked WLFI token to be delisted (10h ago)",
    "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value (10h ago)",
    "ASEAN+3 agrees on initiative to explore crypto payments cooperation (13h ago)",
    "Trump-linked crypto token WLFI plunges 50% to record lows (14h ago)",
-   "Binance plans Asia hub in Bhutan, receives preliminary approval (15h ago)",
+   "Binance plans Asia hub in Bhutan, receives preliminary approval (16h ago)",
    "Franklin Templeton makes room for HYPE in crypto index ETF (26h ago)"
   ],
   "macro": [],
@@ -176,5 +157,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1795907211.8780992
+ "last_macro_macro": 1795908486.1945157
 }
