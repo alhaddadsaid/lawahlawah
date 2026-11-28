@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -89493.63058474202,
+   "cash": -89567.0820664387,
    "open": [
     {
      "id": 4088,
@@ -66,22 +66,29 @@
      "size": 1420454.5454545454,
      "deadline": 1795909960.6916206,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4093,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "JIFFPOM",
+     "mint": "2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump",
+     "side": 1,
+     "opened": 1795903324.3594897,
+     "entry": 0.0002231,
+     "stop": 0.00017848,
+     "target": 0.00031234,
+     "size": 896458.9870013447,
+     "deadline": 1795910524.3594902,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4092,
+ "next_id": 4094,
  "runs": 145,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j": 1795902764.637704,
-  "seen:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1795902764.637704,
-  "seen:9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": 1795902764.637704,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795902764.637704,
-  "seen:CSRRgTwf9o5KLgguS2M16aEAhV5PUUzfshrAAQ8opump": 1795902939.937801,
-  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1795902939.937801,
-  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795902939.937801,
-  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1795903121.8058338,
   "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1795903332.6251001,
   "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1795903332.6251001,
   "seen:98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump": 1795903492.3877842,
@@ -93,7 +100,18 @@
   "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795903659.7096317,
   "seen:ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump": 1795903659.7096317,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1795903659.7096317,
-  "control:HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": 1795903660.6916237
+  "control:HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": 1795903660.6916237,
+  "seen:6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j": 1795903856.770603,
+  "seen:4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump": 1795903856.770603,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1795903856.770603,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795903856.770603,
+  "control:6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j": 1795903856.8188756,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1795904051.929601,
+  "seen:9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": 1795904051.929601,
+  "seen:9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump": 1795904051.929601,
+  "seen:EQiqKPgXSNwnH1jh8v9EDpiQbMLb4ufXXdhfe2t2pump": 1795904224.2671335,
+  "seen:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1795904224.2671335,
+  "control:2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump": 1795904224.3594937
  },
  "talks": {
   "2026-10-21": 109
@@ -178,5 +196,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1795902039.9560463
+ "last_macro_macro": 1795903324.2863235
 }
