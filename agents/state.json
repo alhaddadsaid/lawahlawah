@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -89829.086752165,
+   "cash": -89878.97782549125,
    "open": [
-    {
-     "id": 4143,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Artcoin",
-     "mint": "HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump",
-     "side": 1,
-     "opened": 1795982772.1639574,
-     "entry": 9.41e-05,
-     "stop": 7.528000000000001e-05,
-     "target": 0.00013174,
-     "size": 2125398.5122210416,
-     "deadline": 1795989972.1639576,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4145,
      "desk": "control",
@@ -66,33 +51,47 @@
      "size": 3014772.384684956,
      "deadline": 1795992213.2160194,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4149,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "DIGS",
+     "mint": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
+     "side": 1,
+     "opened": 1795986250.4355757,
+     "entry": 0.0002633,
+     "stop": 0.00021064000000000003,
+     "target": 0.00036861999999999995,
+     "size": 759589.8214963919,
+     "deadline": 1795993450.435576,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4149,
+ "next_id": 4150,
  "runs": 148,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": 1795985912.718332,
-  "seen:B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk": 1795985912.718332,
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1795985912.718332,
-  "seen:DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump": 1795985912.718332,
-  "control:B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk": 1795985913.2160223,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1795986074.1086137,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1795986074.1086137,
-  "seen:TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6": 1795986074.1086137,
-  "seen:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1795986074.1086137,
-  "seen:ZeKpt3PBnfBixyEWRpq8bxYibYsa3tPP8iFo459X9sf": 1795986254.4934645,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1795986254.4934645,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795986254.4934645,
-  "seen:EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": 1795986254.4934645,
   "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795986476.3380878,
   "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1795986476.3380878,
   "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1795986476.3380878,
   "seen:8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": 1795986476.3380878,
   "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795986793.614712,
-  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1795986793.614712
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1795986793.614712,
+  "seen:2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump": 1795986991.924112,
+  "seen:FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": 1795986991.924112,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1795986991.924112,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1795986991.924112,
+  "seen:DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump": 1795986991.924112,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1795986991.924112,
+  "seen:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1795986991.924112,
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1795987150.2989244,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1795987150.2989244,
+  "control:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1795987150.4355793,
+  "seen:EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": 1795987332.9038098,
+  "seen:HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": 1795987332.9038098
  },
  "talks": {
   "2026-10-21": 109
@@ -133,13 +132,13 @@
  ],
  "last_review": 1795909445.2525406,
  "news": {
-  "t": 1795985012.7370703,
+  "t": 1795986091.9429996,
   "crypto": [
-   "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (2h ago)",
-   "Here\u2019s what happened in crypto today (7h ago)",
-   "Crypto ATM kiosks face potential January deadline in Massachusetts: Report (7h ago)",
+   "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (3h ago)",
+   "Here\u2019s what happened in crypto today (8h ago)",
+   "Crypto ATM kiosks face potential January deadline in Massachusetts: Report (8h ago)",
    "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019 (8h ago)",
-   "AI agents can already move money \u2014 who is accountable when they get it wrong? (9h ago)",
+   "AI agents can already move money \u2014 who is accountable when they get it wrong? (10h ago)",
    "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain (10h ago)",
    "Musk says Google is interested in renting more computing capacity from SpaceX (13h ago)",
    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization (26h ago)",
