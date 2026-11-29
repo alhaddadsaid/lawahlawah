@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-29 01:36 UTC. Runs so far: 146. Model: claude-haiku-5-5.
+Updated 2026-11-29 01:48 UTC. Runs so far: 146. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4005 | 31 | -99548.49 | -138072.82 |
+| control | meme | 4006 | 31 | -99480.49 | -138016.82 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4088 | 31 | -99528.01 | -138460.91 |
+| control | all | 4089 | 31 | -99460.01 | -138404.91 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: CEO long at 0.0002646, stop 0.00021168, target 0.00037044, opened 2026-11-29 00:22 UTC
 - control: BITCOINU long at 0.0001194, stop 9.552e-05, target 0.00016716, opened 2026-11-29 01:21 UTC
 - control: STEADY long at 0.0002136, stop 0.00017088, target 0.00029904, opened 2026-11-29 01:28 UTC
-- control: fortnite2 long at 9.16e-05, stop 7.328e-05, target 0.00012824, opened 2026-11-29 01:36 UTC
+- control: Artcoin long at 0.0001482, stop 0.00011856, target 0.00020748, opened 2026-11-29 01:43 UTC
+- control: MARS long at 8.719e-05, stop 6.9752e-05, target 0.000122066, opened 2026-11-29 01:48 UTC
 
 ## Team
 
@@ -33,6 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- 2026-11-29 01:36 UTC control: OPENED fortnite2 long at 9.16e-05 (stop 7.328e-05, target 0.00012824) - control: frozen v3 rules
+- 2026-11-29 01:48 UTC control: OPENED MARS long at 8.719e-05 (stop 6.9752e-05, target 0.000122066) - control: frozen v3 rules
 
