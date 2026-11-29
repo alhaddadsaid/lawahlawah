@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-29 22:05 UTC. Runs so far: 148. Model: claude-haiku-5-5.
+Updated 2026-11-29 22:17 UTC. Runs so far: 148. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4044 | 31 | -99952.69 | -138866.69 |
+| control | meme | 4045 | 31 | -99966.56 | -138890.46 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4127 | 31 | -99932.21 | -139254.78 |
+| control | all | 4128 | 31 | -99946.08 | -139278.55 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: PAID long at 0.001057, stop 0.0008456, target 0.0014798, opened 2026-11-29 20:12 UTC
 - control: CEO long at 0.0004168, stop 0.00033344, target 0.00058352, opened 2026-11-29 20:31 UTC
 - control: depcat long at 6.634e-05, stop 5.3072e-05, target 9.2876e-05, opened 2026-11-29 20:43 UTC
 - control: DIGS long at 0.0002633, stop 0.00021064, target 0.00036862, opened 2026-11-29 21:04 UTC
 - control: SLOPCORE long at 0.0002584, stop 0.00020672, target 0.00036176, opened 2026-11-29 21:28 UTC
+- control: Artcoin long at 0.000103, stop 8.24e-05, target 0.0001442, opened 2026-11-29 22:17 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order CEO REJECTED by guardrails: desk already has the maximum open positions
+- 2026-11-29 22:17 UTC control: OPENED Artcoin long at 0.000103 (stop 8.24e-05, target 0.0001442) - control: frozen v3 rules
 
