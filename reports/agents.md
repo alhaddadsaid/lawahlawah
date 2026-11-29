@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-29 00:45 UTC. Runs so far: 146. Model: claude-haiku-5-5.
+Updated 2026-11-29 00:54 UTC. Runs so far: 146. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4000 | 31 | -99542.46 | -138015.67 |
+| control | meme | 4001 | 31 | -99592.2 | -138074.39 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4083 | 31 | -99521.98 | -138403.76 |
+| control | all | 4084 | 31 | -99571.72 | -138462.48 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: Artcoin long at 0.0001168, stop 9.344e-05, target 0.00016352, opened 2026-11-28 22:57 UTC
-- control: XRP1000 long at 9.21e-05, stop 7.368e-05, target 0.00012894, opened 2026-11-29 00:13 UTC
 - control: CEO long at 0.0002646, stop 0.00021168, target 0.00037044, opened 2026-11-29 00:22 UTC
 - control: STEADY long at 0.0002207, stop 0.00017656, target 0.00030898, opened 2026-11-29 00:45 UTC
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-11-29 00:45 UTC control: OPENED STEADY long at 0.0002207 (stop 0.00017656, target 0.00030898) - control: frozen v3 rules
+- control: CLOSED XRP1000 (stop) P&L $-49.74 normal, $-58.72 pessimistic
 
