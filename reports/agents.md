@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-29 20:15 UTC. Runs so far: 148. Model: claude-haiku-5-5.
+Updated 2026-11-29 20:24 UTC. Runs so far: 148. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4038 | 31 | -99591.62 | -138453.34 |
+| control | meme | 4040 | 31 | -99741.95 | -138620.33 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4121 | 31 | -99571.14 | -138841.43 |
+| control | all | 4123 | 31 | -99721.47 | -139008.42 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GROKTIMUS long at 0.0001616, stop 0.00012928, target 0.00022624, opened 2026-11-29 19:42 UTC
-- control: SLOPCORE long at 0.0002571, stop 0.00020568, target 0.00035994, opened 2026-11-29 19:48 UTC
 - control: Artcoin long at 9.41e-05, stop 7.528e-05, target 0.00013174, opened 2026-11-29 20:06 UTC
-- control: Kimchi long at 9.645e-05, stop 7.716e-05, target 0.00013503, opened 2026-11-29 20:09 UTC
 - control: PAID long at 0.001057, stop 0.0008456, target 0.0014798, opened 2026-11-29 20:12 UTC
 
 ## Team
@@ -34,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order GROKTIMUS REJECTED by guardrails: desk already has the maximum open positions
+- control: order GROKTIMUS REJECTED by guardrails: GROKTIMUS already open
 
