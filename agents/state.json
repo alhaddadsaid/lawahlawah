@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -89721.42913266331,
+   "cash": -89775.23173167321,
    "open": [
-    {
-     "id": 4140,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "GROKTIMUS",
-     "mint": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
-     "side": 1,
-     "opened": 1795981343.5035782,
-     "entry": 0.0001616,
-     "stop": 0.00012928,
-     "target": 0.00022624,
-     "size": 1237623.7623762377,
-     "deadline": 1795988543.5035784,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4143,
      "desk": "control",
@@ -51,33 +36,64 @@
      "size": 189214.75875118258,
      "deadline": 1795990337.8503766,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4146,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "CEO",
+     "mint": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+     "side": 1,
+     "opened": 1795984263.9518292,
+     "entry": 0.0004168,
+     "stop": 0.00033344,
+     "target": 0.0005835199999999999,
+     "size": 479846.4491362764,
+     "deadline": 1795991463.9518294,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4147,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "GROKTIMUS",
+     "mint": "CEG4PyfGUHyk4dqMwDqLPNqA9VAGHMdsda6RQjEgnAiq",
+     "side": 1,
+     "opened": 1795984620.064443,
+     "entry": 7.808e-05,
+     "stop": 6.2464e-05,
+     "target": 0.00010931199999999999,
+     "size": 2561475.4098360655,
+     "deadline": 1795991820.0644433,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4146,
+ "next_id": 4148,
  "runs": 148,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1795984037.2101562,
-  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1795984037.2101562,
-  "seen:AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE": 1795984037.2101562,
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1795984037.2101562,
-  "seen:DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump": 1795984037.2101562,
-  "seen:98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump": 1795984037.2101562,
-  "control:98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump": 1795984037.8503802,
-  "seen:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1795984218.7007825,
-  "seen:CEG4PyfGUHyk4dqMwDqLPNqA9VAGHMdsda6RQjEgnAiq": 1795984403.8410068,
-  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795984403.8410068,
-  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795984403.8410068,
-  "seen:EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": 1795984403.8410068,
-  "seen:7ga6rtE9qSb3wdEiDCpTu2kHqoGVfT52jD8ign1rYTvx": 1795984599.089145,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1795984599.089145,
-  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1795984599.089145,
-  "seen:Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump": 1795984599.089145,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1795984599.089145,
-  "seen:9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump": 1795984599.089145,
-  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1795984785.5262787
+  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1795984785.5262787,
+  "seen:ZeKpt3PBnfBixyEWRpq8bxYibYsa3tPP8iFo459X9sf": 1795985003.42082,
+  "seen:BEnAny2x4a9mB9rpn6c3LPyhvCyRyVJVoQ9LdbRN5jWR": 1795985003.42082,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1795985003.42082,
+  "seen:DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump": 1795985003.42082,
+  "seen:8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": 1795985003.42082,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1795985163.7993913,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795985163.7993913,
+  "seen:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1795985163.7993913,
+  "seen:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1795985163.7993913,
+  "control:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1795985163.9518323,
+  "seen:CEG4PyfGUHyk4dqMwDqLPNqA9VAGHMdsda6RQjEgnAiq": 1795985329.2526293,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1795985329.2526293,
+  "seen:EkFRff9a2jKztJHML1LG9FRmEkPJDR6XAYp3uCPdpump": 1795985329.2526293,
+  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795985329.2526293,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1795985519.8219626,
+  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1795985519.8219626,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1795985519.8219626,
+  "seen:HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": 1795985519.8219626,
+  "control:CEG4PyfGUHyk4dqMwDqLPNqA9VAGHMdsda6RQjEgnAiq": 1795985520.0644467
  },
  "talks": {
   "2026-10-21": 109
@@ -118,15 +134,15 @@
  ],
  "last_review": 1795909445.2525406,
  "news": {
-  "t": 1795983137.2287543,
+  "t": 1795984103.4396544,
   "crypto": [
    "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (2h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
    "Crypto ATM kiosks face potential January deadline in Massachusetts: Report (7h ago)",
-   "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019 (7h ago)",
+   "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019 (8h ago)",
    "AI agents can already move money \u2014 who is accountable when they get it wrong? (9h ago)",
    "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain (10h ago)",
-   "Musk says Google is interested in renting more computing capacity from SpaceX (12h ago)",
+   "Musk says Google is interested in renting more computing capacity from SpaceX (13h ago)",
    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization (25h ago)",
    "Tether adds $10 million in Bitdeer stock after holding through an 87% drop (28h ago)",
    "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it. (30h ago)"
@@ -162,5 +178,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1795983137.2285638
+ "last_macro_macro": 1795984429.271036
 }
