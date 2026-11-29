@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-29 03:23 UTC. Runs so far: 146. Model: claude-haiku-5-5.
+Updated 2026-11-29 03:48 UTC. Runs so far: 146. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4009 | 31 | -99549.08 | -138114.43 |
+| control | meme | 4011 | 31 | -99562.34 | -138147.86 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4092 | 31 | -99528.6 | -138502.52 |
+| control | all | 4094 | 31 | -99541.86 | -138535.95 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Artcoin long at 0.0001482, stop 0.00011856, target 0.00020748, opened 2026-11-29 01:43 UTC
-- control: MARS long at 8.719e-05, stop 6.9752e-05, target 0.000122066, opened 2026-11-29 01:48 UTC
 
 ## Team
 
@@ -31,5 +29,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
+- control: CLOSED MARS (time) P&L $-16.15 normal, $-25.99 pessimistic
 
