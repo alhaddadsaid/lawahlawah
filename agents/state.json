@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -89597.70186325052,
+   "cash": -89589.91194728414,
    "open": [
     {
      "id": 4098,
@@ -36,36 +36,6 @@
      "size": 1151410.4778353483,
      "deadline": 1795915878.1511796,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4102,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "XRP1000",
-     "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-     "side": 1,
-     "opened": 1795909609.789238,
-     "entry": 7.421e-05,
-     "stop": 5.9368000000000005e-05,
-     "target": 0.00010389399999999999,
-     "size": 2695054.574855141,
-     "deadline": 1795916809.7892382,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4103,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "KarenBench",
-     "mint": "7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump",
-     "side": 1,
-     "opened": 1795909940.4809642,
-     "entry": 4.641e-05,
-     "stop": 3.7128e-05,
-     "target": 6.497399999999999e-05,
-     "size": 4309416.074121957,
-     "deadline": 1795917140.4809644,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -74,31 +44,24 @@
  "runs": 145,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:H8c9Nv87Fc4LpeC9wZEQZ5cH74dqxvUnXaEtF1jjibeF": 1795910132.6443107,
-  "seen:DwTW8hyUXoBNNC79uPMQAkDiUoLPqzUbprfaUNd7Pwu4": 1795910132.6443107,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1795910132.6443107,
-  "seen:i55ZCTBHhTAXBuY4KVALn38um97npqS7UETspZ6pump": 1795910132.6443107,
-  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1795910132.6443107,
-  "seen:ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump": 1795910132.6443107,
-  "seen:ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump": 1795910345.2339668,
-  "seen:8LgtRAv5dwZz6vMdn57rTPvGwYyFbaVKmyRYZgSJpump": 1795910345.2339668,
-  "seen:7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump": 1795910345.2339668,
-  "seen:fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump": 1795910345.2339668,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1795910345.2339668,
-  "seen:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1795910345.2339668,
-  "seen:7oufqZ3TdiP8rixSZiZPNSQLX5BEYYEKr3gMK13tDz5U": 1795910509.7433848,
-  "control:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1795910509.7892423,
-  "seen:A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump": 1795910656.0644643,
-  "seen:ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": 1795910656.0644643,
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1795910656.0644643,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1795910656.0644643,
-  "seen:HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": 1795910656.0644643,
-  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795910656.0644643,
-  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1795910656.0644643,
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1795910656.0644643,
   "control:7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump": 1795910840.4809668,
   "seen:XCQEkMhKGQqFi4ar6ZABMw8GAezHdcj8axgJunfpump": 1795911032.2044518,
-  "seen:6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ": 1795911032.2044518
+  "seen:6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ": 1795911032.2044518,
+  "seen:DwTW8hyUXoBNNC79uPMQAkDiUoLPqzUbprfaUNd7Pwu4": 1795911296.6286142,
+  "seen:H8c9Nv87Fc4LpeC9wZEQZ5cH74dqxvUnXaEtF1jjibeF": 1795911296.6286142,
+  "seen:ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump": 1795911296.6286142,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1795911296.6286142,
+  "seen:7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump": 1795911296.6286142,
+  "seen:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1795911358.6293116,
+  "seen:ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump": 1795911358.6293116,
+  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1795911358.6293116,
+  "seen:ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump": 1795911570.050237,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1795911570.050237,
+  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1795911570.050237,
+  "seen:HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump": 1795911570.050237,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1795911570.050237,
+  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1795911570.050237,
+  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1795911570.050237
  },
  "talks": {
   "2026-10-21": 109
@@ -139,18 +102,18 @@
  ],
  "last_review": 1795909445.2525406,
  "news": {
-  "t": 1795909445.3040729,
+  "t": 1795910396.6477818,
   "crypto": [
    "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization (5h ago)",
    "Tether adds $10 million in Bitdeer stock after holding through an 87% drop (8h ago)",
    "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it. (10h ago)",
    "Here\u2019s what happened in crypto today (10h ago)",
-   "Justin Sun calls for Trump family-linked WLFI token to be delisted (10h ago)",
+   "Justin Sun calls for Trump family-linked WLFI token to be delisted (11h ago)",
    "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value (11h ago)",
    "ASEAN+3 agrees on initiative to explore crypto payments cooperation (13h ago)",
    "Trump-linked crypto token WLFI plunges 50% to record lows (14h ago)",
    "Binance plans Asia hub in Bhutan, receives preliminary approval (16h ago)",
-   "Franklin Templeton makes room for HYPE in crypto index ETF (26h ago)"
+   "Franklin Templeton makes room for HYPE in crypto index ETF (27h ago)"
   ],
   "macro": [],
   "calendar": []
