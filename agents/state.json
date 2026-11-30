@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -90260.56362580271,
+   "cash": -90192.56362580271,
    "open": [
     {
      "id": 4172,
@@ -51,31 +51,45 @@
      "size": 722021.6606498194,
      "deadline": 1796032861.8182633,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4175,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Ttwo",
+     "mint": "2FJwu2UDYf988XtTuAATSMD9CuZtfZhetD8FySZ96b5M",
+     "side": 1,
+     "opened": 1796026027.5187986,
+     "entry": 6.55e-05,
+     "stop": 5.2400000000000007e-05,
+     "target": 9.169999999999999e-05,
+     "size": 3053435.1145038167,
+     "deadline": 1796033227.5187988,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4175,
+ "next_id": 4177,
  "runs": 150,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9vDpbLgKgSfVgBxvPWE7zfaAK9Fwf6HmGwW26cMdB7vR": 1796026198.5586336,
-  "seen:MatJK9dfoNTQ6ntvwwVqW7rnJfzEmCb8RVzaxT3Rr8g": 1796026198.5586336,
-  "seen:Dx7YzRpxZa1yDDvRZSMnXhrkbavhdSxj6JnKuQMpump": 1796026198.5586336,
-  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796026198.5586336,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796026198.5586336,
-  "seen:33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": 1796026198.5586336,
-  "seen:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1796026198.5586336,
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796026198.5586336,
-  "control:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1796026198.983966,
-  "seen:8cafoLwkkkdzwkE7KSaNstgLqpqhDnW8wEHVJ9ezpump": 1796026380.2006261,
-  "seen:7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": 1796026380.2006261,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796026380.2006261,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796026380.2006261,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796026380.2006261,
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796026380.2006261,
-  "control:7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": 1796026380.244056,
-  "control:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796026561.8182666
+  "control:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796026561.8182666,
+  "seen:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1796026743.5507107,
+  "seen:2FJwu2UDYf988XtTuAATSMD9CuZtfZhetD8FySZ96b5M": 1796026927.4748347,
+  "control:2FJwu2UDYf988XtTuAATSMD9CuZtfZhetD8FySZ96b5M": 1796026927.518803,
+  "seen:9vDpbLgKgSfVgBxvPWE7zfaAK9Fwf6HmGwW26cMdB7vR": 1796027110.0156763,
+  "seen:6BmRBWnr55PNSi67kCVrD9UW3hN1EiYjhQWk4PPdv4bv": 1796027110.0156763,
+  "seen:MatJK9dfoNTQ6ntvwwVqW7rnJfzEmCb8RVzaxT3Rr8g": 1796027110.0156763,
+  "seen:Dx7YzRpxZa1yDDvRZSMnXhrkbavhdSxj6JnKuQMpump": 1796027110.0156763,
+  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796027110.0156763,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796027110.0156763,
+  "seen:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1796027110.0156763,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796027110.0156763,
+  "control:6BmRBWnr55PNSi67kCVrD9UW3hN1EiYjhQWk4PPdv4bv": 1796027110.455053,
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796027293.4567342,
+  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796027293.4567342,
+  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796027293.4567342
  },
  "talks": {
   "2026-10-21": 109
@@ -116,7 +130,7 @@
  ],
  "last_review": 1795996689.3543966,
  "news": {
-  "t": 1796025298.579773,
+  "t": 1796026210.0344052,
   "crypto": [
    "Here\u2019s what happened in crypto today (2h ago)",
    "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger (3h ago)",
@@ -124,9 +138,9 @@
    "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks (4h ago)",
    "SpaceX, Tesla merger could come as early as year-end: WSJ (5h ago)",
    "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest (9h ago)",
-   "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (9h ago)",
+   "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (10h ago)",
    "Prediction market court moves will take some time: State of Crypto (10h ago)",
-   "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (13h ago)",
+   "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (14h ago)",
    "Crypto ATM kiosks face potential January deadline in Massachusetts: Report (19h ago)"
   ],
   "macro": [],
