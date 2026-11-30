@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -90927.84636991193,
+   "cash": -90980.58041246512,
    "open": [
     {
      "id": 4201,
@@ -21,21 +21,6 @@
      "size": 93598.23388299512,
      "deadline": 1796159554.1239212,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 4202,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Fortnite2",
-     "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
-     "side": 1,
-     "opened": 1796073331.1543138,
-     "entry": 0.0001269,
-     "stop": 0.00010152,
-     "target": 0.00017765999999999998,
-     "size": 1576044.1292356187,
-     "deadline": 1796080531.154314,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 4203,
@@ -66,37 +51,49 @@
      "size": 415627.59767248546,
      "deadline": 1796080898.0853126,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4205,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Fortnite2",
+     "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+     "side": 1,
+     "opened": 1796074244.9820235,
+     "entry": 0.0001023,
+     "stop": 8.184000000000002e-05,
+     "target": 0.00014322,
+     "size": 1955034.213098729,
+     "deadline": 1796081444.9820237,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4205,
+ "next_id": 4206,
  "runs": 151,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796074053.4725642,
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796074053.4725642,
-  "seen:CGEYuiXo5BHZRr9QNmdGz4DqXJ7UvWCP5jRCuFNgpump": 1796074053.4725642,
-  "seen:FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump": 1796074053.4725642,
-  "seen:8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump": 1796074053.4725642,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796074053.4725642,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796074053.4725642,
-  "seen:4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump": 1796074053.4725642,
-  "control:CGEYuiXo5BHZRr9QNmdGz4DqXJ7UvWCP5jRCuFNgpump": 1796074054.0144737,
-  "control:EURUSD": 1796074054.1239257,
-  "seen:GzPWjMqiAYpG4mQGYnbUeRgUGDHM6yPoMaAgpGW6pump": 1796074231.1071775,
-  "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796074231.1071775,
-  "seen:F3bMVD5uP16mCnsNYKPALBnYkz5kRrL6uanHAgdepump": 1796074231.1071775,
-  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796074231.1071775,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796074231.1071775,
-  "control:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796074231.154317,
   "seen:BEBVfXZ8uCxRBuunEbW9wcq9r7W9ySNo14oJBJkDgpZx": 1796074415.4943156,
   "seen:RDDTGbhHwVXfyCvQMXzzowKjf5qrYBZAnehoXW83ooh": 1796074415.4943156,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796074415.4943156,
   "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796074415.4943156,
   "control:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796074415.542767,
   "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796074598.0368853,
-  "control:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796074598.085316
+  "control:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796074598.085316,
+  "seen:KmxZJuvcMH398hbJpjXm7wZRj63A6Fhv3ZTDjE1YVsq": 1796074777.926266,
+  "seen:CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": 1796074777.926266,
+  "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796074960.343304,
+  "seen:8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump": 1796074960.343304,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796074960.343304,
+  "seen:FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump": 1796074960.343304,
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796074960.343304,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796074960.343304,
+  "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796075144.934763,
+  "seen:5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump": 1796075144.934763,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796075144.934763,
+  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796075144.934763,
+  "control:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796075144.9820268
  },
  "talks": {
   "2026-10-21": 109
@@ -137,18 +134,18 @@
  ],
  "last_review": 1795996689.3543966,
  "news": {
-  "t": 1796073153.495338,
+  "t": 1796074060.3646386,
   "crypto": [
+   "Anthropic plans announcement on post-quantum encryption security: Reuters (0h ago)",
    "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe (1h ago)",
    "XRP Ledger\u2019s tokenized fund market posts 10x annual growth, led by credit funds (2h ago)",
    "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders (2h ago)",
    "Bitcoin misses tech rally as Anthropic reclaims $100 (4h ago)",
    "Quantum-resistant signatures for bitcoin wallets proposed by Localhost (4h ago)",
-   "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash (4h ago)",
-   "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool (4h ago)",
-   "DATs are attracting activist investors. Here\u2019s what shareholders can expect (5h ago)",
-   "Malaysia\u2019s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in (6h ago)",
-   "Crypto powers daily payments across Latin America, frequently without users knowing (6h ago)"
+   "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash (5h ago)",
+   "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool (5h ago)",
+   "DATs are attracting activist investors. Here\u2019s what shareholders can expect (6h ago)",
+   "Malaysia\u2019s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in (6h ago)"
   ],
   "macro": [],
   "calendar": []
