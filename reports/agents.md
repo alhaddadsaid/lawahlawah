@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-30 09:23 UTC. Runs so far: 150. Model: claude-haiku-5-5.
+Updated 2026-11-30 09:35 UTC. Runs so far: 150. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4073 | 31 | -100262.1 | -139465.59 |
+| control | meme | 4074 | 31 | -100194.1 | -139409.59 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4156 | 31 | -100241.62 | -139853.68 |
+| control | all | 4157 | 31 | -100173.62 | -139797.68 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: OTC long at 0.00122, stop 0.000976, target 0.001708, opened 2026-11-30 07:54 UTC
 - control: DIGS long at 0.000277, stop 0.0002216, target 0.0003878, opened 2026-11-30 08:01 UTC
 - control: DUCK long at 0.0001046, stop 8.368e-05, target 0.00014644, opened 2026-11-30 08:31 UTC
-- control: NPC long at 6.025e-05, stop 4.82e-05, target 8.435e-05, opened 2026-11-30 08:34 UTC
 - control: paws long at 0.0002452, stop 0.00019616, target 0.00034328, opened 2026-11-30 08:37 UTC
 
 ## Team
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order DUCK REJECTED by guardrails: desk already has the maximum open positions
+- control: order DUCK REJECTED by guardrails: DUCK already open
 
