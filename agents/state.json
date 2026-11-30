@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -90262.17648164683,
+   "cash": -90194.17648164683,
    "open": [
     {
      "id": 4184,
@@ -53,51 +53,66 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4193,
+     "id": 4194,
      "desk": "control",
      "market": "meme",
-     "symbol": "GTA 6 Coin",
-     "mint": "Ai3DDMz3Jdft9dn9Mh81RzfJGw8oKT9u9UDhYTPDZqjh",
+     "symbol": "Arkham",
+     "mint": "6tZtRiQxbZrBwP1GWeMUez8RZ9V9H3NnKW1MEUoUTD7U",
      "side": 1,
-     "opened": 1796038059.79662,
-     "entry": 0.0001761,
-     "stop": 0.00014088,
-     "target": 0.00024654,
-     "size": 1135718.341851221,
-     "deadline": 1796045259.7966204,
+     "opened": 1796039882.9334319,
+     "entry": 8.98e-05,
+     "stop": 7.184e-05,
+     "target": 0.00012571999999999998,
+     "size": 2227171.4922049,
+     "deadline": 1796047082.933432,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4195,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "EURUSD",
+     "mint": "",
+     "side": 1,
+     "opened": 1796040064.9946713,
+     "entry": 1.0909883975982666,
+     "stop": 1.0899667143821716,
+     "target": 1.092520922422409,
+     "size": 97877.69675048131,
+     "deadline": 1796126464.994672,
+     "thesis": "control: random direction"
     }
    ]
   }
  },
- "next_id": 4194,
+ "next_id": 4196,
  "runs": 150,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2vBypC7T7MdCoSMAM46fPBHq4NaehE6N4MeXHyocAL2j": 1796039870.481893,
-  "seen:Ai3DDMz3Jdft9dn9Mh81RzfJGw8oKT9u9UDhYTPDZqjh": 1796039870.481893,
-  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796039870.481893,
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796039870.481893,
-  "seen:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1796039870.481893,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796039870.481893,
-  "seen:CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": 1796040052.4490943,
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796040052.4490943,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796040052.4490943,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796040052.4490943,
-  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1796040052.4490943,
-  "seen:MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": 1796040052.4490943,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796040234.2664843,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796040234.2664843,
-  "seen:6tZtRiQxbZrBwP1GWeMUez8RZ9V9H3NnKW1MEUoUTD7U": 1796040414.2990396,
-  "seen:FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": 1796040414.2990396,
   "seen:H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump": 1796040600.9352129,
-  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796040600.9352129
+  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796040600.9352129,
+  "seen:Ai3DDMz3Jdft9dn9Mh81RzfJGw8oKT9u9UDhYTPDZqjh": 1796040782.4647982,
+  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796040782.4647982,
+  "seen:AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump": 1796040782.4647982,
+  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796040782.4647982,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796040782.4647982,
+  "seen:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1796040782.4647982,
+  "control:6tZtRiQxbZrBwP1GWeMUez8RZ9V9H3NnKW1MEUoUTD7U": 1796040782.9334357,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796040964.9005973,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796040964.9005973,
+  "seen:33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": 1796040964.9005973,
+  "control:EURUSD": 1796040964.994676,
+  "seen:BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump": 1796041146.9946132,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796041146.9946132,
+  "seen:6tZtRiQxbZrBwP1GWeMUez8RZ9V9H3NnKW1MEUoUTD7U": 1796041329.1193192,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796041329.1193192,
+  "seen:MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": 1796041329.1193192
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 498887,
+ "ctrl_macro_hour": 498900,
  "team": [
   {
    "name": "Lead",
@@ -132,18 +147,18 @@
  ],
  "last_review": 1795996689.3543966,
  "news": {
-  "t": 1796038970.5006747,
+  "t": 1796039882.4838984,
   "crypto": [
    "Bitcoin set for November drop as stocks rebound, options traders turn to puts (0h ago)",
-   "YZi Labs invested more in robotics than crypto in 2025 and 2026 (0h ago)",
-   "Worst November since 2018: Three things to know in Bitcoin this week (1h ago)",
+   "YZi Labs invested more in robotics than crypto in 2025 and 2026 (1h ago)",
+   "Worst November since 2018: Three things to know in Bitcoin this week (2h ago)",
    "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead (2h ago)",
    "French Senate advances 2027 budget with higher proposed crypto fines (2h ago)",
    "Bitcoin ETFs near $6B in outflows before November\u2019s final session (3h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
-   "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger (6h ago)",
+   "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger (7h ago)",
    "Buda says hacker accessed 190K customers\u2019 data by guessing a password (7h ago)",
-   "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks (7h ago)"
+   "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks (8h ago)"
   ],
   "macro": [],
   "calendar": []

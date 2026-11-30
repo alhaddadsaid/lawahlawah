@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-30 11:55 UTC. Runs so far: 150. Model: claude-haiku-5-5.
+Updated 2026-11-30 12:07 UTC. Runs so far: 150. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4087 | 31 | -100282.7 | -139629.24 |
+| control | meme | 4088 | 31 | -100214.7 | -139573.24 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4170 | 31 | -100262.22 | -140017.33 |
+| control | all | 4171 | 31 | -100194.22 | -139961.33 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: DIGS long at 0.0002887, stop 0.00023096, target 0.00040418, opened 2026-11-30 10:14 UTC
 - control: CEO long at 0.0004044, stop 0.00032352, target 0.00056616, opened 2026-11-30 10:26 UTC
 - control: ANTS long at 0.0001476, stop 0.00011808, target 0.00020664, opened 2026-11-30 11:12 UTC
-- control: GTA 6 Coin long at 0.0001761, stop 0.00014088, target 0.00024654, opened 2026-11-30 11:27 UTC
+- control: Arkham long at 8.98e-05, stop 7.184e-05, target 0.00012572, opened 2026-11-30 11:58 UTC
+- control: EURUSD long at 1.09099, stop 1.08997, target 1.09252, opened 2026-11-30 12:01 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order DIGS REJECTED by guardrails: DIGS already open
+- control: order ANTS REJECTED by guardrails: desk already has the maximum open positions
 
