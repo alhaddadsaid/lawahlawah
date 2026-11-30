@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -90084.69610040619,
+   "cash": -90145.21969922625,
    "open": [
     {
      "id": 4160,
@@ -51,26 +51,29 @@
      "size": 3890293.717175647,
      "deadline": 1796020841.8134608,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4166,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Coin",
+     "mint": "HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump",
+     "side": 1,
+     "opened": 1796013823.9818933,
+     "entry": 7.176e-05,
+     "stop": 5.7408e-05,
+     "target": 0.000100464,
+     "size": 2787068.0044593085,
+     "deadline": 1796021023.9818935,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4166,
+ "next_id": 4168,
  "runs": 149,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "control:HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump": 1796013806.6073139,
-  "seen:HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump": 1796013992.8981328,
-  "seen:AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump": 1796013992.8981328,
-  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796013992.8981328,
-  "seen:MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": 1796013992.8981328,
-  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796013992.8981328,
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796013992.8981328,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796013992.8981328,
-  "control:AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump": 1796013993.0467274,
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796014180.1627476,
-  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1796014180.1627476,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796014180.1627476,
   "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796014359.89048,
   "seen:2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK": 1796014359.89048,
   "seen:FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": 1796014359.89048,
@@ -80,7 +83,17 @@
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796014541.7832358,
   "seen:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1796014541.7832358,
   "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796014541.7832358,
-  "control:9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump": 1796014541.8134634
+  "control:9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump": 1796014541.8134634,
+  "control:HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump": 1796014723.9818962,
+  "seen:AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump": 1796014903.016674,
+  "seen:HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump": 1796014903.016674,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796014903.016674,
+  "seen:MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": 1796014903.016674,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796014903.016674,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796014903.016674,
+  "control:AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump": 1796014903.1887012,
+  "seen:4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ": 1796015088.167284,
+  "seen:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1796015088.167284
  },
  "talks": {
   "2026-10-21": 109
@@ -121,11 +134,11 @@
  ],
  "last_review": 1795996689.3543966,
  "news": {
-  "t": 1796013092.910625,
+  "t": 1796014003.0288765,
   "crypto": [
-   "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks (0h ago)",
+   "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks (1h ago)",
    "SpaceX, Tesla merger could come as early as year-end: WSJ (2h ago)",
-   "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest (5h ago)",
+   "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest (6h ago)",
    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (6h ago)",
    "Prediction market court moves will take some time: State of Crypto (6h ago)",
    "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (10h ago)",
