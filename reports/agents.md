@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-30 09:55 UTC. Runs so far: 150. Model: claude-haiku-5-5.
+Updated 2026-11-30 10:05 UTC. Runs so far: 150. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,15 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4076 | 31 | -100127.79 | -139365.49 |
+| control | meme | 4078 | 31 | -100196.88 | -139453.32 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4159 | 31 | -100107.31 | -139753.58 |
+| control | all | 4161 | 31 | -100176.4 | -139841.41 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: DIGS long at 0.000277, stop 0.0002216, target 0.0003878, opened 2026-11-30 08:01 UTC
 - control: paws long at 0.0002452, stop 0.00019616, target 0.00034328, opened 2026-11-30 08:37 UTC
 - control: DUCK long at 0.0001474, stop 0.00011792, target 0.00020636, opened 2026-11-30 09:41 UTC
 - control: ANTS long at 0.0001936, stop 0.00015488, target 0.00027104, opened 2026-11-30 09:50 UTC
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED OTC (time) P&L $-1.69 normal, $-11.9 pessimistic
+- control: order ANTS REJECTED by guardrails: ANTS already open
 
