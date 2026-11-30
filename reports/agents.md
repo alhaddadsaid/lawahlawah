@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-30 04:50 UTC. Runs so far: 149. Model: claude-haiku-5-5.
+Updated 2026-11-30 05:00 UTC. Runs so far: 149. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4061 | 31 | -100165.73 | -139248.63 |
+| control | meme | 4064 | 31 | -100202.44 | -139315.16 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4144 | 31 | -100145.25 | -139636.72 |
+| control | all | 4147 | 31 | -100181.96 | -139703.25 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: CEO long at 0.0003494, stop 0.00027952, target 0.00048916, opened 2026-11-30 04:19 UTC
 - control: SOLBRO long at 6.405e-05, stop 5.124e-05, target 8.967e-05, opened 2026-11-30 04:37 UTC
-- control: Peepleware long at 5.141e-05, stop 4.1128e-05, target 7.1974e-05, opened 2026-11-30 04:40 UTC
-- control: Coin long at 7.176e-05, stop 5.7408e-05, target 0.000100464, opened 2026-11-30 04:43 UTC
+- control: GROKTIMUS long at 0.0001735, stop 0.0001388, target 0.0002429, opened 2026-11-30 04:52 UTC
 
 ## Team
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED PNC (stop) P&L $-60.52 normal, $-69.23 pessimistic
+- control: CLOSED Coin (target) P&L $68.0 normal, $56.0 pessimistic
 
