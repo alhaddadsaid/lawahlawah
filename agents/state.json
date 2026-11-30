@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -90194.17648164683,
+   "cash": -90351.45258514589,
    "open": [
-    {
-     "id": 4184,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "DIGS",
-     "mint": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
-     "side": 1,
-     "opened": 1796033685.0557582,
-     "entry": 0.0002887,
-     "stop": 0.00023096000000000002,
-     "target": 0.00040418,
-     "size": 692760.651195012,
-     "deadline": 1796040885.055759,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4186,
      "desk": "control",
@@ -53,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4194,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Arkham",
-     "mint": "6tZtRiQxbZrBwP1GWeMUez8RZ9V9H3NnKW1MEUoUTD7U",
-     "side": 1,
-     "opened": 1796039882.9334319,
-     "entry": 8.98e-05,
-     "stop": 7.184e-05,
-     "target": 0.00012571999999999998,
-     "size": 2227171.4922049,
-     "deadline": 1796047082.933432,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4195,
      "desk": "control",
      "market": "macro",
@@ -89,24 +59,21 @@
  "runs": 150,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump": 1796040600.9352129,
-  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796040600.9352129,
-  "seen:Ai3DDMz3Jdft9dn9Mh81RzfJGw8oKT9u9UDhYTPDZqjh": 1796040782.4647982,
-  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796040782.4647982,
-  "seen:AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump": 1796040782.4647982,
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796040782.4647982,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796040782.4647982,
-  "seen:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1796040782.4647982,
-  "control:6tZtRiQxbZrBwP1GWeMUez8RZ9V9H3NnKW1MEUoUTD7U": 1796040782.9334357,
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796040964.9005973,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796040964.9005973,
-  "seen:33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump": 1796040964.9005973,
-  "control:EURUSD": 1796040964.994676,
   "seen:BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump": 1796041146.9946132,
   "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796041146.9946132,
   "seen:6tZtRiQxbZrBwP1GWeMUez8RZ9V9H3NnKW1MEUoUTD7U": 1796041329.1193192,
   "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796041329.1193192,
-  "seen:MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": 1796041329.1193192
+  "seen:MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": 1796041329.1193192,
+  "seen:7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump": 1796041695.4579315,
+  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796041695.4579315,
+  "seen:AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump": 1796041695.4579315,
+  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796041695.4579315,
+  "seen:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1796041695.4579315,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796041695.4579315,
+  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796041695.4579315,
+  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1796041695.4579315,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796041876.3971353,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796041876.3971353
  },
  "talks": {
   "2026-10-21": 109
@@ -147,9 +114,10 @@
  ],
  "last_review": 1795996689.3543966,
  "news": {
-  "t": 1796039882.4838984,
+  "t": 1796040795.477817,
   "crypto": [
-   "Bitcoin set for November drop as stocks rebound, options traders turn to puts (0h ago)",
+   "WLFI crash puts World Liberty\u2019s Dolomite borrowing under scrutiny (0h ago)",
+   "Bitcoin set for November drop as stocks rebound, options traders turn to puts (1h ago)",
    "YZi Labs invested more in robotics than crypto in 2025 and 2026 (1h ago)",
    "Worst November since 2018: Three things to know in Bitcoin this week (2h ago)",
    "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead (2h ago)",
@@ -157,8 +125,7 @@
    "Bitcoin ETFs near $6B in outflows before November\u2019s final session (3h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger (7h ago)",
-   "Buda says hacker accessed 190K customers\u2019 data by guessing a password (7h ago)",
-   "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks (8h ago)"
+   "Buda says hacker accessed 190K customers\u2019 data by guessing a password (7h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -191,5 +158,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796039334.285904
+ "last_macro_macro": 1796040613.2128365
 }
