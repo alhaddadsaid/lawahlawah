@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -90980.58041246512,
+   "cash": -91029.94651918448,
    "open": [
     {
      "id": 4201,
@@ -66,21 +66,6 @@
      "size": 1955034.213098729,
      "deadline": 1796081444.9820237,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4206,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "WINSTON",
-     "mint": "8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump",
-     "side": 1,
-     "opened": 1796074796.1300983,
-     "entry": 0.0001012,
-     "stop": 8.096e-05,
-     "target": 0.00014167999999999999,
-     "size": 1976284.5849802373,
-     "deadline": 1796081996.1300986,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,23 +74,24 @@
  "runs": 151,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796074960.343304,
-  "seen:8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump": 1796074960.343304,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796074960.343304,
-  "seen:FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump": 1796074960.343304,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796074960.343304,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796074960.343304,
-  "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796075144.934763,
-  "seen:5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump": 1796075144.934763,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796075144.934763,
-  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796075144.934763,
-  "control:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796075144.9820268,
-  "seen:BEBVfXZ8uCxRBuunEbW9wcq9r7W9ySNo14oJBJkDgpZx": 1796075329.1143084,
-  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1796075329.1143084,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796075329.1143084,
-  "seen:Hk7CL4fgsbn1PtfaaTgrhgJkZCaRaeszP3HxRhHSkfYE": 1796075513.786787,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796075513.786787,
-  "control:8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump": 1796075696.1301017
+  "control:8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump": 1796075696.1301017,
+  "seen:8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump": 1796075880.7085242,
+  "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796075880.7085242,
+  "seen:FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump": 1796075880.7085242,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796075880.7085242,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796075880.7085242,
+  "seen:GmMZaagHHjcX3gn6d6xe7mXg6Z9raq1jH4n4YH2Rpump": 1796076063.5934033,
+  "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796076063.5934033,
+  "seen:5R6VeJiU1FBh8kMQBd2MdpeC2hGTaRs1JrkLR2Gjpump": 1796076063.5934033,
+  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796076063.5934033,
+  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796076063.5934033,
+  "seen:HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump": 1796076063.5934033,
+  "seen:BEBVfXZ8uCxRBuunEbW9wcq9r7W9ySNo14oJBJkDgpZx": 1796076246.254494,
+  "seen:4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump": 1796076246.254494,
+  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1796076246.254494,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796076428.7709663,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796076428.7709663,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796076428.7709663
  },
  "talks": {
   "2026-10-21": 109
@@ -146,14 +132,14 @@
  ],
  "last_review": 1795996689.3543966,
  "news": {
-  "t": 1796074060.3646386,
+  "t": 1796074980.729048,
   "crypto": [
-   "Anthropic plans announcement on post-quantum encryption security: Reuters (0h ago)",
+   "Anthropic plans announcement on post-quantum encryption security: Reuters (1h ago)",
    "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe (1h ago)",
    "XRP Ledger\u2019s tokenized fund market posts 10x annual growth, led by credit funds (2h ago)",
-   "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders (2h ago)",
-   "Bitcoin misses tech rally as Anthropic reclaims $100 (4h ago)",
-   "Quantum-resistant signatures for bitcoin wallets proposed by Localhost (4h ago)",
+   "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders (3h ago)",
+   "Bitcoin misses tech rally as Anthropic reclaims $100 (5h ago)",
+   "Quantum-resistant signatures for bitcoin wallets proposed by Localhost (5h ago)",
    "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash (5h ago)",
    "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool (5h ago)",
    "DATs are attracting activist investors. Here\u2019s what shareholders can expect (6h ago)",
