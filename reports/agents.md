@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-30 23:23 UTC. Runs so far: 151. Model: claude-haiku-5-5.
+Updated 2026-11-30 23:32 UTC. Runs so far: 151. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4106 | 31 | -101037.65 | -140559.73 |
+| control | meme | 4108 | 31 | -101071.7 | -140613.41 |
 | control | macro | 84 | 46 | -91.11 | -504.58 |
-| control | all | 4190 | 31 | -101128.76 | -141064.31 |
+| control | all | 4192 | 31 | -101162.81 | -141117.99 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD short at 1.08873, stop 1.0898, target 1.08713, opened 2026-11-30 21:12 UTC
-- control: Fortnite2 long at 0.0001023, stop 8.184e-05, target 0.00014322, opened 2026-11-30 21:30 UTC
-- control: geeg long at 7.469e-05, stop 5.9752e-05, target 0.000104566, opened 2026-11-30 22:44 UTC
 - control: DIGS long at 0.0003331, stop 0.00026648, target 0.00046634, opened 2026-11-30 23:20 UTC
 - control: RIKU long at 5.518e-05, stop 4.4144e-05, target 7.7252e-05, opened 2026-11-30 23:23 UTC
+- control: geeg long at 7.078e-05, stop 5.6624e-05, target 9.9092e-05, opened 2026-11-30 23:29 UTC
+- control: MOG long at 5.613e-05, stop 4.4904e-05, target 7.8582e-05, opened 2026-11-30 23:32 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-11-30 23:23 UTC control: OPENED RIKU long at 5.518e-05 (stop 4.4144e-05, target 7.7252e-05) - control: frozen v3 rules
+- 2026-11-30 23:32 UTC control: OPENED MOG long at 5.613e-05 (stop 4.4904e-05, target 7.8582e-05) - control: frozen v3 rules
 
