@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-30 00:17 UTC. Runs so far: 149. Model: claude-haiku-5-5.
+Updated 2026-11-30 00:26 UTC. Runs so far: 149. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4051 | 31 | -100104.36 | -139086.26 |
+| control | meme | 4053 | 31 | -100219.33 | -139218.8 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4134 | 31 | -100083.88 | -139474.35 |
+| control | all | 4136 | 31 | -100198.85 | -139606.89 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: DIGS long at 0.0002514, stop 0.00020112, target 0.00035196, opened 2026-11-29 23:06 UTC
 - control: CEO long at 0.0003937, stop 0.00031496, target 0.00055118, opened 2026-11-29 23:15 UTC
-- control: SOLBRO long at 0.0001068, stop 8.544e-05, target 0.00014952, opened 2026-11-29 23:23 UTC
-- control: fuck long at 0.0001005, stop 8.04e-05, target 0.0001407, opened 2026-11-30 00:07 UTC
 
 ## Team
 
@@ -33,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Artcoin (time) P&L $-20.2 normal, $-29.94 pessimistic
+- control: CLOSED SOLBRO (stop) P&L $-56.19 normal, $-65.01 pessimistic
 
