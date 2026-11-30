@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-30 13:39 UTC. Runs so far: 150. Model: claude-haiku-5-5.
+Updated 2026-11-30 21:21 UTC. Runs so far: 151. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4092 | 31 | -100429.22 | -139823.28 |
+| control | meme | 4097 | 31 | -100836.77 | -140271.67 |
 | control | macro | 84 | 46 | -91.11 | -504.58 |
-| control | all | 4176 | 31 | -100520.33 | -140327.86 |
+| control | all | 4181 | 31 | -100927.88 | -140776.25 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: DIGS long at 0.000301, stop 0.0002408, target 0.0004214, opened 2026-11-30 12:25 UTC
-- control: ANTS long at 0.0001182, stop 9.456e-05, target 0.00016548, opened 2026-11-30 12:28 UTC
-- control: CEO long at 0.0004201, stop 0.00033608, target 0.00058814, opened 2026-11-30 12:37 UTC
-- control: RIKU long at 8.467e-05, stop 6.7736e-05, target 0.000118538, opened 2026-11-30 13:35 UTC
+- control: EURUSD short at 1.08873, stop 1.0898, target 1.08713, opened 2026-11-30 21:12 UTC
+- control: Fortnite2 long at 0.0001269, stop 0.00010152, target 0.00017766, opened 2026-11-30 21:15 UTC
+- control: DIGS long at 0.0003172, stop 0.00025376, target 0.00044408, opened 2026-11-30 21:18 UTC
+- control: STEADY long at 0.0004812, stop 0.00038496, target 0.00067368, opened 2026-11-30 21:21 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-11-30 13:39 UTC
+- 2026-11-30 21:21 UTC control: OPENED STEADY long at 0.0004812 (stop 0.00038496, target 0.00067368) - control: frozen v3 rules
 
