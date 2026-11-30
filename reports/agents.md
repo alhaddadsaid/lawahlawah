@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-11-30 08:22 UTC. Runs so far: 150. Model: claude-haiku-5-5.
+Updated 2026-11-30 08:34 UTC. Runs so far: 150. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4071 | 31 | -100272.05 | -139454.77 |
+| control | meme | 4073 | 31 | -100262.1 | -139465.59 |
 | control | macro | 83 | 47 | 20.48 | -388.09 |
-| control | all | 4154 | 31 | -100251.57 | -139842.86 |
+| control | all | 4156 | 31 | -100241.62 | -139853.68 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: OTC long at 0.00122, stop 0.000976, target 0.001708, opened 2026-11-30 07:54 UTC
-- control: DUCK long at 0.0001232, stop 9.856e-05, target 0.00017248, opened 2026-11-30 07:58 UTC
 - control: DIGS long at 0.000277, stop 0.0002216, target 0.0003878, opened 2026-11-30 08:01 UTC
-- control: Ttwo long at 6.55e-05, stop 5.24e-05, target 9.17e-05, opened 2026-11-30 08:07 UTC
+- control: DUCK long at 0.0001046, stop 8.368e-05, target 0.00014644, opened 2026-11-30 08:31 UTC
+- control: NPC long at 6.025e-05, stop 4.82e-05, target 8.435e-05, opened 2026-11-30 08:34 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Ttwo REJECTED by guardrails: Ttwo already open
+- 2026-11-30 08:34 UTC control: OPENED NPC long at 6.025e-05 (stop 4.82e-05, target 8.435e-05) - control: frozen v3 rules
 
