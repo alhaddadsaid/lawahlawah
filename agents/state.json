@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -90173.5945288375,
+   "cash": -90105.5945288375,
    "open": [
     {
      "id": 4172,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4178,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "DUCK",
-     "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-     "side": 1,
-     "opened": 1796027491.2934783,
-     "entry": 0.0001046,
-     "stop": 8.368e-05,
-     "target": 0.00014644,
-     "size": 1912045.8891013386,
-     "deadline": 1796034691.2934785,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4180,
      "desk": "control",
      "market": "meme",
@@ -66,33 +51,45 @@
      "size": 815660.6851549755,
      "deadline": 1796035057.0757282,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4181,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "DUCK",
+     "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+     "side": 1,
+     "opened": 1796031682.3217008,
+     "entry": 0.0001474,
+     "stop": 0.00011792000000000001,
+     "target": 0.00020636000000000002,
+     "size": 1356852.1031207598,
+     "deadline": 1796038882.321701,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4181,
+ "next_id": 4182,
  "runs": 150,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796031483.8038938,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796031483.8038938,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796031483.8038938,
-  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796031671.9187455,
-  "seen:CLDUcbSJ9vdM5SB9aUfm7wa8SQWiHVcusfsxdvk2pump": 1796031671.9187455,
-  "seen:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1796031671.9187455,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796031671.9187455,
-  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796031671.9187455,
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796031853.5455155,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796031853.5455155,
-  "seen:F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump": 1796031853.5455155,
-  "seen:CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27": 1796031853.5455155,
-  "seen:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump": 1796031853.5455155,
-  "seen:MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": 1796031853.5455155,
   "seen:FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": 1796032035.1195288,
   "seen:9vDpbLgKgSfVgBxvPWE7zfaAK9Fwf6HmGwW26cMdB7vR": 1796032216.4188356,
   "seen:EeL7adMF1qYAqnpp3ZBX7adwcr13tPmibCuvYzkxaaqi": 1796032216.4188356,
   "seen:7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": 1796032216.4188356,
-  "seen:Ew1vjrfEMSDypWvo9h8JKHaDSB3hVVBRCuAmLCREpump": 1796032216.4188356
+  "seen:Ew1vjrfEMSDypWvo9h8JKHaDSB3hVVBRCuAmLCREpump": 1796032216.4188356,
+  "seen:CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump": 1796032400.5126762,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796032400.5126762,
+  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796032400.5126762,
+  "seen:FVjRd1hGm6brQ5hPia7ZhoVzBNrGg3CRGoAHTANdpump": 1796032400.5126762,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796032400.5126762,
+  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796032581.9036684,
+  "seen:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1796032581.9036684,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796032581.9036684,
+  "control:7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump": 1796032582.3217049,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796032763.9392092,
+  "seen:MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": 1796032763.9392092
  },
  "talks": {
   "2026-10-21": 109
@@ -133,15 +130,15 @@
  ],
  "last_review": 1795996689.3543966,
  "news": {
-  "t": 1796030771.938934,
+  "t": 1796031681.9234998,
   "crypto": [
-   "Bitcoin ETFs near $6B in outflows before November\u2019s final session (0h ago)",
-   "Here\u2019s what happened in crypto today (3h ago)",
+   "Bitcoin ETFs near $6B in outflows before November\u2019s final session (1h ago)",
+   "Here\u2019s what happened in crypto today (4h ago)",
    "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger (4h ago)",
    "Buda says hacker accessed 190K customers\u2019 data by guessing a password (5h ago)",
-   "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks (5h ago)",
-   "SpaceX, Tesla merger could come as early as year-end: WSJ (6h ago)",
-   "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest (10h ago)",
+   "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks (5h ago)",
+   "SpaceX, Tesla merger could come as early as year-end: WSJ (7h ago)",
+   "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest (11h ago)",
    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (11h ago)",
    "Prediction market court moves will take some time: State of Crypto (11h ago)",
    "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (15h ago)"
@@ -177,5 +174,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796030406.6552222
+ "last_macro_macro": 1796031681.9229686
 }
