@@ -6,30 +6,62 @@
   },
   "control": {
    "cash": -90172.41705606945,
-   "open": []
+   "open": [
+    {
+     "id": 4158,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Peepleware",
+     "mint": "9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump",
+     "side": 1,
+     "opened": 1796011638.7008934,
+     "entry": 0.0001065,
+     "stop": 8.520000000000001e-05,
+     "target": 0.0001491,
+     "size": 1877934.2723004695,
+     "deadline": 1796018838.7008936,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4159,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PNC",
+     "mint": "AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump",
+     "side": 1,
+     "opened": 1796011820.5971525,
+     "entry": 6.824e-05,
+     "stop": 5.4591999999999995e-05,
+     "target": 9.553599999999999e-05,
+     "size": 2930832.3563892148,
+     "deadline": 1796019020.5971527,
+     "thesis": "control: frozen v3 rules"
+    }
+   ]
   }
  },
- "next_id": 4158,
+ "next_id": 4160,
  "runs": 149,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump": 1796010946.1989915,
-  "seen:AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump": 1796010946.1989915,
-  "seen:HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump": 1796010946.1989915,
-  "seen:7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump": 1796010946.1989915,
-  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796010946.1989915,
-  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796010946.1989915,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796010946.1989915,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796011126.1264286,
-  "seen:2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK": 1796011126.1264286,
-  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796011126.1264286,
-  "seen:4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump": 1796011310.8971124,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796011310.8971124,
-  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796011495.7099018,
-  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796011495.7099018,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796011495.7099018,
-  "seen:8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": 1796011495.7099018,
-  "seen:9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump": 1796011680.6533988
+  "seen:HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump": 1796011865.6641886,
+  "seen:AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump": 1796011865.6641886,
+  "seen:7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump": 1796011865.6641886,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796011865.6641886,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796011865.6641886,
+  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1796011865.6641886,
+  "seen:2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK": 1796012033.6031365,
+  "seen:4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump": 1796012223.7221758,
+  "seen:FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump": 1796012223.7221758,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796012397.6735191,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796012397.6735191,
+  "seen:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": 1796012397.6735191,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796012397.6735191,
+  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796012538.6723485,
+  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796012538.6723485,
+  "control:9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump": 1796012538.7008975,
+  "seen:9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump": 1796012720.5419128,
+  "control:AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump": 1796012720.5971556
  },
  "talks": {
   "2026-10-21": 109
@@ -70,15 +102,15 @@
  ],
  "last_review": 1795996689.3543966,
  "news": {
-  "t": 1796010046.2112145,
+  "t": 1796010965.6764534,
   "crypto": [
    "SpaceX, Tesla merger could come as early as year-end: WSJ (1h ago)",
-   "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest (4h ago)",
+   "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest (5h ago)",
    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says (5h ago)",
-   "Prediction market court moves will take some time: State of Crypto (5h ago)",
+   "Prediction market court moves will take some time: State of Crypto (6h ago)",
    "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption (9h ago)",
-   "Here\u2019s what happened in crypto today (14h ago)",
-   "Crypto ATM kiosks face potential January deadline in Massachusetts: Report (14h ago)",
+   "Here\u2019s what happened in crypto today (15h ago)",
+   "Crypto ATM kiosks face potential January deadline in Massachusetts: Report (15h ago)",
    "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019 (15h ago)",
    "AI agents can already move money \u2014 who is accountable when they get it wrong? (16h ago)",
    "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain (17h ago)"
