@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-01 13:01 UTC. Runs so far: 152. Model: claude-haiku-5-5.
+Updated 2026-12-01 13:10 UTC. Runs so far: 152. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,15 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4138 | 31 | -101971.03 | -141797.36 |
+| control | meme | 4140 | 31 | -102089.02 | -141932.85 |
 | control | macro | 86 | 45 | -586.64 | -1011.7 |
-| control | all | 4224 | 31 | -102557.67 | -142809.06 |
+| control | all | 4226 | 31 | -102675.66 | -142944.55 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: WINSTON long at 0.0001705, stop 0.0001364, target 0.0002387, opened 2026-12-01 12:51 UTC
 - control: geeg long at 5.883e-05, stop 4.7064e-05, target 8.2362e-05, opened 2026-12-01 12:54 UTC
 - control: DIGS long at 0.0002957, stop 0.00023656, target 0.00041398, opened 2026-12-01 12:57 UTC
 
@@ -32,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED GBPUSD (stop) P&L $-121.54 normal, $-128.45 pessimistic
+- control: CLOSED WINSTON (stop) P&L $-58.26 normal, $-67.03 pessimistic
 
