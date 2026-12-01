@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-01 15:42 UTC. Runs so far: 152. Model: claude-haiku-5-5.
+Updated 2026-12-01 15:54 UTC. Runs so far: 152. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4151 | 31 | -102151.62 | -142106.68 |
+| control | meme | 4152 | 31 | -102329.72 | -142290.47 |
 | control | macro | 86 | 45 | -586.64 | -1011.7 |
-| control | all | 4237 | 31 | -102738.26 | -143118.38 |
+| control | all | 4238 | 31 | -102916.36 | -143302.17 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: STEADY long at 0.0003646, stop 0.00029168, target 0.00051044, opened 2026-12-01 14:59 UTC
 - control: DIGS long at 0.0003707, stop 0.00029656, target 0.00051898, opened 2026-12-01 15:17 UTC
-- control: FIGHT long at 0.0002816, stop 0.00022528, target 0.00039424, opened 2026-12-01 15:26 UTC
 - control: BAG long at 7.672e-05, stop 6.1376e-05, target 0.000107408, opened 2026-12-01 15:33 UTC
 
 ## Team
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order FIGHT REJECTED by guardrails: FIGHT already open
+- control: order DIGS REJECTED by guardrails: DIGS already open
 
