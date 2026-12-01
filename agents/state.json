@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -92665.01169601666,
+   "cash": -92730.34603518383,
    "open": [
     {
      "id": 4246,
@@ -51,32 +51,47 @@
      "size": 590144.5854234288,
      "deadline": 1796138540.5904062,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4252,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "geeg",
+     "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
+     "side": 1,
+     "opened": 1796133166.1865625,
+     "entry": 7.593e-05,
+     "stop": 6.0744e-05,
+     "target": 0.000106302,
+     "size": 2634005.004609509,
+     "deadline": 1796140366.1865628,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4251,
+ "next_id": 4253,
  "runs": 152,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": 1796132606.5452228,
-  "seen:3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": 1796132606.5452228,
-  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1796132606.5452228,
-  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796132791.128501,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796132791.128501,
-  "seen:9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": 1796132791.128501,
-  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796132791.128501,
-  "seen:EWY4owSJYMpwN33qGDu5gGxpkQkpMJu8ZUsQJaNZG5dv": 1796132970.8728201,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796132970.8728201,
-  "control:4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": 1796132970.942411,
-  "seen:4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": 1796133153.6031334,
-  "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796133153.6031334,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796133153.6031334,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796133153.6031334,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796133153.6031334,
   "seen:EZ719j2WJ99FhNVeyg9ZgVMZxbRMDiervWxS7exWpump": 1796133337.4361556,
   "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796133337.4361556,
-  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796133337.4361556
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796133337.4361556,
+  "seen:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": 1796133517.8587737,
+  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1796133517.8587737,
+  "seen:3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": 1796133517.8587737,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796133701.771611,
+  "seen:9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": 1796133701.771611,
+  "seen:8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump": 1796133701.771611,
+  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796133701.771611,
+  "seen:VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump": 1796133885.604979,
+  "control:VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump": 1796133885.6825414,
+  "seen:4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": 1796134066.0264466,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796134066.0264466,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796134066.0264466,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796134066.0264466,
+  "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796134066.0264466,
+  "control:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796134066.1865652
  },
  "talks": {
   "2026-10-21": 109
@@ -117,18 +132,18 @@
  ],
  "last_review": 1796083217.821746,
  "news": {
-  "t": 1796131706.5573957,
+  "t": 1796132617.8708413,
   "crypto": [
-   "Judge backs six-week deadline to return crypto from Binance hack (0h ago)",
-   "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe (0h ago)",
+   "Here\u2019s what happened in crypto today (0h ago)",
+   "What if AI breaks Bitcoin\u2019s SHA-256? Satoshi had a plan (0h ago)",
+   "Judge backs six-week deadline to return crypto from Binance hack (1h ago)",
+   "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe (1h ago)",
    "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes (1h ago)",
    "Live updates: Bitcoin bounces after disastrous November (1h ago)",
    "Russia\u2019s biggest bank rolls out wallets with BTC, ETH and USDT support (1h ago)",
    "Bitcoin investor\u2019s Caribbean enclave would allow only crypto-focused banks (1h ago)",
    "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed (1h ago)",
-   "OpenAI struggles to close $20 billion round after cutting valuation (1h ago)",
-   "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027 (2h ago)",
-   "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day (2h ago)"
+   "OpenAI struggles to close $20 billion round after cutting valuation (2h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -161,5 +176,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796131891.1404817
+ "last_macro_macro": 1796133166.0384521
 }

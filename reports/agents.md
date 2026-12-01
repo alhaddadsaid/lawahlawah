@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-01 13:40 UTC. Runs so far: 152. Model: claude-haiku-5-5.
+Updated 2026-12-01 13:52 UTC. Runs so far: 152. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4142 | 31 | -102078.41 | -141943.03 |
+| control | meme | 4143 | 31 | -102143.74 | -142016.95 |
 | control | macro | 86 | 45 | -586.64 | -1011.7 |
-| control | all | 4228 | 31 | -102665.05 | -142954.73 |
+| control | all | 4229 | 31 | -102730.38 | -143028.65 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,6 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: DIGS long at 0.0002957, stop 0.00023656, target 0.00041398, opened 2026-12-01 12:57 UTC
 - control: WINSTON long at 0.000125, stop 0.0001, target 0.000175, opened 2026-12-01 13:13 UTC
 - control: FIONA long at 0.0003389, stop 0.00027112, target 0.00047446, opened 2026-12-01 13:22 UTC
+- control: geeg long at 7.593e-05, stop 6.0744e-05, target 0.000106302, opened 2026-12-01 13:52 UTC
 
 ## Team
 
@@ -32,5 +33,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order DIGS REJECTED by guardrails: DIGS already open
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-01 13:52 UTC control: OPENED geeg long at 7.593e-05 (stop 6.0744e-05, target 0.000106302) - control: frozen v3 rules
 
