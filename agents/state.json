@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -91168.1110952589,
+   "cash": -91218.22425656782,
    "open": [
     {
      "id": 4201,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4217,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PQC",
-     "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-     "side": 1,
-     "opened": 1796082122.2983365,
-     "entry": 6.937e-05,
-     "stop": 5.5496e-05,
-     "target": 9.711799999999999e-05,
-     "size": 2883090.6732016723,
-     "deadline": 1796089322.2983367,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4218,
      "desk": "control",
      "market": "meme",
@@ -81,30 +66,46 @@
      "size": 2465483.234714004,
      "deadline": 1796090418.210753,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4219,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "geeg",
+     "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
+     "side": 1,
+     "opened": 1796084869.291587,
+     "entry": 8.904e-05,
+     "stop": 7.123200000000001e-05,
+     "target": 0.00012465599999999998,
+     "size": 2246181.49146451,
+     "deadline": 1796092069.2915874,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4219,
+ "next_id": 4220,
  "runs": 151,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:foaSfBt3zANSafdaCF6BT7QAX95Wi9bjGZK4doujHSZ": 1796084854.9028974,
-  "seen:27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump": 1796084854.9028974,
-  "seen:Ad7GTGaCTXGbL6cznA8s8EJ1VgY54Vs7kwcYEjpjpump": 1796084854.9028974,
-  "seen:DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": 1796084854.9028974,
-  "seen:6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump": 1796085039.8112812,
-  "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796085039.8112812,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796085039.8112812,
-  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796085222.316143,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796085222.316143,
   "seen:7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump": 1796085405.7006404,
   "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796085405.7006404,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796085405.7006404,
   "seen:GwTzUcDAV9DURpcsjZWdu1MX1Aa6PgqgJ53pLUfBpPhT": 1796085585.5216143,
   "seen:5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump": 1796085585.5216143,
   "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796085585.5216143,
-  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1796085585.5216143
+  "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1796085585.5216143,
+  "seen:9x9znBPtVx1PTNXo1vcFCNqhPu1dYxi2R76ezd27pump": 1796085769.244146,
+  "seen:27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump": 1796085769.244146,
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796085769.244146,
+  "seen:DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": 1796085769.244146,
+  "seen:Ad7GTGaCTXGbL6cznA8s8EJ1VgY54Vs7kwcYEjpjpump": 1796085769.244146,
+  "control:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796085769.291591,
+  "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796085952.6829045,
+  "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796085952.6829045,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796085952.6829045,
+  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796086133.3799524
  },
  "talks": {
   "2026-10-21": 109
@@ -145,12 +146,12 @@
  ],
  "last_review": 1796083217.821746,
  "news": {
-  "t": 1796084139.831327,
+  "t": 1796085052.7031374,
   "crypto": [
-   "Cosmos Hub validators halt blockchain to patch security flaw (0h ago)",
+   "Cosmos Hub validators halt blockchain to patch security flaw (1h ago)",
    "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences (1h ago)",
    "U.S. Senate committee advances CFTC nominees to final vote (1h ago)",
-   "Here\u2019s what happened in crypto today (1h ago)",
+   "Here\u2019s what happened in crypto today (2h ago)",
    "USD1 recovered its peg, but can Gate\u2019s customers get their tokens back on time? (2h ago)",
    "Mercado Bitcoin restores more trading services after $49M hack (2h ago)",
    "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch (2h ago)",
