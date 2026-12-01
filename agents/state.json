@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -91236.1110952589,
+   "cash": -91168.1110952589,
    "open": [
     {
      "id": 4201,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4215,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "geeg",
-     "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
-     "side": 1,
-     "opened": 1796081391.8071227,
-     "entry": 7.078e-05,
-     "stop": 5.6624e-05,
-     "target": 9.909199999999999e-05,
-     "size": 2825656.9652444194,
-     "deadline": 1796088591.807123,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4217,
      "desk": "control",
      "market": "meme",
@@ -81,32 +66,45 @@
      "size": 2883090.6732016723,
      "deadline": 1796089322.2983367,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4218,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Fortnite2",
+     "mint": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+     "side": 1,
+     "opened": 1796083218.2107527,
+     "entry": 8.112e-05,
+     "stop": 6.4896e-05,
+     "target": 0.00011356799999999998,
+     "size": 2465483.234714004,
+     "deadline": 1796090418.210753,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4218,
+ "next_id": 4219,
  "runs": 151,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5MbGDHqwPSPTH6ff5tS2XFC5U8gPvtfkntfHdoQipump": 1796083022.1934016,
-  "seen:27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump": 1796083022.1934016,
-  "seen:DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": 1796083022.1934016,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796083022.1934016,
-  "control:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796083022.29834,
-  "seen:5sUPXmgmnsZSbNk2rkN5ndfoysPkuvKfTBjF5gCopump": 1796083202.6455705,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796083202.6455705,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796083202.6455705,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796083202.6455705,
-  "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796083202.6455705,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796083202.6455705,
-  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796083383.82849,
-  "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796083383.82849,
   "seen:7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump": 1796083567.4695945,
   "seen:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump": 1796083567.4695945,
   "seen:6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump": 1796083567.4695945,
   "seen:GwTzUcDAV9DURpcsjZWdu1MX1Aa6PgqgJ53pLUfBpPhT": 1796083750.340804,
-  "seen:3RC952rjH7gxxSwaMTuuZWhMK6MEMWPu2TqyTVnPpump": 1796083750.340804
+  "seen:3RC952rjH7gxxSwaMTuuZWhMK6MEMWPu2TqyTVnPpump": 1796083750.340804,
+  "seen:5MbGDHqwPSPTH6ff5tS2XFC5U8gPvtfkntfHdoQipump": 1796083935.2612405,
+  "seen:27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump": 1796083935.2612405,
+  "seen:DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump": 1796083935.2612405,
+  "seen:5idAUjMsATxxs2euDoqKhc8DXfsUcD5ZT9rJhdgvZS3Z": 1796083935.2612405,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796084117.8023508,
+  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796084117.8023508,
+  "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796084117.8023508,
+  "seen:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796084117.8023508,
+  "control:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": 1796084118.2107565,
+  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796084303.5589323,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796084303.5589323
  },
  "talks": {
   "2026-10-21": 109
@@ -145,26 +143,26 @@
    "instructions": "Before any trade, check the hypothesis against the journal and costs. Reject any idea without a pre-registered entry, stop, target, max hold and expected net edge. Track hit rate and net P&L per hypothesis."
   }
  ],
- "last_review": 1795996689.3543966,
+ "last_review": 1796083217.821746,
  "news": {
-  "t": 1796082302.665183,
+  "t": 1796083217.8821893,
   "crypto": [
-   "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences (0h ago)",
+   "Cosmos Hub validators halt blockchain to patch security flaw (0h ago)",
+   "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences (1h ago)",
    "U.S. Senate committee advances CFTC nominees to final vote (1h ago)",
    "Here\u2019s what happened in crypto today (1h ago)",
    "USD1 recovered its peg, but can Gate\u2019s customers get their tokens back on time? (1h ago)",
    "Mercado Bitcoin restores more trading services after $49M hack (1h ago)",
-   "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch (1h ago)",
+   "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch (2h ago)",
    "Anthropic plans announcement on post-quantum encryption security: Reuters (3h ago)",
    "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe (3h ago)",
-   "XRP Ledger\u2019s tokenized fund market posts 10x annual growth, led by credit funds (4h ago)",
-   "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders (5h ago)"
+   "XRP Ledger\u2019s tokenized fund market posts 10x annual growth, led by credit funds (5h ago)"
   ],
   "macro": [],
   "calendar": []
  },
  "spend": {
-  "2026-11-30": 0.0
+  "2026-12-01": 0.0
  },
  "last_meme_all": 1792657775.803504,
  "last_macro_all": 1792657227.9469385,
@@ -191,5 +189,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796082122.2130547
+ "last_macro_macro": 1796083403.578507
 }
