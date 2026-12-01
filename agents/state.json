@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -92436.08172983064,
+   "cash": -92557.6233168336,
    "open": [
-    {
-     "id": 4242,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": 1,
-     "opened": 1796126574.6661422,
-     "entry": 1.3071553707122803,
-     "stop": 1.3062863860811507,
-     "target": 1.3084588476589747,
-     "size": 115076.83383307717,
-     "deadline": 1796212974.6661427,
-     "thesis": "control: random direction"
-    },
     {
      "id": 4244,
      "desk": "control",
@@ -36,24 +21,44 @@
      "size": 1173020.5278592375,
      "deadline": 1796136701.8610883,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4245,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "geeg",
+     "mint": "FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump",
+     "side": 1,
+     "opened": 1796129687.7012002,
+     "entry": 5.883e-05,
+     "stop": 4.7064e-05,
+     "target": 8.2362e-05,
+     "size": 3399626.041135475,
+     "deadline": 1796136887.7012005,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4246,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "DIGS",
+     "mint": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
+     "side": 1,
+     "opened": 1796129873.9093745,
+     "entry": 0.0002957,
+     "stop": 0.00023656,
+     "target": 0.00041397999999999994,
+     "size": 676361.1768684478,
+     "deadline": 1796137073.9093745,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4245,
+ "next_id": 4247,
  "runs": 152,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA": 1796129670.4063091,
-  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796129670.4063091,
-  "seen:HNPpcFX2k7muHU6UfWoR2PHYvHTXuVNxoaqtSQrhSFDL": 1796129869.40408,
-  "seen:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": 1796129869.40408,
-  "seen:3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": 1796129869.40408,
-  "seen:G5xqk6Q7dkvoFDkxUZZrYTp1NcLfhheHLFjpxcubwhde": 1796130041.0885103,
-  "seen:8MoD4MkFE5n6pj5xQanzmB99ZEbrvJH8ixzEiHBFmhLk": 1796130041.0885103,
-  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1796130041.0885103,
-  "seen:9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": 1796130041.0885103,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796130041.0885103,
   "seen:82B14d4Wt3UpA7nFf5weMcUCNHkwDFt1Dhz1SZS95mYp": 1796130218.351416,
   "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796130218.351416,
   "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796130218.351416,
@@ -62,7 +67,18 @@
   "seen:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796130401.7323709,
   "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796130401.7323709,
   "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796130401.7323709,
-  "control:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796130401.8610914
+  "control:7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump": 1796130401.8610914,
+  "control:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796130587.7012038,
+  "seen:FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA": 1796130773.3288238,
+  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796130773.3288238,
+  "seen:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": 1796130773.3288238,
+  "seen:3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": 1796130773.3288238,
+  "control:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796130773.9093778,
+  "seen:8MoD4MkFE5n6pj5xQanzmB99ZEbrvJH8ixzEiHBFmhLk": 1796130958.4865441,
+  "seen:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 1796130958.4865441,
+  "seen:9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": 1796130958.4865441,
+  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796130958.4865441,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796130958.4865441
  },
  "talks": {
   "2026-10-21": 109
@@ -103,18 +119,18 @@
  ],
  "last_review": 1796083217.821746,
  "news": {
-  "t": 1796128969.4158819,
+  "t": 1796129873.341134,
   "crypto": [
+   "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes (0h ago)",
+   "Live updates: Bitcoin bounces after disastrous November (0h ago)",
+   "Russia\u2019s biggest bank rolls out wallets with BTC, ETH and USDT support (0h ago)",
    "Bitcoin investor\u2019s Caribbean enclave would allow only crypto-focused banks (0h ago)",
-   "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed (0h ago)",
+   "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed (1h ago)",
    "OpenAI struggles to close $20 billion round after cutting valuation (1h ago)",
    "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027 (1h ago)",
    "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day (1h ago)",
    "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months (2h ago)",
-   "Bitcoin price rebounds to $61K after worst monthly loss since June 2022 (2h ago)",
-   "WisdomTree wins UK regulatory approval to operate as a registered crypto provider (3h ago)",
-   "French bank\u2019s $133M hack tops November crypto-linked thefts: PeckShield (3h ago)",
-   "Bitcoin ETFs post worst month on record with $6.2B in outflows (4h ago)"
+   "Bitcoin price rebounds to $61K after worst monthly loss since June 2022 (2h ago)"
   ],
   "macro": [],
   "calendar": []
