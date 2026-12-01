@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -92908.0663495387,
+   "cash": -92871.97064443218,
    "open": [
-    {
-     "id": 4246,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "DIGS",
-     "mint": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
-     "side": 1,
-     "opened": 1796129873.9093745,
-     "entry": 0.0002957,
-     "stop": 0.00023656,
-     "target": 0.00041397999999999994,
-     "size": 676361.1768684478,
-     "deadline": 1796137073.9093745,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4248,
      "desk": "control",
@@ -81,35 +66,50 @@
      "size": 1042209.4841063054,
      "deadline": 1796143285.1538916,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4257,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STEADY",
+     "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+     "side": 1,
+     "opened": 1796137179.2940702,
+     "entry": 0.0003646,
+     "stop": 0.00029168000000000005,
+     "target": 0.00051044,
+     "size": 548546.352166758,
+     "deadline": 1796144379.2940702,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4257,
+ "next_id": 4258,
  "runs": 152,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796136985.0537782,
-  "seen:t2hPsyZ9mCR1BVQKj9Bga5AxTJrUS9st6GJ7531pump": 1796136985.0537782,
-  "seen:4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": 1796136985.0537782,
-  "control:7zfkPiwUVDhJLPa6oGanr3doZgZzuhQjpsfogLNJBpsZ": 1796136985.1538947,
-  "seen:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": 1796137165.465457,
-  "seen:FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump": 1796137165.465457,
-  "seen:3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": 1796137165.465457,
-  "seen:7zfkPiwUVDhJLPa6oGanr3doZgZzuhQjpsfogLNJBpsZ": 1796137350.291666,
-  "seen:9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump": 1796137350.291666,
-  "seen:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": 1796137350.291666,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796137533.9329505,
   "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796137713.5639155,
   "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796137713.5639155,
   "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796137713.5639155,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796137713.5639155
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796137713.5639155,
+  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1796137893.74595,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796137893.74595,
+  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796137893.74595,
+  "seen:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump": 1796138078.7645774,
+  "seen:3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump": 1796138078.7645774,
+  "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796138078.7645774,
+  "control:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796138079.2940738,
+  "seen:7zfkPiwUVDhJLPa6oGanr3doZgZzuhQjpsfogLNJBpsZ": 1796138262.7712896,
+  "seen:4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4": 1796138262.7712896,
+  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1796138262.7712896
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 498924,
+ "ctrl_macro_hour": 498927,
  "team": [
   {
    "name": "Lead",
@@ -144,7 +144,7 @@
  ],
  "last_review": 1796083217.821746,
  "news": {
-  "t": 1796136265.4780662,
+  "t": 1796137178.777026,
   "crypto": [
    "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme (1h ago)",
    "ECB digital euro initiative draws interest from 130 institutions (1h ago)",
@@ -155,7 +155,7 @@
    "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes (2h ago)",
    "Live updates: Bitcoin bounces after disastrous November (2h ago)",
    "Russia\u2019s biggest bank rolls out wallets with BTC, ETH and USDT support (2h ago)",
-   "Bitcoin investor\u2019s Caribbean enclave would allow only crypto-focused banks (2h ago)"
+   "Bitcoin investor\u2019s Caribbean enclave would allow only crypto-focused banks (3h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -188,5 +188,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796135713.4822116
+ "last_macro_macro": 1796136993.7584388
 }
