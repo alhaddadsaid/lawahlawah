@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-01 11:38 UTC. Runs so far: 152. Model: claude-haiku-5-5.
+Updated 2026-12-01 11:47 UTC. Runs so far: 152. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4133 | 31 | -101836.83 | -141615.31 |
+| control | meme | 4134 | 31 | -101898.8 | -141685.94 |
 | control | macro | 85 | 46 | -465.1 | -883.25 |
-| control | all | 4218 | 31 | -102301.93 | -142498.56 |
+| control | all | 4219 | 31 | -102363.9 | -142569.19 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: DIGS long at 0.0002941, stop 0.00023528, target 0.00041174, opened 2026-12-01 10:46 UTC
 - control: FOLD long at 0.0001193, stop 9.544e-05, target 0.00016702, opened 2026-12-01 10:52 UTC
-- control: MUUNGKEY long at 0.0001319, stop 0.00010552, target 0.00018466, opened 2026-12-01 11:17 UTC
+- control: MUUNGKEY long at 9.62e-05, stop 7.696e-05, target 0.00013468, opened 2026-12-01 11:47 UTC
 
 ## Team
 
@@ -32,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order MUUNGKEY REJECTED by guardrails: MUUNGKEY already open
+- 2026-12-01 11:47 UTC control: OPENED MUUNGKEY long at 9.62e-05 (stop 7.696e-05, target 0.00013468) - control: frozen v3 rules
 
