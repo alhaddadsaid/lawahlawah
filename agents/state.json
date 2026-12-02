@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -93392.93998516598,
+   "cash": -93446.11949835057,
    "open": [
     {
      "id": 4261,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4277,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CAN",
-     "mint": "EtzMaomH5GXYsJjpJ2wXTC1BmMkpFfk8Xu8GXBgkpump",
-     "side": 1,
-     "opened": 1796211395.5507164,
-     "entry": 8.874e-05,
-     "stop": 7.0992e-05,
-     "target": 0.00012423599999999998,
-     "size": 2253775.07324769,
-     "deadline": 1796218595.5507164,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4279,
      "desk": "control",
      "market": "meme",
@@ -81,23 +66,29 @@
      "size": 2674154.2987030353,
      "deadline": 1796219880.0680647,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4280,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "DELIA",
+     "mint": "3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6",
+     "side": 1,
+     "opened": 1796213224.9427292,
+     "entry": 0.000146,
+     "stop": 0.0001168,
+     "target": 0.00020439999999999998,
+     "size": 1369863.0136986303,
+     "deadline": 1796220424.9427295,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4280,
+ "next_id": 4281,
  "runs": 153,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:G5wowzLH7L1T8sJsFKViwi6T3Z9wz3WomGRQrAYyqg67": 1796212848.073107,
-  "seen:3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump": 1796212848.073107,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796212848.073107,
-  "seen:6bqz29pdoKgV6w5FadmbT83pssCFsQ7QsKEGXKzME5aV": 1796213028.0711963,
-  "seen:Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796213028.0711963,
-  "seen:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": 1796213028.0711963,
-  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796213028.0711963,
-  "seen:8XyDEmKfNedwRTkNCeZcmskKqoMh577s9z32n55r6V5w": 1796213212.09425,
-  "control:Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796213212.1701896,
   "seen:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796213395.5218701,
   "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796213395.5218701,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796213395.5218701,
@@ -107,7 +98,20 @@
   "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796213579.862614,
   "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796213579.862614,
   "seen:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796213579.862614,
-  "control:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796213580.0680676
+  "control:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT": 1796213580.0680676,
+  "seen:G5wowzLH7L1T8sJsFKViwi6T3Z9wz3WomGRQrAYyqg67": 1796213783.5270069,
+  "seen:3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump": 1796213783.5270069,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796213783.5270069,
+  "seen:6bqz29pdoKgV6w5FadmbT83pssCFsQ7QsKEGXKzME5aV": 1796213940.8776326,
+  "seen:3htCqLo5Yj1oRBsyei2jFc1AXB6wswdj9KaSEeeEpump": 1796213940.8776326,
+  "seen:Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796213940.8776326,
+  "seen:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": 1796213940.8776326,
+  "seen:B41cHYixLD1NJfK8uTFiPXaUKDCkaWoQKEefF5Jrpump": 1796213940.8776326,
+  "seen:8XyDEmKfNedwRTkNCeZcmskKqoMh577s9z32n55r6V5w": 1796214124.8676462,
+  "seen:4MMQY9bwkxxTtsK3W227Q5ABT6yFY8Pmn9Ze7wmAXKY8": 1796214124.8676462,
+  "seen:Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": 1796214124.8676462,
+  "seen:3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": 1796214124.8676462,
+  "control:3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": 1796214124.9427326
  },
  "talks": {
   "2026-10-21": 109
@@ -148,14 +152,14 @@
  ],
  "last_review": 1796201153.1913729,
  "news": {
-  "t": 1796212128.0872488,
+  "t": 1796213040.8934643,
   "crypto": [
    "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades (0h ago)",
-   "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs (0h ago)",
+   "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs (1h ago)",
    "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data (1h ago)",
-   "Trump-backed World Liberty faces OCC review over USD1 depeg (1h ago)",
+   "Trump-backed World Liberty faces OCC review over USD1 depeg (2h ago)",
    "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs (2h ago)",
-   "Bitcoin ETF outflow streak nears record as holders face 25% losses (3h ago)",
+   "Bitcoin ETF outflow streak nears record as holders face 25% losses (4h ago)",
    "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop (4h ago)",
    "Kalshi to stop taking sports bets from New Yorkers under 21 (5h ago)",
    "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments (5h ago)",
