@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -93332.05919747971,
+   "cash": -93350.69366999085,
    "open": [
     {
      "id": 4261,
@@ -21,21 +21,6 @@
      "size": 5.0305461104151865,
      "deadline": 1796227232.34848,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 4265,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "DIGS",
-     "mint": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
-     "side": 1,
-     "opened": 1796201522.147628,
-     "entry": 0.0003365,
-     "stop": 0.0002692,
-     "target": 0.00047109999999999996,
-     "size": 594353.6404160475,
-     "deadline": 1796208722.1476283,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 4266,
@@ -89,22 +74,22 @@
  "runs": 153,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump": 1796208455.1278508,
-  "seen:Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796208455.1278508,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796208455.1278508,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796208455.1278508,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796208455.1278508,
-  "seen:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": 1796208455.1278508,
-  "control:ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ": 1796208638.3385053,
-  "seen:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796208818.11922,
-  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796208818.11922,
-  "seen:HRPzFNK7FBQKNJqNRL8ERFbUcMR7BjX9f3dY9Ph3i9jo": 1796208818.11922,
-  "seen:7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump": 1796208818.11922,
   "seen:Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": 1796209001.9797525,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796209001.9797525,
   "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796209001.9797525,
   "control:Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796209002.0378013,
-  "seen:G5wowzLH7L1T8sJsFKViwi6T3Z9wz3WomGRQrAYyqg67": 1796209186.1346865
+  "seen:G5wowzLH7L1T8sJsFKViwi6T3Z9wz3WomGRQrAYyqg67": 1796209186.1346865,
+  "seen:Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796209365.6195703,
+  "seen:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": 1796209365.6195703,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796209365.6195703,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796209365.6195703,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796209365.6195703,
+  "seen:ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq": 1796209365.6195703,
+  "seen:FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump": 1796209365.6195703,
+  "seen:3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": 1796209549.2150605,
+  "seen:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796209730.7381558,
+  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796209730.7381558,
+  "seen:HRPzFNK7FBQKNJqNRL8ERFbUcMR7BjX9f3dY9Ph3i9jo": 1796209730.7381558
  },
  "talks": {
   "2026-10-21": 109
@@ -145,18 +130,18 @@
  ],
  "last_review": 1796201153.1913729,
  "news": {
-  "t": 1796207555.143601,
+  "t": 1796208465.635482,
   "crypto": [
+   "Trump-backed World Liberty faces OCC review over USD1 depeg (0h ago)",
    "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs (1h ago)",
    "Bitcoin ETF outflow streak nears record as holders face 25% losses (2h ago)",
-   "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop (2h ago)",
-   "Kalshi to stop taking sports bets from New Yorkers under 21 (3h ago)",
-   "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments (3h ago)",
+   "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop (3h ago)",
+   "Kalshi to stop taking sports bets from New Yorkers under 21 (4h ago)",
+   "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments (4h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
-   "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish (5h ago)",
+   "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish (6h ago)",
    "New York judge bars Kalshi from offering sports contracts to under-21s (6h ago)",
-   "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound (6h ago)",
-   "Ripple and XRP Ledger validators pause lending launch after last-minute checks (6h ago)"
+   "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound (6h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -189,5 +174,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796207555.1433773
+ "last_macro_macro": 1796208830.753938
 }
