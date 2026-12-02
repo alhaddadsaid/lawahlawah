@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-02 11:06 UTC. Runs so far: 153. Model: claude-haiku-5-5.
+Updated 2026-12-02 11:15 UTC. Runs so far: 153. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4164 | 31 | -102871.28 | -142941.23 |
+| control | meme | 4167 | 31 | -102803.67 | -142906.12 |
 | control | macro | 86 | 45 | -586.64 | -1011.7 |
-| control | all | 4250 | 31 | -103457.92 | -143952.93 |
+| control | all | 4253 | 31 | -103390.31 | -143917.82 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GOLD long at 3636.1, stop 3616.22, target 3665.92, opened 2026-12-01 16:00 UTC
-- control: DELIA long at 0.0001333, stop 0.00010664, target 0.00018662, opened 2026-12-02 09:13 UTC
-- control: BIBBLOOP long at 0.0001014, stop 8.112e-05, target 0.00014196, opened 2026-12-02 10:59 UTC
 - control: DIGS long at 0.0003231, stop 0.00025848, target 0.00045234, opened 2026-12-02 11:03 UTC
+- control: INFINITE long at 0.0001496, stop 0.00011968, target 0.00020944, opened 2026-12-02 11:09 UTC
 
 ## Team
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED AI (stop) P&L $-57.27 normal, $-66.06 pessimistic
+- control: CLOSED BIBBLOOP (target) P&L $68.0 normal, $56.0 pessimistic
 
