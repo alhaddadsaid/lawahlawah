@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -93398.02723212074,
+   "cash": -93334.83870424269,
    "open": [
-    {
-     "id": 4279,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "STEADY",
-     "mint": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-     "side": 1,
-     "opened": 1796212680.0680645,
-     "entry": 7.479e-05,
-     "stop": 5.9832e-05,
-     "target": 0.00010470599999999998,
-     "size": 2674154.2987030353,
-     "deadline": 1796219880.0680647,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4282,
      "desk": "control",
@@ -51,21 +36,6 @@
      "size": 1768346.595932803,
      "deadline": 1796224818.7365086,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4285,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "GROKIA",
-     "mint": "4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump",
-     "side": 1,
-     "opened": 1796219264.7817411,
-     "entry": 9.396e-05,
-     "stop": 7.516800000000001e-05,
-     "target": 0.00013154399999999999,
-     "size": 2128565.3469561515,
-     "deadline": 1796226464.7817411,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -74,25 +44,24 @@
  "runs": 153,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:HYpYV8FrddgtBo566ehaBPEKjAfkG6j9Tp7pS7nWpump": 1796219432.3428237,
-  "seen:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": 1796219432.3428237,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796219432.3428237,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796219615.3402853,
-  "seen:6NX2MWBuJM2Fn63K4hUgMPivLXHV8pwsU1yTdmjKpump": 1796219615.3402853,
-  "seen:4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump": 1796219799.6345296,
-  "seen:FcgtWfJxLM7URbg4cyZ56aRRAztVWvPFUV7qpNCWpump": 1796219799.6345296,
-  "seen:7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ": 1796219799.6345296,
-  "seen:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796219799.6345296,
-  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796219799.6345296,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1796219799.6345296,
-  "seen:B2HU7PEkoKmhkMhfZa5tFN3YJdwLeLq6Fg85saoo111": 1796219982.1036413,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796219982.1036413,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796219982.1036413,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796219982.1036413,
-  "seen:daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or": 1796219982.1036413,
-  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1796219982.1036413,
   "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796220164.6636553,
-  "control:4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump": 1796220164.7817445
+  "control:4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump": 1796220164.7817445,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796220349.5808313,
+  "seen:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": 1796220349.5808313,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796220349.5808313,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796220532.3694563,
+  "seen:ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq": 1796220532.3694563,
+  "seen:3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": 1796220532.3694563,
+  "seen:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796220714.8221495,
+  "seen:4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump": 1796220714.8221495,
+  "seen:FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump": 1796220714.8221495,
+  "seen:7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ": 1796220714.8221495,
+  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796220714.8221495,
+  "seen:7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump": 1796220714.8221495,
+  "seen:HYpYV8FrddgtBo566ehaBPEKjAfkG6j9Tp7pS7nWpump": 1796220714.8221495,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796220897.2783735,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796220897.2783735,
+  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1796220897.2783735
  },
  "talks": {
   "2026-10-21": 109
@@ -133,18 +102,18 @@
  ],
  "last_review": 1796201153.1913729,
  "news": {
-  "t": 1796218532.359245,
+  "t": 1796219449.59722,
   "crypto": [
+   "Trump-linked USD1\u2019s administrator moves $28 million out of Binance hacker\u2019s wallet (0h ago)",
+   "Here\u2019s what happened in crypto today (0h ago)",
    "Bitcoin just touched the price level to go long again: Kaizen\u2019s Brian Jung (0h ago)",
-   "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise (0h ago)",
+   "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise (1h ago)",
    "At least a fifth of French adults have dabbled in crypto, AMF finds (1h ago)",
    "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize (1h ago)",
-   "Dutch cop jailed for stealing crypto using police records (1h ago)",
-   "Russia's top stock exchange logs only 50 crypto trades on first day (1h ago)",
+   "Dutch cop jailed for stealing crypto using police records (2h ago)",
+   "Russia's top stock exchange logs only 50 crypto trades on first day (2h ago)",
    "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades (2h ago)",
-   "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs (2h ago)",
-   "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data (2h ago)",
-   "Trump-backed World Liberty faces OCC review over USD1 depeg (3h ago)"
+   "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs (2h ago)"
   ],
   "macro": [],
   "calendar": []
