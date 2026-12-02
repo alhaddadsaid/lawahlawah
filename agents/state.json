@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -93446.11949835057,
+   "cash": -93350.73704413306,
    "open": [
-    {
-     "id": 4261,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GOLD",
-     "mint": "",
-     "side": 1,
-     "opened": 1796140832.3484795,
-     "entry": 3636.10009765625,
-     "stop": 3616.2215401785716,
-     "target": 3665.9179338727677,
-     "size": 5.0305461104151865,
-     "deadline": 1796227232.34848,
-     "thesis": "control: random direction"
-    },
     {
      "id": 4273,
      "desk": "control",
@@ -35,21 +20,6 @@
      "target": 0.00045233999999999997,
      "size": 619003.4045187249,
      "deadline": 1796216583.0901458,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4274,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "INFINITE",
-     "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
-     "side": 1,
-     "opened": 1796209747.198846,
-     "entry": 0.0001496,
-     "stop": 0.00011968,
-     "target": 0.00020944,
-     "size": 1336898.3957219252,
-     "deadline": 1796216947.198846,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -89,23 +59,20 @@
  "runs": 153,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796215776.4821239,
-  "seen:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": 1796215776.4821239,
-  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796215776.4821239,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796215776.4821239,
-  "seen:8XyDEmKfNedwRTkNCeZcmskKqoMh577s9z32n55r6V5w": 1796215960.4599211,
-  "seen:NFLX7qV57zuVxCoHy3s1jiGZyALraLNwttbxdvmYJLJ": 1796215960.4599211,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796215960.4599211,
-  "seen:4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump": 1796215960.4599211,
-  "seen:Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": 1796215960.4599211,
-  "seen:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796216144.7128026,
-  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796216144.7128026,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796216323.283326,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796216323.283326,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796216323.283326,
-  "seen:3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6": 1796216323.283326,
-  "seen:Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump": 1796216323.283326,
-  "seen:7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5": 1796216505.688097
+  "seen:7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5": 1796216505.688097,
+  "seen:Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump": 1796216690.7086065,
+  "seen:7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump": 1796216690.7086065,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796216690.7086065,
+  "seen:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump": 1796216690.7086065,
+  "seen:8XyDEmKfNedwRTkNCeZcmskKqoMh577s9z32n55r6V5w": 1796216876.718607,
+  "seen:9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump": 1796216876.718607,
+  "seen:Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x": 1796216876.718607,
+  "seen:7Eeq12NqvPjt7Xxm5d9jXQPHCLFEAnrMVS5zNVbvSTNK": 1796217058.0117679,
+  "seen:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796217058.0117679,
+  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796217058.0117679,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796217241.6869156,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796217241.6869156,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796217241.6869156
  },
  "talks": {
   "2026-10-21": 109
@@ -146,18 +113,18 @@
  ],
  "last_review": 1796201153.1913729,
  "news": {
-  "t": 1796214876.4981022,
+  "t": 1796215790.7248528,
   "crypto": [
-   "Dutch cop Dutch cop jailed for stealing crypto using police records (0h ago)",
-   "Russia's top stock exchange logs only 50 crypto trades on first day (0h ago)",
+   "At least a fifth of French adults have dabbled in crypto, AMF finds (0h ago)",
+   "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize (0h ago)",
+   "Dutch cop Dutch cop jailed for stealing crypto using police records (1h ago)",
+   "Russia's top stock exchange logs only 50 crypto trades on first day (1h ago)",
    "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades (1h ago)",
    "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs (1h ago)",
-   "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data (1h ago)",
+   "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data (2h ago)",
    "Trump-backed World Liberty faces OCC review over USD1 depeg (2h ago)",
    "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs (3h ago)",
-   "Bitcoin ETF outflow streak nears record as holders face 25% losses (4h ago)",
-   "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop (4h ago)",
-   "Kalshi to stop taking sports bets from New Yorkers under 21 (5h ago)"
+   "Bitcoin ETF outflow streak nears record as holders face 25% losses (4h ago)"
   ],
   "macro": [],
   "calendar": []
