@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-03 13:17 UTC. Runs so far: 154. Model: claude-haiku-5-5.
+Updated 2026-12-03 13:28 UTC. Runs so far: 154. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: TERMINUS long at 0.0001285, stop 0.0001028, target 0.0001799, opened 2026-12-03 12:52 UTC
 - control: Warren long at 0.01177, stop 0.009416, target 0.016478, opened 2026-12-03 13:13 UTC
 - control: PQC long at 0.00032, stop 0.000256, target 0.000448, opened 2026-12-03 13:16 UTC
+- control: Jellykit long at 0.0001544, stop 0.00012352, target 0.00021616, opened 2026-12-03 13:28 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Jellykit (time) P&L $-27.54 normal, $-37.09 pessimistic
+- 2026-12-03 13:28 UTC control: OPENED Jellykit long at 0.0001544 (stop 0.00012352, target 0.00021616) - control: frozen v3 rules
 
