@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -93815.23408396693,
+   "cash": -93869.4366156125,
    "open": [
     {
      "id": 4310,
@@ -66,21 +66,6 @@
      "size": 1359619.3065941536,
      "deadline": 1796323580.0926003,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4314,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "q/acc",
-     "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
-     "side": 1,
-     "opened": 1796316564.2632558,
-     "entry": 0.0001027,
-     "stop": 8.216000000000001e-05,
-     "target": 0.00014378,
-     "size": 1947419.6689386563,
-     "deadline": 1796323764.263256,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,27 +74,24 @@
  "runs": 154,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:QUBTAD8C9bMU9LvmMNgKPhrmBGbHvxpu6vfWQtThxxw": 1796316731.9041648,
-  "seen:7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump": 1796316731.9041648,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796316731.9041648,
-  "seen:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796316731.9041648,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796316731.9041648,
-  "seen:kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": 1796316731.9041648,
-  "seen:6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3": 1796316731.9041648,
-  "seen:Fv8sU5yCY1Rw4mZoZyu3eZEwnZnCgFvsqVDULC5Xpump": 1796316913.3913946,
-  "seen:B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x": 1796316913.3913946,
-  "seen:qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump": 1796316913.3913946,
-  "seen:6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD": 1796317094.7176452,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796317094.7176452,
-  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796317279.9915264,
-  "seen:BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": 1796317279.9915264,
-  "seen:DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump": 1796317279.9915264,
-  "control:5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG": 1796317280.0926037,
   "seen:5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG": 1796317463.6629584,
   "seen:HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": 1796317463.6629584,
   "seen:225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump": 1796317463.6629584,
   "seen:7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1796317463.6629584,
-  "control:HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": 1796317464.2632594
+  "control:HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": 1796317464.2632594,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796317644.0155356,
+  "seen:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796317644.0155356,
+  "seen:7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump": 1796317644.0155356,
+  "seen:6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR": 1796317644.0155356,
+  "seen:DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump": 1796317828.0182507,
+  "seen:Fv8sU5yCY1Rw4mZoZyu3eZEwnZnCgFvsqVDULC5Xpump": 1796317828.0182507,
+  "seen:qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump": 1796317828.0182507,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796318012.6706917,
+  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796318012.6706917,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796318012.6706917,
+  "seen:Boe5PrGuWEQ9kn4dmwFD22M6yoxLNN1eAac4g5MHpump": 1796318193.1444647,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796318193.1444647,
+  "seen:6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD": 1796318193.1444647
  },
  "talks": {
   "2026-10-21": 109
@@ -150,24 +132,24 @@
  ],
  "last_review": 1796296656.4426765,
  "news": {
-  "t": 1796315831.9205554,
+  "t": 1796316744.0319557,
   "crypto": [
    "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did (1h ago)",
    "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp (1h ago)",
    "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027 (2h ago)",
-   "Sky co-founder resigns as foundation director after liquidity crunch (2h ago)",
+   "Sky co-founder resigns as foundation director after liquidity crunch (3h ago)",
    "Sequoia backs new crypto trading tech platform Twilight (3h ago)",
    "Crypto teams set timelines for quantum defenses after NSA warning (3h ago)",
    "Polygon brings payments to rival Base, even though its POL token gets no fees (3h ago)",
-   "Here\u2019s what happened in crypto today (3h ago)",
+   "Here\u2019s what happened in crypto today (4h ago)",
    "As bitcoin wilts, there\u2019s one crypto-market sector that\u2019s forging ahead (4h ago)",
-   "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks (4h ago)"
+   "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks (5h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Average Hourly Earnings m/m in 20.9h, forecast 0.3%, previous 0.4%",
-   "USD Non-Farm Employment Change in 20.9h, forecast 92K, previous 165K",
-   "USD Unemployment Rate in 20.9h, forecast 4.1%, previous 4.1%"
+   "USD Average Hourly Earnings m/m in 20.6h, forecast 0.3%, previous 0.4%",
+   "USD Non-Farm Employment Change in 20.6h, forecast 92K, previous 165K",
+   "USD Unemployment Rate in 20.6h, forecast 4.1%, previous 4.1%"
   ]
  },
  "spend": {
@@ -198,5 +180,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796315831.920358
+ "last_macro_macro": 1796317112.6868958
 }
