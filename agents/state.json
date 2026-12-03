@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -93767.20065446725,
+   "cash": -93731.35629649059,
    "open": [
-    {
-     "id": 4295,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "TERMINUS",
-     "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
-     "side": 1,
-     "opened": 1796302327.8820405,
-     "entry": 0.0001285,
-     "stop": 0.0001028,
-     "target": 0.00017989999999999998,
-     "size": 1556420.233463035,
-     "deadline": 1796309527.8820407,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4297,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PQC",
-     "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-     "side": 1,
-     "opened": 1796303793.192134,
-     "entry": 0.00032,
-     "stop": 0.00025600000000000004,
-     "target": 0.000448,
-     "size": 625000.0,
-     "deadline": 1796310993.1921341,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4298,
      "desk": "control",
@@ -66,26 +36,29 @@
      "size": 11933.174224343675,
      "deadline": 1796314455.9947758,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4304,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "q/acc",
+     "mint": "HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump",
+     "side": 1,
+     "opened": 1796309804.4965944,
+     "entry": 8.189e-05,
+     "stop": 6.5512e-05,
+     "target": 0.000114646,
+     "size": 2442300.6472096713,
+     "deadline": 1796317004.4965947,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4304,
+ "next_id": 4305,
  "runs": 154,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": 1796309432.6242564,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796309432.6242564,
-  "seen:5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG": 1796309616.8665004,
-  "seen:J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": 1796309616.8665004,
-  "seen:6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3": 1796309616.8665004,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1796309616.8665004,
-  "seen:SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump": 1796309616.8665004,
-  "seen:FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump": 1796309800.2668047,
-  "seen:HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": 1796309800.2668047,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796309800.2668047,
-  "seen:CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump": 1796309800.2668047,
-  "control:HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": 1796309800.3447292,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796309980.8555536,
   "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796309980.8555536,
   "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796309980.8555536,
@@ -94,7 +67,20 @@
   "seen:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796310159.8807049,
   "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796310159.8807049,
   "seen:BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": 1796310159.8807049,
-  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796310159.8807049
+  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796310159.8807049,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796310342.5878508,
+  "seen:kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD": 1796310342.5878508,
+  "seen:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796310342.5878508,
+  "seen:DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump": 1796310342.5878508,
+  "seen:FtybbkHDAqiEYCycB152ZpWSyNpwXJYmuUbUGh48yzAk": 1796310521.442718,
+  "seen:5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG": 1796310521.442718,
+  "seen:3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump": 1796310521.442718,
+  "seen:4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump": 1796310521.442718,
+  "seen:H8qajWmyVWjis5g3RX7qTzZqGT7ptFnz8ntgPpgLpump": 1796310521.442718,
+  "seen:FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump": 1796310704.4191391,
+  "seen:HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": 1796310704.4191391,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796310704.4191391,
+  "control:HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": 1796310704.496598
  },
  "talks": {
   "2026-10-21": 109
@@ -135,24 +121,24 @@
  ],
  "last_review": 1796296656.4426765,
  "news": {
-  "t": 1796308532.640512,
+  "t": 1796309442.603897,
   "crypto": [
    "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027 (0h ago)",
-   "Sky co-founder resigns as foundation director after liquidity crunch (0h ago)",
-   "Sequoia backs new crypto trading platform Twilight (1h ago)",
+   "Sky co-founder resigns as foundation director after liquidity crunch (1h ago)",
+   "Sequoia backs new crypto trading tech platform Twilight (1h ago)",
    "Crypto teams set timelines for quantum defenses after NSA warning (1h ago)",
    "Polygon brings payments to rival Base, even though its POL token gets no fees (1h ago)",
-   "Here\u2019s what happened in crypto today (1h ago)",
+   "Here\u2019s what happened in crypto today (2h ago)",
    "As bitcoin wilts, there\u2019s one crypto-market sector that\u2019s forging ahead (2h ago)",
-   "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks (2h ago)",
+   "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks (3h ago)",
    "Bitcoin falls to 28-month low of $52K on quantum, AI security fears (3h ago)",
    "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears (3h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Average Hourly Earnings m/m in 22.9h, forecast 0.3%, previous 0.4%",
-   "USD Non-Farm Employment Change in 22.9h, forecast 92K, previous 165K",
-   "USD Unemployment Rate in 22.9h, forecast 4.1%, previous 4.1%"
+   "USD Average Hourly Earnings m/m in 22.7h, forecast 0.3%, previous 0.4%",
+   "USD Non-Farm Employment Change in 22.7h, forecast 92K, previous 165K",
+   "USD Unemployment Rate in 22.7h, forecast 4.1%, previous 4.1%"
   ]
  },
  "spend": {
@@ -183,5 +169,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796308168.852849
+ "last_macro_macro": 1796309442.603532
 }
