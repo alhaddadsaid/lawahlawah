@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-03 12:24 UTC. Runs so far: 154. Model: claude-haiku-5-5.
+Updated 2026-12-03 12:36 UTC. Runs so far: 154. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4185 | 31 | -103079.15 | -143359.14 |
+| control | meme | 4186 | 31 | -103148.72 | -143437.18 |
 | control | macro | 87 | 46 | -439.16 | -866.73 |
-| control | all | 4272 | 31 | -103518.31 | -144225.87 |
+| control | all | 4273 | 31 | -103587.88 | -144303.91 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: Jellykit long at 0.000169, stop 0.0001352, target 0.0002366, opened 2026-12-03 11:17 UTC
 - control: JIMMY long at 0.0001183, stop 9.464e-05, target 0.00016562, opened 2026-12-03 11:38 UTC
-- control: QI long at 5.012e-05, stop 4.0096e-05, target 7.0168e-05, opened 2026-12-03 12:15 UTC
 
 ## Team
 
