@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -95196.94988242837,
+   "cash": -95127.18037516462,
    "open": [
-    {
-     "id": 4345,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Tokabu",
-     "mint": "H8xQ6poBjB9DTPMDTKWzWPrnxu4bDEhybxiouF8Ppump",
-     "side": 1,
-     "opened": 1796410823.647722,
-     "entry": 0.0006677,
-     "stop": 0.0005341600000000001,
-     "target": 0.00093478,
-     "size": 299535.7196345664,
-     "deadline": 1796418023.6477222,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4352,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Burger",
-     "mint": "HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump",
-     "side": 1,
-     "opened": 1796416694.6853797,
-     "entry": 5.505e-05,
-     "stop": 4.4040000000000005e-05,
-     "target": 7.707e-05,
-     "size": 3633060.8537693005,
-     "deadline": 1796423894.6853797,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4353,
      "desk": "control",
@@ -51,35 +21,48 @@
      "size": 1937984.496124031,
      "deadline": 1796424261.1259243,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4354,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Burger",
+     "mint": "HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump",
+     "side": 1,
+     "opened": 1796418347.1777763,
+     "entry": 6.961e-05,
+     "stop": 5.5688000000000006e-05,
+     "target": 9.7454e-05,
+     "size": 2873150.409423933,
+     "deadline": 1796425547.1777766,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4354,
+ "next_id": 4355,
  "runs": 156,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E": 1796417409.5773842,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796417409.5773842,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796417409.5773842,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796417409.5773842,
-  "seen:7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1796417594.6381536,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796417594.6381536,
-  "seen:9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": 1796417594.6381536,
-  "seen:E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump": 1796417594.6381536,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796417594.6381536,
-  "control:HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump": 1796417594.6853824,
-  "seen:GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump": 1796417777.8770642,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796417777.8770642,
-  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796417777.8770642,
-  "seen:Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump": 1796417961.032915,
-  "seen:GYGoRnQccmqwfTJfeQSJ3tmY8uovP4ADK9vHWXTfpump": 1796417961.032915,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796417961.032915,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796417961.032915,
-  "control:E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump": 1796417961.1259272,
-  "seen:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796418145.8197992,
-  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796418145.8197992,
-  "seen:BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796418145.8197992
+  "seen:E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump": 1796418512.8157945,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796418512.8157945,
+  "seen:7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1796418512.8157945,
+  "seen:HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump": 1796418512.8157945,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796418512.8157945,
+  "seen:GgCiqasMhugwrkZcCaA8FStmUQFwvnUXUi15xuhcpump": 1796418698.3262572,
+  "seen:GXpd7VTqg9eXe4yTzHi8KiKdkD2uYcYn23f1QXo5pump": 1796418698.3262572,
+  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796418698.3262572,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796418698.3262572,
+  "seen:Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump": 1796418881.6181269,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796418881.6181269,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796418881.6181269,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796418881.6181269,
+  "seen:63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump": 1796419064.8461854,
+  "seen:BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796419064.8461854,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796419247.1156552,
+  "seen:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796419247.1156552,
+  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796419247.1156552,
+  "control:HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump": 1796419247.1777792
  },
  "talks": {
   "2026-10-21": 109
@@ -120,18 +103,18 @@
  ],
  "last_review": 1796383109.129569,
  "news": {
-  "t": 1796416877.8935537,
+  "t": 1796417798.3425171,
   "crypto": [
-   "Bitcoin exchange inflows reach highest level since FTX collapse (0h ago)",
+   "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec (0h ago)",
+   "Bitcoin exchange inflows reach highest level since FTX collapse (1h ago)",
    "Token Terminal to acquire Artemis\u2019 crypto data business (1h ago)",
    "CFTC sets out public-interest test for prediction markets (3h ago)",
-   "US economy loses 6,000 jobs in November ahead of Fed rate decision (3h ago)",
+   "US economy loses 6,000 jobs in November ahead of Fed rate decision (4h ago)",
    "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes (4h ago)",
    "Espresso clocks 17-second average in quantum-resistant Bitcoin test (5h ago)",
    "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027 (7h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
-   "BlackRock says L2 fee sharing may improve Ether value accrual (8h ago)",
-   "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning (8h ago)"
+   "BlackRock says L2 fee sharing may improve Ether value accrual (8h ago)"
   ],
   "macro": [],
   "calendar": []
