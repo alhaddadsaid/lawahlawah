@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-04 17:36 UTC. Runs so far: 156. Model: claude-haiku-5-5.
+Updated 2026-12-04 18:02 UTC. Runs so far: 156. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4230 | 31 | -104103.5 | -144818.76 |
+| control | meme | 4231 | 31 | -104160.64 | -144884.69 |
 | control | macro | 87 | 46 | -439.16 | -866.73 |
-| control | all | 4317 | 31 | -104542.66 | -145685.49 |
+| control | all | 4318 | 31 | -104599.8 | -145751.42 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: PAID long at 0.001038, stop 0.0008304, target 0.0014532, opened 2026-12-04 17:07 UTC
 - control: SQI long at 7.162e-05, stop 5.7296e-05, target 0.000100268, opened 2026-12-04 17:28 UTC
 - control: OPCAT long at 0.0001366, stop 0.00010928, target 0.00019124, opened 2026-12-04 17:31 UTC
+- control: PQC long at 0.0003075, stop 0.000246, target 0.0004305, opened 2026-12-04 18:02 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED SUZY (stop) P&L $-80.52 normal, $-88.71 pessimistic
+- 2026-12-04 18:02 UTC control: OPENED PQC long at 0.0003075 (stop 0.000246, target 0.0004305) - control: frozen v3 rules
 
