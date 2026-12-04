@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -94228.24305036158,
+   "cash": -94279.4639304306,
    "open": [
-    {
-     "id": 4327,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PQC",
-     "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-     "side": 1,
-     "opened": 1796382196.2603126,
-     "entry": 0.0003477,
-     "stop": 0.00027816,
-     "target": 0.00048677999999999997,
-     "size": 575208.5130859937,
-     "deadline": 1796389396.2603128,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4328,
      "desk": "control",
@@ -81,30 +66,46 @@
      "size": 11191.94180190263,
      "deadline": 1796394702.720356,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4334,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PQC",
+     "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+     "side": 1,
+     "opened": 1796389147.943681,
+     "entry": 0.0002964,
+     "stop": 0.00023712,
+     "target": 0.00041495999999999997,
+     "size": 674763.8326585696,
+     "deadline": 1796396347.9436812,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4334,
+ "next_id": 4335,
  "runs": 155,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796388584.689536,
-  "seen:J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump": 1796388584.689536,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796388584.689536,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796388584.689536,
-  "seen:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796388584.689536,
-  "seen:FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump": 1796388584.689536,
-  "seen:HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7": 1796388767.5064547,
-  "seen:984BrMgaMq3bMzFFevNmWEpcr2RMMfHio7tKSHijWmhb": 1796388952.0300431,
-  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796388952.0300431,
-  "seen:C4e4Z9YFa2coteLkH5uDrv9fpAxRswbVJGbMVXSUzosy": 1796388952.0300431,
-  "seen:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796389135.901015,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796389135.901015,
-  "seen:9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": 1796389135.901015,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796389135.901015,
-  "seen:9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": 1796389135.901015,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796389318.030022
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796389318.030022,
+  "seen:5AAX9wkaWxcPmE2TnCpQP3jUFs3i6MqbEGDXWeEUouDV": 1796389501.882511,
+  "seen:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796389501.882511,
+  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796389501.882511,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796389501.882511,
+  "seen:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796389501.882511,
+  "seen:FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump": 1796389501.882511,
+  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796389683.9794803,
+  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796389866.1192484,
+  "seen:C4e4Z9YFa2coteLkH5uDrv9fpAxRswbVJGbMVXSUzosy": 1796389866.1192484,
+  "seen:B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump": 1796389866.1192484,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796389866.1192484,
+  "seen:984BrMgaMq3bMzFFevNmWEpcr2RMMfHio7tKSHijWmhb": 1796390047.8986514,
+  "seen:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796390047.8986514,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796390047.8986514,
+  "seen:9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": 1796390047.8986514,
+  "control:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796390047.9436839
  },
  "talks": {
   "2026-10-21": 109
@@ -145,24 +146,24 @@
  ],
  "last_review": 1796383109.129569,
  "news": {
-  "t": 1796387684.705721,
+  "t": 1796388601.8988688,
   "crypto": [
+   "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning (0h ago)",
    "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019 (2h ago)",
    "Hardware wallet implants may share a source, Mark Karpel\u00e8s says (3h ago)",
    "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings (5h ago)",
-   "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock (5h ago)",
+   "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock (6h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
    "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019 (8h ago)",
    "Trump signs law making data centers pay their own grid costs (12h ago)",
    "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express (14h ago)",
-   "Upbit parent co-founder tenders resignation over regulatory hurdles (14h ago)",
-   "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier (15h ago)"
+   "Upbit parent co-founder tenders resignation over regulatory hurdles (15h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Average Hourly Earnings m/m in 0.9h, forecast 0.3%, previous 0.4%",
-   "USD Non-Farm Employment Change in 0.9h, forecast 92K, previous 165K",
-   "USD Unemployment Rate in 0.9h, forecast 4.1%, previous 4.1%"
+   "USD Average Hourly Earnings m/m in 0.7h, forecast 0.3%, previous 0.4%",
+   "USD Non-Farm Employment Change in 0.7h, forecast 92K, previous 165K",
+   "USD Unemployment Rate in 0.7h, forecast 4.1%, previous 4.1%"
   ]
  },
  "spend": {
