@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-03 17:02 UTC. Runs so far: 154. Model: claude-haiku-5-5.
+Updated 2026-12-04 07:54 UTC. Runs so far: 155. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4204 | 31 | -103430.33 | -143896.2 |
+| control | meme | 4208 | 31 | -103712.46 | -144212.13 |
 | control | macro | 87 | 46 | -439.16 | -866.73 |
-| control | all | 4291 | 31 | -103869.49 | -144762.93 |
+| control | all | 4295 | 31 | -104151.62 | -145078.86 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Jellykit long at 0.0001631, stop 0.00013048, target 0.00022834, opened 2026-12-03 15:51 UTC
-- control: PQC long at 0.0001389, stop 0.00011112, target 0.00019446, opened 2026-12-03 16:21 UTC
-- control: Warren long at 0.01688, stop 0.013504, target 0.023632, opened 2026-12-03 16:34 UTC
-- control: LMEOW long at 0.0001471, stop 0.00011768, target 0.00020594, opened 2026-12-03 16:46 UTC
+- control: q/acc long at 5.4e-05, stop 4.32e-05, target 7.56e-05, opened 2026-12-04 07:51 UTC
+- control: KROOBERT long at 7.751e-05, stop 6.2008e-05, target 0.000108514, opened 2026-12-04 07:54 UTC
 
 ## Team
 
@@ -33,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-03 17:02 UTC
+- 2026-12-04 07:54 UTC control: OPENED KROOBERT long at 7.751e-05 (stop 6.2008e-05, target 0.000108514) - control: frozen v3 rules
 
