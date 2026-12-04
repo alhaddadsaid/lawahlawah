@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -94700.5043573572,
+   "cash": -94802.99440639053,
    "open": [
-    {
-     "id": 4336,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GOLD",
-     "mint": "",
-     "side": -1,
-     "opened": 1796403680.4389565,
-     "entry": 3786.10009765625,
-     "stop": 3809.9071916852677,
-     "target": 3750.3894566127233,
-     "size": 4.200428657026069,
-     "deadline": 1796490080.4389572,
-     "thesis": "control: random direction"
-    },
     {
      "id": 4342,
      "desk": "control",
@@ -66,33 +51,50 @@
      "size": 3332222.592469177,
      "deadline": 1796419308.0489902,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4347,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ACR",
+     "mint": "3cHV8ycpo5jYMMUF5S7Pq16DKCXd5etXC29YVbikUjFH",
+     "side": 1,
+     "opened": 1796412844.5070987,
+     "entry": 0.0001944,
+     "stop": 0.00015552,
+     "target": 0.00027215999999999997,
+     "size": 1028806.5843621399,
+     "deadline": 1796420044.507099,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4347,
+ "next_id": 4348,
  "runs": 156,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2": 1796412272.5865822,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796412272.5865822,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796412272.5865822,
-  "seen:7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1796412272.5865822,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796412272.5865822,
-  "seen:E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump": 1796412456.0333433,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796412456.0333433,
-  "seen:EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU": 1796412456.0333433,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796412456.0333433,
-  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796412456.0333433,
-  "seen:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796412640.964356,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796412824.6058517,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796412824.6058517,
   "seen:5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump": 1796413007.903659,
   "seen:EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump": 1796413007.903659,
   "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796413007.903659,
   "seen:BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796413007.903659,
   "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796413007.903659,
-  "control:5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump": 1796413008.0489929
+  "control:5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump": 1796413008.0489929,
+  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796413193.8296928,
+  "seen:XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2": 1796413193.8296928,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796413193.8296928,
+  "seen:7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1796413193.8296928,
+  "seen:9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": 1796413193.8296928,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796413377.6999054,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796413377.6999054,
+  "seen:EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU": 1796413377.6999054,
+  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796413377.6999054,
+  "seen:E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump": 1796413560.6000206,
+  "seen:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796413560.6000206,
+  "seen:3cHV8ycpo5jYMMUF5S7Pq16DKCXd5etXC29YVbikUjFH": 1796413744.3596454,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796413744.3596454,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796413744.3596454,
+  "control:3cHV8ycpo5jYMMUF5S7Pq16DKCXd5etXC29YVbikUjFH": 1796413744.5071023
  },
  "talks": {
   "2026-10-21": 109
@@ -133,18 +135,18 @@
  ],
  "last_review": 1796383109.129569,
  "news": {
-  "t": 1796411372.6025314,
+  "t": 1796412293.8456812,
   "crypto": [
-   "CFTC sets out public-interest test for prediction markets (1h ago)",
+   "CFTC sets out public-interest test for prediction markets (2h ago)",
    "US economy loses 6,000 jobs in November ahead of Fed rate decision (2h ago)",
    "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes (2h ago)",
    "Espresso clocks 17-second average in quantum-resistant Bitcoin test (3h ago)",
-   "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027 (5h ago)",
+   "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027 (6h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "BlackRock says L2 fee sharing may improve Ether value accrual (6h ago)",
    "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning (7h ago)",
-   "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019 (8h ago)",
-   "Hardware wallet implants may share a source, Mark Karpel\u00e8s says (9h ago)"
+   "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019 (9h ago)",
+   "Hardware wallet implants may share a source, Mark Karpel\u00e8s says (10h ago)"
   ],
   "macro": [],
   "calendar": []
