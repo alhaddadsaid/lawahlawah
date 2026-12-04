@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-04 18:51 UTC. Runs so far: 156. Model: claude-haiku-5-5.
+Updated 2026-12-04 19:00 UTC. Runs so far: 156. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4233 | 31 | -104142.18 | -144887.22 |
+| control | meme | 4234 | 31 | -104192.29 | -144946.3 |
 | control | macro | 87 | 46 | -439.16 | -866.73 |
-| control | all | 4320 | 31 | -104581.34 | -145753.95 |
+| control | all | 4321 | 31 | -104631.45 | -145813.03 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,9 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: GOLD short at 3786.1, stop 3809.91, target 3750.39, opened 2026-12-04 17:01 UTC
 - control: PAID long at 0.001038, stop 0.0008304, target 0.0014532, opened 2026-12-04 17:07 UTC
-- control: SQI long at 7.162e-05, stop 5.7296e-05, target 0.000100268, opened 2026-12-04 17:28 UTC
 - control: PQC long at 0.0003075, stop 0.000246, target 0.0004305, opened 2026-12-04 18:02 UTC
+- control: HANUKKOIN long at 6.63e-05, stop 5.304e-05, target 9.282e-05, opened 2026-12-04 18:57 UTC
+- control: Tokabu long at 0.0006677, stop 0.00053416, target 0.00093478, opened 2026-12-04 19:00 UTC
 
 ## Team
 
@@ -33,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED CHAIN (target) P&L $68.0 normal, $56.0 pessimistic
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-04 19:00 UTC control: OPENED Tokabu long at 0.0006677 (stop 0.00053416, target 0.00093478) - control: frozen v3 rules
 
