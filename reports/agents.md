@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-04 09:35 UTC. Runs so far: 155. Model: claude-haiku-5-5.
+Updated 2026-12-04 09:56 UTC. Runs so far: 155. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4212 | 31 | -103689.83 | -144231.1 |
+| control | meme | 4214 | 31 | -103790.37 | -144349.57 |
 | control | macro | 87 | 46 | -439.16 | -866.73 |
-| control | all | 4299 | 31 | -104128.99 | -145097.83 |
+| control | all | 4301 | 31 | -104229.53 | -145216.3 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: Jellykit long at 0.0001766, stop 0.00014128, target 0.00024724, opened 2026-12-04 08:22 UTC
-- control: q/acc long at 5.382e-05, stop 4.3056e-05, target 7.5348e-05, opened 2026-12-04 08:49 UTC
 - control: PQC long at 0.0003611, stop 0.00028888, target 0.00050554, opened 2026-12-04 08:52 UTC
-- control: Jordglob long at 9.597e-05, stop 7.6776e-05, target 0.000134358, opened 2026-12-04 08:58 UTC
 - control: OPCAT long at 0.0001853, stop 0.00014824, target 0.00025942, opened 2026-12-04 09:29 UTC
+- control: Jordglob long at 8.013e-05, stop 6.4104e-05, target 0.000112182, opened 2026-12-04 09:47 UTC
 
 ## Team
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Jordglob REJECTED by guardrails: desk already has the maximum open positions
+- control: order OPCAT REJECTED by guardrails: OPCAT already open
 
