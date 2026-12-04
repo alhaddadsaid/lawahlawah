@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -94264.93468979804,
+   "cash": -94196.93468979804,
    "open": [
     {
      "id": 4317,
@@ -20,21 +20,6 @@
      "target": 0.00015554,
      "size": 1800180.0180018002,
      "deadline": 1796378265.460455,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4318,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Jordglob",
-     "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
-     "side": 1,
-     "opened": 1796371247.601534,
-     "entry": 7.256e-05,
-     "stop": 5.8048e-05,
-     "target": 0.000101584,
-     "size": 2756339.5810363838,
-     "deadline": 1796378447.601534,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -81,24 +66,29 @@
      "size": 553863.1957906397,
      "deadline": 1796381550.1517186,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4322,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Jordglob",
+     "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
+     "side": 1,
+     "opened": 1796374715.5964234,
+     "entry": 9.597e-05,
+     "stop": 7.677600000000001e-05,
+     "target": 0.000134358,
+     "size": 2083984.578514119,
+     "deadline": 1796381915.5964234,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4322,
+ "next_id": 4323,
  "runs": 155,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": 1796374702.1475523,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796374702.1475523,
-  "seen:HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump": 1796374702.1475523,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796374885.2571158,
-  "seen:Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": 1796374885.2571158,
-  "seen:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796374885.2571158,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796374885.2571158,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796374885.2571158,
-  "seen:9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": 1796374885.2571158,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796374885.2571158,
   "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796375068.0678418,
   "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796375068.0678418,
   "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796375068.0678418,
@@ -109,7 +99,16 @@
   "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796375250.1074655,
   "control:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796375250.151721,
   "seen:4ehb9fQ2tGy1TVLEgm4rRKgBe4EoHFtKYpbc2fs6CXCF": 1796375432.4033368,
-  "seen:35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump": 1796375432.4033368
+  "seen:35tFqjkqF7v2zMqJSJSA15EPusNTSdL7appKiX5upump": 1796375432.4033368,
+  "seen:AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": 1796375615.5555203,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796375615.5555203,
+  "control:AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": 1796375615.5964262,
+  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796375797.5423126,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796375797.5423126,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796375797.5423126,
+  "seen:9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": 1796375797.5423126,
+  "seen:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796375797.5423126,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796375797.5423126
  },
  "talks": {
   "2026-10-21": 109
@@ -150,24 +149,24 @@
  ],
  "last_review": 1796296656.4426765,
  "news": {
-  "t": 1796373985.2728407,
+  "t": 1796374897.557882,
   "crypto": [
    "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings (1h ago)",
-   "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock (1h ago)",
+   "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock (2h ago)",
    "Here\u2019s what happened in crypto today (3h ago)",
    "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019 (4h ago)",
    "Trump signs law making data centers pay their own grid costs (8h ago)",
-   "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express (10h ago)",
+   "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express (11h ago)",
    "Upbit parent co-founder tenders resignation over regulatory hurdles (11h ago)",
    "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier (11h ago)",
    "Coinbase declares \u2018Code Red\u2019 as quantum fears could reshape crypto investing (12h ago)",
-   "Nvidia CEO tells Senate he believes company\u2019s chips are being smuggled to China (12h ago)"
+   "Nvidia CEO tells Senate he believes company\u2019s chips are being smuggled to China (13h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Average Hourly Earnings m/m in 4.7h, forecast 0.3%, previous 0.4%",
-   "USD Non-Farm Employment Change in 4.7h, forecast 92K, previous 165K",
-   "USD Unemployment Rate in 4.7h, forecast 4.1%, previous 4.1%"
+   "USD Average Hourly Earnings m/m in 4.5h, forecast 0.3%, previous 0.4%",
+   "USD Non-Farm Employment Change in 4.5h, forecast 92K, previous 165K",
+   "USD Unemployment Rate in 4.5h, forecast 4.1%, previous 4.1%"
   ]
  },
  "spend": {
