@@ -5,113 +5,54 @@
    "open": []
   },
   "control": {
-   "cash": -94219.24290617184,
+   "cash": -94462.07909719,
    "open": [
     {
-     "id": 4331,
+     "id": 4336,
      "desk": "control",
-     "market": "meme",
-     "symbol": "TSOTCHKE",
-     "mint": "4mbdysBik3jmzD7mt6FGPDsMxnYcxExSQRFjPucdpump",
-     "side": 1,
-     "opened": 1796386766.2737277,
-     "entry": 0.0001647,
-     "stop": 0.00013176,
-     "target": 0.00023057999999999998,
-     "size": 1214329.0831815423,
-     "deadline": 1796393966.2737277,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4332,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "OPCAT",
-     "mint": "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
-     "side": 1,
-     "opened": 1796386948.4055295,
-     "entry": 0.0001742,
-     "stop": 0.00013936000000000002,
-     "target": 0.00024387999999999998,
-     "size": 1148105.6257175659,
-     "deadline": 1796394148.4055297,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4333,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Warren",
-     "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-     "side": 1,
-     "opened": 1796387502.7203557,
-     "entry": 0.01787,
-     "stop": 0.014296000000000001,
-     "target": 0.025018,
-     "size": 11191.94180190263,
-     "deadline": 1796394702.720356,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4334,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PQC",
-     "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
-     "side": 1,
-     "opened": 1796389147.943681,
-     "entry": 0.0002964,
-     "stop": 0.00023712,
-     "target": 0.00041495999999999997,
-     "size": 674763.8326585696,
-     "deadline": 1796396347.9436812,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4335,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Jordglob",
-     "mint": "AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump",
-     "side": 1,
-     "opened": 1796390244.7959912,
-     "entry": 8.064e-05,
-     "stop": 6.4512e-05,
-     "target": 0.00011289599999999998,
-     "size": 2480158.73015873,
-     "deadline": 1796397444.7959912,
-     "thesis": "control: frozen v3 rules"
+     "market": "macro",
+     "symbol": "GOLD",
+     "mint": "",
+     "side": -1,
+     "opened": 1796403680.4389565,
+     "entry": 3786.10009765625,
+     "stop": 3809.9071916852677,
+     "target": 3750.3894566127233,
+     "size": 4.200428657026069,
+     "deadline": 1796490080.4389572,
+     "thesis": "control: random direction"
     }
    ]
   }
  },
- "next_id": 4336,
- "runs": 155,
+ "next_id": 4337,
+ "runs": 156,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796391144.7065237,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796391144.7065237,
-  "seen:AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": 1796391144.7065237,
-  "control:AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump": 1796391144.7959943,
-  "seen:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796391328.7182245,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796391328.7182245,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796391328.7182245,
-  "seen:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796391328.7182245,
-  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796391328.7182245,
-  "seen:FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump": 1796391328.7182245,
-  "seen:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796391328.7182245,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796391508.6778924,
-  "seen:AUjM4bZpYBCSzsT4gLJUHfh61PJ4HnJXhCTenc15pump": 1796391692.8181372,
-  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796391692.8181372,
-  "seen:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump": 1796391692.8181372,
-  "seen:F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4": 1796391692.8181372,
-  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796391881.3501573
+  "seen:DCVewg5k2np9mcgHqk9uCpQtH4D35nhgjYBzoaCnpump": 1796404036.2482586,
+  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796404036.2482586,
+  "seen:AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump": 1796404036.2482586,
+  "seen:CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump": 1796404036.2482586,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796404036.2482586,
+  "seen:JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump": 1796404036.2482586,
+  "seen:9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump": 1796404036.2482586,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796404036.2482586,
+  "seen:6gjjzmiMHvbP3B6DYyXhedyauoGihAKeaC1ePQYgpump": 1796404217.2837029,
+  "seen:Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": 1796404217.2837029,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796404217.2837029,
+  "seen:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": 1796404217.2837029,
+  "seen:6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump": 1796404217.2837029,
+  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796404398.7941449,
+  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796404398.7941449,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796404580.3544056,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796404580.3544056,
+  "control:GOLD": 1796404580.438962
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 498946,
+ "ctrl_macro_hour": 499001,
  "team": [
   {
    "name": "Lead",
@@ -146,25 +87,21 @@
  ],
  "last_review": 1796383109.129569,
  "news": {
-  "t": 1796390428.7346363,
+  "t": 1796403136.2662966,
   "crypto": [
-   "BlackRock says L2 fee sharing may improve Ether value accrual (0h ago)",
-   "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning (1h ago)",
-   "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019 (2h ago)",
-   "Hardware wallet implants may share a source, Mark Karpel\u00e8s says (4h ago)",
-   "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings (5h ago)",
-   "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock (6h ago)",
-   "Here\u2019s what happened in crypto today (7h ago)",
-   "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019 (8h ago)",
-   "Trump signs law making data centers pay their own grid costs (13h ago)",
-   "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express (15h ago)"
+   "Espresso clocks 17-second average in quantum-resistant Bitcoin test (1h ago)",
+   "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027 (3h ago)",
+   "Here\u2019s what happened in crypto today (3h ago)",
+   "BlackRock says L2 fee sharing may improve Ether value accrual (4h ago)",
+   "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning (4h ago)",
+   "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019 (6h ago)",
+   "Hardware wallet implants may share a source, Mark Karpel\u00e8s says (7h ago)",
+   "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings (9h ago)",
+   "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock (10h ago)",
+   "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019 (12h ago)"
   ],
   "macro": [],
-  "calendar": [
-   "USD Average Hourly Earnings m/m in 0.2h, forecast 0.3%, previous 0.4%",
-   "USD Non-Farm Employment Change in 0.2h, forecast 92K, previous 165K",
-   "USD Unemployment Rate in 0.2h, forecast 4.1%, previous 4.1%"
-  ]
+  "calendar": []
  },
  "spend": {
   "2026-12-04": 0.0
@@ -194,5 +131,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796390792.8343403
+ "last_macro_macro": 1796403136.266084
 }
