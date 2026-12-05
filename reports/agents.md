@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-05 17:02 UTC. Runs so far: 159. Model: claude-haiku-5-5.
+Updated 2026-12-05 17:19 UTC. Runs so far: 159. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4296 | 31 | -105972.08 | -147316.33 |
+| control | meme | 4297 | 31 | -106032.82 | -147385.77 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4384 | 31 | -106513.73 | -148287.65 |
+| control | all | 4385 | 31 | -106574.47 | -148357.09 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -29,9 +29,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run started 2026-12-05 17:01 UTC
-- control: CLOSED SAFEMOON (stop, while away) P&L $-105.74 normal, $-113.29 pessimistic
-- control: CLOSED GCC (stop, while away) P&L $-130.77 normal, $-137.67 pessimistic
-- team: model call failed:  HTTP 401: invalid x-api-key
-- control: order EURUSD REJECTED by guardrails: EURUSD market closed or data stale
+- control: CLOSED Blep (stop) P&L $-60.74 normal, $-69.44 pessimistic
 
