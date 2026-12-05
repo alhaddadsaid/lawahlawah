@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -95881.25937486166,
+   "cash": -95940.75554833106,
    "open": [
     {
      "id": 4382,
@@ -21,21 +21,6 @@
      "size": 4020908.725371934,
      "deadline": 1796462824.6596878,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4383,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "VOLTAGEMS",
-     "mint": "AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump",
-     "side": 1,
-     "opened": 1796455805.2397895,
-     "entry": 8.624e-05,
-     "stop": 6.8992e-05,
-     "target": 0.00012073599999999999,
-     "size": 2319109.461966605,
-     "deadline": 1796463005.23979,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -44,21 +29,23 @@
  "runs": 158,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3DynFDH8RisX4mSje2Vzxoz9Fmz9FxdUU8XkbEWCkwbt": 1796456524.2667773,
-  "seen:BrxRVyUPcUwiJ7QJUMmZJYMkSe8Evdq2wD8XuiGPpump": 1796456524.2667773,
-  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796456524.2667773,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796456524.2667773,
-  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796456524.2667773,
-  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796456524.2667773,
-  "seen:AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump": 1796456524.2667773,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796456524.2667773,
-  "control:3DynFDH8RisX4mSje2Vzxoz9Fmz9FxdUU8XkbEWCkwbt": 1796456524.6596913,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796456705.2032168,
-  "seen:5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1796456705.2032168,
-  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796456705.2032168,
-  "seen:HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": 1796456705.2032168,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796456705.2032168,
-  "control:AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump": 1796456705.2397933
+  "seen:9wePYfsRLHyR3TyUWHcDk8FCKuCPokF9w78sKouaQSfz": 1796456887.0105586,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796456887.0105586,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796456887.0105586,
+  "seen:9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": 1796456887.0105586,
+  "seen:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796457068.3563747,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796457251.8308485,
+  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796457434.0498621,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1796457434.0498621,
+  "seen:AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump": 1796457434.0498621,
+  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796457434.0498621,
+  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796457434.0498621,
+  "seen:E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump": 1796457434.0498621,
+  "seen:3DynFDH8RisX4mSje2Vzxoz9Fmz9FxdUU8XkbEWCkwbt": 1796457615.7658854,
+  "seen:7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1796457615.7658854,
+  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796457615.7658854,
+  "seen:HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": 1796457615.7658854,
+  "seen:5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1796457615.7658854
  },
  "talks": {
   "2026-10-21": 109
@@ -99,7 +86,7 @@
  ],
  "last_review": 1796383109.129569,
  "news": {
-  "t": 1796455624.2872553,
+  "t": 1796456534.0701306,
   "crypto": [
    "Why Metaplanet might sell Bitcoin to buy back its stock (9h ago)",
    "Here\u2019s what happened in crypto today (9h ago)",
@@ -110,7 +97,7 @@
    "Token Terminal to acquire Artemis\u2019 crypto data business (12h ago)",
    "CFTC sets out public-interest test for prediction markets (14h ago)",
    "US economy loses 6,000 jobs in November ahead of Fed rate decision (14h ago)",
-   "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes (14h ago)"
+   "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes (15h ago)"
   ],
   "macro": [],
   "calendar": []
