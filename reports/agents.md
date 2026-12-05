@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-05 08:06 UTC. Runs so far: 158. Model: claude-haiku-5-5.
+Updated 2026-12-05 08:15 UTC. Runs so far: 158. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4275 | 31 | -105399.18 | -146542.75 |
+| control | meme | 4278 | 31 | -105440.37 | -146613.65 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4363 | 31 | -105940.83 | -147514.07 |
+| control | all | 4366 | 31 | -105982.02 | -147584.97 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: KINDELIA long at 4.974e-05, stop 3.9792e-05, target 6.9636e-05, opened 2026-12-05 07:27 UTC
-- control: SAFEMOON long at 6.586e-05, stop 5.2688e-05, target 9.2204e-05, opened 2026-12-05 07:57 UTC
-- control: VOLTAGEMS long at 8.038e-05, stop 6.4304e-05, target 0.000112532, opened 2026-12-05 08:03 UTC
+- control: KINDELIA long at 6.973e-05, stop 5.5784e-05, target 9.7622e-05, opened 2026-12-05 08:12 UTC
+- control: SAFEMOON long at 5.814e-05, stop 4.6512e-05, target 8.1396e-05, opened 2026-12-05 08:15 UTC
 
 ## Team
 
@@ -32,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order KINDELIA REJECTED by guardrails: KINDELIA already open
+- 2026-12-05 08:15 UTC control: OPENED SAFEMOON long at 5.814e-05 (stop 4.6512e-05, target 8.1396e-05) - control: frozen v3 rules
 
