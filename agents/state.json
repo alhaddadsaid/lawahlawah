@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -95521.67241657451,
+   "cash": -95607.08278990025,
    "open": [
     {
      "id": 4370,
@@ -21,30 +21,46 @@
      "size": 2642356.982428326,
      "deadline": 1796447998.1625178,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4373,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "NONCE",
+     "mint": "3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump",
+     "side": 1,
+     "opened": 1796444258.4201477,
+     "entry": 6.134e-05,
+     "stop": 4.907200000000001e-05,
+     "target": 8.5876e-05,
+     "size": 3260515.1613955004,
+     "deadline": 1796451458.4201481,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4372,
+ "next_id": 4374,
  "runs": 157,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:QUBTAD8C9bMU9LvmMNgKPhrmBGbHvxpu6vfWQtThxxw": 1796443520.129072,
-  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796443703.3527374,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796443703.3527374,
-  "seen:AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz": 1796443884.6124892,
-  "seen:572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump": 1796443884.6124892,
-  "seen:HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": 1796443884.6124892,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796443884.6124892,
-  "seen:CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r": 1796443884.6124892,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796443884.6124892,
-  "seen:BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk": 1796444066.166015,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796444066.166015,
-  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796444066.166015,
-  "seen:DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump": 1796444247.8106973,
-  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796444247.8106973,
-  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796444247.8106973,
-  "seen:5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1796444247.8106973
+  "seen:E7FEamNSVG77BJvpexiqSKF2nQjb5u9G8J6eRdRpump": 1796444429.880337,
+  "seen:METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796444611.704061,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796444611.704061,
+  "seen:3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump": 1796444794.62935,
+  "seen:AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz": 1796444794.62935,
+  "seen:CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r": 1796444794.62935,
+  "seen:HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": 1796444794.62935,
+  "seen:572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump": 1796444794.62935,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796444794.62935,
+  "seen:BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk": 1796444976.444301,
+  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796444976.444301,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796444976.444301,
+  "control:DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump": 1796444976.4840295,
+  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796445158.3775012,
+  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796445158.3775012,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796445158.3775012,
+  "control:3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump": 1796445158.4201512
  },
  "talks": {
   "2026-10-21": 109
@@ -85,10 +101,10 @@
  ],
  "last_review": 1796383109.129569,
  "news": {
-  "t": 1796442620.149194,
+  "t": 1796443529.8996756,
   "crypto": [
    "Why Metaplanet might sell Bitcoin to buy back its stock (5h ago)",
-   "Here\u2019s what happened in crypto today (5h ago)",
+   "Here\u2019s what happened in crypto today (6h ago)",
    "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution (6h ago)",
    "Binance warns Chrome flaw could expose Android users\u2019 saved passwords (7h ago)",
    "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec (7h ago)",
