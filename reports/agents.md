@@ -31,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-06 12:57 UTC control: OPENED HKR long at 0.0001341 (stop 0.00010728, target 0.00018774) - control: frozen v3 rules
+## Run ended 2026-12-06 12:57 UTC
 
