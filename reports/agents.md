@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-06 01:13 UTC. Runs so far: 160. Model: claude-haiku-5-5.
+Updated 2026-12-06 01:35 UTC. Runs so far: 160. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4330 | 31 | -106417.9 | -148099.44 |
+| control | meme | 4331 | 31 | -106349.9 | -148043.44 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4418 | 31 | -106959.55 | -149070.76 |
+| control | all | 4419 | 31 | -106891.55 | -149014.76 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: LPQC long at 7.498e-05, stop 5.9984e-05, target 0.000104972, opened 2026-12-06 00:00 UTC
-- control: QBTC long at 9.125e-05, stop 7.3e-05, target 0.00012775, opened 2026-12-06 01:13 UTC
 
 ## Team
 
@@ -32,5 +31,4 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 ## Last run
 
 - team: model call failed:  HTTP 401: invalid x-api-key
-- 2026-12-06 01:13 UTC control: OPENED QBTC long at 9.125e-05 (stop 7.3e-05, target 0.00012775) - control: frozen v3 rules
 
