@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-06 00:15 UTC. Runs so far: 160. Model: claude-haiku-5-5.
+Updated 2026-12-06 00:24 UTC. Runs so far: 160. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4323 | 31 | -106334.33 | -147946.23 |
+| control | meme | 4326 | 31 | -106295.14 | -147938.8 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4411 | 31 | -106875.98 | -148917.55 |
+| control | all | 4414 | 31 | -106836.79 | -148910.12 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Blep long at 8.295e-05, stop 6.636e-05, target 0.00011613, opened 2026-12-05 22:16 UTC
 - control: LPQC long at 7.498e-05, stop 5.9984e-05, target 0.000104972, opened 2026-12-06 00:00 UTC
-- control: EET long at 9.224e-05, stop 7.3792e-05, target 0.000129136, opened 2026-12-06 00:15 UTC
+- control: Blep long at 9.587e-05, stop 7.6696e-05, target 0.000134218, opened 2026-12-06 00:18 UTC
 
 ## Team
 
@@ -32,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED worth (stop) P&L $-50.32 normal, $-59.29 pessimistic
+- control: order LPQC REJECTED by guardrails: LPQC already open
 
