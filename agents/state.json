@@ -6,31 +6,65 @@
   },
   "control": {
    "cash": -98195.81630754186,
-   "open": []
+   "open": [
+    {
+     "id": 4470,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Thanos",
+     "mint": "87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump",
+     "side": 1,
+     "opened": 1796561665.5932374,
+     "entry": 9.86e-05,
+     "stop": 7.888000000000002e-05,
+     "target": 0.00013804,
+     "size": 2028397.5659229208,
+     "deadline": 1796568865.5932379,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4471,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "HKR",
+     "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+     "side": 1,
+     "opened": 1796561848.8180828,
+     "entry": 0.0001341,
+     "stop": 0.00010728000000000003,
+     "target": 0.00018774000000000002,
+     "size": 1491424.3102162564,
+     "deadline": 1796569048.818083,
+     "thesis": "control: frozen v3 rules"
+    }
+   ]
   }
  },
- "next_id": 4470,
+ "next_id": 4472,
  "runs": 161,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796561097.2331414,
-  "seen:DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy": 1796561097.2331414,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796561097.2331414,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796561097.2331414,
-  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796561282.0209732,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796561282.0209732,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796561282.0209732,
-  "seen:5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": 1796561282.0209732,
-  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796561282.0209732,
-  "seen:87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump": 1796561467.1397803,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796561467.1397803,
-  "seen:HmUpR6agyLMXxGxKrLjj5wCi1yh9hP8ueEm2yddxpump": 1796561467.1397803,
-  "seen:DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": 1796561467.1397803,
-  "seen:GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump": 1796561648.4525933,
-  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796561648.4525933,
-  "seen:METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796561648.4525933,
-  "seen:HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump": 1796561834.1018121,
-  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796561834.1018121
+  "seen:6pxMgLgeNxnvhm6kG1nkp8kFsuMRAVcdedPgEqtAo5j9": 1796562018.4824584,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796562018.4824584,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796562018.4824584,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796562018.4824584,
+  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796562018.4824584,
+  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796562198.9855027,
+  "seen:7DkL5AMjGRgriAtiZALaa96V9E3KF8EFdc9dk3Y6pump": 1796562198.9855027,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796562198.9855027,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796562198.9855027,
+  "seen:87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump": 1796562383.041639,
+  "seen:HmUpR6agyLMXxGxKrLjj5wCi1yh9hP8ueEm2yddxpump": 1796562383.041639,
+  "seen:5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump": 1796562383.041639,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796562383.041639,
+  "seen:5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": 1796562383.041639,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796562565.4484942,
+  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796562565.4484942,
+  "control:87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump": 1796562565.593241,
+  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796562748.7741616,
+  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796562748.7741616,
+  "seen:DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": 1796562748.7741616,
+  "control:5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": 1796562748.818086
  },
  "talks": {
   "2026-10-21": 109
@@ -71,7 +105,7 @@
  ],
  "last_review": 1796556175.920068,
  "news": {
-  "t": 1796560382.038077,
+  "t": 1796561299.0023553,
   "crypto": [
    "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters (2h ago)",
    "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (5h ago)",
@@ -115,5 +149,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796560382.0376532
+ "last_macro_macro": 1796561665.4650562
 }
