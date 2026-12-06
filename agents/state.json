@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -97689.25569652696,
+   "cash": -97890.79649597562,
    "open": [
     {
      "id": 4458,
@@ -36,21 +36,6 @@
      "size": 1569858.7127158556,
      "deadline": 1796556623.6531136,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4463,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "QUANTONK",
-     "mint": "2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump",
-     "side": 1,
-     "opened": 1796550878.782071,
-     "entry": 7.255e-05,
-     "stop": 5.804000000000001e-05,
-     "target": 0.00010156999999999999,
-     "size": 2756719.5037904894,
-     "deadline": 1796558078.7820714,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -59,22 +44,21 @@
  "runs": 161,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump": 1796552868.417185,
-  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796552868.417185,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796552868.417185,
-  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796552868.417185,
-  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796552868.417185,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796552868.417185,
-  "seen:GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump": 1796553050.3131857,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796553050.3131857,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796553050.3131857,
-  "seen:8dazv48HsfeWb25qX9LgQLmYFRaf7DfqJTqQk2pfpump": 1796553050.3131857,
-  "seen:Anjn6HGZhqQZqX9x8kSxhLwUeYZhvUGxQmFbWpBtpump": 1796553233.764194,
-  "seen:GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": 1796553233.764194,
   "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796553417.1882086,
   "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796553417.1882086,
   "seen:5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": 1796553417.1882086,
-  "seen:DX9YEgUMsggvY1RfyAC1KysMRNwnM7RvbgBJhQigpump": 1796553599.25122
+  "seen:DX9YEgUMsggvY1RfyAC1KysMRNwnM7RvbgBJhQigpump": 1796553599.25122,
+  "seen:21Xeb6AaeknrBuQxL72QtK6foWxAmxtiB9Bjagonpump": 1796553786.2599156,
+  "seen:HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump": 1796553786.2599156,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796553786.2599156,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796553786.2599156,
+  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796553786.2599156,
+  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796553786.2599156,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796553786.2599156,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796553786.2599156,
+  "seen:GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump": 1796553966.7698336,
+  "seen:Anjn6HGZhqQZqX9x8kSxhLwUeYZhvUGxQmFbWpBtpump": 1796554148.973869,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796554148.973869
  },
  "talks": {
   "2026-10-21": 109
@@ -115,15 +99,15 @@
  ],
  "last_review": 1796469647.2294538,
  "news": {
-  "t": 1796552150.334008,
+  "t": 1796553066.7864652,
   "crypto": [
    "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (3h ago)",
    "Here\u2019s what happened in crypto today (20h ago)",
    "Binance announces post-quantum upgrade for blockchain security (20h ago)",
    "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (24h ago)",
-   "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report (26h ago)",
-   "Why Metaplanet might sell Bitcoin to buy back its stock (35h ago)",
-   "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution (36h ago)",
+   "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report (27h ago)",
+   "Why Metaplanet might sell Bitcoin to buy back its stock (36h ago)",
+   "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution (37h ago)",
    "Binance warns Chrome flaw could expose Android users\u2019 saved passwords (37h ago)",
    "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec (38h ago)",
    "Bitcoin exchange inflows reach highest level since FTX collapse (38h ago)"
