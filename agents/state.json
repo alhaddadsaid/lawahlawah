@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -96687.63105342099,
+   "cash": -96875.89057881219,
    "open": [
     {
      "id": 4427,
@@ -23,36 +23,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4429,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "worth",
-     "mint": "8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump",
-     "side": 1,
-     "opened": 1796514502.2617526,
-     "entry": 8.512e-05,
-     "stop": 6.8096e-05,
-     "target": 0.000119168,
-     "size": 2349624.060150376,
-     "deadline": 1796521702.2617528,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4430,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "EET",
-     "mint": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
-     "side": 1,
-     "opened": 1796514684.8825276,
-     "entry": 0.000109,
-     "stop": 8.72e-05,
-     "target": 0.0001526,
-     "size": 1834862.3853211007,
-     "deadline": 1796521884.8825278,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4431,
      "desk": "control",
      "market": "meme",
@@ -66,36 +36,50 @@
      "size": 2667377.9674579888,
      "deadline": 1796522434.5641365,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4433,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "EET",
+     "mint": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
+     "side": 1,
+     "opened": 1796516148.4517035,
+     "entry": 9.224e-05,
+     "stop": 7.3792e-05,
+     "target": 0.000129136,
+     "size": 2168256.721595837,
+     "deadline": 1796523348.4517038,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4432,
+ "next_id": 4434,
  "runs": 160,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ": 1796515584.485652,
-  "seen:7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump": 1796515584.485652,
-  "seen:9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump": 1796515584.485652,
-  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796515584.485652,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796515584.485652,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796515584.485652,
-  "control:7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump": 1796515584.8825305,
-  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796515767.507445,
-  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796515767.507445,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796515767.507445,
-  "seen:5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": 1796515767.507445,
-  "seen:ECCnNemjboxjtztfA938sjXNuWPfVdezFHXKpj4c6NxN": 1796515951.9461613,
-  "seen:6S1K9drmangp1ZQ3y4dUvNRR9M21TE2diamUSWkgxq1X": 1796515951.9461613,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796515951.9461613,
-  "seen:8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump": 1796516134.5138,
-  "seen:HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": 1796516134.5138,
-  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796516134.5138,
-  "control:6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ": 1796516134.5641387,
   "seen:96egraTCizRpzNx4WvMMhPJf7TKS7W5kUHeenmd1XfuN": 1796516317.3922067,
   "seen:METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796516317.3922067,
   "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796516317.3922067,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796516317.3922067
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796516317.3922067,
+  "seen:5jngRiTtDLVKCZx349y6SB8HC96YWDcx3dkTHhkUpump": 1796516501.175613,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796516501.175613,
+  "seen:9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump": 1796516501.175613,
+  "seen:7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump": 1796516501.175613,
+  "seen:6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ": 1796516501.175613,
+  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796516501.175613,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796516683.8669653,
+  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796516683.8669653,
+  "control:9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump": 1796516684.0298467,
+  "seen:5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": 1796516866.1085238,
+  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796516866.1085238,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796516866.1085238,
+  "seen:ECCnNemjboxjtztfA938sjXNuWPfVdezFHXKpj4c6NxN": 1796517048.4096417,
+  "seen:8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump": 1796517048.4096417,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796517048.4096417,
+  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796517048.4096417,
+  "control:7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump": 1796517048.4517062
  },
  "talks": {
   "2026-10-21": 109
@@ -136,11 +120,11 @@
  ],
  "last_review": 1796469647.2294538,
  "news": {
-  "t": 1796514684.4973695,
+  "t": 1796515601.1880307,
   "crypto": [
-   "Here\u2019s what happened in crypto today (9h ago)",
-   "Binance announces post-quantum upgrade for blockchain security (9h ago)",
-   "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (13h ago)",
+   "Here\u2019s what happened in crypto today (10h ago)",
+   "Binance announces post-quantum upgrade for blockchain security (10h ago)",
+   "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (14h ago)",
    "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report (16h ago)",
    "Why Metaplanet might sell Bitcoin to buy back its stock (25h ago)",
    "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution (26h ago)",
@@ -153,7 +137,7 @@
   "calendar": []
  },
  "spend": {
-  "2026-12-05": 0.0
+  "2026-12-06": 0.0
  },
  "last_meme_all": 1792657775.803504,
  "last_macro_all": 1792657227.9469385,
@@ -180,5 +164,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796514502.1229072
+ "last_macro_macro": 1796515783.8790066
 }
