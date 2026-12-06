@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-06 17:47 UTC. Runs so far: 162. Model: claude-haiku-5-5.
+Updated 2026-12-06 17:57 UTC. Runs so far: 162. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4365 | 31 | -107839.36 | -149843.41 |
+| control | meme | 4367 | 31 | -107703.36 | -149731.41 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4453 | 31 | -108381.01 | -150814.73 |
+| control | all | 4455 | 31 | -108245.01 | -150702.73 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,8 +20,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: P=NIS long at 0.0001313, stop 0.00010504, target 0.00018382, opened 2026-12-06 17:01 UTC
 - control: PQC long at 0.0001984, stop 0.00015872, target 0.00027776, opened 2026-12-06 17:23 UTC
 - control: Blep long at 5.627e-05, stop 4.5016e-05, target 7.8778e-05, opened 2026-12-06 17:38 UTC
-- control: Clavicular long at 6.188e-05, stop 4.9504e-05, target 8.6632e-05, opened 2026-12-06 17:41 UTC
-- control: HKR long at 8.117e-05, stop 6.4936e-05, target 0.000113638, opened 2026-12-06 17:47 UTC
 
 ## Team
 
@@ -34,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-06 17:47 UTC control: OPENED HKR long at 8.117e-05 (stop 6.4936e-05, target 0.000113638) - control: frozen v3 rules
+- control: CLOSED HKR (target) P&L $68.0 normal, $56.0 pessimistic
 
