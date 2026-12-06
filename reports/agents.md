@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-06 09:42 UTC. Runs so far: 161. Model: claude-haiku-5-5.
+Updated 2026-12-06 09:54 UTC. Runs so far: 161. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4352 | 31 | -107161.3 | -149049.43 |
+| control | meme | 4353 | 31 | -107215.7 | -149112.69 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4440 | 31 | -107702.95 | -150020.75 |
+| control | all | 4441 | 31 | -107757.35 | -150084.01 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: Pinu long at 7.39e-05, stop 5.912e-05, target 0.00010346, opened 2026-12-06 09:06 UTC
 - control: Blep long at 0.0001274, stop 0.00010192, target 0.00017836, opened 2026-12-06 09:30 UTC
-- control: QUANTONK long at 9.483e-05, stop 7.5864e-05, target 0.000132762, opened 2026-12-06 09:36 UTC
+- control: QUANTONK long at 7.255e-05, stop 5.804e-05, target 0.00010157, opened 2026-12-06 09:54 UTC
 
 ## Team
 
@@ -32,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-06 09:54 UTC control: OPENED QUANTONK long at 7.255e-05 (stop 5.804e-05, target 0.00010157) - control: frozen v3 rules
 
