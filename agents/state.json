@@ -5,47 +5,60 @@
    "open": []
   },
   "control": {
-   "cash": -98640.98238698846,
+   "cash": -98752.13964293932,
    "open": [
     {
-     "id": 4493,
+     "id": 4501,
      "desk": "control",
      "market": "meme",
-     "symbol": "TEST",
-     "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+     "symbol": "NYSE",
+     "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
      "side": 1,
-     "opened": 1796593573.2713835,
-     "entry": 0.0001175,
-     "stop": 9.400000000000001e-05,
-     "target": 0.0001645,
-     "size": 1702127.6595744682,
-     "deadline": 1796600773.2713835,
+     "opened": 1796600059.65768,
+     "entry": 8.684e-05,
+     "stop": 6.9472e-05,
+     "target": 0.00012157599999999999,
+     "size": 2303086.1354214647,
+     "deadline": 1796607259.6576803,
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4495,
+     "id": 4502,
      "desk": "control",
      "market": "meme",
      "symbol": "P=NIS",
      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
      "side": 1,
-     "opened": 1796595205.4718184,
-     "entry": 9.498e-05,
-     "stop": 7.598400000000001e-05,
-     "target": 0.00013297199999999997,
-     "size": 2105706.464518846,
-     "deadline": 1796602405.4718184,
+     "opened": 1796600243.2261393,
+     "entry": 7.318e-05,
+     "stop": 5.8544e-05,
+     "target": 0.000102452,
+     "size": 2732987.1549603716,
+     "deadline": 1796607443.2261395,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4503,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "TEST",
+     "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+     "side": 1,
+     "opened": 1796600426.6540222,
+     "entry": 9.968e-05,
+     "stop": 7.9744e-05,
+     "target": 0.00013955199999999998,
+     "size": 2006420.5457463886,
+     "deadline": 1796607626.6540222,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4501,
+ "next_id": 4504,
  "runs": 163,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "control:C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": 1796600048.759942,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796600412.842259,
   "seen:HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump": 1796600595.969031,
   "seen:METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1796600595.969031,
   "seen:C6nBhDj9DjexUm8q9Jy49EcKbRsATt5jSM7X6FUmYg7g": 1796600779.3878732,
@@ -55,7 +68,18 @@
   "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796600779.3878732,
   "seen:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796600779.3878732,
   "seen:CzbvcnSJNHr2LooSY7EyGJHnoGaujZJEy1GJMBkppump": 1796600779.3878732,
-  "seen:Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump": 1796600779.3878732
+  "seen:Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump": 1796600779.3878732,
+  "seen:AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": 1796600959.4864519,
+  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796600959.4864519,
+  "seen:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796600959.4864519,
+  "seen:DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": 1796600959.4864519,
+  "control:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796600959.6576827,
+  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796601143.1545331,
+  "seen:C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": 1796601143.1545331,
+  "control:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796601143.226143,
+  "seen:mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump": 1796601326.5722332,
+  "seen:6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": 1796601326.5722332,
+  "control:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796601326.6540256
  },
  "talks": {
   "2026-10-21": 109
@@ -142,5 +166,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796598803.749595
+ "last_macro_macro": 1796600059.49878
 }
