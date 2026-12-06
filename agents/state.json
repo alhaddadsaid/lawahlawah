@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -96886.63629568591,
+   "cash": -96959.45542410859,
    "open": [
     {
      "id": 4431,
@@ -21,33 +21,48 @@
      "size": 2667377.9674579888,
      "deadline": 1796522434.5641365,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4439,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "QBTC",
+     "mint": "HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump",
+     "side": 1,
+     "opened": 1796519626.0756133,
+     "entry": 9.125e-05,
+     "stop": 7.3e-05,
+     "target": 0.00012775,
+     "size": 2191780.821917808,
+     "deadline": 1796526826.0756135,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4438,
+ "next_id": 4440,
  "runs": 160,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m": 1796519246.4904873,
-  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796519246.4904873,
-  "seen:6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ": 1796519246.4904873,
-  "seen:4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump": 1796519429.2997131,
-  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796519429.2997131,
-  "seen:42S8R9qn3Yj82nNCdBbe8yWEQ58PU6W6hSEDqH5Cpump": 1796519429.2997131,
-  "seen:AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump": 1796519429.2997131,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796519429.2997131,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796519429.2997131,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796519429.2997131,
-  "control:4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump": 1796519429.3493848,
-  "seen:EMqhxiPtkmZPzYEtT3JS9z9iESQFNfsKfTdbihgEpump": 1796519612.0851324,
-  "seen:7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": 1796519612.0851324,
-  "seen:5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": 1796519612.0851324,
-  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796519612.0851324,
   "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796519795.1244564,
   "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796519977.7224023,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796519977.7224023,
-  "seen:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 1796519977.7224023
+  "seen:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 1796519977.7224023,
+  "seen:ECCnNemjboxjtztfA938sjXNuWPfVdezFHXKpj4c6NxN": 1796520161.4552758,
+  "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796520161.4552758,
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796520161.4552758,
+  "seen:DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump": 1796520161.4552758,
+  "seen:7hbfGfrLNmQNwzepntyoz3qdBPa6PeqJjbiWTL1UnSbc": 1796520161.4552758,
+  "seen:4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump": 1796520343.5917065,
+  "seen:HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": 1796520343.5917065,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796520343.5917065,
+  "control:4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump": 1796520343.6443248,
+  "seen:7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": 1796520525.940134,
+  "seen:5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": 1796520525.940134,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796520525.940134,
+  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796520525.940134,
+  "seen:9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": 1796520525.940134,
+  "control:HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": 1796520526.0756154
  },
  "talks": {
   "2026-10-21": 109
@@ -88,11 +103,11 @@
  ],
  "last_review": 1796469647.2294538,
  "news": {
-  "t": 1796518346.5030599,
+  "t": 1796519261.4680722,
   "crypto": [
-   "Here\u2019s what happened in crypto today (10h ago)",
-   "Binance announces post-quantum upgrade for blockchain security (10h ago)",
-   "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (14h ago)",
+   "Here\u2019s what happened in crypto today (11h ago)",
+   "Binance announces post-quantum upgrade for blockchain security (11h ago)",
+   "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (15h ago)",
    "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report (17h ago)",
    "Why Metaplanet might sell Bitcoin to buy back its stock (26h ago)",
    "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution (27h ago)",
@@ -132,5 +147,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796518346.5027435
+ "last_macro_macro": 1796519625.9519591
 }
