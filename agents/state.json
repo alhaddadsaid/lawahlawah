@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -97499.41544189963,
+   "cash": -97604.68389379427,
    "open": [
-    {
-     "id": 4449,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Warren",
-     "mint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
-     "side": 1,
-     "opened": 1796542479.7928197,
-     "entry": 0.01247,
-     "stop": 0.009976,
-     "target": 0.017457999999999998,
-     "size": 16038.492381716118,
-     "deadline": 1796549679.7928197,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4453,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "TEST",
-     "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
-     "side": 1,
-     "opened": 1796545957.0527549,
-     "entry": 7.017e-05,
-     "stop": 5.6136e-05,
-     "target": 9.823799999999999e-05,
-     "size": 2850220.8921191394,
-     "deadline": 1796553157.052755,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4454,
      "desk": "control",
@@ -51,22 +21,44 @@
      "size": 1912045.8891013386,
      "deadline": 1796553704.8929055,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4455,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Pinu",
+     "mint": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
+     "side": 1,
+     "opened": 1796546684.5688276,
+     "entry": 9.594e-05,
+     "stop": 7.675200000000001e-05,
+     "target": 0.000134316,
+     "size": 2084636.2309776943,
+     "deadline": 1796553884.5688279,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4456,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "TEST",
+     "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
+     "side": 1,
+     "opened": 1796546869.9993632,
+     "entry": 5.477e-05,
+     "stop": 4.3816e-05,
+     "target": 7.667799999999999e-05,
+     "size": 3651634.1062625526,
+     "deadline": 1796554069.9993634,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4455,
+ "next_id": 4457,
  "runs": 161,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump": 1796546676.9102829,
-  "seen:GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": 1796546676.9102829,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796546676.9102829,
-  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796546676.9102829,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796546857.0027113,
-  "control:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796546857.0527587,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796547039.092119,
-  "seen:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796547039.092119,
   "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796547224.1272638,
   "seen:5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump": 1796547224.1272638,
   "seen:GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump": 1796547404.8495996,
@@ -75,7 +67,18 @@
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796547404.8495996,
   "seen:2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump": 1796547404.8495996,
   "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796547404.8495996,
-  "control:2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump": 1796547404.8929088
+  "control:2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump": 1796547404.8929088,
+  "seen:GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump": 1796547584.1442497,
+  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796547584.1442497,
+  "seen:GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": 1796547584.1442497,
+  "control:GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump": 1796547584.5688307,
+  "seen:2S6MYmaUx6CZmgUWh26Ciuwo8J2LFfx4aPpZxsJSrW5Q": 1796547769.953988,
+  "seen:Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1796547769.953988,
+  "seen:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": 1796547769.953988,
+  "control:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796547769.999367,
+  "seen:F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump": 1796547946.867359,
+  "seen:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796547946.867359,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796547946.867359
  },
  "talks": {
   "2026-10-21": 109
@@ -116,7 +119,7 @@
  ],
  "last_review": 1796469647.2294538,
  "news": {
-  "t": 1796545776.926462,
+  "t": 1796546684.16071,
   "crypto": [
    "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (1h ago)",
    "Here\u2019s what happened in crypto today (18h ago)",
