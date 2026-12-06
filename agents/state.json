@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -98416.14648232196,
+   "cash": -98472.46570955287,
    "open": [
     {
      "id": 4493,
@@ -38,43 +38,60 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4496,
+     "id": 4497,
      "desk": "control",
      "market": "meme",
-     "symbol": "NYSE",
-     "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+     "symbol": "LAURA",
+     "mint": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump",
      "side": 1,
-     "opened": 1796596109.4779615,
-     "entry": 0.0001087,
-     "stop": 8.696000000000001e-05,
-     "target": 0.00015218,
-     "size": 1839926.4029438822,
-     "deadline": 1796603309.4779618,
+     "opened": 1796596473.2249038,
+     "entry": 0.0001562,
+     "stop": 0.00012496000000000002,
+     "target": 0.00021868000000000001,
+     "size": 1280409.7311139565,
+     "deadline": 1796603673.2249043,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4498,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Singularity",
+     "mint": "C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump",
+     "side": 1,
+     "opened": 1796596654.9898167,
+     "entry": 5.885e-05,
+     "stop": 4.708e-05,
+     "target": 8.238999999999999e-05,
+     "size": 3398470.6881903145,
+     "deadline": 1796603854.989817,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4497,
+ "next_id": 4499,
  "runs": 162,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:AqdGUDWapWqs4wKAicjFBnuF71g6bDWKAN4bNh2LSqkN": 1796596285.6074445,
-  "seen:DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": 1796596285.6074445,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796596466.038455,
-  "seen:BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH": 1796596466.038455,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796596466.038455,
-  "seen:C6nBhDj9DjexUm8q9Jy49EcKbRsATt5jSM7X6FUmYg7g": 1796596648.361364,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796596648.361364,
-  "seen:3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": 1796596648.361364,
-  "seen:Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 1796596648.361364,
-  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796596648.361364,
-  "seen:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796596648.361364,
   "seen:C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": 1796596828.9393885,
   "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796596828.9393885,
   "seen:6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": 1796597009.4221141,
   "seen:Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump": 1796597009.4221141,
-  "control:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796597009.4779644
+  "control:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796597009.4779644,
+  "seen:AqdGUDWapWqs4wKAicjFBnuF71g6bDWKAN4bNh2LSqkN": 1796597192.4015067,
+  "seen:DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": 1796597192.4015067,
+  "seen:BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH": 1796597373.1271625,
+  "seen:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796597373.1271625,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796597373.1271625,
+  "control:3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": 1796597373.224907,
+  "seen:C6nBhDj9DjexUm8q9Jy49EcKbRsATt5jSM7X6FUmYg7g": 1796597554.8463488,
+  "seen:3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": 1796597554.8463488,
+  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796597554.8463488,
+  "seen:Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 1796597554.8463488,
+  "seen:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796597554.8463488,
+  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796597554.8463488,
+  "control:C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": 1796597554.98982
  },
  "talks": {
   "2026-10-21": 109
@@ -115,22 +132,22 @@
  ],
  "last_review": 1796556175.920068,
  "news": {
-  "t": 1796595385.6241784,
+  "t": 1796596292.419125,
   "crypto": [
    "Here\u2019s what happened in crypto today (8h ago)",
    "Payward wins conditional OCC approval for US national trust bank (8h ago)",
-   "France\u2019s DeFi liability proposal could leave platforms paying (8h ago)",
+   "France\u2019s DeFi liability proposal could leave platforms paying (9h ago)",
    "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters (12h ago)",
    "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (15h ago)",
    "Binance announces post-quantum upgrade for blockchain security (32h ago)",
    "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (36h ago)",
    "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report (39h ago)",
    "Why Metaplanet might sell Bitcoin to buy back its stock (48h ago)",
-   "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution (48h ago)"
+   "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution (49h ago)"
   ],
   "macro": [],
   "calendar": [
-   "EUR ECB President-Designate Hernandez de Cos Speaks in 15.2h"
+   "EUR ECB President-Designate Hernandez de Cos Speaks in 15.0h"
   ]
  },
  "spend": {
@@ -161,5 +178,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796595385.6239064
+ "last_macro_macro": 1796596654.8627334
 }
