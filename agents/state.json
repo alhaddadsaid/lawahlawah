@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -98486.81107306929,
+   "cash": -98416.14648232196,
    "open": [
-    {
-     "id": 4487,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "HKR",
-     "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
-     "side": 1,
-     "opened": 1796588680.7611468,
-     "entry": 0.0001124,
-     "stop": 8.992e-05,
-     "target": 0.00015735999999999997,
-     "size": 1779359.4306049822,
-     "deadline": 1796595880.7611468,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4492,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "LAURA",
-     "mint": "BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH",
-     "side": 1,
-     "opened": 1796593392.3708382,
-     "entry": 8.674e-05,
-     "stop": 6.9392e-05,
-     "target": 0.000121436,
-     "size": 2305741.2958266083,
-     "deadline": 1796600592.3708386,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4493,
      "desk": "control",
@@ -66,30 +36,45 @@
      "size": 2105706.464518846,
      "deadline": 1796602405.4718184,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4496,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "NYSE",
+     "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
+     "side": 1,
+     "opened": 1796596109.4779615,
+     "entry": 0.0001087,
+     "stop": 8.696000000000001e-05,
+     "target": 0.00015218,
+     "size": 1839926.4029438822,
+     "deadline": 1796603309.4779618,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4496,
+ "next_id": 4497,
  "runs": 162,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH": 1796595562.088683,
-  "seen:5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": 1796595562.088683,
-  "seen:C6nBhDj9DjexUm8q9Jy49EcKbRsATt5jSM7X6FUmYg7g": 1796595742.9041436,
-  "seen:Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 1796595742.9041436,
-  "seen:3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": 1796595742.9041436,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796595742.9041436,
-  "seen:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796595742.9041436,
-  "seen:7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": 1796595742.9041436,
-  "seen:DxTdzVQuedcXZYZEDsfnaZq28xNb5oHRd8b3veyDpump": 1796595742.9041436,
-  "seen:C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": 1796595923.1513813,
-  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796595923.1513813,
-  "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796596105.3666666,
-  "seen:Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump": 1796596105.3666666,
-  "control:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796596105.4718215,
   "seen:AqdGUDWapWqs4wKAicjFBnuF71g6bDWKAN4bNh2LSqkN": 1796596285.6074445,
-  "seen:DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": 1796596285.6074445
+  "seen:DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": 1796596285.6074445,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796596466.038455,
+  "seen:BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH": 1796596466.038455,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796596466.038455,
+  "seen:C6nBhDj9DjexUm8q9Jy49EcKbRsATt5jSM7X6FUmYg7g": 1796596648.361364,
+  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796596648.361364,
+  "seen:3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump": 1796596648.361364,
+  "seen:Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 1796596648.361364,
+  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796596648.361364,
+  "seen:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796596648.361364,
+  "seen:C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump": 1796596828.9393885,
+  "seen:CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump": 1796596828.9393885,
+  "seen:6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": 1796597009.4221141,
+  "seen:Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump": 1796597009.4221141,
+  "control:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796597009.4779644
  },
  "talks": {
   "2026-10-21": 109
