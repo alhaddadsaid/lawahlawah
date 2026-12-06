@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-06 22:43 UTC. Runs so far: 162. Model: claude-haiku-5-5.
+Updated 2026-12-06 23:22 UTC. Runs so far: 163. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4387 | 31 | -107930.93 | -150158.27 |
+| control | meme | 4391 | 31 | -108099.45 | -150363.48 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4475 | 31 | -108472.58 | -151129.59 |
+| control | all | 4479 | 31 | -108641.1 | -151334.8 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: TEST long at 0.0001175, stop 9.4e-05, target 0.0001645, opened 2026-12-06 21:46 UTC
 - control: P=NIS long at 9.498e-05, stop 7.5984e-05, target 0.000132972, opened 2026-12-06 22:13 UTC
-- control: LAURA long at 0.0001562, stop 0.00012496, target 0.00021868, opened 2026-12-06 22:34 UTC
-- control: Singularity long at 5.885e-05, stop 4.708e-05, target 8.239e-05, opened 2026-12-06 22:37 UTC
 
 ## Team
 
@@ -33,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-06 22:43 UTC
+- control: CLOSED Singularity (stop) P&L $-49.96 normal, $-58.93 pessimistic
 
