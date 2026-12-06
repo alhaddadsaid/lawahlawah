@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-06 12:57 UTC. Runs so far: 161. Model: claude-haiku-5-5.
+Updated 2026-12-06 17:01 UTC. Runs so far: 162. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4362 | 31 | -107654.26 | -149632.3 |
+| control | meme | 4364 | 31 | -107907.36 | -149899.41 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4450 | 31 | -108195.91 | -150603.62 |
+| control | all | 4452 | 31 | -108449.01 | -150870.73 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Thanos long at 9.86e-05, stop 7.888e-05, target 0.00013804, opened 2026-12-06 12:54 UTC
-- control: HKR long at 0.0001341, stop 0.00010728, target 0.00018774, opened 2026-12-06 12:57 UTC
+- control: Clavicular long at 5.101e-05, stop 4.0808e-05, target 7.1414e-05, opened 2026-12-06 16:58 UTC
+- control: P=NIS long at 0.0001313, stop 0.00010504, target 0.00018382, opened 2026-12-06 17:01 UTC
 
 ## Team
 
@@ -31,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-06 12:57 UTC
+- 2026-12-06 17:01 UTC control: OPENED P=NIS long at 0.0001313 (stop 0.00010504, target 0.00018382) - control: frozen v3 rules
 
