@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -99583.51238085682,
+   "cash": -99515.51238085682,
    "open": [
     {
      "id": 4539,
@@ -66,21 +66,6 @@
      "size": 104516.05645834889,
      "deadline": 1796727607.264777,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 4545,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "STC",
-     "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
-     "side": 1,
-     "opened": 1796641574.8728375,
-     "entry": 6.645e-05,
-     "stop": 5.3160000000000006e-05,
-     "target": 9.303e-05,
-     "size": 3009781.7908201655,
-     "deadline": 1796648774.8728378,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,23 +74,21 @@
  "runs": 164,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:F4Ji4ZVMTUAX85W3gxxW4D2rzX1AbYgiT24bb4fiLsdN": 1796642658.9984322,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796642658.9984322,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796642658.9984322,
-  "seen:ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": 1796642658.9984322,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796642658.9984322,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796642838.8000429,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796642838.8000429,
-  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796643021.9575052,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1796643021.9575052,
-  "seen:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796643021.9575052,
-  "seen:467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": 1796643021.9575052,
-  "seen:6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump": 1796643021.9575052,
-  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796643021.9575052,
   "seen:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796643207.9273622,
   "seen:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796643207.9273622,
   "seen:6krpxnko2QSe7ynyH57WiJe1kZt1aTY3U8UnLYnEWxsY": 1796643392.0561562,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796643392.0561562
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796643392.0561562,
+  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796643569.9253237,
+  "seen:ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": 1796643569.9253237,
+  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796643569.9253237,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796643569.9253237,
+  "seen:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796643753.031728,
+  "seen:467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": 1796643937.1011357,
+  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796643937.1011357,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1796643937.1011357,
+  "seen:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796643937.1011357,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796643937.1011357,
+  "seen:6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump": 1796643937.1011357
  },
  "talks": {
   "2026-10-21": 109
@@ -144,16 +127,16 @@
    "instructions": "Before any trade, check the hypothesis against the journal and costs. Reject any idea without a pre-registered entry, stop, target, max hold and expected net edge. Track hit rate and net P&L per hypothesis."
   }
  ],
- "last_review": 1796556175.920068,
+ "last_review": 1796642669.942602,
  "news": {
-  "t": 1796641759.015904,
+  "t": 1796642670.024494,
   "crypto": [
    "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week (1h ago)",
    "UK targets near-final tokenized securities framework by mid-2028 (1h ago)",
-   "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (2h ago)",
+   "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (3h ago)",
    "BN254 explained: What Ethereum\u2019s warning means for crypto (5h ago)",
    "NSA mulls restrictions on AI-powered cryptography research: Reuters (10h ago)",
-   "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says (11h ago)",
+   "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says (12h ago)",
    "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest (12h ago)",
    "Here\u2019s what happened in crypto today (21h ago)",
    "Payward wins conditional OCC approval for US national trust bank (21h ago)",
@@ -161,7 +144,7 @@
   ],
   "macro": [],
   "calendar": [
-   "EUR ECB President-Designate Hernandez de Cos Speaks in 2.3h"
+   "EUR ECB President-Designate Hernandez de Cos Speaks in 2.1h"
   ]
  },
  "spend": {
