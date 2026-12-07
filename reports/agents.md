@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-07 21:48 UTC. Runs so far: 165. Model: claude-haiku-5-5.
+Updated 2026-12-07 22:00 UTC. Runs so far: 165. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: SANTAHAT long at 0.0001177, stop 9.416e-05, target 0.00016478, opened 2026-12-07 21:42 UTC
 - control: BITCOINER long at 0.0001653, stop 0.00013224, target 0.00023142, opened 2026-12-07 21:45 UTC
 - control: MIAOMIAO long at 0.0001136, stop 9.088e-05, target 0.00015904, opened 2026-12-07 21:48 UTC
+- control: duh long at 0.000114, stop 9.12e-05, target 0.0001596, opened 2026-12-07 21:57 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-07 21:48 UTC control: OPENED MIAOMIAO long at 0.0001136 (stop 9.088e-05, target 0.00015904) - control: frozen v3 rules
+- control: order SANTAHAT REJECTED by guardrails: desk already has the maximum open positions
 
