@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-07 22:52 UTC. Runs so far: 165. Model: claude-haiku-5-5.
+Updated 2026-12-07 23:01 UTC. Runs so far: 165. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4449 | 31 | -109261.56 | -152090.67 |
+| control | meme | 4450 | 31 | -109324.61 | -152162.36 |
 | control | macro | 89 | 45 | -643.89 | -1075.68 |
-| control | all | 4538 | 31 | -109905.45 | -153166.35 |
+| control | all | 4539 | 31 | -109968.5 | -153238.04 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: EURUSD short at 1.08707, stop 1.08803, target 1.08564, opened 2026-12-07 11:00 UTC
 - control: duh long at 0.000114, stop 9.12e-05, target 0.0001596, opened 2026-12-07 21:57 UTC
 - control: BITCOINER long at 0.000131, stop 0.0001048, target 0.0001834, opened 2026-12-07 22:13 UTC
-- control: AXOLOTL long at 6.811e-05, stop 5.4488e-05, target 9.5354e-05, opened 2026-12-07 22:34 UTC
+- control: AXOLOTL long at 5.067e-05, stop 4.0536e-05, target 7.0938e-05, opened 2026-12-07 23:01 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED SANTAHAT (target) P&L $68.0 normal, $56.0 pessimistic
+- 2026-12-07 23:01 UTC control: OPENED AXOLOTL long at 5.067e-05 (stop 4.0536e-05, target 7.0938e-05) - control: frozen v3 rules
 
