@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-07 13:11 UTC. Runs so far: 164. Model: claude-haiku-5-5.
+Updated 2026-12-07 13:23 UTC. Runs so far: 164. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4441 | 31 | -108975.07 | -151729.47 |
+| control | meme | 4443 | 31 | -108958.0 | -151733.35 |
 | control | macro | 89 | 45 | -643.89 | -1075.68 |
-| control | all | 4530 | 31 | -109618.96 | -152805.15 |
+| control | all | 4532 | 31 | -109601.89 | -152809.03 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD short at 1.08707, stop 1.08803, target 1.08564, opened 2026-12-07 11:00 UTC
-- control: STC long at 5.207e-05, stop 4.1656e-05, target 7.2898e-05, opened 2026-12-07 12:40 UTC
-- control: Pistacio long at 0.0002249, stop 0.00017992, target 0.00031486, opened 2026-12-07 12:50 UTC
+- control: Smug long at 5.888e-05, stop 4.7104e-05, target 8.2432e-05, opened 2026-12-07 13:23 UTC
 
 ## Team
 
@@ -32,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Pistacio REJECTED by guardrails: Pistacio already open
+- 2026-12-07 13:23 UTC control: OPENED Smug long at 5.888e-05 (stop 4.7104e-05, target 8.2432e-05) - control: frozen v3 rules
 
