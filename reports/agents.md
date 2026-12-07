@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-07 03:13 UTC. Runs so far: 163. Model: claude-haiku-5-5.
+Updated 2026-12-07 03:19 UTC. Runs so far: 163. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4410 | 31 | -108616.68 | -151062.33 |
+| control | meme | 4411 | 31 | -108624.87 | -151080.56 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4498 | 31 | -109158.33 | -152033.65 |
+| control | all | 4499 | 31 | -109166.52 | -152051.88 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: TEST long at 7.531e-05, stop 6.0248e-05, target 0.000105434, opened 2026-12-07 01:17 UTC
 - control: P=NIS long at 6.448e-05, stop 5.1584e-05, target 9.0272e-05, opened 2026-12-07 01:42 UTC
 - control: Cockroach long at 5.683e-05, stop 4.5464e-05, target 7.9562e-05, opened 2026-12-07 01:51 UTC
 - control: LAURA long at 0.0001173, stop 9.384e-05, target 0.00016422, opened 2026-12-07 01:57 UTC
 - control: Jesus long at 0.0001004, stop 8.032e-05, target 0.00014056, opened 2026-12-07 02:40 UTC
+- control: BITCOINER long at 6.063e-05, stop 4.8504e-05, target 8.4882e-05, opened 2026-12-07 03:19 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Cockroach REJECTED by guardrails: desk already has the maximum open positions
+- 2026-12-07 03:19 UTC control: OPENED BITCOINER long at 6.063e-05 (stop 4.8504e-05, target 8.4882e-05) - control: frozen v3 rules
 

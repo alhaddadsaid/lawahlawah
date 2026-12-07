@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -99158.21986719737,
+   "cash": -99166.40735889834,
    "open": [
-    {
-     "id": 4514,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "TEST",
-     "mint": "Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump",
-     "side": 1,
-     "opened": 1796606276.277416,
-     "entry": 7.531e-05,
-     "stop": 6.0247999999999996e-05,
-     "target": 0.00010543399999999998,
-     "size": 2655689.815429558,
-     "deadline": 1796613476.2774162,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4518,
      "desk": "control",
@@ -81,20 +66,29 @@
      "size": 1992031.87250996,
      "deadline": 1796618407.5948994,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4523,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "BITCOINER",
+     "mint": "CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump",
+     "side": 1,
+     "opened": 1796613586.6103415,
+     "entry": 6.063e-05,
+     "stop": 4.8504e-05,
+     "target": 8.488199999999999e-05,
+     "size": 3298697.014679202,
+     "deadline": 1796620786.6103418,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4523,
+ "next_id": 4524,
  "runs": 163,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump": 1796613390.5856476,
-  "seen:2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump": 1796613390.5856476,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796613574.1277318,
-  "seen:BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump": 1796613574.1277318,
-  "seen:ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": 1796613574.1277318,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796613574.1277318,
   "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796613754.8200366,
   "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796613938.7739997,
   "seen:Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 1796613938.7739997,
@@ -104,7 +98,14 @@
   "seen:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796614122.1492183,
   "seen:467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": 1796614122.1492183,
   "seen:PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump": 1796614122.1492183,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796614122.1492183
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796614122.1492183,
+  "seen:CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump": 1796614302.4186563,
+  "seen:AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": 1796614302.4186563,
+  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796614485.9536138,
+  "seen:ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": 1796614485.9536138,
+  "seen:BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796614485.9536138,
+  "seen:2FNSUVVjBYLoPod2YpVRNtfHQyNzbu6oAhBDYCiGpump": 1796614485.9536138,
+  "control:CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump": 1796614486.6103444
  },
  "talks": {
   "2026-10-21": 109
@@ -145,22 +146,22 @@
  ],
  "last_review": 1796556175.920068,
  "news": {
-  "t": 1796612674.140629,
+  "t": 1796613585.9669967,
   "crypto": [
    "NSA mulls restrictions on AI-powered cryptography research: Reuters (2h ago)",
-   "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says (3h ago)",
+   "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says (4h ago)",
    "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest (4h ago)",
    "Here\u2019s what happened in crypto today (13h ago)",
    "Payward wins conditional OCC approval for US national trust bank (13h ago)",
    "France\u2019s DeFi liability proposal could leave platforms paying (13h ago)",
-   "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters (16h ago)",
-   "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (19h ago)",
+   "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters (17h ago)",
+   "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (20h ago)",
    "Binance announces post-quantum upgrade for blockchain security (37h ago)",
    "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud (41h ago)"
   ],
   "macro": [],
   "calendar": [
-   "EUR ECB President-Designate Hernandez de Cos Speaks in 10.4h"
+   "EUR ECB President-Designate Hernandez de Cos Speaks in 10.2h"
   ]
  },
  "spend": {
