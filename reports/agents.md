@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-07 13:32 UTC. Runs so far: 164. Model: claude-haiku-5-5.
+Updated 2026-12-07 21:48 UTC. Runs so far: 165. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4443 | 31 | -108958.0 | -151733.35 |
+| control | meme | 4445 | 31 | -109173.46 | -151963.8 |
 | control | macro | 89 | 45 | -643.89 | -1075.68 |
-| control | all | 4532 | 31 | -109601.89 | -152809.03 |
+| control | all | 4534 | 31 | -109817.35 | -153039.48 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD short at 1.08707, stop 1.08803, target 1.08564, opened 2026-12-07 11:00 UTC
-- control: Smug long at 5.888e-05, stop 4.7104e-05, target 8.2432e-05, opened 2026-12-07 13:23 UTC
-- control: Pistacio long at 0.0002799, stop 0.00022392, target 0.00039186, opened 2026-12-07 13:26 UTC
+- control: SANTAHAT long at 0.0001177, stop 9.416e-05, target 0.00016478, opened 2026-12-07 21:42 UTC
+- control: BITCOINER long at 0.0001653, stop 0.00013224, target 0.00023142, opened 2026-12-07 21:45 UTC
+- control: MIAOMIAO long at 0.0001136, stop 9.088e-05, target 0.00015904, opened 2026-12-07 21:48 UTC
 
 ## Team
 
@@ -32,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-07 13:32 UTC
+- 2026-12-07 21:48 UTC control: OPENED MIAOMIAO long at 0.0001136 (stop 9.088e-05, target 0.00015904) - control: frozen v3 rules
 
