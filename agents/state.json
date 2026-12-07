@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -98961.3806884611,
+   "cash": -99083.86106559433,
    "open": [
     {
      "id": 4511,
@@ -38,36 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4515,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "LAURA",
-     "mint": "FugyvQb7hrg71eL8iWu6cpZvg9HyJBXN761dzxNFpump",
-     "side": 1,
-     "opened": 1796606460.1693056,
-     "entry": 0.0001416,
-     "stop": 0.00011328,
-     "target": 0.00019824,
-     "size": 1412429.3785310735,
-     "deadline": 1796613660.1693058,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4517,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Cockroach",
-     "mint": "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT",
-     "side": 1,
-     "opened": 1796607372.3316696,
-     "entry": 7.546e-05,
-     "stop": 6.0368e-05,
-     "target": 0.000105644,
-     "size": 2650410.81367612,
-     "deadline": 1796614572.3316698,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4518,
      "desk": "control",
      "market": "meme",
@@ -81,30 +51,48 @@
      "size": 3101736.972704714,
      "deadline": 1796614939.546848,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4519,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Cockroach",
+     "mint": "GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT",
+     "side": 1,
+     "opened": 1796608287.4848669,
+     "entry": 5.683e-05,
+     "stop": 4.5464000000000004e-05,
+     "target": 7.9562e-05,
+     "size": 3519267.9922576104,
+     "deadline": 1796615487.4848669,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4519,
+ "next_id": 4520,
  "runs": 163,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1796607907.5724244,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796607907.5724244,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796608091.39728,
-  "seen:DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": 1796608091.39728,
-  "seen:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796608272.2225683,
-  "seen:DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump": 1796608272.2225683,
-  "seen:Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 1796608272.2225683,
-  "control:GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT": 1796608272.3316724,
-  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796608456.2349114,
-  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796608456.2349114,
   "seen:467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": 1796608639.347728,
   "seen:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796608639.347728,
   "seen:FugyvQb7hrg71eL8iWu6cpZvg9HyJBXN761dzxNFpump": 1796608639.347728,
   "seen:Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump": 1796608639.347728,
   "seen:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796608639.347728,
-  "control:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796608639.546851
+  "control:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": 1796608639.546851,
+  "seen:6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H": 1796608820.0898488,
+  "seen:6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": 1796608820.0898488,
+  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796609003.1887412,
+  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1796609003.1887412,
+  "seen:DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump": 1796609003.1887412,
+  "seen:GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT": 1796609187.3475623,
+  "seen:AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump": 1796609187.3475623,
+  "seen:Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump": 1796609187.3475623,
+  "seen:FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump": 1796609187.3475623,
+  "control:GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT": 1796609187.48487,
+  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796609370.8751228,
+  "seen:5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump": 1796609370.8751228,
+  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796609370.8751228
  },
  "talks": {
   "2026-10-21": 109
@@ -145,13 +133,13 @@
  ],
  "last_review": 1796556175.920068,
  "news": {
-  "t": 1796607191.4103029,
+  "t": 1796608103.201633,
   "crypto": [
    "NSA mulls restrictions on AI-powered cryptography research: Reuters (1h ago)",
    "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says (2h ago)",
-   "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest (2h ago)",
+   "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest (3h ago)",
    "Here\u2019s what happened in crypto today (11h ago)",
-   "Payward wins conditional OCC approval for US national trust bank (11h ago)",
+   "Payward wins conditional OCC approval for US national trust bank (12h ago)",
    "France\u2019s DeFi liability proposal could leave platforms paying (12h ago)",
    "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters (15h ago)",
    "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat (18h ago)",
@@ -160,7 +148,7 @@
   ],
   "macro": [],
   "calendar": [
-   "EUR ECB President-Designate Hernandez de Cos Speaks in 11.9h"
+   "EUR ECB President-Designate Hernandez de Cos Speaks in 11.7h"
   ]
  },
  "spend": {
