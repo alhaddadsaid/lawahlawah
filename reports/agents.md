@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-07 08:47 UTC. Runs so far: 164. Model: claude-haiku-5-5.
+Updated 2026-12-07 08:58 UTC. Runs so far: 164. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,15 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4424 | 31 | -108616.39 | -151205.64 |
+| control | meme | 4426 | 31 | -108734.04 | -151340.78 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4512 | 31 | -109158.04 | -152176.96 |
+| control | all | 4514 | 31 | -109275.69 | -152312.1 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: BRUH long at 0.0001439, stop 0.00011512, target 0.00020146, opened 2026-12-07 07:48 UTC
 - control: Jesus long at 0.0001156, stop 9.248e-05, target 0.00016184, opened 2026-12-07 07:57 UTC
 - control: BITCOINER long at 0.0002115, stop 0.0001692, target 0.0002961, opened 2026-12-07 08:33 UTC
 - control: drooling long at 9.65e-05, stop 7.72e-05, target 0.0001351, opened 2026-12-07 08:40 UTC
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED TERELAC (stop) P&L $-57.33 normal, $-66.12 pessimistic
+- control: order Jesus REJECTED by guardrails: Jesus already open
 
