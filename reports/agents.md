@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-07 04:32 UTC. Runs so far: 163. Model: claude-haiku-5-5.
+Updated 2026-12-07 04:40 UTC. Runs so far: 163. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,15 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4417 | 31 | -108545.2 | -151064.47 |
+| control | meme | 4418 | 31 | -108531.89 | -151061.76 |
 | control | macro | 88 | 45 | -541.65 | -971.32 |
-| control | all | 4505 | 31 | -109086.85 | -152035.79 |
+| control | all | 4506 | 31 | -109073.54 | -152033.08 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Jesus long at 0.0001004, stop 8.032e-05, target 0.00014056, opened 2026-12-07 02:40 UTC
 - control: HKR long at 7.102e-05, stop 5.6816e-05, target 9.9428e-05, opened 2026-12-07 03:44 UTC
 - control: FIONA long at 0.0002619, stop 0.00020952, target 0.00036666, opened 2026-12-07 04:08 UTC
 
@@ -32,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
+- control: CLOSED Jesus (time) P&L $13.31 normal, $2.71 pessimistic
 
