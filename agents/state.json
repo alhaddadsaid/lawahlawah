@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -99531.98413300469,
+   "cash": -99583.51238085682,
    "open": [
     {
      "id": 4539,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4542,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "STC",
-     "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
-     "side": 1,
-     "opened": 1796639926.9886835,
-     "entry": 7.682e-05,
-     "stop": 6.1456e-05,
-     "target": 0.000107548,
-     "size": 2603488.6748242644,
-     "deadline": 1796647126.9886837,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4543,
      "desk": "control",
      "market": "meme",
@@ -81,16 +66,29 @@
      "size": 104516.05645834889,
      "deadline": 1796727607.264777,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 4545,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STC",
+     "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
+     "side": 1,
+     "opened": 1796641574.8728375,
+     "entry": 6.645e-05,
+     "stop": 5.3160000000000006e-05,
+     "target": 9.303e-05,
+     "size": 3009781.7908201655,
+     "deadline": 1796648774.8728378,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4545,
+ "next_id": 4546,
  "runs": 164,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796641375.38153,
-  "seen:6krpxnko2QSe7ynyH57WiJe1kZt1aTY3U8UnLYnEWxsY": 1796641558.3275356,
   "seen:HKJHsYJHMVK5VRyHHk5GhvzY9tBAAtPvDkZfDH6RLDTd": 1796641742.4537601,
   "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796641742.4537601,
   "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796641742.4537601,
@@ -107,7 +105,12 @@
   "seen:467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": 1796642107.0437388,
   "seen:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796642107.0437388,
   "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796642107.0437388,
-  "control:EURUSD": 1796642107.2647812
+  "control:EURUSD": 1796642107.2647812,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1796642292.2023778,
+  "seen:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796642292.2023778,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796642292.2023778,
+  "seen:6krpxnko2QSe7ynyH57WiJe1kZt1aTY3U8UnLYnEWxsY": 1796642474.7779665,
+  "control:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796642474.872842
  },
  "talks": {
   "2026-10-21": 109
