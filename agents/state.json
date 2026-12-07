@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -99581.50306789871,
+   "cash": -99565.18971173433,
    "open": [
     {
      "id": 4544,
@@ -23,36 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 4547,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BITCOINER",
-     "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
-     "side": 1,
-     "opened": 1796644131.48189,
-     "entry": 0.0002047,
-     "stop": 0.00016376,
-     "target": 0.00028658,
-     "size": 977039.5701025892,
-     "deadline": 1796651331.48189,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4548,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "STC",
-     "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
-     "side": 1,
-     "opened": 1796645418.1634693,
-     "entry": 7.592e-05,
-     "stop": 6.073600000000001e-05,
-     "target": 0.000106288,
-     "size": 2634351.9494204423,
-     "deadline": 1796652618.1634696,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4550,
      "desk": "control",
      "market": "meme",
@@ -66,23 +36,29 @@
      "size": 631512.4723713293,
      "deadline": 1796653899.6929207,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4551,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STC",
+     "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
+     "side": 1,
+     "opened": 1796647253.846171,
+     "entry": 5.207e-05,
+     "stop": 4.1656e-05,
+     "target": 7.289799999999999e-05,
+     "size": 3840983.291722681,
+     "deadline": 1796654453.8461711,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4551,
+ "next_id": 4552,
  "runs": 164,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796646869.3151288,
-  "seen:6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": 1796646869.3151288,
-  "seen:91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump": 1796647052.3222382,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796647052.3222382,
-  "control:91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump": 1796647052.390566,
-  "seen:FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": 1796647232.308105,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1796647232.308105,
-  "seen:ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": 1796647232.308105,
-  "seen:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796647232.308105,
   "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796647417.1712906,
   "seen:7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh": 1796647417.1712906,
   "seen:QUBTAD8C9bMU9LvmMNgKPhrmBGbHvxpu6vfWQtThxxw": 1796647599.6200426,
@@ -91,7 +67,16 @@
   "seen:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796647599.6200426,
   "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796647599.6200426,
   "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796647599.6200426,
-  "control:FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": 1796647599.6929243
+  "control:FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": 1796647599.6929243,
+  "seen:6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump": 1796647784.9277196,
+  "seen:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796647784.9277196,
+  "seen:6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": 1796647784.9277196,
+  "seen:91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump": 1796647965.108879,
+  "seen:FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": 1796648153.4411983,
+  "seen:ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": 1796648153.4411983,
+  "seen:A48KeWUuiDSdRQBqAFssgyYATDuBv7cer54V2JSDpump": 1796648153.4411983,
+  "seen:B6YfdqogPfV4mkoPMoo5iMMdfXSveKR3nezY1ejkpump": 1796648153.4411983,
+  "control:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796648153.8461747
  },
  "talks": {
   "2026-10-21": 109
@@ -132,22 +117,22 @@
  ],
  "last_review": 1796642669.942602,
  "news": {
-  "t": 1796646332.3259373,
+  "t": 1796647253.4590871,
   "crypto": [
    "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M (1h ago)",
    "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week (2h ago)",
-   "UK targets near-final tokenized securities framework by mid-2028 (2h ago)",
+   "UK targets near-final tokenized securities framework by mid-2028 (3h ago)",
    "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (4h ago)",
-   "BN254 explained: What Ethereum\u2019s warning means for crypto (6h ago)",
-   "NSA mulls restrictions on AI-powered cryptography research: Reuters (11h ago)",
+   "BN254 explained: What Ethereum\u2019s warning means for crypto (7h ago)",
+   "NSA mulls restrictions on AI-powered cryptography research: Reuters (12h ago)",
    "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says (13h ago)",
    "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest (13h ago)",
    "Here\u2019s what happened in crypto today (22h ago)",
-   "Payward wins conditional OCC approval for US national trust bank (22h ago)"
+   "Payward wins conditional OCC approval for US national trust bank (23h ago)"
   ],
   "macro": [],
   "calendar": [
-   "EUR ECB President-Designate Hernandez de Cos Speaks in 1.1h"
+   "EUR ECB President-Designate Hernandez de Cos Speaks in 0.8h"
   ]
  },
  "spend": {
