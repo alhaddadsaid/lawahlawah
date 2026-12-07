@@ -66,29 +66,48 @@
      "size": 104516.05645834889,
      "deadline": 1796727607.264777,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 4546,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STC",
+     "mint": "Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump",
+     "side": 1,
+     "opened": 1796643397.676485,
+     "entry": 0.0001113,
+     "stop": 8.904e-05,
+     "target": 0.00015581999999999998,
+     "size": 1796945.1931716083,
+     "deadline": 1796650597.6764853,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4546,
+ "next_id": 4547,
  "runs": 164,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796643207.9273622,
-  "seen:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796643207.9273622,
-  "seen:6krpxnko2QSe7ynyH57WiJe1kZt1aTY3U8UnLYnEWxsY": 1796643392.0561562,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796643392.0561562,
-  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796643569.9253237,
-  "seen:ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": 1796643569.9253237,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796643569.9253237,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796643569.9253237,
   "seen:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796643753.031728,
   "seen:467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump": 1796643937.1011357,
   "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796643937.1011357,
   "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1796643937.1011357,
   "seen:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796643937.1011357,
   "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796643937.1011357,
-  "seen:6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump": 1796643937.1011357
+  "seen:6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump": 1796643937.1011357,
+  "seen:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796644119.80823,
+  "seen:FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": 1796644119.80823,
+  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796644119.80823,
+  "seen:6krpxnko2QSe7ynyH57WiJe1kZt1aTY3U8UnLYnEWxsY": 1796644297.6311848,
+  "seen:AmVipr4huNogS2i781sKCyPQNjAxmGR5RyzfHyC28Won": 1796644297.6311848,
+  "control:Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump": 1796644297.6764889,
+  "seen:ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump": 1796644480.2061434,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796644480.2061434,
+  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796644480.2061434,
+  "seen:Wd77xH2MGrDQCNTtMiG5vpT9v7XpWYRG6Nq6jPUpump": 1796644480.2061434,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796644480.2061434,
+  "seen:6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump": 1796644480.2061434
  },
  "talks": {
   "2026-10-21": 109
@@ -129,22 +148,22 @@
  ],
  "last_review": 1796642669.942602,
  "news": {
-  "t": 1796642670.024494,
+  "t": 1796643580.2236824,
   "crypto": [
    "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week (1h ago)",
-   "UK targets near-final tokenized securities framework by mid-2028 (1h ago)",
+   "UK targets near-final tokenized securities framework by mid-2028 (2h ago)",
    "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare (3h ago)",
-   "BN254 explained: What Ethereum\u2019s warning means for crypto (5h ago)",
-   "NSA mulls restrictions on AI-powered cryptography research: Reuters (10h ago)",
+   "BN254 explained: What Ethereum\u2019s warning means for crypto (6h ago)",
+   "NSA mulls restrictions on AI-powered cryptography research: Reuters (11h ago)",
    "Cryptography behind Tornado Cash can \u2018no longer be trusted,\u2019 EF says (12h ago)",
    "Crypto fights back! Did AI find a secret NSA backdoor? Hodler\u2019s Digest (12h ago)",
    "Here\u2019s what happened in crypto today (21h ago)",
-   "Payward wins conditional OCC approval for US national trust bank (21h ago)",
-   "France\u2019s DeFi liability proposal could leave platforms paying (21h ago)"
+   "Payward wins conditional OCC approval for US national trust bank (22h ago)",
+   "France\u2019s DeFi liability proposal could leave platforms paying (22h ago)"
   ],
   "macro": [],
   "calendar": [
-   "EUR ECB President-Designate Hernandez de Cos Speaks in 2.1h"
+   "EUR ECB President-Designate Hernandez de Cos Speaks in 1.8h"
   ]
  },
  "spend": {
