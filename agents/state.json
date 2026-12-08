@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -100673.54654327047,
+   "cash": -100530.86266722257,
    "open": [
-    {
-     "id": 4544,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "EURUSD",
-     "mint": "",
-     "side": -1,
-     "opened": 1796641207.2647762,
-     "entry": 1.087074637413025,
-     "stop": 1.088031428200858,
-     "target": 1.0856394512312753,
-     "size": 104516.05645834889,
-     "deadline": 1796727607.264777,
-     "thesis": "control: random direction"
-    },
     {
      "id": 4586,
      "desk": "control",
@@ -89,23 +74,21 @@
  "runs": 166,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796719381.383131,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796719381.383131,
-  "seen:ACcJuXm92gedk3AF457e9cfL5m1bc95gSVsoyF3gpump": 1796719563.489113,
-  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796719563.489113,
-  "seen:9NndW1y9n49gvsZb6eXRhK3WiS6mbgd9c8WQtn2neaxD": 1796719751.5082116,
-  "seen:C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump": 1796719751.5082116,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796719751.5082116,
-  "seen:Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1796719751.5082116,
-  "seen:h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": 1796719751.5082116,
-  "seen:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": 1796719751.5082116,
-  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796719751.5082116,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796719751.5082116,
   "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796719956.5132208,
   "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796719956.5132208,
   "seen:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796720120.5259185,
   "seen:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 1796720120.5259185,
-  "seen:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": 1796720120.5259185
+  "seen:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": 1796720120.5259185,
+  "seen:HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump": 1796720291.5155025,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796720291.5155025,
+  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796720291.5155025,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796720291.5155025,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796720291.5155025,
+  "seen:9NndW1y9n49gvsZb6eXRhK3WiS6mbgd9c8WQtn2neaxD": 1796720656.434342,
+  "seen:h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": 1796720656.434342,
+  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796720656.434342,
+  "seen:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": 1796720656.434342,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796720656.434342
  },
  "talks": {
   "2026-10-21": 109
@@ -146,18 +129,18 @@
  ],
  "last_review": 1796642669.942602,
  "news": {
-  "t": 1796718851.5282128,
+  "t": 1796719756.4551718,
   "crypto": [
+   "Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump (0h ago)",
    "Ionic Digital sells remaining Bitcoin for $175M to fund data center push (1h ago)",
    "Here\u2019s what happened in crypto today (3h ago)",
    "Can Bitcoin ETFs meet redemptions during a quantum upgrade? (3h ago)",
    "Bitcoin devs pitch high-level design for upgrading Bitcoin\u2019s cryptography (4h ago)",
    "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap (5h ago)",
    "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning (8h ago)",
-   "Bitcoin treasury firms split on strategy amid market downturn (10h ago)",
-   "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg (10h ago)",
-   "Bitcoin regains ground as investors weigh quantum risks, Fed decision (11h ago)",
-   "Kalshi asks Supreme Court to hold off on sports betting case (12h ago)"
+   "Bitcoin treasury firms split on strategy amid market downturn (11h ago)",
+   "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg (11h ago)",
+   "Bitcoin regains ground as investors weigh quantum risks, Fed decision (11h ago)"
   ],
   "macro": [],
   "calendar": []
