@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-08 11:12 UTC. Runs so far: 166. Model: claude-haiku-5-5.
+Updated 2026-12-08 11:24 UTC. Runs so far: 166. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4488 | 31 | -110093.37 | -153301.18 |
+| control | meme | 4489 | 31 | -110151.73 | -153368.3 |
 | control | macro | 90 | 46 | -501.21 | -938.22 |
-| control | all | 4578 | 31 | -110594.58 | -154239.4 |
+| control | all | 4579 | 31 | -110652.94 | -154306.52 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,8 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: GOLD short at 3812.2, stop 3827.44, target 3789.35, opened 2026-12-08 07:33 UTC
 - control: PsyopAnime long at 0.000589, stop 0.0004712, target 0.0008246, opened 2026-12-08 09:46 UTC
 - control: BITCOINER long at 0.0001537, stop 0.00012296, target 0.00021518, opened 2026-12-08 10:11 UTC
-- control: Blip long at 0.0002242, stop 0.00017936, target 0.00031388, opened 2026-12-08 10:53 UTC
 - control: HOGE long at 0.0002901, stop 0.00023208, target 0.00040614, opened 2026-12-08 11:03 UTC
+- control: Blip long at 0.0001715, stop 0.0001372, target 0.0002401, opened 2026-12-08 11:18 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Pistacio REJECTED by guardrails: desk already has the maximum open positions
+- control: order SANTAHAT REJECTED by guardrails: desk already has the maximum open positions
 

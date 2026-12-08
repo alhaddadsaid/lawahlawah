@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -100594.49286371702,
+   "cash": -100652.8514721024,
    "open": [
     {
      "id": 4586,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4601,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Blip",
-     "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
-     "side": 1,
-     "opened": 1796727234.312076,
-     "entry": 0.0002242,
-     "stop": 0.00017936000000000002,
-     "target": 0.00031388,
-     "size": 892060.6601248885,
-     "deadline": 1796734434.3120763,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4602,
      "desk": "control",
      "market": "meme",
@@ -81,26 +66,45 @@
      "size": 689417.4422612892,
      "deadline": 1796734981.5764685,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4603,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Blip",
+     "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+     "side": 1,
+     "opened": 1796728701.1410186,
+     "entry": 0.0001715,
+     "stop": 0.0001372,
+     "target": 0.00024009999999999998,
+     "size": 1166180.7580174927,
+     "deadline": 1796735901.141019,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4603,
+ "next_id": 4604,
  "runs": 166,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": 1796728502.4443285,
-  "seen:FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump": 1796728681.437642,
-  "control:FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump": 1796728681.576472,
-  "seen:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796728868.8135247,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796728868.8135247,
-  "seen:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796728868.8135247,
-  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796728868.8135247,
-  "seen:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": 1796728868.8135247,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796729047.9688244,
-  "seen:FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": 1796729047.9688244,
   "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796729230.6216846,
-  "seen:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796729230.6216846
+  "seen:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796729230.6216846,
+  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796729413.3512855,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796729413.3512855,
+  "seen:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": 1796729413.3512855,
+  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796729601.0102274,
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796729601.0102274,
+  "control:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796729601.1410227,
+  "seen:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796729781.6215234,
+  "seen:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796729781.6215234,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796729781.6215234,
+  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796729781.6215234,
+  "seen:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": 1796729781.6215234,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796729962.3324075,
+  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796729962.3324075,
+  "seen:2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": 1796729962.3324075
  },
  "talks": {
   "2026-10-21": 109
@@ -141,13 +145,13 @@
  ],
  "last_review": 1796642669.942602,
  "news": {
-  "t": 1796727968.8342302,
+  "t": 1796728881.6417906,
   "crypto": [
    "ApeChain plans restart after $9.9M exploit and OpenAI security checks (0h ago)",
    "Singapore\u2019s largest bank opens its gold vault to retail with 1-gram tokens (1h ago)",
    "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures (1h ago)",
    "Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump (3h ago)",
-   "Ionic Digital sells remaining Bitcoin for $175M to fund data center push (3h ago)",
+   "Ionic Digital sells remaining Bitcoin for $175M to fund data center push (4h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
    "Can Bitcoin ETFs meet redemptions during a quantum upgrade? (5h ago)",
    "Bitcoin devs pitch high-level design for upgrading Bitcoin\u2019s cryptography (6h ago)",
