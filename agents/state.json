@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -100848.74820514412,
+   "cash": -100961.75110320274,
    "open": [
     {
      "id": 4609,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4613,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SHITCAT",
-     "mint": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
-     "side": 1,
-     "opened": 1796762840.4474287,
-     "entry": 9.852e-05,
-     "stop": 7.8816e-05,
-     "target": 0.000137928,
-     "size": 2030044.6609825417,
-     "deadline": 1796770040.447429,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4614,
      "desk": "control",
      "market": "meme",
@@ -66,37 +51,51 @@
      "size": 2770466.823659787,
      "deadline": 1796770386.078103,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4616,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PsyopAnime",
+     "mint": "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump",
+     "side": 1,
+     "opened": 1796763985.7113037,
+     "entry": 0.0005184,
+     "stop": 0.00041472000000000004,
+     "target": 0.00072576,
+     "size": 385802.4691358025,
+     "deadline": 1796771185.711304,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4615,
+ "next_id": 4617,
  "runs": 167,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:AHwpVnSeCzohBpV1mNnRWhZmWg9Cy9fJdgYgMJ4fxMP6": 1796763295.533992,
-  "seen:jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump": 1796763295.533992,
-  "seen:DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH": 1796763295.533992,
-  "seen:BrX94XC9jhptyZZJquKMjF8p2pDZeDn1NoQvUf5CFRtV": 1796763740.148827,
-  "seen:4zyzwnRCHNPJSSbxrJTTbwYXX4qYKWivXbeqU5GfEagc": 1796763740.148827,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796763740.148827,
-  "seen:7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": 1796763740.148827,
-  "seen:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796763740.148827,
-  "seen:ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit": 1796763740.148827,
-  "control:7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": 1796763740.4474328,
-  "seen:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796763934.0078907,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796763934.0078907,
-  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796763934.0078907,
-  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796763934.0078907,
-  "seen:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796763934.0078907,
   "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796764086.031886,
-  "control:ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit": 1796764086.0781066
+  "control:ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit": 1796764086.0781066,
+  "seen:AHwpVnSeCzohBpV1mNnRWhZmWg9Cy9fJdgYgMJ4fxMP6": 1796764312.5628798,
+  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796764312.5628798,
+  "seen:DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH": 1796764312.5628798,
+  "control:4zyzwnRCHNPJSSbxrJTTbwYXX4qYKWivXbeqU5GfEagc": 1796764312.7081633,
+  "seen:BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump": 1796764456.4305282,
+  "seen:FNGBeusJkebuyCgHwGU1ajdFya8J9uAghYFnLmWnpump": 1796764639.4005213,
+  "seen:4mAvKD6iqwPbSMkbzPpt6q1BMwr8R3BBhJpYm1pSpump": 1796764885.39324,
+  "seen:2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": 1796764885.39324,
+  "seen:h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": 1796764885.39324,
+  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796764885.39324,
+  "seen:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796764885.39324,
+  "seen:BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i": 1796764885.39324,
+  "seen:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796764885.39324,
+  "control:2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": 1796764885.711306
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499100,
+ "ctrl_macro_hour": 499101,
  "team": [
   {
    "name": "Lead",
@@ -131,25 +130,25 @@
  ],
  "last_review": 1796729243.783477,
  "news": {
-  "t": 1796762840.1704655,
+  "t": 1796763985.4135752,
   "crypto": [
-   "Tether plans stake in Ethena Labs to widen its DeFi reach (1h ago)",
+   "Tether plans stake in Ethena Labs to widen its DeFi reach (2h ago)",
    "Crypto in 401(k)s gets new ground rules from US Labor Department (3h ago)",
    "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates (4h ago)",
-   "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof (4h ago)",
+   "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof (5h ago)",
    "Should Bitcoin honor old keys if quantum computers can forge signatures? (5h ago)",
-   "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi (5h ago)",
-   "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms (6h ago)",
-   "Here\u2019s what happened in crypto today (6h ago)",
+   "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi (6h ago)",
+   "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms (7h ago)",
+   "Here\u2019s what happened in crypto today (7h ago)",
    "Zcash poll sees near-unanimous support for quantum security measures (7h ago)",
-   "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu (7h ago)"
+   "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu (8h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Federal Funds Rate in 22.2h, forecast 4.25%, previous 4.00%",
-   "USD FOMC Economic Projections in 22.2h",
-   "USD FOMC Statement in 22.2h",
-   "USD FOMC Press Conference in 22.7h"
+   "USD Federal Funds Rate in 21.9h, forecast 4.25%, previous 4.00%",
+   "USD FOMC Economic Projections in 21.9h",
+   "USD FOMC Statement in 21.9h",
+   "USD FOMC Press Conference in 22.4h"
   ]
  },
  "spend": {
@@ -180,5 +179,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796762208.9866464
+ "last_macro_macro": 1796763412.5843623
 }
