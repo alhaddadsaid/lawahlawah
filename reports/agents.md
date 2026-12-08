@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-08 22:57 UTC. Runs so far: 167. Model: claude-haiku-5-5.
+Updated 2026-12-08 23:06 UTC. Runs so far: 167. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4508 | 31 | -111043.89 | -154432.46 |
+| control | meme | 4510 | 31 | -110999.13 | -154409.36 |
 | control | macro | 91 | 46 | -354.49 | -794.78 |
-| control | all | 4599 | 31 | -111398.38 | -155227.24 |
+| control | all | 4601 | 31 | -111353.62 | -155204.14 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD short at 1.08684, stop 1.0879, target 1.08525, opened 2026-12-08 20:15 UTC
-- control: PsyopAnime long at 0.0005184, stop 0.00041472, target 0.00072576, opened 2026-12-08 21:06 UTC
 - control: ALM long at 0.0009823, stop 0.00078584, target 0.00137522, opened 2026-12-08 22:45 UTC
 - control: SANTAHAT long at 7.632e-05, stop 6.1056e-05, target 0.000106848, opened 2026-12-08 22:54 UTC
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED INU (stop) P&L $-74.95 normal, $-83.28 pessimistic
+- control: CLOSED PsyopAnime (time) P&L $-23.24 normal, $-32.9 pessimistic
 
