@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -100080.71611723807,
+   "cash": -100076.68980144859,
    "open": [
     {
      "id": 4544,
@@ -21,21 +21,6 @@
      "size": 104516.05645834889,
      "deadline": 1796727607.264777,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 4558,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "duh",
-     "mint": "ngwxpGYdkauMcxLFrNTKp8qBgK7JV53zVvd7F2spump",
-     "side": 1,
-     "opened": 1796680668.2713783,
-     "entry": 0.000114,
-     "stop": 9.120000000000001e-05,
-     "target": 0.00015959999999999998,
-     "size": 1754385.9649122807,
-     "deadline": 1796687868.2713783,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 4560,
@@ -81,27 +66,29 @@
      "size": 3704389.701796629,
      "deadline": 1796692599.4374416,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4566,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ZAP",
+     "mint": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
+     "side": 1,
+     "opened": 1796687966.6783035,
+     "entry": 8.915e-05,
+     "stop": 7.132e-05,
+     "target": 0.00012481,
+     "size": 2243409.983174425,
+     "deadline": 1796695166.6783037,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4566,
+ "next_id": 4567,
  "runs": 165,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9FTZq95NkvZjGwxDPxTFJrJfCXZ2tARfpiXaLtqN481v": 1796687768.4462392,
-  "seen:H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump": 1796687768.4462392,
-  "seen:8NGjKX24KV86f4NAsD3AzifUzJkt1MKLWd11PdsM36Nw": 1796687768.4462392,
-  "seen:BrViHE85EvQLrfMovyyEqxDpyoMoHtwKvvjfvRN4Gwcq": 1796687949.4664927,
-  "seen:BXTYW9utwH773NmeVHMef1HPGJ7dK6vAeY28hxwQpump": 1796687949.4664927,
-  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796687949.4664927,
-  "seen:7nLtHZK3xoqZLm5MpGxB6bbjuP3yJozGU8BFE6BSpump": 1796687949.4664927,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796687949.4664927,
-  "seen:56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ": 1796688129.6674836,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796688129.6674836,
-  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796688129.6674836,
-  "seen:BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump": 1796688129.6674836,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796688129.6674836,
   "seen:H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump": 1796688314.9842052,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796688314.9842052,
   "seen:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 1796688314.9842052,
@@ -111,7 +98,17 @@
   "seen:DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump": 1796688499.7095723,
   "seen:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796688499.7095723,
   "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796688499.7095723,
-  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796688499.7095723
+  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796688499.7095723,
+  "seen:FZqdw6oSDCbHtKYxmhnfbi97SnyVy8jaYpdCoMrrjKa2": 1796688686.5717669,
+  "seen:F2PMQ8BnETTxGiCrQC1Bi7rYxpSr3fBRBNJVnRrFB9J5": 1796688866.1656957,
+  "seen:DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump": 1796688866.1656957,
+  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796688866.1656957,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1796688866.1656957,
+  "control:DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump": 1796688866.678307,
+  "seen:56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ": 1796689047.7458231,
+  "seen:H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump": 1796689047.7458231,
+  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796689047.7458231,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796689047.7458231
  },
  "talks": {
   "2026-10-21": 109
@@ -152,15 +149,15 @@
  ],
  "last_review": 1796642669.942602,
  "news": {
-  "t": 1796687049.4832342,
+  "t": 1796687966.182546,
   "crypto": [
-   "Bitcoin treasury firms split on strategy amid market downturn (1h ago)",
+   "Bitcoin treasury firms split on strategy amid market downturn (2h ago)",
    "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg (2h ago)",
-   "Bitcoin regains ground as investors weigh quantum risks, Fed decision (2h ago)",
-   "Kalshi asks Supreme Court to hold off on sports betting case (3h ago)",
+   "Bitcoin regains ground as investors weigh quantum risks, Fed decision (3h ago)",
+   "Kalshi asks Supreme Court to hold off on sports betting case (4h ago)",
    "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks (4h ago)",
    "CZ urges clear quantum security deadlines, warns of short-term disruption (5h ago)",
-   "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse (6h ago)",
+   "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse (7h ago)",
    "NYSE parent ICE to allow USDC as collateral for crypto futures (7h ago)",
    "Here\u2019s what happened in crypto today (10h ago)",
    "UK to extend digital securities sandbox to 2032 under Project Athena (10h ago)"
