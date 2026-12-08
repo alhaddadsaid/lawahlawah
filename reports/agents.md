@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-08 22:27 UTC. Runs so far: 167. Model: claude-haiku-5-5.
+Updated 2026-12-08 22:36 UTC. Runs so far: 167. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4504 | 31 | -110785.1 | -154139.28 |
+| control | meme | 4506 | 31 | -110768.0 | -154143.13 |
 | control | macro | 91 | 46 | -354.49 | -794.78 |
-| control | all | 4595 | 31 | -111139.59 | -154934.06 |
+| control | all | 4597 | 31 | -111122.49 | -154937.91 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD short at 1.08684, stop 1.0879, target 1.08525, opened 2026-12-08 20:15 UTC
-- control: QUBIT long at 7.219e-05, stop 5.7752e-05, target 0.000101066, opened 2026-12-08 20:53 UTC
 - control: PsyopAnime long at 0.0005184, stop 0.00041472, target 0.00072576, opened 2026-12-08 21:06 UTC
 - control: Clownflare long at 6.336e-05, stop 5.0688e-05, target 8.8704e-05, opened 2026-12-08 22:27 UTC
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-08 22:27 UTC control: OPENED Clownflare long at 6.336e-05 (stop 5.0688e-05, target 8.8704e-05) - control: frozen v3 rules
+- control: CLOSED ALM (target) P&L $68.0 normal, $56.0 pessimistic
 
