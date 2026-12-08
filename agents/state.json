@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -100055.73106732634,
+   "cash": -100040.65357350936,
    "open": [
     {
      "id": 4544,
@@ -23,47 +23,80 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 4573,
+     "id": 4574,
      "desk": "control",
      "market": "meme",
-     "symbol": "ZAP",
-     "mint": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
+     "symbol": "SANTAHAT",
+     "mint": "4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru",
      "side": 1,
-     "opened": 1796690340.54955,
-     "entry": 8.752e-05,
-     "stop": 7.0016e-05,
-     "target": 0.000122528,
-     "size": 2285191.9561243146,
-     "deadline": 1796697540.54955,
+     "opened": 1796690705.9527628,
+     "entry": 0.0001356,
+     "stop": 0.00010847999999999999,
+     "target": 0.00018983999999999998,
+     "size": 1474926.2536873159,
+     "deadline": 1796697905.9527628,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4576,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "LAURA",
+     "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+     "side": 1,
+     "opened": 1796691073.8496354,
+     "entry": 0.0001139,
+     "stop": 9.112000000000001e-05,
+     "target": 0.00015946000000000002,
+     "size": 1755926.2510974538,
+     "deadline": 1796698273.8496356,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4577,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "BITCOINER",
+     "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+     "side": 1,
+     "opened": 1796691256.6911097,
+     "entry": 0.0001311,
+     "stop": 0.00010487999999999999,
+     "target": 0.00018354,
+     "size": 1525553.0129672007,
+     "deadline": 1796698456.69111,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4574,
+ "next_id": 4578,
  "runs": 165,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump": 1796690512.8131418,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796690512.8131418,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796690512.8131418,
-  "control:H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump": 1796690512.8692932,
-  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796690694.040714,
-  "control:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796690694.5919633,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796690875.1483517,
-  "control:56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ": 1796690875.3780808,
-  "seen:H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump": 1796691057.099079,
-  "seen:56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ": 1796691057.099079,
-  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796691057.099079,
-  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796691057.099079,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796691057.099079,
-  "seen:DdakSMS3Mq44P4LzGLvbHH1CGktmQHj8GD9ReWMzpump": 1796691240.4551415,
-  "seen:8gQKrr26pj8T9mg5M1P8hi9yvNnrkiBwcP3BEpM8HcFt": 1796691240.4551415,
-  "seen:HfMbPyDdZH6QMaDDUokjYCkHxzjoGBMpgaUvpLWGbF5p": 1796691240.4551415,
-  "seen:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796691240.4551415,
-  "seen:DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump": 1796691240.4551415,
-  "seen:7ZT417aHKxrv3oiXppxXGZ1sSJ4VCeeFfWD4yKh3pump": 1796691240.4551415,
-  "control:DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump": 1796691240.5495534
+  "seen:ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump": 1796691424.2029703,
+  "seen:7tSLGb8rsZS1qPDhYiL6vsKwGhkUh1z5ocgT2eWSLL8d": 1796691424.2029703,
+  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796691605.2898834,
+  "seen:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796691605.2898834,
+  "seen:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 1796691605.2898834,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796691605.2898834,
+  "control:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796691605.9527662,
+  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796691785.7876055,
+  "control:56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ": 1796691785.8527102,
+  "seen:56733LasX2RKjoS17w9db3WKVF82PAb1DMTgV3HGkvPQ": 1796691973.7816813,
+  "seen:ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump": 1796691973.7816813,
+  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796691973.7816813,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796691973.7816813,
+  "seen:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796691973.7816813,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1796691973.7816813,
+  "seen:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": 1796691973.7816813,
+  "control:HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump": 1796691973.8496387,
+  "seen:8gQKrr26pj8T9mg5M1P8hi9yvNnrkiBwcP3BEpM8HcFt": 1796692156.1880543,
+  "seen:3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump": 1796692156.1880543,
+  "seen:BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump": 1796692156.1880543,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796692156.1880543,
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796692156.1880543,
+  "control:CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH": 1796692156.6911132
  },
  "talks": {
   "2026-10-21": 109
@@ -104,17 +137,17 @@
  ],
  "last_review": 1796642669.942602,
  "news": {
-  "t": 1796689794.0580304,
+  "t": 1796690705.3068042,
   "crypto": [
    "Bitcoin treasury firms split on strategy amid market downturn (2h ago)",
-   "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg (2h ago)",
+   "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg (3h ago)",
    "Bitcoin regains ground as investors weigh quantum risks, Fed decision (3h ago)",
    "Kalshi asks Supreme Court to hold off on sports betting case (4h ago)",
    "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks (5h ago)",
    "CZ urges clear quantum security deadlines, warns of short-term disruption (6h ago)",
    "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse (7h ago)",
    "NYSE parent ICE to allow USDC as collateral for crypto futures (8h ago)",
-   "Here\u2019s what happened in crypto today (10h ago)",
+   "Here\u2019s what happened in crypto today (11h ago)",
    "UK to extend digital securities sandbox to 2032 under Project Athena (11h ago)"
   ],
   "macro": [],
@@ -148,5 +181,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796689975.1648867
+ "last_macro_macro": 1796691256.2051399
 }
