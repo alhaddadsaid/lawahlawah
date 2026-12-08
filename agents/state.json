@@ -66,29 +66,47 @@
      "size": 1301236.1743656474,
      "deadline": 1796731876.5328183,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4601,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Blip",
+     "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+     "side": 1,
+     "opened": 1796727234.312076,
+     "entry": 0.0002242,
+     "stop": 0.00017936000000000002,
+     "target": 0.00031388,
+     "size": 892060.6601248885,
+     "deadline": 1796734434.3120763,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4601,
+ "next_id": 4602,
  "runs": 166,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:8zZ48bNigTnYUaMCqdiv7fun1k1YyWukmWJG9ng9ETCH": 1796726856.1615121,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796726856.1615121,
-  "seen:9NndW1y9n49gvsZb6eXRhK3WiS6mbgd9c8WQtn2neaxD": 1796727040.3190663,
-  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796727040.3190663,
-  "seen:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796727040.3190663,
-  "seen:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": 1796727040.3190663,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796727040.3190663,
-  "seen:Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1796727221.798589,
-  "seen:3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": 1796727221.798589,
   "seen:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796727406.998569,
   "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796727406.998569,
   "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796727406.998569,
   "seen:7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5": 1796727406.998569,
   "seen:8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump": 1796727588.0496633,
-  "seen:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 1796727588.0496633
+  "seen:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 1796727588.0496633,
+  "seen:3eJmjCZi6MuVnNZcKTAeDg4AM24BEqXsxm5SFDJEqyeC": 1796727951.3213937,
+  "seen:9NndW1y9n49gvsZb6eXRhK3WiS6mbgd9c8WQtn2neaxD": 1796727951.3213937,
+  "seen:6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump": 1796727951.3213937,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796727951.3213937,
+  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796727951.3213937,
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796727951.3213937,
+  "seen:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796727951.3213937,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1796728134.187214,
+  "seen:3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump": 1796728134.187214,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796728134.187214,
+  "seen:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796728134.187214,
+  "control:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump": 1796728134.3120801
  },
  "talks": {
   "2026-10-21": 109
@@ -129,8 +147,9 @@
  ],
  "last_review": 1796642669.942602,
  "news": {
-  "t": 1796726140.3395495,
+  "t": 1796727051.3422217,
   "crypto": [
+   "Singapore\u2019s largest bank opens its gold vault to retail with 1-gram tokens (0h ago)",
    "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures (1h ago)",
    "Fidelity\u2019s $340M haul drags Bitcoin ETFs out of slump (2h ago)",
    "Ionic Digital sells remaining Bitcoin for $175M to fund data center push (3h ago)",
@@ -139,8 +158,7 @@
    "Bitcoin devs pitch high-level design for upgrading Bitcoin\u2019s cryptography (6h ago)",
    "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap (7h ago)",
    "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning (10h ago)",
-   "Bitcoin treasury firms split on strategy amid market downturn (12h ago)",
-   "Bank lobby backs Maxine Waters\u2019 bid to reclaim House committee chair: Bloomberg (13h ago)"
+   "Bitcoin treasury firms split on strategy amid market downturn (13h ago)"
   ],
   "macro": [],
   "calendar": []
