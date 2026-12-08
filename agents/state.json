@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -100698.37473990856,
+   "cash": -100848.74820514412,
    "open": [
     {
      "id": 4609,
@@ -23,21 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 4610,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "GRINDOOR",
-     "mint": "HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump",
-     "side": 1,
-     "opened": 1796761310.4763606,
-     "entry": 0.0003623,
-     "stop": 0.00028984000000000003,
-     "target": 0.00050722,
-     "size": 552028.7054926855,
-     "deadline": 1796768510.476361,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4611,
      "desk": "control",
      "market": "meme",
@@ -53,45 +38,59 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4612,
+     "id": 4613,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SHITCAT",
+     "mint": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
+     "side": 1,
+     "opened": 1796762840.4474287,
+     "entry": 9.852e-05,
+     "stop": 7.8816e-05,
+     "target": 0.000137928,
+     "size": 2030044.6609825417,
+     "deadline": 1796770040.447429,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4614,
      "desk": "control",
      "market": "meme",
      "symbol": "QUBIT",
      "mint": "ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit",
      "side": 1,
-     "opened": 1796762209.106364,
-     "entry": 9.977e-05,
-     "stop": 7.981600000000001e-05,
-     "target": 0.00013967799999999999,
-     "size": 2004610.604390097,
-     "deadline": 1796769409.1063643,
+     "opened": 1796763186.0781028,
+     "entry": 7.219e-05,
+     "stop": 5.7752e-05,
+     "target": 0.000101066,
+     "size": 2770466.823659787,
+     "deadline": 1796770386.078103,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4613,
+ "next_id": 4615,
  "runs": 167,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796762559.1015031,
-  "seen:BrX94XC9jhptyZZJquKMjF8p2pDZeDn1NoQvUf5CFRtV": 1796762745.5000324,
-  "seen:DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump": 1796762745.5000324,
-  "seen:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796762745.5000324,
-  "seen:7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": 1796762745.5000324,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796762745.5000324,
-  "seen:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796762745.5000324,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796762745.5000324,
-  "seen:ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit": 1796762745.5000324,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796762927.0298054,
-  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796762927.0298054,
-  "seen:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796762927.0298054,
-  "seen:h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": 1796762927.0298054,
-  "seen:6qMnD456KRrMsyvZummer4XXRLPLMi5Zv9JpAxDFpump": 1796763108.9648747,
-  "control:ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit": 1796763109.1063669,
   "seen:AHwpVnSeCzohBpV1mNnRWhZmWg9Cy9fJdgYgMJ4fxMP6": 1796763295.533992,
   "seen:jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump": 1796763295.533992,
-  "seen:DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH": 1796763295.533992
+  "seen:DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH": 1796763295.533992,
+  "seen:BrX94XC9jhptyZZJquKMjF8p2pDZeDn1NoQvUf5CFRtV": 1796763740.148827,
+  "seen:4zyzwnRCHNPJSSbxrJTTbwYXX4qYKWivXbeqU5GfEagc": 1796763740.148827,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796763740.148827,
+  "seen:7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": 1796763740.148827,
+  "seen:seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn": 1796763740.148827,
+  "seen:ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit": 1796763740.148827,
+  "control:7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump": 1796763740.4474328,
+  "seen:HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump": 1796763934.0078907,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796763934.0078907,
+  "seen:wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump": 1796763934.0078907,
+  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796763934.0078907,
+  "seen:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796763934.0078907,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1796764086.031886,
+  "control:ERkmk5rs8KKD9u2fxoDZUmwwuVc7rT3sSeowGTrQuBit": 1796764086.0781066
  },
  "talks": {
   "2026-10-21": 109
@@ -132,11 +131,11 @@
  ],
  "last_review": 1796729243.783477,
  "news": {
-  "t": 1796761845.5222306,
+  "t": 1796762840.1704655,
   "crypto": [
    "Tether plans stake in Ethena Labs to widen its DeFi reach (1h ago)",
-   "Crypto in 401(k)s gets new ground rules from US Labor Department (2h ago)",
-   "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates (3h ago)",
+   "Crypto in 401(k)s gets new ground rules from US Labor Department (3h ago)",
+   "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates (4h ago)",
    "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof (4h ago)",
    "Should Bitcoin honor old keys if quantum computers can forge signatures? (5h ago)",
    "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi (5h ago)",
@@ -147,10 +146,10 @@
   ],
   "macro": [],
   "calendar": [
-   "USD Federal Funds Rate in 22.5h, forecast 4.25%, previous 4.00%",
-   "USD FOMC Economic Projections in 22.5h",
-   "USD FOMC Statement in 22.5h",
-   "USD FOMC Press Conference in 23.0h"
+   "USD Federal Funds Rate in 22.2h, forecast 4.25%, previous 4.00%",
+   "USD FOMC Economic Projections in 22.2h",
+   "USD FOMC Statement in 22.2h",
+   "USD FOMC Press Conference in 22.7h"
   ]
  },
  "spend": {
