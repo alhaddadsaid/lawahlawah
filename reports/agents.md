@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-09 10:54 UTC. Runs so far: 168. Model: claude-haiku-5-5.
+Updated 2026-12-09 11:02 UTC. Runs so far: 168. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4549 | 31 | -111609.91 | -155404.5 |
+| control | meme | 4551 | 31 | -111473.91 | -155292.5 |
 | control | macro | 92 | 47 | -216.54 | -664.06 |
-| control | all | 4641 | 31 | -111826.45 | -156068.56 |
+| control | all | 4643 | 31 | -111690.45 | -155956.56 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: EURUSD short at 1.08684, stop 1.0879, target 1.08525, opened 2026-12-08 20:15 UTC
 - control: RUMORS long at 5.204e-05, stop 4.1632e-05, target 7.2856e-05, opened 2026-12-09 09:26 UTC
-- control: ForeFork long at 0.0001028, stop 8.224e-05, target 0.00014392, opened 2026-12-09 10:05 UTC
-- control: JOSE long at 6.37e-05, stop 5.096e-05, target 8.918e-05, opened 2026-12-09 10:39 UTC
 - control: Poppy long at 6.294e-05, stop 5.0352e-05, target 8.8116e-05, opened 2026-12-09 10:45 UTC
 
 ## Team
@@ -34,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order JOSE REJECTED by guardrails: desk already has the maximum open positions
+- control: CLOSED JOSE (target) P&L $68.0 normal, $56.0 pessimistic
 
