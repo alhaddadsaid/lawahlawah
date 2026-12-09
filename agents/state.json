@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -101538.17917206045,
+   "cash": -101528.30270147222,
    "open": [
     {
      "id": 4609,
@@ -23,21 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 4628,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "TOYS",
-     "mint": "CMfGCUAbxAQsxJXPYJKK8cyPS91DXUXSajtmRSAfpump",
-     "side": 1,
-     "opened": 1796775055.138916,
-     "entry": 7.571e-05,
-     "stop": 6.056800000000001e-05,
-     "target": 0.000105994,
-     "size": 2641658.961828028,
-     "deadline": 1796782255.1389163,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4629,
      "desk": "control",
      "market": "meme",
@@ -53,51 +38,67 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4630,
+     "id": 4631,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "GBPUSD",
+     "mint": "",
+     "side": -1,
+     "opened": 1796778155.7778397,
+     "entry": 1.3019477128982544,
+     "stop": 1.3027778012411935,
+     "target": 1.3007025803838457,
+     "size": 120469.10530743336,
+     "deadline": 1796864555.77784,
+     "thesis": "control: random direction"
+    },
+    {
+     "id": 4632,
      "desk": "control",
      "market": "meme",
-     "symbol": "Clownflare",
-     "mint": "8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump",
+     "symbol": "RUMORS",
+     "mint": "3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump",
      "side": 1,
-     "opened": 1796777970.919287,
-     "entry": 0.0001105,
-     "stop": 8.840000000000001e-05,
-     "target": 0.0001547,
-     "size": 1809954.7511312217,
-     "deadline": 1796785170.9192872,
+     "opened": 1796778521.7607398,
+     "entry": 9.17e-05,
+     "stop": 7.336000000000002e-05,
+     "target": 0.00012838,
+     "size": 2181025.0817884402,
+     "deadline": 1796785721.76074,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4631,
+ "next_id": 4633,
  "runs": 167,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump": 1796778138.6908906,
-  "seen:EPJtWReSm5dRyRjvs1drXCjoznnVpNHFgt3satGpJ5sC": 1796778138.6908906,
-  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1796778138.6908906,
-  "seen:4t8TBz31o5CjxMNuK1pU1TAF8Yzwio9UnaFCivXvpump": 1796778322.31225,
-  "seen:FpwZYodeAEQBZvUFfkz9B3qaucosV3hGmD94j3ZvZgUa": 1796778322.31225,
-  "seen:8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump": 1796778504.804532,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796778504.804532,
-  "seen:9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": 1796778504.804532,
-  "seen:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": 1796778504.804532,
-  "seen:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796778504.804532,
-  "control:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796778504.8659518,
   "seen:CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796778688.1621737,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796778688.1621737,
   "seen:GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump": 1796778870.877847,
   "seen:Ht4pgij1phv6uzNPTCdvncd7DC9oZQhmBLgPS7Lpump": 1796778870.877847,
   "seen:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796778870.877847,
   "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796778870.877847,
-  "control:8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump": 1796778870.9192903
+  "control:8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump": 1796778870.9192903,
+  "seen:6punkA8oEvEFGb3BEbnXnJuUgizPRaymDBmBEWCazK7H": 1796779055.6966505,
+  "seen:3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump": 1796779055.6966505,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796779055.6966505,
+  "control:GBPUSD": 1796779055.777844,
+  "seen:9vL1npqf6dBzDKw6BgqoUNCrHA8WL8gfVaDF7LxhAT2R": 1796779238.7488978,
+  "seen:4t8TBz31o5CjxMNuK1pU1TAF8Yzwio9UnaFCivXvpump": 1796779238.7488978,
+  "seen:78sNX4HShH9MTGnb1LH8mFKZJdD8aKv7qqTavbLpump": 1796779421.7174847,
+  "seen:8Tb6GxQByqYfq9R4rh2F5hYPVkNtrsDERMmWXBtFpump": 1796779421.7174847,
+  "seen:9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": 1796779421.7174847,
+  "seen:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796779421.7174847,
+  "seen:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": 1796779421.7174847,
+  "control:3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump": 1796779421.7607434
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499103,
+ "ctrl_macro_hour": 499105,
  "team": [
   {
    "name": "Lead",
