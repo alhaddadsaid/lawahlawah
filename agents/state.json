@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -101509.69754730223,
+   "cash": -101538.17917206045,
    "open": [
     {
      "id": 4609,
@@ -21,21 +21,6 @@
      "size": 94218.4825948563,
      "deadline": 1796847338.6613317,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 4621,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ALM",
-     "mint": "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump",
-     "side": 1,
-     "opened": 1796769926.1046946,
-     "entry": 0.0009823,
-     "stop": 0.00078584,
-     "target": 0.00137522,
-     "size": 203603.78703043878,
-     "deadline": 1796777126.1046948,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 4628,
@@ -59,13 +44,6 @@
  "runs": 167,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6punkA8oEvEFGb3BEbnXnJuUgizPRaymDBmBEWCazK7H": 1796776860.6668935,
-  "seen:FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump": 1796776860.6668935,
-  "seen:CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796776860.6668935,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796776860.6668935,
-  "seen:GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump": 1796777043.7398376,
-  "seen:Ht4pgij1phv6uzNPTCdvncd7DC9oZQhmBLgPS7Lpump": 1796777043.7398376,
-  "seen:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796777043.7398376,
   "seen:Dw1RwZoyQrFrFLL4NqW3AKDLfdLNddsCgHyM4jYfpump": 1796777227.8663132,
   "seen:ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump": 1796777227.8663132,
   "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796777410.2969036,
@@ -75,7 +53,14 @@
   "seen:9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": 1796777594.6281662,
   "seen:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": 1796777594.6281662,
   "seen:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796777594.6281662,
-  "seen:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796777594.6281662
+  "seen:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796777594.6281662,
+  "seen:CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796777773.3432515,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796777773.3432515,
+  "seen:GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump": 1796777956.2615688,
+  "seen:Ht4pgij1phv6uzNPTCdvncd7DC9oZQhmBLgPS7Lpump": 1796777956.2615688,
+  "seen:v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump": 1796777956.2615688,
+  "seen:h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": 1796777956.2615688,
+  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1796777956.2615688
  },
  "talks": {
   "2026-10-21": 109
@@ -116,14 +101,14 @@
  ],
  "last_review": 1796729243.783477,
  "news": {
-  "t": 1796775960.6887186,
+  "t": 1796776873.3643959,
   "crypto": [
    "GameStop empties Bitcoin holdings less than 18 months after first buy (1h ago)",
    "Here\u2019s what happened in crypto today (2h ago)",
    "Nexo eyes two crypto exchange deals before year-end as funding tightens (3h ago)",
    "Tether plans stake in Ethena Labs to widen its DeFi reach (5h ago)",
    "Crypto in 401(k)s gets new ground rules from US Labor Department (6h ago)",
-   "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates (7h ago)",
+   "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates (8h ago)",
    "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof (8h ago)",
    "Should Bitcoin honor old keys if quantum computers can forge signatures? (9h ago)",
    "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi (9h ago)",
@@ -131,10 +116,10 @@
   ],
   "macro": [],
   "calendar": [
-   "USD Federal Funds Rate in 18.6h, forecast 4.25%, previous 4.00%",
-   "USD FOMC Economic Projections in 18.6h",
-   "USD FOMC Statement in 18.6h",
-   "USD FOMC Press Conference in 19.1h"
+   "USD Federal Funds Rate in 18.3h, forecast 4.25%, previous 4.00%",
+   "USD FOMC Economic Projections in 18.3h",
+   "USD FOMC Statement in 18.3h",
+   "USD FOMC Press Conference in 18.8h"
   ]
  },
  "spend": {
