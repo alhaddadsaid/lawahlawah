@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -101517.99474897358,
+   "cash": -101380.0416595043,
    "open": [
     {
      "id": 4609,
@@ -20,21 +20,6 @@
      "target": 1.08524632028171,
      "size": 94218.4825948563,
      "deadline": 1796847338.6613317,
-     "thesis": "control: random direction"
-    },
-    {
-     "id": 4631,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": -1,
-     "opened": 1796778155.7778397,
-     "entry": 1.3019477128982544,
-     "stop": 1.3027778012411935,
-     "target": 1.3007025803838457,
-     "size": 120469.10530743336,
-     "deadline": 1796864555.77784,
      "thesis": "control: random direction"
     },
     {
@@ -89,18 +74,17 @@
  "runs": 168,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": 1796797936.1059587,
-  "seen:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": 1796797936.1059587,
-  "seen:9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": 1796797936.1059587,
-  "seen:CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796797936.1059587,
-  "seen:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796797936.1059587,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796797936.1059587,
-  "seen:h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": 1796797936.1059587,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796798120.292082,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1796798300.6624866,
-  "seen:Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump": 1796798485.7070098,
-  "seen:2vJpSEmLdwp9z5P9weMy8HmbX44bzA9mQGL2bd59edoU": 1796798485.7070098,
-  "seen:4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru": 1796798485.7070098
+  "seen:9Mwbw22Fh4ipbjsuzdtvK5LZaBJTDY9qsdECqF7eZoB2": 1796798850.0612676,
+  "seen:9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": 1796798850.0612676,
+  "seen:9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": 1796798850.0612676,
+  "seen:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796798850.0612676,
+  "seen:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": 1796798850.0612676,
+  "seen:CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796799033.6966388,
+  "seen:h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": 1796799033.6966388,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796799212.716053,
+  "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1796799408.8513145,
+  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796799408.8513145,
+  "seen:2vJpSEmLdwp9z5P9weMy8HmbX44bzA9mQGL2bd59edoU": 1796799408.8513145
  },
  "talks": {
   "2026-10-21": 109
@@ -141,9 +125,9 @@
  ],
  "last_review": 1796729243.783477,
  "news": {
-  "t": 1796797036.122535,
+  "t": 1796797950.078408,
   "crypto": [
-   "Here\u2019s what happened in crypto today (0h ago)",
+   "Here\u2019s what happened in crypto today (1h ago)",
    "Ethereum\u2019s post-quantum testnet hums along for 18 hours and counting (1h ago)",
    "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims (3h ago)",
    "Anthropic restricts frontier AI models from code-breaking research (5h ago)",
@@ -151,15 +135,15 @@
    "Nexo eyes 2 crypto exchange deals before year-end as funding tightens (9h ago)",
    "Tether plans stake in Ethena Labs to widen its DeFi reach (11h ago)",
    "Crypto in 401(k)s gets new ground rules from US Labor Department (12h ago)",
-   "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates (13h ago)",
+   "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates (14h ago)",
    "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof (14h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Federal Funds Rate in 12.7h, forecast 4.25%, previous 4.00%",
-   "USD FOMC Economic Projections in 12.7h",
-   "USD FOMC Statement in 12.7h",
-   "USD FOMC Press Conference in 13.2h"
+   "USD Federal Funds Rate in 12.5h, forecast 4.25%, previous 4.00%",
+   "USD FOMC Economic Projections in 12.5h",
+   "USD FOMC Statement in 12.5h",
+   "USD FOMC Press Conference in 13.0h"
   ]
  },
  "spend": {
@@ -190,5 +174,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796796852.4327285
+ "last_macro_macro": 1796798133.7134829
 }
