@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -101526.13062035115,
+   "cash": -101633.613396589,
    "open": [
     {
      "id": 4609,
@@ -23,36 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 4645,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ALM",
-     "mint": "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump",
-     "side": 1,
-     "opened": 1796801609.3400543,
-     "entry": 0.0008614,
-     "stop": 0.0006891200000000001,
-     "target": 0.0012059599999999998,
-     "size": 232180.17181332715,
-     "deadline": 1796808809.3400545,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4653,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "RUMORS",
-     "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
-     "side": 1,
-     "opened": 1796805255.1147318,
-     "entry": 8.449e-05,
-     "stop": 6.759200000000001e-05,
-     "target": 0.000118286,
-     "size": 2367144.0407148777,
-     "deadline": 1796812455.1147318,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4654,
      "desk": "control",
      "market": "meme",
@@ -66,32 +36,65 @@
      "size": 1984126.9841269841,
      "deadline": 1796812688.1977265,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4655,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "RUMORS",
+     "mint": "CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump",
+     "side": 1,
+     "opened": 1796806169.8884509,
+     "entry": 6.537e-05,
+     "stop": 5.229600000000001e-05,
+     "target": 9.1518e-05,
+     "size": 3059507.4193054917,
+     "deadline": 1796813369.888451,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4656,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ALM",
+     "mint": "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump",
+     "side": 1,
+     "opened": 1796806352.7554593,
+     "entry": 0.0005698,
+     "stop": 0.00045583999999999995,
+     "target": 0.0007977199999999999,
+     "size": 351000.351000351,
+     "deadline": 1796813552.7554595,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4655,
+ "next_id": 4657,
  "runs": 168,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796805970.4690814,
-  "seen:63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": 1796805970.4690814,
-  "seen:2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump": 1796805970.4690814,
-  "seen:GLHPh7tjC5BJvfLmgM2XyUnTvp6hcVAVdou9bAoApump": 1796805970.4690814,
-  "seen:9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": 1796806154.787407,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796806154.787407,
-  "seen:9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": 1796806154.787407,
-  "seen:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": 1796806154.787407,
-  "seen:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796806154.787407,
-  "seen:6w3HoyWgnLrtucrN4bk73Z8N9gFpsU9k2V1oYo6dpump": 1796806154.787407,
-  "control:CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796806155.114735,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796806388.148327,
   "control:Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump": 1796806388.1977298,
   "seen:9Mwbw22Fh4ipbjsuzdtvK5LZaBJTDY9qsdECqF7eZoB2": 1796806520.265305,
   "seen:Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump": 1796806520.265305,
   "seen:yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump": 1796806520.265305,
   "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1796806520.265305,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796806702.8169324
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796806702.8169324,
+  "seen:CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796806887.2114313,
+  "seen:63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": 1796806887.2114313,
+  "seen:2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump": 1796806887.2114313,
+  "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1796806887.2114313,
+  "seen:E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump": 1796806887.2114313,
+  "seen:H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF": 1796806887.2114313,
+  "seen:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796807069.5625489,
+  "seen:ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump": 1796807069.5625489,
+  "seen:9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": 1796807069.5625489,
+  "seen:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": 1796807069.5625489,
+  "seen:9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump": 1796807069.5625489,
+  "control:CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump": 1796807069.8884537,
+  "seen:h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump": 1796807252.6829407,
+  "control:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796807252.7554622
  },
  "talks": {
   "2026-10-21": 109
@@ -132,7 +135,7 @@
  ],
  "last_review": 1796729243.783477,
  "news": {
-  "t": 1796805254.809687,
+  "t": 1796806169.5796077,
   "crypto": [
    "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows (0h ago)",
    "Here\u2019s what happened in crypto today (3h ago)",
@@ -140,17 +143,17 @@
    "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims (5h ago)",
    "Anthropic restricts frontier AI models from code-breaking research (7h ago)",
    "GameStop empties Bitcoin holdings less than 18 months after first buy (9h ago)",
-   "Nexo eyes 2 crypto exchange deals before year-end as funding tightens (11h ago)",
+   "Nexo eyes 2 crypto exchange deals before year-end as funding tightens (12h ago)",
    "Tether plans stake in Ethena Labs to widen its DeFi reach (13h ago)",
-   "Crypto in 401(k)s gets new ground rules from US Labor Department (14h ago)",
+   "Crypto in 401(k)s gets new ground rules from US Labor Department (15h ago)",
    "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates (16h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Federal Funds Rate in 10.4h, forecast 4.25%, previous 4.00%",
-   "USD FOMC Economic Projections in 10.4h",
-   "USD FOMC Statement in 10.4h",
-   "USD FOMC Press Conference in 10.9h"
+   "USD Federal Funds Rate in 10.2h, forecast 4.25%, previous 4.00%",
+   "USD FOMC Economic Projections in 10.2h",
+   "USD FOMC Statement in 10.2h",
+   "USD FOMC Press Conference in 10.7h"
   ]
  },
  "spend": {
