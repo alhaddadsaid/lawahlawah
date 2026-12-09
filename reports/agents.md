@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-09 01:30 UTC. Runs so far: 167. Model: claude-haiku-5-5.
+Updated 2026-12-09 01:39 UTC. Runs so far: 167. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4520 | 31 | -111157.79 | -154666.54 |
+| control | meme | 4522 | 31 | -111142.79 | -154672.43 |
 | control | macro | 91 | 46 | -354.49 | -794.78 |
-| control | all | 4611 | 31 | -111512.28 | -155461.32 |
+| control | all | 4613 | 31 | -111497.28 | -155467.21 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: EURUSD short at 1.08684, stop 1.0879, target 1.08525, opened 2026-12-08 20:15 UTC
 - control: ALM long at 0.0009317, stop 0.00074536, target 0.00130438, opened 2026-12-09 00:53 UTC
 - control: GBPUSD short at 1.30195, stop 1.30278, target 1.3007, opened 2026-12-09 01:02 UTC
-- control: Clownflare long at 7.129e-05, stop 5.7032e-05, target 9.9806e-05, opened 2026-12-09 01:20 UTC
+- control: SANTAHAT long at 6.225e-05, stop 4.98e-05, target 8.715e-05, opened 2026-12-09 01:36 UTC
+- control: Clownflare long at 0.0001105, stop 8.84e-05, target 0.0001547, opened 2026-12-09 01:39 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order ALM REJECTED by guardrails: ALM already open
+- 2026-12-09 01:39 UTC control: OPENED Clownflare long at 0.0001105 (stop 8.84e-05, target 0.0001547) - control: frozen v3 rules
 
