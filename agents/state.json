@@ -6,13 +6,39 @@
   },
   "control": {
    "cash": -101658.24848585016,
-   "open": []
+   "open": [
+    {
+     "id": 4667,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STRN",
+     "mint": "BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG",
+     "side": 1,
+     "opened": 1796851946.590459,
+     "entry": 0.0001356,
+     "stop": 0.00010848,
+     "target": 0.00018983999999999996,
+     "size": 1474926.2536873159,
+     "deadline": 1796859146.5904593,
+     "thesis": "control: frozen v3 rules"
+    }
+   ]
   }
  },
- "next_id": 4667,
+ "next_id": 4668,
  "runs": 169,
  "created": "2026-10-20 13:54 UTC",
- "cool": {},
+ "cool": {
+  "seen:BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG": 1796852846.106884,
+  "seen:78P8rzCF4zJmEXVzLn6HT3Ph831CM7qmhsFFpf8c93aJ": 1796852846.106884,
+  "seen:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": 1796852846.106884,
+  "seen:JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump": 1796852846.106884,
+  "seen:F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": 1796852846.106884,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796852846.106884,
+  "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796852846.106884,
+  "seen:Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1796852846.106884,
+  "control:BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG": 1796852846.5904632
+ },
  "talks": {
   "2026-10-21": 109
  },
@@ -52,11 +78,11 @@
  ],
  "last_review": 1796848799.4169328,
  "news": {
-  "t": 1796850866.1478498,
+  "t": 1796851946.1283894,
   "crypto": [
-   "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint (0h ago)",
+   "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint (1h ago)",
    "Fed raises rates by 25 basis points, projects further hikes in 2027 (2h ago)",
-   "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance (2h ago)",
+   "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance (3h ago)",
    "Prediction markets, digital dollar face new curbs in Senate defense bill (3h ago)",
    "Wall Street already has the customers crypto wants (4h ago)",
    "Bitcoin reclaims $50K as markets await Fed rate decision (5h ago)",
@@ -67,14 +93,14 @@
   ],
   "macro": [],
   "calendar": [
-   "USD Federal Funds Rate was 2.2h, forecast 4.25%, previous 4.00%",
-   "USD FOMC Economic Projections was 2.2h",
-   "USD FOMC Statement was 2.2h",
-   "USD FOMC Press Conference was 1.7h",
-   "USD Core CPI m/m in 16.3h, forecast 0.2%, previous 0.3%",
-   "USD Core CPI y/y in 16.3h, forecast 2.9%, previous 2.6%",
-   "USD CPI m/m in 16.3h, forecast -0.1%, previous 0.4%",
-   "USD CPI y/y in 16.3h, forecast 3.7%, previous 3.7%"
+   "USD Federal Funds Rate was 2.5h, forecast 4.25%, previous 4.00%",
+   "USD FOMC Economic Projections was 2.5h",
+   "USD FOMC Statement was 2.5h",
+   "USD FOMC Press Conference was 2.0h",
+   "USD Core CPI m/m in 16.0h, forecast 0.2%, previous 0.3%",
+   "USD Core CPI y/y in 16.0h, forecast 2.9%, previous 2.6%",
+   "USD CPI m/m in 16.0h, forecast -0.1%, previous 0.4%",
+   "USD CPI y/y in 16.0h, forecast 3.7%, previous 3.7%"
   ]
  },
  "spend": {
