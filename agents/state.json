@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -101690.36239096931,
+   "cash": -101786.07013831983,
    "open": [
-    {
-     "id": 4609,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "EURUSD",
-     "mint": "",
-     "side": -1,
-     "opened": 1796760938.6613314,
-     "entry": 1.0868383646011353,
-     "stop": 1.087899727480752,
-     "target": 1.08524632028171,
-     "size": 94218.4825948563,
-     "deadline": 1796847338.6613317,
-     "thesis": "control: random direction"
-    },
     {
      "id": 4659,
      "desk": "control",
@@ -71,27 +56,9 @@
   }
  },
  "next_id": 4667,
- "runs": 168,
+ "runs": 169,
  "created": "2026-10-20 13:54 UTC",
- "cool": {
-  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1796815117.686704,
-  "seen:63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": 1796815117.686704,
-  "seen:9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump": 1796815307.6388755,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796815307.6388755,
-  "seen:EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM": 1796815307.6388755,
-  "seen:BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump": 1796815307.6388755,
-  "seen:EpmbxS7mh3fPWNJJ5jkAQhZm69Dy8cwUWomLbNDupump": 1796815307.6388755,
-  "seen:EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump": 1796815307.6388755,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796815308.159669,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796815491.1161957,
-  "seen:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": 1796815491.1161957,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796815491.1161957,
-  "seen:E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump": 1796815491.1161957,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1796815491.1161957,
-  "seen:nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ": 1796815673.5275187,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796815673.5275187,
-  "seen:Ez29Nigg172XU8VpZaZ6bH3t3hkTcpBFQqe8wUFrpump": 1796815856.41182
- },
+ "cool": {},
  "talks": {
   "2026-10-21": 109
  },
@@ -129,27 +96,31 @@
    "instructions": "Before any trade, check the hypothesis against the journal and costs. Reject any idea without a pre-registered entry, stop, target, max hold and expected net edge. Track hit rate and net P&L per hypothesis."
   }
  ],
- "last_review": 1796729243.783477,
+ "last_review": 1796848799.4169328,
  "news": {
-  "t": 1796814407.6564188,
+  "t": 1796848799.4825969,
   "crypto": [
-   "Hyperliquid weekly fees hit record $39M as HYPE price falls (0h ago)",
-   "Cboe taps Ondo to explore US trading venue for tokenized stocks (1h ago)",
-   "Ethereum Foundation declares \u2018war mode\u2019 to fast-track quantum security (2h ago)",
-   "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows (3h ago)",
-   "Here\u2019s what happened in crypto today (5h ago)",
-   "Ethereum\u2019s post-quantum testnet hums along 18 hours after launch (5h ago)",
-   "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims (8h ago)",
-   "Anthropic restricts frontier AI models from code-breaking research (10h ago)",
-   "GameStop empties Bitcoin holdings less than 18 months after first buy (12h ago)",
-   "Nexo eyes 2 crypto exchange deals before year-end as funding tightens (14h ago)"
+   "Fed raises rates by 25 basis points, projects further hikes in 2027 (2h ago)",
+   "Lagarde calls digital euro \u2018much better\u2019 than stablecoins as EU talks advance (2h ago)",
+   "Prediction markets, digital dollar face new curbs in Senate defense bill (2h ago)",
+   "Wall Street already has the customers crypto wants (3h ago)",
+   "Bitcoin reclaims $50K as markets await Fed rate decision (4h ago)",
+   "Polymarket says secured funds and pledges top fundraising target (6h ago)",
+   "Google researchers\u2019 Bitcoin quantum attack scenario needs up to 37 machines (6h ago)",
+   "Bitcoin\u2019s race to PQAI: Will it upgrade in time? (7h ago)",
+   "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi (7h ago)",
+   "Here\u2019s what happened in crypto today (7h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Federal Funds Rate in 7.9h, forecast 4.25%, previous 4.00%",
-   "USD FOMC Economic Projections in 7.9h",
-   "USD FOMC Statement in 7.9h",
-   "USD FOMC Press Conference in 8.4h"
+   "USD Federal Funds Rate was 1.7h, forecast 4.25%, previous 4.00%",
+   "USD FOMC Economic Projections was 1.7h",
+   "USD FOMC Statement was 1.7h",
+   "USD FOMC Press Conference was 1.2h",
+   "USD Core CPI m/m in 16.8h, forecast 0.2%, previous 0.3%",
+   "USD Core CPI y/y in 16.8h, forecast 2.9%, previous 2.6%",
+   "USD CPI m/m in 16.8h, forecast -0.1%, previous 0.4%",
+   "USD CPI y/y in 16.8h, forecast 3.7%, previous 3.7%"
   ]
  },
  "spend": {
@@ -180,5 +151,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796814773.5450244
+ "last_macro_macro": 1796848799.4169316
 }
