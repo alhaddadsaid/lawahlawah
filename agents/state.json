@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -101773.77789761485,
+   "cash": -101705.77789761485,
    "open": [
-    {
-     "id": 4667,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "STRN",
-     "mint": "BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG",
-     "side": 1,
-     "opened": 1796851946.590459,
-     "entry": 0.0001356,
-     "stop": 0.00010848,
-     "target": 0.00018983999999999996,
-     "size": 1474926.2536873159,
-     "deadline": 1796859146.5904593,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4669,
      "desk": "control",
@@ -36,33 +21,50 @@
      "size": 1851851.851851852,
      "deadline": 1796859877.6554544,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4670,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STRN",
+     "mint": "BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG",
+     "side": 1,
+     "opened": 1796855045.5747826,
+     "entry": 0.0001904,
+     "stop": 0.00015232,
+     "target": 0.00026656,
+     "size": 1050420.168067227,
+     "deadline": 1796862245.574783,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4670,
+ "next_id": 4671,
  "runs": 169,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:AevQraDZtzR9LWxZcmJMiKGqHHWW9JMbfy4ihqpNpump": 1796854486.4290729,
-  "seen:JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump": 1796854486.4290729,
-  "seen:8t84pijrhruwCoD7Bwq93cVmCM2uoVhGDnGoUWvppump": 1796854668.5397332,
-  "seen:F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": 1796854668.5397332,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796854668.5397332,
-  "seen:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": 1796854668.5397332,
-  "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796854668.5397332,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796854668.5397332,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796854668.5397332,
-  "seen:BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG": 1796854852.4540186,
-  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796854852.4540186,
-  "seen:HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": 1796854852.4540186,
-  "seen:5nvDXtrA7TYtPawX6dtqMhjHUE13GSZ7ttnRiGcFpump": 1796854852.4540186,
-  "seen:63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": 1796854852.4540186,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1796855034.2678971,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796855034.2678971,
   "seen:J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": 1796855216.0887365,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796855216.0887365,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796855216.0887365
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796855216.0887365,
+  "seen:JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump": 1796855400.1522784,
+  "seen:Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1796855400.1522784,
+  "seen:F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump": 1796855581.7819784,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796855581.7819784,
+  "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796855581.7819784,
+  "seen:2AduecBUvtdRam34AdLskgUyf1VCSFfWYpcX4BL9pump": 1796855581.7819784,
+  "seen:BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": 1796855581.7819784,
+  "seen:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": 1796855581.7819784,
+  "seen:BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG": 1796855763.7171233,
+  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796855763.7171233,
+  "seen:5jHbvUEJbQ2uvXA5FdWfJQsVheLuq8GRthxyJMjeovFc": 1796855763.7171233,
+  "seen:HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump": 1796855763.7171233,
+  "seen:EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM": 1796855763.7171233,
+  "seen:43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump": 1796855763.7171233,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796855763.7171233,
+  "seen:5BmSMtSjRk6yAwhUKFazS677JL9R82E6PDj3731gpump": 1796855945.5110154,
+  "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1796855945.5110154,
+  "control:BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG": 1796855945.5747862
  },
  "talks": {
   "2026-10-21": 109
@@ -103,7 +105,7 @@
  ],
  "last_review": 1796848799.4169328,
  "news": {
-  "t": 1796853768.5609007,
+  "t": 1796854681.803959,
   "crypto": [
    "Cypherpunk moves to shore up share price with reverse stock split (1h ago)",
    "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint (1h ago)",
@@ -112,17 +114,17 @@
    "Prediction markets, digital dollar face new curbs in Senate defense bill (4h ago)",
    "Wall Street already has the customers crypto wants (5h ago)",
    "Bitcoin reclaims $50K as markets await Fed rate decision (6h ago)",
-   "Polymarket says secured funds and pledges top fundraising target (7h ago)",
+   "Polymarket says secured funds and pledges top fundraising target (8h ago)",
    "Google researchers\u2019 Bitcoin quantum attack scenario needs up to 37 machines (8h ago)",
-   "Bitcoin\u2019s race to post quantum and post AI: Will it upgrade in time? (9h ago)"
+   "Bitcoin\u2019s race to post-quantum and post-AI: Will it upgrade in time? (9h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Press Conference was 2.5h",
-   "USD Core CPI m/m in 15.5h, forecast 0.2%, previous 0.3%",
-   "USD Core CPI y/y in 15.5h, forecast 2.9%, previous 2.6%",
-   "USD CPI m/m in 15.5h, forecast -0.1%, previous 0.4%",
-   "USD CPI y/y in 15.5h, forecast 3.7%, previous 3.7%"
+   "USD FOMC Press Conference was 2.8h",
+   "USD Core CPI m/m in 15.2h, forecast 0.2%, previous 0.3%",
+   "USD Core CPI y/y in 15.2h, forecast 2.9%, previous 2.6%",
+   "USD CPI m/m in 15.2h, forecast -0.1%, previous 0.4%",
+   "USD CPI y/y in 15.2h, forecast 3.7%, previous 3.7%"
   ]
  },
  "spend": {
