@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-09 08:00 UTC. Runs so far: 168. Model: claude-haiku-5-5.
+Updated 2026-12-09 08:12 UTC. Runs so far: 168. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4534 | 31 | -111250.01 | -154899.98 |
+| control | meme | 4535 | 31 | -111303.59 | -154962.44 |
 | control | macro | 92 | 47 | -216.54 | -664.06 |
-| control | all | 4626 | 31 | -111466.55 | -155564.04 |
+| control | all | 4627 | 31 | -111520.13 | -155626.5 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: ALM long at 0.0008614, stop 0.00068912, target 0.00120596, opened 2026-12-09 07:33 UTC
 - control: URANUS long at 0.000114, stop 9.12e-05, target 0.0001596, opened 2026-12-09 07:45 UTC
 - control: ®️ long at 0.0001498, stop 0.00011984, target 0.00020972, opened 2026-12-09 07:57 UTC
-- control: Clownflare long at 6.989e-05, stop 5.5912e-05, target 9.7846e-05, opened 2026-12-09 08:00 UTC
+- control: LDR long at 7.006e-05, stop 5.6048e-05, target 9.8084e-05, opened 2026-12-09 08:09 UTC
 
 ## Team
 
@@ -34,6 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- 2026-12-09 08:00 UTC control: OPENED Clownflare long at 6.989e-05 (stop 5.5912e-05, target 9.7846e-05) - control: frozen v3 rules
+- control: order ®️ REJECTED by guardrails: desk already has the maximum open positions
 
