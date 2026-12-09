@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-09 08:31 UTC. Runs so far: 168. Model: claude-haiku-5-5.
+Updated 2026-12-09 08:43 UTC. Runs so far: 168. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4538 | 31 | -111243.44 | -154934.61 |
+| control | meme | 4539 | 31 | -111309.67 | -155009.4 |
 | control | macro | 92 | 47 | -216.54 | -664.06 |
-| control | all | 4630 | 31 | -111459.98 | -155598.67 |
+| control | all | 4631 | 31 | -111526.21 | -155673.46 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: EURUSD short at 1.08684, stop 1.0879, target 1.08525, opened 2026-12-08 20:15 UTC
 - control: ALM long at 0.0008614, stop 0.00068912, target 0.00120596, opened 2026-12-09 07:33 UTC
-- control: W&K long at 7.539e-05, stop 6.0312e-05, target 0.000105546, opened 2026-12-09 08:25 UTC
+- control: RUMORS long at 8.449e-05, stop 6.7592e-05, target 0.000118286, opened 2026-12-09 08:34 UTC
+- control: ®️ long at 0.0001008, stop 8.064e-05, target 0.00014112, opened 2026-12-09 08:38 UTC
 
 ## Team
 
@@ -32,5 +33,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED ®️ (stop) P&L $-75.85 normal, $-84.17 pessimistic
+- team: model call failed:  HTTP 401: invalid x-api-key
+- control: order ALM REJECTED by guardrails: ALM already open
 
