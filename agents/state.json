@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -102543.00643846884,
+   "cash": -102594.44016719499,
    "open": [
     {
      "id": 4715,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4719,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SHRINCS",
-     "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
-     "side": 1,
-     "opened": 1796912884.1159935,
-     "entry": 0.0001939,
-     "stop": 0.00015512,
-     "target": 0.00027146,
-     "size": 1031459.5152140278,
-     "deadline": 1796920084.1159937,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4720,
      "desk": "control",
      "market": "meme",
@@ -66,39 +51,50 @@
      "size": 2542588.3549453346,
      "deadline": 1796921549.2228432,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4721,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "GOLD",
+     "mint": "",
+     "side": -1,
+     "opened": 1796914890.1701694,
+     "entry": 3798.0,
+     "stop": 3821.7071358816966,
+     "target": 3762.439296177455,
+     "size": 4.218139234491268,
+     "deadline": 1797001290.1701698,
+     "thesis": "control: random direction"
     }
    ]
   }
  },
- "next_id": 4721,
+ "next_id": 4722,
  "runs": 170,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796914699.4179468,
-  "seen:J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": 1796914699.4179468,
-  "seen:AHZN8nyPbnDwL7xZ71eVmzHrQFgCbYyCvGEQJqn5DiqN": 1796914882.053664,
-  "seen:DPrZcz2UurExJnBYAw9HwyTY7djAq2u8EzXLTnDSs2Vt": 1796914882.053664,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796914882.053664,
-  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1796914882.053664,
-  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796914882.053664,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796915066.7045949,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796915066.7045949,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796915066.7045949,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796915066.7045949,
-  "seen:63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": 1796915066.7045949,
-  "seen:J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU": 1796915249.1425984,
-  "seen:4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": 1796915249.1425984,
-  "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796915249.1425984,
-  "control:63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": 1796915249.2228467,
   "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1796915430.456582,
   "seen:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": 1796915430.456582,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796915430.456582
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796915430.456582,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796915789.699639,
+  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1796915789.699639,
+  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796915789.699639,
+  "control:GOLD": 1796915790.1701736,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796915975.0329597,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796915975.0329597,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796915975.0329597,
+  "seen:CqpUBhhSxHsXbq6AGPKnbxDpWgECUXAVy3BCrwhGpump": 1796915975.0329597,
+  "seen:4MQob8Zas4RWomvC5Ht4YNJYyYnK3dyir9i7HYDPFw5R": 1796916161.763983,
+  "seen:6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump": 1796916161.763983,
+  "seen:4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": 1796916161.763983,
+  "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796916161.763983
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499142,
+ "ctrl_macro_hour": 499143,
  "team": [
   {
    "name": "Lead",
@@ -133,26 +129,26 @@
  ],
  "last_review": 1796848799.4169328,
  "news": {
-  "t": 1796913982.0719688,
+  "t": 1796914889.7178423,
   "crypto": [
-   "Here\u2019s what happened in crypto today (1h ago)",
-   "Ethereum Foundation sets first Kernel funding review for Q2 2027 (1h ago)",
+   "Here\u2019s what happened in crypto today (2h ago)",
+   "Ethereum Foundation sets first Kernel funding review for Q2 2027 (2h ago)",
    "Dolomite\u2019s USD1 pool has less than a cent available for withdrawals (2h ago)",
    "US bill targets anonymous access to foreign AI hacking tools (3h ago)",
    "Bitcoin loses $50K as \u2018all hawkish\u2019 Fed meeting weighs on stock futures (3h ago)",
    "Wall Street\u2019s longer trading hours won\u2019t erase crypto\u2019s edge: Analysts (4h ago)",
-   "DeepSeek eyes $250B IPO valuation with February filing target: Report (4h ago)",
+   "DeepSeek eyes $250B IPO valuation with February filing target: Report (5h ago)",
    "EU Council and Parliament reach agreement on digital euro rules (5h ago)",
    "Hong Kong passes crypto tax break, courting funds and family offices (12h ago)",
    "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019 (14h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core CPI m/m was 1.3h, forecast 0.2%, previous 0.3%",
-   "USD Core CPI y/y was 1.3h, forecast 2.9%, previous 2.6%",
-   "USD CPI m/m was 1.3h, forecast -0.1%, previous 0.4%",
-   "USD CPI y/y was 1.3h, forecast 3.7%, previous 3.7%",
-   "GBP GDP m/m in 16.2h, forecast 0.1%, previous 0.2%"
+   "USD Core CPI m/m was 1.5h, forecast 0.2%, previous 0.3%",
+   "USD Core CPI y/y was 1.5h, forecast 2.9%, previous 2.6%",
+   "USD CPI m/m was 1.5h, forecast -0.1%, previous 0.4%",
+   "USD CPI y/y was 1.5h, forecast 3.7%, previous 3.7%",
+   "GBP GDP m/m in 16.0h, forecast 0.1%, previous 0.2%"
   ]
  },
  "spend": {
@@ -183,5 +179,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796913799.436023
+ "last_macro_macro": 1796915075.0508952
 }
