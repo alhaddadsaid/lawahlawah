@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-10 14:22 UTC. Runs so far: 170. Model: claude-haiku-5-5.
+Updated 2026-12-10 14:37 UTC. Runs so far: 170. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -10,16 +10,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
 | control | meme | 4601 | 31 | -112112.11 | -156427.16 |
-| control | macro | 95 | 46 | -310.64 | -769.73 |
-| control | all | 4696 | 31 | -112422.75 | -157196.89 |
+| control | macro | 96 | 46 | -431.0 | -893.86 |
+| control | all | 4697 | 31 | -112543.11 | -157321.02 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: HOLD long at 0.001004, stop 0.0008032, target 0.0014056, opened 2026-12-10 13:27 UTC
-- control: EURUSD long at 1.08378, stop 1.08245, target 1.08576, opened 2026-12-10 14:00 UTC
 - control: Punch long at 0.0004677, stop 0.00037416, target 0.00065478, opened 2026-12-10 14:22 UTC
+- control: SHRINCS long at 0.0001939, stop 0.00015512, target 0.00027146, opened 2026-12-10 14:28 UTC
 
 ## Team
 
@@ -32,6 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- 2026-12-10 14:22 UTC control: OPENED Punch long at 0.0004677 (stop 0.00037416, target 0.00065478) - control: frozen v3 rules
+- control: order HOLD REJECTED by guardrails: HOLD already open
 

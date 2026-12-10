@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -102422.64938274193,
+   "cash": -102543.00643846884,
    "open": [
     {
      "id": 4715,
@@ -23,21 +23,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4716,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "EURUSD",
-     "mint": "",
-     "side": 1,
-     "opened": 1796911239.518052,
-     "entry": 1.0837758779525757,
-     "stop": 1.0824508156095232,
-     "target": 1.0857634714671545,
-     "size": 75468.14723421395,
-     "deadline": 1796997639.5180528,
-     "thesis": "control: random direction"
-    },
-    {
      "id": 4718,
      "desk": "control",
      "market": "meme",
@@ -51,33 +36,45 @@
      "size": 427624.54564892023,
      "deadline": 1796919720.675958,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4719,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SHRINCS",
+     "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
+     "side": 1,
+     "opened": 1796912884.1159935,
+     "entry": 0.0001939,
+     "stop": 0.00015512,
+     "target": 0.00027146,
+     "size": 1031459.5152140278,
+     "deadline": 1796920084.1159937,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4719,
+ "next_id": 4720,
  "runs": 170,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1796912686.9860747,
-  "seen:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": 1796912686.9860747,
-  "seen:F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump": 1796912874.5702555,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796912874.5702555,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796912874.5702555,
-  "seen:6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump": 1796913054.5042412,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796913054.5042412,
-  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1796913054.5042412,
-  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796913054.5042412,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796913054.5042412,
-  "control:6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump": 1796913055.0380201,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796913237.8368459,
-  "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796913237.8368459,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796913237.8368459,
-  "seen:4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": 1796913420.419195,
-  "seen:E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1796913420.419195,
-  "seen:CpzLbjh77Nm2BrFvQZPp9BtqKxnsSPewq8yERbYNpump": 1796913420.419195,
-  "seen:J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU": 1796913420.419195,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796913420.6759613
+  "seen:AHZN8nyPbnDwL7xZ71eVmzHrQFgCbYyCvGEQJqn5DiqN": 1796913603.8716278,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796913603.8716278,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1796913603.8716278,
+  "control:4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": 1796913784.115997,
+  "seen:6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump": 1796913969.1243544,
+  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1796913969.1243544,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796913969.1243544,
+  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796913969.1243544,
+  "seen:63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump": 1796913969.1243544,
+  "seen:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": 1796913969.1243544,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796914150.7349067,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796914150.7349067,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796914150.7349067,
+  "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796914150.7349067,
+  "seen:4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": 1796914326.992911,
+  "seen:J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU": 1796914326.992911
  },
  "talks": {
   "2026-10-21": 109
@@ -118,26 +115,26 @@
  ],
  "last_review": 1796848799.4169328,
  "news": {
-  "t": 1796912154.5218918,
+  "t": 1796913069.1426585,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
    "Ethereum Foundation sets first Kernel funding review for Q2 2027 (1h ago)",
-   "Dolomite\u2019s USD1 pool has less than a cent available for withdrawals (1h ago)",
+   "Dolomite\u2019s USD1 pool has less than a cent available for withdrawals (2h ago)",
    "US bill targets anonymous access to foreign AI hacking tools (2h ago)",
    "Bitcoin loses $50K as \u2018all hawkish\u2019 Fed meeting weighs on stock futures (3h ago)",
    "Wall Street\u2019s longer trading hours won\u2019t erase crypto\u2019s edge: Analysts (3h ago)",
    "DeepSeek eyes $250B IPO valuation with February filing target: Report (4h ago)",
-   "EU Council and Parliament reach agreement on digital euro rules (4h ago)",
+   "EU Council and Parliament reach agreement on digital euro rules (5h ago)",
    "Hong Kong passes crypto tax break, courting funds and family offices (11h ago)",
    "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019 (13h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core CPI m/m was 0.8h, forecast 0.2%, previous 0.3%",
-   "USD Core CPI y/y was 0.8h, forecast 2.9%, previous 2.6%",
-   "USD CPI m/m was 0.8h, forecast -0.1%, previous 0.4%",
-   "USD CPI y/y was 0.8h, forecast 3.7%, previous 3.7%",
-   "GBP GDP m/m in 16.7h, forecast 0.1%, previous 0.2%"
+   "USD Core CPI m/m was 1.0h, forecast 0.2%, previous 0.3%",
+   "USD Core CPI y/y was 1.0h, forecast 2.9%, previous 2.6%",
+   "USD CPI m/m was 1.0h, forecast -0.1%, previous 0.4%",
+   "USD CPI y/y was 1.0h, forecast 3.7%, previous 3.7%",
+   "GBP GDP m/m in 16.5h, forecast 0.1%, previous 0.2%"
   ]
  },
  "spend": {
