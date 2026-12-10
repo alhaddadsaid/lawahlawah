@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-10 01:32 UTC. Runs so far: 169. Model: claude-haiku-5-5.
+Updated 2026-12-10 01:43 UTC. Runs so far: 169. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4572 | 31 | -111579.19 | -155610.45 |
+| control | meme | 4574 | 31 | -111700.8 | -155749.45 |
 | control | macro | 93 | 46 | -312.25 | -764.48 |
-| control | all | 4665 | 31 | -111891.44 | -156374.93 |
+| control | all | 4667 | 31 | -112013.05 | -156513.93 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: GBPUSD short at 1.30496, stop 1.30661, target 1.30247, opened 2026-12-10 00:01 UTC
 - control: Punch long at 0.0002995, stop 0.0002396, target 0.0004193, opened 2026-12-10 00:22 UTC
-- control: QEPE long at 0.0001332, stop 0.00010656, target 0.00018648, opened 2026-12-10 01:29 UTC
 
 ## Team
 
@@ -32,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED DEKO (target) P&L $68.0 normal, $56.0 pessimistic
+- control: CLOSED earth (stop) P&L $-51.89 normal, $-60.82 pessimistic
 
