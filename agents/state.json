@@ -5,53 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -102202.29043865915,
+   "cash": -101987.67204663037,
    "open": [
-    {
-     "id": 4678,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": -1,
-     "opened": 1796860881.65887,
-     "entry": 1.304955005645752,
-     "stop": 1.3066095539501734,
-     "target": 1.3024731831891196,
-     "size": 60439.4563354657,
-     "deadline": 1796947281.6588707,
-     "thesis": "control: random direction"
-    },
-    {
-     "id": 4698,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "LIANG",
-     "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
-     "side": 1,
-     "opened": 1796895155.6315732,
-     "entry": 0.0001155,
-     "stop": 9.240000000000001e-05,
-     "target": 0.0001617,
-     "size": 1731601.7316017316,
-     "deadline": 1796902355.6315734,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4702,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Punch",
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "side": 1,
-     "opened": 1796897160.466047,
-     "entry": 0.0004543,
-     "stop": 0.00036344000000000003,
-     "target": 0.0006360199999999999,
-     "size": 440237.7283733216,
-     "deadline": 1796904360.4660473,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4705,
      "desk": "control",
@@ -66,31 +21,63 @@
      "size": 3302509.9075297224,
      "deadline": 1796908574.4648588,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4706,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "TAPPR",
+     "mint": "B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump",
+     "side": 1,
+     "opened": 1796902106.9389658,
+     "entry": 6.776e-05,
+     "stop": 5.4208e-05,
+     "target": 9.486399999999999e-05,
+     "size": 2951593.8606847697,
+     "deadline": 1796909306.9389658,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4707,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Punch",
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "side": 1,
+     "opened": 1796902295.0976212,
+     "entry": 0.0006625,
+     "stop": 0.00053,
+     "target": 0.0009274999999999998,
+     "size": 301886.7924528302,
+     "deadline": 1796909495.0976214,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4706,
+ "next_id": 4708,
  "runs": 170,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump": 1796901910.3791993,
-  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1796902093.7099564,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796902093.7099564,
-  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796902093.7099564,
-  "seen:J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU": 1796902093.7099564,
-  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1796902093.7099564,
-  "seen:EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump": 1796902093.7099564,
-  "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796902274.3749075,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796902274.3749075,
-  "control:EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump": 1796902274.4648623,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1796902462.619251,
-  "seen:CFLs5k4rAPjZ5sL2ccgNGESyU4Fiaxm1PWsHFtVJpump": 1796902462.619251,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796902462.619251,
-  "seen:J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": 1796902462.619251,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1796902462.619251,
   "seen:B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump": 1796902642.2561924,
-  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796902642.2561924
+  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1796902642.2561924,
+  "seen:DHC13hqh5tnkqZc5tXYkbCV4BP6g7TZBChwpEorjpump": 1796902826.896847,
+  "seen:6wEE8UB1LpAg9Ps1GozqHzDj2pJ5LbwqG2tdXh71pump": 1796902826.896847,
+  "seen:HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump": 1796902826.896847,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796903006.5409718,
+  "seen:J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU": 1796903006.5409718,
+  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796903006.5409718,
+  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1796903006.5409718,
+  "seen:EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump": 1796903006.5409718,
+  "control:B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump": 1796903006.9389691,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796903194.8765066,
+  "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796903194.8765066,
+  "seen:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": 1796903194.8765066,
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1796903194.8765066,
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796903195.0976248,
+  "seen:J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": 1796903377.911298,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796903377.911298,
+  "seen:CFLs5k4rAPjZ5sL2ccgNGESyU4Fiaxm1PWsHFtVJpump": 1796903377.911298
  },
  "talks": {
   "2026-10-21": 109
@@ -131,26 +118,26 @@
  ],
  "last_review": 1796848799.4169328,
  "news": {
-  "t": 1796901193.7272449,
+  "t": 1796902106.5584962,
   "crypto": [
+   "Wall Street\u2019s longer trading hours won\u2019t erase crypto\u2019s edge: Analysts (0h ago)",
    "DeepSeek eyes $250B IPO valuation with February filing target: Report (1h ago)",
-   "EU Council and Parliament reach agreement on digital euro rules (1h ago)",
+   "EU Council and Parliament reach agreement on digital euro rules (2h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
    "Hong Kong passes crypto tax break, courting funds and family offices (8h ago)",
    "Anthropic\u2019s elliptic curve attack could cost \u2018hundreds of millions to billions\u2019 (10h ago)",
    "Broadridge pilots stock tokenization for employee shareholders (12h ago)",
    "Fed\u2019s Warsh holds hawkish line as inflation outlook shows signs of relief (13h ago)",
    "Cypherpunk moves to shore up share price with reverse stock split (14h ago)",
-   "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint (14h ago)",
-   "Fed raises rates by 25 basis points, projects further hikes in 2027 (16h ago)"
+   "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint (15h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core CPI m/m in 2.3h, forecast 0.2%, previous 0.3%",
-   "USD Core CPI y/y in 2.3h, forecast 2.9%, previous 2.6%",
-   "USD CPI m/m in 2.3h, forecast -0.1%, previous 0.4%",
-   "USD CPI y/y in 2.3h, forecast 3.7%, previous 3.7%",
-   "GBP GDP m/m in 19.8h, forecast 0.1%, previous 0.2%"
+   "USD Core CPI m/m in 2.0h, forecast 0.2%, previous 0.3%",
+   "USD Core CPI y/y in 2.0h, forecast 2.9%, previous 2.6%",
+   "USD CPI m/m in 2.0h, forecast -0.1%, previous 0.4%",
+   "USD CPI y/y in 2.0h, forecast 3.7%, previous 3.7%",
+   "GBP GDP m/m in 19.5h, forecast 0.1%, previous 0.2%"
   ]
  },
  "spend": {
@@ -181,5 +168,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1796901010.3963137
+ "last_macro_macro": 1796902294.893779
 }
