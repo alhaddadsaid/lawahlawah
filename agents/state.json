@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -102314.08656078535,
+   "cash": -102371.43722021126,
    "open": [
-    {
-     "id": 4712,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "NEURABOOK",
-     "mint": "EqFSGHMqYmgzMzNMJbWsjH3qzXMW2KzhT4HuviAZpump",
-     "side": 1,
-     "opened": 1796906126.8069987,
-     "entry": 7.734e-05,
-     "stop": 6.1872e-05,
-     "target": 0.00010827599999999999,
-     "size": 2585983.9668994052,
-     "deadline": 1796913326.8069987,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4715,
      "desk": "control",
@@ -51,25 +36,45 @@
      "size": 75468.14723421395,
      "deadline": 1796997639.5180528,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 4717,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Calypso",
+     "mint": "6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump",
+     "side": 1,
+     "opened": 1796912155.0380168,
+     "entry": 7.334e-05,
+     "stop": 5.8672000000000003e-05,
+     "target": 0.00010267599999999999,
+     "size": 2727024.815925825,
+     "deadline": 1796919355.0380168,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4717,
+ "next_id": 4718,
  "runs": 170,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5w3wVdJaESaJKyLmStM6Hv9UyUkmZ1b9DLQquAqqpump": 1796911774.2863104,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796912138.9022956,
-  "seen:6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump": 1796912138.9022956,
-  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1796912138.9022956,
-  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796912138.9022956,
-  "control:EURUSD": 1796912139.5180578,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1796912324.6788557,
   "seen:8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump": 1796912324.6788557,
   "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1796912324.6788557,
   "seen:J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump": 1796912324.6788557,
-  "seen:J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU": 1796912501.3657825
+  "seen:J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU": 1796912501.3657825,
+  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1796912686.9860747,
+  "seen:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump": 1796912686.9860747,
+  "seen:F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump": 1796912874.5702555,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1796912874.5702555,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1796912874.5702555,
+  "seen:6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump": 1796913054.5042412,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1796913054.5042412,
+  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1796913054.5042412,
+  "seen:qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump": 1796913054.5042412,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1796913054.5042412,
+  "control:6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump": 1796913055.0380201
  },
  "talks": {
   "2026-10-21": 109
@@ -110,13 +115,13 @@
  ],
  "last_review": 1796848799.4169328,
  "news": {
-  "t": 1796911238.9205837,
+  "t": 1796912154.5218918,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
    "Ethereum Foundation sets first Kernel funding review for Q2 2027 (1h ago)",
    "Dolomite\u2019s USD1 pool has less than a cent available for withdrawals (1h ago)",
    "US bill targets anonymous access to foreign AI hacking tools (2h ago)",
-   "Bitcoin loses $50K as \u2018all hawkish\u2019 Fed meeting weighs on stock futures (2h ago)",
+   "Bitcoin loses $50K as \u2018all hawkish\u2019 Fed meeting weighs on stock futures (3h ago)",
    "Wall Street\u2019s longer trading hours won\u2019t erase crypto\u2019s edge: Analysts (3h ago)",
    "DeepSeek eyes $250B IPO valuation with February filing target: Report (4h ago)",
    "EU Council and Parliament reach agreement on digital euro rules (4h ago)",
@@ -125,11 +130,11 @@
   ],
   "macro": [],
   "calendar": [
-   "USD Core CPI m/m was 0.5h, forecast 0.2%, previous 0.3%",
-   "USD Core CPI y/y was 0.5h, forecast 2.9%, previous 2.6%",
-   "USD CPI m/m was 0.5h, forecast -0.1%, previous 0.4%",
-   "USD CPI y/y was 0.5h, forecast 3.7%, previous 3.7%",
-   "GBP GDP m/m in 17.0h, forecast 0.1%, previous 0.2%"
+   "USD Core CPI m/m was 0.8h, forecast 0.2%, previous 0.3%",
+   "USD Core CPI y/y was 0.8h, forecast 2.9%, previous 2.6%",
+   "USD CPI m/m was 0.8h, forecast -0.1%, previous 0.4%",
+   "USD CPI y/y was 0.8h, forecast 3.7%, previous 3.7%",
+   "GBP GDP m/m in 16.7h, forecast 0.1%, previous 0.2%"
   ]
  },
  "spend": {
