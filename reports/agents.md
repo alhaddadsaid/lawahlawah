@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-10 09:41 UTC. Runs so far: 170. Model: claude-haiku-5-5.
+Updated 2026-12-10 09:49 UTC. Runs so far: 170. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4580 | 31 | -111589.38 | -155702.42 |
+| control | meme | 4583 | 31 | -111656.02 | -155798.12 |
 | control | macro | 94 | 46 | -454.6 | -910.06 |
-| control | all | 4674 | 31 | -112043.98 | -156612.48 |
+| control | all | 4677 | 31 | -112110.62 | -156708.18 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: GBPUSD short at 1.30496, stop 1.30661, target 1.30247, opened 2026-12-10 00:01 UTC
 - control: Jesus long at 0.0001178, stop 9.424e-05, target 0.00016492, opened 2026-12-10 09:23 UTC
-- control: NEURABOOK long at 9.004e-05, stop 7.2032e-05, target 0.000126056, opened 2026-12-10 09:26 UTC
-- control: מלחמה long at 9.934e-05, stop 7.9472e-05, target 0.000139076, opened 2026-12-10 09:29 UTC
 - control: LIANG long at 0.0001155, stop 9.24e-05, target 0.0001617, opened 2026-12-10 09:32 UTC
 
 ## Team
@@ -34,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order NEURABOOK REJECTED by guardrails: desk already has the maximum open positions
+- control: CLOSED SC (stop) P&L $-83.19 normal, $-91.31 pessimistic
 
