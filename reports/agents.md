@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-11 05:06 UTC. Runs so far: 171. Model: claude-haiku-5-5.
+Updated 2026-12-11 05:15 UTC. Runs so far: 171. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4611 | 31 | -112171.34 | -156587.44 |
+| control | meme | 4612 | 31 | -112103.34 | -156531.44 |
 | control | macro | 97 | 46 | -283.11 | -748.08 |
-| control | all | 4708 | 31 | -112454.45 | -157335.52 |
+| control | all | 4709 | 31 | -112386.45 | -157279.52 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: GBPUSD long at 1.29071, stop 1.28899, target 1.29327, opened 2026-12-11 03:15 UTC
 - control: QEPE long at 0.0001781, stop 0.00014248, target 0.00024934, opened 2026-12-11 03:18 UTC
 - control: GOLD short at 3667.7, stop 3690.36, target 3633.7, opened 2026-12-11 04:01 UTC
-- control: CLAVTOSHI long at 0.0002772, stop 0.00022176, target 0.00038808, opened 2026-12-11 04:07 UTC
 - control: LMAO! long at 0.0004417, stop 0.00035336, target 0.00061838, opened 2026-12-11 04:44 UTC
 
 ## Team
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order QEPE REJECTED by guardrails: desk already has the maximum open positions
+- control: order QEPE REJECTED by guardrails: QEPE already open
 
