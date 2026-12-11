@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-11 08:48 UTC. Runs so far: 171. Model: claude-haiku-5-5.
+Updated 2026-12-11 08:57 UTC. Runs so far: 171. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4623 | 31 | -112141.93 | -156681.85 |
+| control | meme | 4625 | 31 | -112265.21 | -156822.49 |
 | control | macro | 99 | 46 | -241.16 | -711.83 |
-| control | all | 4722 | 32 | -112383.09 | -157393.68 |
+| control | all | 4724 | 32 | -112506.37 | -157534.32 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: MOONCAT long at 5.459e-05, stop 4.3672e-05, target 7.6426e-05, opened 2026-12-11 07:14 UTC
-- control: bob long at 0.0001131, stop 9.048e-05, target 0.00015834, opened 2026-12-11 08:21 UTC
-- control: QEPE long at 0.0002329, stop 0.00018632, target 0.00032606, opened 2026-12-11 08:30 UTC
 - control: CLAVTOSHI long at 0.0002169, stop 0.00017352, target 0.00030366, opened 2026-12-11 08:33 UTC
+- control: JIMMY long at 9.077e-05, stop 7.2616e-05, target 0.000127078, opened 2026-12-11 08:54 UTC
+- control: bob long at 8.572e-05, stop 6.8576e-05, target 0.000120008, opened 2026-12-11 08:57 UTC
 
 ## Team
 
@@ -33,5 +33,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order QEPE REJECTED by guardrails: QEPE already open
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-11 08:57 UTC control: OPENED bob long at 8.572e-05 (stop 6.8576e-05, target 0.000120008) - control: frozen v3 rules
 
