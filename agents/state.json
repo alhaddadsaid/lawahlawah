@@ -36,32 +36,42 @@
      "size": 76763.52179881599,
      "deadline": 1797109218.7539048,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 4753,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "QEPE",
+     "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+     "side": 1,
+     "opened": 1797023726.8758285,
+     "entry": 0.0002569,
+     "stop": 0.00020552000000000002,
+     "target": 0.00035966,
+     "size": 778513.0400934216,
+     "deadline": 1797030926.8758287,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4753,
+ "next_id": 4754,
  "runs": 172,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9dhiA2P2PqJmkZBSnH1mJsZtPV9BRQKyPtcKq8DaBEzN": 1797023536.2109396,
-  "seen:EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump": 1797023536.2109396,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797023536.2109396,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797023536.2109396,
-  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797023536.2109396,
-  "seen:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797023718.630684,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797023718.630684,
-  "seen:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797023718.630684,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797023718.630684,
-  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797023718.630684,
-  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797023718.630684,
-  "control:EURUSD": 1797023718.753909,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1797023901.5529697,
-  "seen:AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc": 1797024084.10988,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797024084.10988,
-  "seen:GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump": 1797024084.10988,
   "seen:FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump": 1797024266.4994144,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797024266.4994144
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797024266.4994144,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797024439.9541605,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797024439.9541605,
+  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797024439.9541605,
+  "seen:9dhiA2P2PqJmkZBSnH1mJsZtPV9BRQKyPtcKq8DaBEzN": 1797024626.8253913,
+  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797024626.8253913,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797024626.8253913,
+  "seen:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797024626.8253913,
+  "control:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797024626.8758323,
+  "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1797024807.9153354,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797024991.3556771,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797024991.3556771
  },
  "talks": {
   "2026-10-21": 109
@@ -102,14 +112,14 @@
  ],
  "last_review": 1796958940.469348,
  "news": {
-  "t": 1797022636.2333996,
+  "t": 1797023539.9758444,
   "crypto": [
    "Ledger finds 7 more apps affected by private key vulnerability (1h ago)",
    "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (3h ago)",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (4h ago)",
-   "Here\u2019s what happened in crypto today (7h ago)",
+   "Here\u2019s what happened in crypto today (8h ago)",
    "Robinhood event contracts increase 117% as crypto trading volume nearly halves (8h ago)",
-   "Zcash testnet adds post-quantum addresses, freezes Sapling deposits (8h ago)",
+   "Zcash testnet adds post-quantum addresses, freezes Sapling deposits (9h ago)",
    "Ledger says Bitcoin Taproot flaw was patched in November (9h ago)",
    "THORChain proposal offers nodes a way to turn away illicit funds (10h ago)",
    "Blockchain.com among first crypto exchanges registered by Nigerian SEC (11h ago)",
