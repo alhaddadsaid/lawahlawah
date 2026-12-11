@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-11 23:23 UTC. Runs so far: 172. Model: claude-haiku-5-5.
+Updated 2026-12-11 23:32 UTC. Runs so far: 172. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4641 | 31 | -112950.96 | -157654.77 |
+| control | meme | 4642 | 31 | -113000.7 | -157713.49 |
 | control | macro | 99 | 46 | -241.16 | -711.83 |
-| control | all | 4740 | 32 | -113192.12 | -158366.6 |
+| control | all | 4741 | 32 | -113241.86 | -158425.32 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD long at 1.07852, stop 1.07721, target 1.08047, opened 2026-12-11 21:00 UTC
-- control: Aliens long at 0.0001801, stop 0.00014408, target 0.00025214, opened 2026-12-11 22:10 UTC
 - control: QEPE long at 0.0002129, stop 0.00017032, target 0.00029806, opened 2026-12-11 23:17 UTC
 - control: ASI long at 5.917e-05, stop 4.7336e-05, target 8.2838e-05, opened 2026-12-11 23:23 UTC
+- control: Ape long at 8.448e-05, stop 6.7584e-05, target 0.000118272, opened 2026-12-11 23:26 UTC
+- control: Aliens long at 0.0001432, stop 0.00011456, target 0.00020048, opened 2026-12-11 23:32 UTC
 
 ## Team
 
@@ -33,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Ape (target) P&L $68.0 normal, $56.0 pessimistic
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-11 23:32 UTC control: OPENED Aliens long at 0.0001432 (stop 0.00011456, target 0.00020048) - control: frozen v3 rules
 
