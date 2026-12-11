@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-11 06:44 UTC. Runs so far: 171. Model: claude-haiku-5-5.
+Updated 2026-12-11 06:56 UTC. Runs so far: 171. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -10,15 +10,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
 | control | meme | 4617 | 31 | -112197.52 | -156674.48 |
-| control | macro | 97 | 46 | -283.11 | -748.08 |
-| control | all | 4714 | 32 | -112480.63 | -157422.56 |
+| control | macro | 98 | 46 | -385.32 | -852.49 |
+| control | all | 4715 | 31 | -112582.84 | -157526.97 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GBPUSD long at 1.29071, stop 1.28899, target 1.29327, opened 2026-12-11 03:15 UTC
-- control: GOLD short at 3667.7, stop 3690.36, target 3633.7, opened 2026-12-11 04:01 UTC
 - control: CLAVTOSHI long at 0.0002995, stop 0.0002396, target 0.0004193, opened 2026-12-11 06:25 UTC
 - control: SHRINCS long at 4.979e-05, stop 3.9832e-05, target 6.9706e-05, opened 2026-12-11 06:31 UTC
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED LMAO! (time) P&L $-20.73 normal, $-30.45 pessimistic
+- control: CLOSED GOLD (stop) P&L $-102.21 normal, $-104.41 pessimistic
 
