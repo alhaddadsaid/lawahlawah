@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -103175.40283534402,
+   "cash": -103246.4752049207,
    "open": [
     {
      "id": 4752,
@@ -66,21 +66,6 @@
      "size": 1162115.0493898895,
      "deadline": 1797034586.3339005,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4759,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ASI",
-     "mint": "BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE",
-     "side": 1,
-     "opened": 1797029034.0200686,
-     "entry": 5.693e-05,
-     "stop": 4.5543999999999996e-05,
-     "target": 7.970199999999999e-05,
-     "size": 3513086.2462673457,
-     "deadline": 1797036234.020069,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,17 +74,6 @@
  "runs": 172,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS": 1797029752.1598668,
-  "seen:5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump": 1797029752.1598668,
-  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797029752.1598668,
-  "seen:FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump": 1797029752.1598668,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797029752.1598668,
-  "seen:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797029933.6161053,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797029933.6161053,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797029933.6161053,
-  "control:BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE": 1797029934.0200725,
-  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797030116.616694,
-  "seen:7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump": 1797030116.616694,
   "seen:BQapuLwFaiJSTfbLHTSTgi7dYGB7FZGEpLBVGY5ppump": 1797030299.55745,
   "seen:A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": 1797030299.55745,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797030299.55745,
@@ -109,7 +83,15 @@
   "seen:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797030483.632399,
   "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797030483.632399,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797030483.632399,
-  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797030483.632399
+  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797030483.632399,
+  "seen:5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump": 1797030668.6876647,
+  "seen:FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump": 1797030668.6876647,
+  "seen:9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": 1797030668.6876647,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797030852.6957893,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797030852.6957893,
+  "seen:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797030852.6957893,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797030852.6957893,
+  "seen:3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump": 1797031036.0941896
  },
  "talks": {
   "2026-10-21": 109
@@ -150,7 +132,7 @@
  ],
  "last_review": 1796958940.469348,
  "news": {
-  "t": 1797029033.6371963,
+  "t": 1797029952.7171724,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
    "US lawmaker moves to block CFTC\u2019s prediction market framework (1h ago)",
@@ -158,7 +140,7 @@
    "Ledger finds 7 more apps affected by private key vulnerability (3h ago)",
    "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (5h ago)",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (6h ago)",
-   "Robinhood event contracts increase 117% as crypto trading volume nearly halves (9h ago)",
+   "Robinhood event contracts increase 117% as crypto trading volume nearly halves (10h ago)",
    "Zcash testnet adds post-quantum addresses, freezes Sapling deposits (10h ago)",
    "Ledger says Bitcoin Taproot flaw was patched in November (11h ago)",
    "THORChain proposal offers nodes a way to turn away illicit funds (12h ago)"
