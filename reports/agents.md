@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-11 09:00 UTC. Runs so far: 171. Model: claude-haiku-5-5.
+Updated 2026-12-11 20:51 UTC. Runs so far: 172. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4625 | 31 | -112265.21 | -156822.49 |
+| control | meme | 4629 | 31 | -112473.96 | -157066.9 |
 | control | macro | 99 | 46 | -241.16 | -711.83 |
-| control | all | 4724 | 32 | -112506.37 | -157534.32 |
+| control | all | 4728 | 32 | -112715.12 | -157778.73 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: MOONCAT long at 5.459e-05, stop 4.3672e-05, target 7.6426e-05, opened 2026-12-11 07:14 UTC
-- control: CLAVTOSHI long at 0.0002169, stop 0.00017352, target 0.00030366, opened 2026-12-11 08:33 UTC
-- control: JIMMY long at 9.077e-05, stop 7.2616e-05, target 0.000127078, opened 2026-12-11 08:54 UTC
-- control: bob long at 8.572e-05, stop 6.8576e-05, target 0.000120008, opened 2026-12-11 08:57 UTC
+- control: MOONCAT long at 0.0002015, stop 0.0001612, target 0.0002821, opened 2026-12-11 20:42 UTC
+- control: Up long at 7.04e-05, stop 5.632e-05, target 9.856e-05, opened 2026-12-11 20:45 UTC
+- control: パンチ long at 6.583e-05, stop 5.2664e-05, target 9.2162e-05, opened 2026-12-11 20:51 UTC
 
 ## Team
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-11 09:00 UTC
+- 2026-12-11 20:51 UTC control: OPENED パンチ long at 6.583e-05 (stop 5.2664e-05, target 9.2162e-05) - control: frozen v3 rules
 
