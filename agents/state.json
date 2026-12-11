@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -102715.01329417856,
+   "cash": -102908.38526041231,
    "open": [
     {
      "id": 4748,
@@ -23,67 +23,51 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4749,
+     "id": 4752,
      "desk": "control",
-     "market": "meme",
-     "symbol": "Up",
-     "mint": "EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump",
+     "market": "macro",
+     "symbol": "EURUSD",
+     "mint": "",
      "side": 1,
-     "opened": 1797021913.5249577,
-     "entry": 7.04e-05,
-     "stop": 5.632000000000001e-05,
-     "target": 9.855999999999999e-05,
-     "size": 2840909.090909091,
-     "deadline": 1797029113.5249581,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4750,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "\u30d1\u30f3\u30c1",
-     "mint": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
-     "side": 1,
-     "opened": 1797022276.6313286,
-     "entry": 6.583e-05,
-     "stop": 5.2664e-05,
-     "target": 9.216199999999999e-05,
-     "size": 3038128.512836093,
-     "deadline": 1797029476.6313288,
-     "thesis": "control: frozen v3 rules"
+     "opened": 1797022818.753904,
+     "entry": 1.078515887260437,
+     "stop": 1.0772131851741247,
+     "target": 1.0804699403899056,
+     "size": 76763.52179881599,
+     "deadline": 1797109218.7539048,
+     "thesis": "control: random direction"
     }
    ]
   }
  },
- "next_id": 4751,
+ "next_id": 4753,
  "runs": 172,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9dhiA2P2PqJmkZBSnH1mJsZtPV9BRQKyPtcKq8DaBEzN": 1797022632.2540765,
-  "seen:DzwmSF4KrbPD22VFRFMpaqRMk4H3yBraN5AQMnaupump": 1797022632.2540765,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797022632.2540765,
-  "seen:WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump": 1797022632.2540765,
-  "seen:EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump": 1797022632.2540765,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797022632.2540765,
-  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797022632.2540765,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797022632.2540765,
-  "control:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797022633.018351,
-  "seen:8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump": 1797022813.480147,
-  "seen:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797022813.480147,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797022813.480147,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797022813.480147,
-  "control:EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump": 1797022813.5249612,
   "seen:A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD": 1797022994.4403248,
   "seen:7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS": 1797023176.5774643,
   "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797023176.5774643,
   "seen:7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump": 1797023176.5774643,
-  "control:7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump": 1797023176.6313322
+  "control:7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump": 1797023176.6313322,
+  "control:WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump": 1797023355.3043365,
+  "seen:9dhiA2P2PqJmkZBSnH1mJsZtPV9BRQKyPtcKq8DaBEzN": 1797023536.2109396,
+  "seen:EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump": 1797023536.2109396,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797023536.2109396,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797023536.2109396,
+  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797023536.2109396,
+  "seen:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797023718.630684,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797023718.630684,
+  "seen:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797023718.630684,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797023718.630684,
+  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797023718.630684,
+  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797023718.630684,
+  "control:EURUSD": 1797023718.753909
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499156,
+ "ctrl_macro_hour": 499173,
  "team": [
   {
    "name": "Lead",
@@ -118,18 +102,18 @@
  ],
  "last_review": 1796958940.469348,
  "news": {
-  "t": 1797021732.2789648,
+  "t": 1797022636.2333996,
   "crypto": [
    "Ledger finds 7 more apps affected by private key vulnerability (1h ago)",
    "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (3h ago)",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (4h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
-   "Robinhood event contracts increase 117% as crypto trading volume nearly halves (7h ago)",
+   "Robinhood event contracts increase 117% as crypto trading volume nearly halves (8h ago)",
    "Zcash testnet adds post-quantum addresses, freezes Sapling deposits (8h ago)",
    "Ledger says Bitcoin Taproot flaw was patched in November (9h ago)",
    "THORChain proposal offers nodes a way to turn away illicit funds (10h ago)",
    "Blockchain.com among first crypto exchanges registered by Nigerian SEC (11h ago)",
-   "Washington state judge rules Coinbase staking is not a security (11h ago)"
+   "Washington state judge rules Coinbase staking is not a security (12h ago)"
   ],
   "macro": [],
   "calendar": []
