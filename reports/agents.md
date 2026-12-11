@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-11 07:38 UTC. Runs so far: 171. Model: claude-haiku-5-5.
+Updated 2026-12-11 07:44 UTC. Runs so far: 171. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4617 | 31 | -112197.52 | -156674.48 |
+| control | meme | 4618 | 31 | -112247.3 | -156733.24 |
 | control | macro | 99 | 46 | -241.16 | -711.83 |
-| control | all | 4716 | 32 | -112438.68 | -157386.31 |
+| control | all | 4717 | 32 | -112488.46 | -157445.07 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: CLAVTOSHI long at 0.0002995, stop 0.0002396, target 0.0004193, opened 2026-12-11 06:25 UTC
 - control: SHRINCS long at 4.979e-05, stop 3.9832e-05, target 6.9706e-05, opened 2026-12-11 06:31 UTC
 - control: MOONCAT long at 5.459e-05, stop 4.3672e-05, target 7.6426e-05, opened 2026-12-11 07:14 UTC
+- control: CLAVTOSHI long at 0.0002492, stop 0.00019936, target 0.00034888, opened 2026-12-11 07:44 UTC
 
 ## Team
 
@@ -32,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order CLAVTOSHI REJECTED by guardrails: CLAVTOSHI already open
+- 2026-12-11 07:44 UTC control: OPENED CLAVTOSHI long at 0.0002492 (stop 0.00019936, target 0.00034888) - control: frozen v3 rules
 
