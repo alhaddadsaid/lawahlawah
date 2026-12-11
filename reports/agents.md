@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-11 22:31 UTC. Runs so far: 172. Model: claude-haiku-5-5.
+Updated 2026-12-11 22:40 UTC. Runs so far: 172. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4634 | 31 | -112682.49 | -157321.38 |
+| control | meme | 4635 | 31 | -112732.07 | -157379.95 |
 | control | macro | 99 | 46 | -241.16 | -711.83 |
-| control | all | 4733 | 32 | -112923.65 | -158033.21 |
+| control | all | 4734 | 32 | -112973.23 | -158091.78 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,9 +19,9 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: EURUSD long at 1.07852, stop 1.07721, target 1.08047, opened 2026-12-11 21:00 UTC
 - control: QEPE long at 0.0002569, stop 0.00020552, target 0.00035966, opened 2026-12-11 21:15 UTC
-- control: bob long at 8.409e-05, stop 6.7272e-05, target 0.000117726, opened 2026-12-11 21:27 UTC
 - control: Aliens long at 0.0001801, stop 0.00014408, target 0.00025214, opened 2026-12-11 22:10 UTC
 - control: MOONCAT long at 0.0001721, stop 0.00013768, target 0.00024094, opened 2026-12-11 22:16 UTC
+- control: DACALY long at 9.185e-05, stop 7.348e-05, target 0.00012859, opened 2026-12-11 22:37 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order MOONCAT REJECTED by guardrails: desk already has the maximum open positions
+- control: order ASI REJECTED by guardrails: desk already has the maximum open positions
 
