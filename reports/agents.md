@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-12 13:05 UTC. Runs so far: 173. Model: claude-haiku-5-5.
+Updated 2026-12-12 13:17 UTC. Runs so far: 173. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4658 | 31 | -112979.47 | -157856.9 |
+| control | meme | 4659 | 31 | -112992.02 | -157879.39 |
 | control | macro | 99 | 46 | -241.16 | -711.83 |
-| control | all | 4757 | 32 | -113220.63 | -158568.73 |
+| control | all | 4758 | 32 | -113233.18 | -158591.22 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD long at 1.07852, stop 1.07721, target 1.08047, opened 2026-12-11 21:00 UTC
-- control: BITCOINER long at 0.0001451, stop 0.00011608, target 0.00020314, opened 2026-12-12 11:16 UTC
 - control: QEPE long at 0.0002235, stop 0.0001788, target 0.0003129, opened 2026-12-12 11:52 UTC
 - control: CLAVICULAR long at 8.261e-05, stop 6.6088e-05, target 0.000115654, opened 2026-12-12 12:13 UTC
 
@@ -33,6 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
 - control: order CLAVICULAR REJECTED by guardrails: CLAVICULAR already open
 
