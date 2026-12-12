@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-12 15:28 UTC. Runs so far: 173. Model: claude-haiku-5-5.
+Updated 2026-12-12 15:37 UTC. Runs so far: 173. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: Rizzmas long at 7.024e-07, stop 5.6192e-07, target 9.8336e-07, opened 2026-12-12 13:48 UTC
 - control: QEPE long at 0.0002441, stop 0.00019528, target 0.00034174, opened 2026-12-12 14:24 UTC
 - control: Poppy long at 0.0001442, stop 0.00011536, target 0.00020188, opened 2026-12-12 15:16 UTC
+- control: MERKLE long at 6.585e-05, stop 5.268e-05, target 9.219e-05, opened 2026-12-12 15:31 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED MERKLE (stop) P&L $-68.67 normal, $-77.17 pessimistic
+- control: order ADAM REJECTED by guardrails: desk already has the maximum open positions
 

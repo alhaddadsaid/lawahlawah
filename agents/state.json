@@ -66,25 +66,29 @@
      "size": 1386962.5520110957,
      "deadline": 1797095775.2716477,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4789,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "MERKLE",
+     "mint": "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB",
+     "side": 1,
+     "opened": 1797089484.5376184,
+     "entry": 6.585e-05,
+     "stop": 5.2680000000000004e-05,
+     "target": 9.218999999999998e-05,
+     "size": 3037205.770690964,
+     "deadline": 1797096684.5376186,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4789,
+ "next_id": 4790,
  "runs": 173,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797089474.987191,
-  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797089474.987191,
-  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797089474.987191,
-  "control:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797089475.2716515,
-  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797089657.456997,
-  "seen:9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump": 1797089657.456997,
-  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797089657.456997,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797089657.456997,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797089841.0159771,
-  "seen:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797089841.0159771,
-  "seen:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797089841.0159771,
   "seen:876T6YM4ahAVE2ag58vEYozAM5v1nk45wJpRaa8mpump": 1797090021.5325794,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797090021.5325794,
   "seen:RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE": 1797090021.5325794,
@@ -92,7 +96,17 @@
   "seen:DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV": 1797090021.5325794,
   "seen:7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk": 1797090201.8969796,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797090201.8969796,
-  "seen:HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": 1797090201.8969796
+  "seen:HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": 1797090201.8969796,
+  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797090384.2291682,
+  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797090384.2291682,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797090384.2291682,
+  "control:HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB": 1797090384.5376225,
+  "seen:5iK1YhQGrsEVvC5ZZe85Cae4E3c3YeP31HXJCgYSvkJL": 1797090572.1050928,
+  "seen:9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump": 1797090572.1050928,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797090572.1050928,
+  "seen:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797090752.924008,
+  "seen:9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": 1797090752.924008,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797090752.924008
  },
  "talks": {
   "2026-10-21": 109
@@ -133,15 +147,15 @@
  ],
  "last_review": 1797073065.5732632,
  "news": {
-  "t": 1797088575.0092423,
+  "t": 1797089484.2511587,
   "crypto": [
    "Here\u2019s what happened in crypto today (2h ago)",
    "Coinbase chief Armstrong says crypto will become preferred currency of AI (3h ago)",
    "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report (6h ago)",
    "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says (9h ago)",
-   "US lawmaker moves to block CFTC\u2019s prediction market framework (17h ago)",
+   "US lawmaker moves to block CFTC\u2019s prediction market framework (18h ago)",
    "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (18h ago)",
-   "Ledger finds 7 more apps affected by private key vulnerability (19h ago)",
+   "Ledger finds 7 more apps affected by private key vulnerability (20h ago)",
    "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (22h ago)",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (22h ago)",
    "Robinhood event contracts increase 117% as crypto trading volume nearly halves (26h ago)"
@@ -177,5 +191,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797088392.6731963
+ "last_macro_macro": 1797089672.1321461
 }
