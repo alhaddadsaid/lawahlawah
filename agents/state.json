@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -103247.3387878686,
+   "cash": -103114.66630183508,
    "open": [
     {
      "id": 4752,
@@ -21,36 +21,6 @@
      "size": 76763.52179881599,
      "deadline": 1797109218.7539048,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 4765,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Aliens",
-     "mint": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
-     "side": 1,
-     "opened": 1797031968.9855995,
-     "entry": 0.0001432,
-     "stop": 0.00011456000000000001,
-     "target": 0.00020048,
-     "size": 1396648.0446927373,
-     "deadline": 1797039168.9856,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4767,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "MOONCAT",
-     "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
-     "side": 1,
-     "opened": 1797033246.435799,
-     "entry": 0.0001458,
-     "stop": 0.00011664,
-     "target": 0.00020412,
-     "size": 1371742.1124828532,
-     "deadline": 1797040446.4357994,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 4771,
@@ -70,26 +40,28 @@
    ]
   }
  },
- "next_id": 4772,
+ "next_id": 4773,
  "runs": 172,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD": 1797038713.5711555,
-  "seen:7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump": 1797038713.5711555,
-  "seen:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF": 1797038713.5711555,
-  "seen:FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump": 1797038713.5711555,
-  "control:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797038713.637347,
-  "seen:3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump": 1797038896.7553773,
-  "seen:7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS": 1797038896.7553773,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1797038896.7553773,
-  "seen:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797038896.7553773,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797039081.4185326,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797039081.4185326,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797039081.4185326,
-  "seen:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797039081.4185326,
-  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797039081.4185326,
-  "control:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797039265.2485054,
-  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797039445.9940615
+  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797039445.9940615,
+  "seen:7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump": 1797039632.4073002,
+  "seen:3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD": 1797039632.4073002,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797039632.4073002,
+  "seen:7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS": 1797039816.8622315,
+  "seen:3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump": 1797039816.8622315,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797039816.8622315,
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1797039816.8622315,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797039998.0351086,
+  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797039998.0351086,
+  "seen:G1TGGwEjgobzoeGdpTMnXwj8h37HnTLjcbtJ8CoGpump": 1797039998.0351086,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797039998.0351086,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797039998.0351086,
+  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797039998.0351086,
+  "seen:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797039998.0351086,
+  "control:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797039998.3002245,
+  "seen:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797040176.674788,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797040176.674788
  },
  "talks": {
   "2026-10-21": 109
@@ -130,17 +102,17 @@
  ],
  "last_review": 1796958940.469348,
  "news": {
-  "t": 1797038181.4398963,
+  "t": 1797039098.0566237,
   "crypto": [
-   "Here\u2019s what happened in crypto today (3h ago)",
-   "US lawmaker moves to block CFTC\u2019s prediction market framework (3h ago)",
+   "Here\u2019s what happened in crypto today (4h ago)",
+   "US lawmaker moves to block CFTC\u2019s prediction market framework (4h ago)",
    "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (4h ago)",
-   "Ledger finds 7 more apps affected by private key vulnerability (5h ago)",
+   "Ledger finds 7 more apps affected by private key vulnerability (6h ago)",
    "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (8h ago)",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (8h ago)",
    "Robinhood event contracts increase 117% as crypto trading volume nearly halves (12h ago)",
    "Zcash testnet adds post-quantum addresses, freezes Sapling deposits (13h ago)",
-   "Ledger says Bitcoin Taproot flaw was patched in November (13h ago)",
+   "Ledger says Bitcoin Taproot flaw was patched in November (14h ago)",
    "THORChain proposal offers nodes a way to turn away illicit funds (14h ago)"
   ],
   "macro": [],
