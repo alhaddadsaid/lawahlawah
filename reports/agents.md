@@ -32,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order QEPE REJECTED by guardrails: QEPE already open
+## Run ended 2026-12-12 02:26 UTC
 
