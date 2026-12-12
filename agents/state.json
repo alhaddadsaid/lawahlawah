@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -103173.6910663012,
+   "cash": -103191.10755048128,
    "open": [
     {
      "id": 4752,
@@ -21,21 +21,6 @@
      "size": 76763.52179881599,
      "deadline": 1797109218.7539048,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 4780,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CLAVICULAR",
-     "mint": "9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump",
-     "side": 1,
-     "opened": 1797077634.720719,
-     "entry": 8.261e-05,
-     "stop": 6.6088e-05,
-     "target": 0.00011565399999999999,
-     "size": 2421014.40503571,
-     "deadline": 1797084834.7207193,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 4781,
@@ -68,32 +53,27 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4784,
+     "id": 4785,
      "desk": "control",
      "market": "meme",
-     "symbol": "BROK",
-     "mint": "CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump",
+     "symbol": "POINTLESS",
+     "mint": "9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump",
      "side": 1,
-     "opened": 1797084564.238942,
-     "entry": 8.409e-05,
-     "stop": 6.7272e-05,
-     "target": 0.000117726,
-     "size": 2378404.0908550364,
-     "deadline": 1797091764.238942,
+     "opened": 1797084930.423011,
+     "entry": 7.237e-05,
+     "stop": 5.7896e-05,
+     "target": 0.00010131799999999998,
+     "size": 2763576.067431256,
+     "deadline": 1797092130.4230113,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4785,
+ "next_id": 4786,
  "runs": 173,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump": 1797084733.0880353,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797084733.0880353,
-  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797084733.0880353,
-  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797084916.8761275,
-  "seen:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797084916.8761275,
   "seen:7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS": 1797085097.9340255,
   "seen:9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump": 1797085277.1433046,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797085277.1433046,
@@ -103,7 +83,14 @@
   "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797085464.0694323,
   "seen:J3LGbJKR3H17Vb9cNVZJ347j2pvGe1kWLkfxWdgBvaNx": 1797085464.0694323,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797085464.0694323,
-  "control:CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump": 1797085464.2389452
+  "control:CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump": 1797085464.2389452,
+  "seen:CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump": 1797085648.0368578,
+  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797085648.0368578,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797085648.0368578,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797085648.0368578,
+  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797085830.1384451,
+  "seen:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797085830.1384451,
+  "control:9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump": 1797085830.4230144
  },
  "talks": {
   "2026-10-21": 109
@@ -144,16 +131,16 @@
  ],
  "last_review": 1797073065.5732632,
  "news": {
-  "t": 1797084016.8973522,
+  "t": 1797084930.1612415,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
    "Coinbase chief Armstrong says crypto will become preferred currency of AI (2h ago)",
    "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report (5h ago)",
-   "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says (7h ago)",
+   "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says (8h ago)",
    "US lawmaker moves to block CFTC\u2019s prediction market framework (16h ago)",
-   "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (16h ago)",
+   "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (17h ago)",
    "Ledger finds 7 more apps affected by private key vulnerability (18h ago)",
-   "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (20h ago)",
+   "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (21h ago)",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (21h ago)",
    "Robinhood event contracts increase 117% as crypto trading volume nearly halves (25h ago)"
   ],
