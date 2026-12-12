@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-12 12:07 UTC. Runs so far: 173. Model: claude-haiku-5-5.
+Updated 2026-12-12 12:16 UTC. Runs so far: 173. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4656 | 31 | -112879.28 | -157738.77 |
+| control | meme | 4657 | 31 | -112928.84 | -157797.31 |
 | control | macro | 99 | 46 | -241.16 | -711.83 |
-| control | all | 4755 | 32 | -113120.44 | -158450.6 |
+| control | all | 4756 | 32 | -113170.0 | -158509.14 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD long at 1.07852, stop 1.07721, target 1.08047, opened 2026-12-11 21:00 UTC
-- control: CLAVICULAR long at 0.0001018, stop 8.144e-05, target 0.00014252, opened 2026-12-12 10:57 UTC
 - control: BITCOINER long at 0.0001451, stop 0.00011608, target 0.00020314, opened 2026-12-12 11:16 UTC
 - control: POINTLESS long at 5.183e-05, stop 4.1464e-05, target 7.2562e-05, opened 2026-12-12 11:34 UTC
 - control: QEPE long at 0.0002235, stop 0.0001788, target 0.0003129, opened 2026-12-12 11:52 UTC
+- control: CLAVICULAR long at 8.261e-05, stop 6.6088e-05, target 0.000115654, opened 2026-12-12 12:13 UTC
 
 ## Team
 
