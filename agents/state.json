@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -103300.57598843225,
+   "cash": -103247.3387878686,
    "open": [
     {
      "id": 4752,
@@ -21,21 +21,6 @@
      "size": 76763.52179881599,
      "deadline": 1797109218.7539048,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 4762,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "QEPE",
-     "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-     "side": 1,
-     "opened": 1797031054.5328224,
-     "entry": 0.0002129,
-     "stop": 0.00017032,
-     "target": 0.00029805999999999995,
-     "size": 939408.1728511038,
-     "deadline": 1797038254.5328226,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 4765,
@@ -68,37 +53,27 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4770,
+     "id": 4771,
      "desk": "control",
      "market": "meme",
-     "symbol": "METH",
-     "mint": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
+     "symbol": "QEPE",
+     "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
      "side": 1,
-     "opened": 1797037813.6373434,
-     "entry": 7.733e-05,
-     "stop": 6.186400000000002e-05,
-     "target": 0.00010826200000000001,
-     "size": 2586318.3757920596,
-     "deadline": 1797045013.6373436,
+     "opened": 1797038365.2485025,
+     "entry": 0.000205,
+     "stop": 0.000164,
+     "target": 0.000287,
+     "size": 975609.756097561,
+     "deadline": 1797045565.2485027,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4771,
+ "next_id": 4772,
  "runs": 172,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:C3obg8MyMciszYKgx18LT6HKbAeWcTDN4r2cYv1rpump": 1797038166.7687144,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797038166.7687144,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797038166.7687144,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797038166.7687144,
-  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797038166.7687144,
-  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797038166.7687144,
-  "seen:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797038166.7687144,
-  "seen:EAm9MnsMtdDC9waEtgxM2zyfuW2aDr1K9JQ2VXQCpump": 1797038346.0200603,
-  "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1797038346.0200603,
-  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797038525.8962684,
   "seen:3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD": 1797038713.5711555,
   "seen:7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump": 1797038713.5711555,
   "seen:GodL6KZ9uuUoQwELggtVzQkKmU1LfqmDokPibPeDKkhF": 1797038713.5711555,
@@ -107,7 +82,14 @@
   "seen:3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump": 1797038896.7553773,
   "seen:7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS": 1797038896.7553773,
   "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1797038896.7553773,
-  "seen:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797038896.7553773
+  "seen:HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH": 1797038896.7553773,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797039081.4185326,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797039081.4185326,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797039081.4185326,
+  "seen:2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH": 1797039081.4185326,
+  "seen:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": 1797039081.4185326,
+  "control:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797039265.2485054,
+  "seen:A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL": 1797039445.9940615
  },
  "talks": {
   "2026-10-21": 109
@@ -148,16 +130,16 @@
  ],
  "last_review": 1796958940.469348,
  "news": {
-  "t": 1797037266.790084,
+  "t": 1797038181.4398963,
   "crypto": [
    "Here\u2019s what happened in crypto today (3h ago)",
    "US lawmaker moves to block CFTC\u2019s prediction market framework (3h ago)",
-   "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (3h ago)",
+   "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (4h ago)",
    "Ledger finds 7 more apps affected by private key vulnerability (5h ago)",
-   "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (7h ago)",
+   "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (8h ago)",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (8h ago)",
    "Robinhood event contracts increase 117% as crypto trading volume nearly halves (12h ago)",
-   "Zcash testnet adds post-quantum addresses, freezes Sapling deposits (12h ago)",
+   "Zcash testnet adds post-quantum addresses, freezes Sapling deposits (13h ago)",
    "Ledger says Bitcoin Taproot flaw was patched in November (13h ago)",
    "THORChain proposal offers nodes a way to turn away illicit funds (14h ago)"
   ],
@@ -192,5 +174,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797037084.7980735
+ "last_macro_macro": 1797038365.1097188
 }
