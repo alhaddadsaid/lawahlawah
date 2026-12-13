@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -104776.0077018549,
+   "cash": -104640.0077018549,
    "open": [
-    {
-     "id": 4828,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ORDILINK",
-     "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
-     "side": 1,
-     "opened": 1797182908.2498713,
-     "entry": 0.0001921,
-     "stop": 0.00015368,
-     "target": 0.00026894,
-     "size": 1041124.4143675169,
-     "deadline": 1797190108.2498717,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4829,
      "desk": "control",
@@ -36,21 +21,6 @@
      "size": 2008233.758409479,
      "deadline": 1797190342.8744633,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4830,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CONCENTRIC",
-     "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
-     "side": 1,
-     "opened": 1797183262.5057168,
-     "entry": 6.084e-05,
-     "stop": 4.8672000000000004e-05,
-     "target": 8.5176e-05,
-     "size": 3287310.979618672,
-     "deadline": 1797190462.505717,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -59,20 +29,6 @@
  "runs": 175,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GWH4axUesPTegiDnGEgc56wnAkvDr1fhGkVZ4aHruAPE": 1797183646.8657103,
-  "seen:7T9p9VZ6N7rnTNekjRL8s1PGypcc5okuQMEo7PT6pump": 1797183646.8657103,
-  "seen:5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": 1797183646.8657103,
-  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797183646.8657103,
-  "seen:GPQLysuzxPbeNGVxZC95GDt8wm4bwzgwF3nuNKiMpump": 1797183646.8657103,
-  "seen:DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": 1797183646.8657103,
-  "seen:9X3DR7dsDtXPLNKbEe7w5iebYQsyYsGGJaFNUWnhpump": 1797183646.8657103,
-  "seen:3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": 1797183646.8657103,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797183808.1826072,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797183808.1826072,
-  "seen:6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS": 1797183808.1826072,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797183808.1826072,
-  "seen:Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": 1797183808.1826072,
-  "control:5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": 1797183808.2498744,
   "seen:7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump": 1797184042.8213947,
   "seen:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797184042.8213947,
   "seen:6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump": 1797184042.8213947,
@@ -80,7 +36,18 @@
   "seen:G2NxjsSe3RnEoF7auyutaZupPvm5HsWaf8GQTXhGpump": 1797184162.3801887,
   "seen:6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump": 1797184162.3801887,
   "seen:6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump": 1797184162.3801887,
-  "control:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797184162.5057201
+  "control:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797184162.5057201,
+  "seen:EJv79H7nRct7ESpwLzvji1xZcsEKLsS8ZwkuSSwbpump": 1797184359.0322208,
+  "seen:AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1797184359.0322208,
+  "seen:5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": 1797184573.8988698,
+  "seen:DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": 1797184573.8988698,
+  "seen:TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo": 1797184573.8988698,
+  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797184573.8988698,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797184573.8988698,
+  "seen:icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump": 1797184835.5357018,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797184835.5357018,
+  "seen:7UBCq2qEbLECsGkcnnhnTVumeQAZ4pwh8EyyBjuHpump": 1797184835.5357018,
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797184835.5357018
  },
  "talks": {
   "2026-10-21": 109
@@ -121,18 +88,18 @@
  ],
  "last_review": 1797182746.8894088,
  "news": {
-  "t": 1797182747.0116389,
+  "t": 1797183673.9211776,
   "crypto": [
    "Here\u2019s what happened in crypto today (3h ago)",
    "Sports betting reportedly linked to increases in US bankruptcy, suicide (5h ago)",
-   "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20 (7h ago)",
-   "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit (10h ago)",
-   "Coinbase chief Armstrong says crypto will become preferred currency of AI (29h ago)",
+   "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20 (8h ago)",
+   "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit (11h ago)",
+   "Coinbase chief Armstrong says crypto will become preferred currency of AI (30h ago)",
    "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report (32h ago)",
    "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says (35h ago)",
    "US lawmaker moves to block CFTC\u2019s prediction market framework (44h ago)",
    "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (44h ago)",
-   "Ledger finds 7 more apps affected by private key vulnerability (45h ago)"
+   "Ledger finds 7 more apps affected by private key vulnerability (46h ago)"
   ],
   "macro": [],
   "calendar": []
