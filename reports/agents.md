@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-13 06:14 UTC. Runs so far: 174. Model: claude-haiku-5-5.
+Updated 2026-12-13 06:25 UTC. Runs so far: 174. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -20,6 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: BEAT long at 5.941e-05, stop 4.7528e-05, target 8.3174e-05, opened 2026-12-13 04:44 UTC
 - control: CONCENTRIC long at 0.0001284, stop 0.00010272, target 0.00017976, opened 2026-12-13 05:15 UTC
 - control: BITPENGU long at 5.228e-05, stop 4.1824e-05, target 7.3192e-05, opened 2026-12-13 05:45 UTC
+- control: FAUCAT long at 9.575e-05, stop 7.66e-05, target 0.00013405, opened 2026-12-13 06:15 UTC
 
 ## Team
 
@@ -32,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED FAUCAT (stop) P&L $-49.36 normal, $-58.35 pessimistic
+- control: order CONCENTRIC REJECTED by guardrails: CONCENTRIC already open
 
