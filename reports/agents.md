@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-13 06:34 UTC. Runs so far: 174. Model: claude-haiku-5-5.
+Updated 2026-12-13 06:44 UTC. Runs so far: 174. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4694 | 31 | -113936.55 | -159158.67 |
+| control | meme | 4695 | 31 | -113964.41 | -159196.07 |
 | control | macro | 100 | 47 | -201.86 | -676.37 |
-| control | all | 4794 | 32 | -114138.41 | -159835.04 |
+| control | all | 4795 | 32 | -114166.27 | -159872.44 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: BEAT long at 5.941e-05, stop 4.7528e-05, target 8.3174e-05, opened 2026-12-13 04:44 UTC
 - control: CONCENTRIC long at 0.0001284, stop 0.00010272, target 0.00017976, opened 2026-12-13 05:15 UTC
 - control: FAUCAT long at 9.575e-05, stop 7.66e-05, target 0.00013405, opened 2026-12-13 06:15 UTC
 - control: CRAP long at 6.412e-05, stop 5.1296e-05, target 8.9768e-05, opened 2026-12-13 06:28 UTC
+- control: ZK256 long at 0.0001143, stop 9.144e-05, target 0.00016002, opened 2026-12-13 06:40 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order FAUCAT REJECTED by guardrails: FAUCAT already open
+- control: CLOSED BEAT (time) P&L $-27.86 normal, $-37.4 pessimistic
 
