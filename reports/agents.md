@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-13 18:18 UTC. Runs so far: 175. Model: claude-haiku-5-5.
+Updated 2026-12-13 18:27 UTC. Runs so far: 175. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4713 | 31 | -114591.86 | -159992.05 |
+| control | meme | 4715 | 31 | -114584.91 | -160005.79 |
 | control | macro | 100 | 47 | -201.86 | -676.37 |
-| control | all | 4813 | 32 | -114793.72 | -160668.42 |
+| control | all | 4815 | 32 | -114786.77 | -160682.16 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: BRUME long at 5.557e-05, stop 4.4456e-05, target 7.7798e-05, opened 2026-12-13 17:58 UTC
-- control: EPEP long at 5.773e-05, stop 4.6184e-05, target 8.0822e-05, opened 2026-12-13 18:04 UTC
 - control: CONCENTRIC long at 4.719e-05, stop 3.7752e-05, target 6.6066e-05, opened 2026-12-13 18:13 UTC
 - control: ZK256 long at 5.417e-05, stop 4.3336e-05, target 7.5838e-05, opened 2026-12-13 18:16 UTC
-- control: WOMAN long at 5.516e-05, stop 4.4128e-05, target 7.7224e-05, opened 2026-12-13 18:18 UTC
 
 ## Team
 
@@ -34,5 +32,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-13 18:18 UTC control: OPENED WOMAN long at 5.516e-05 (stop 4.4128e-05, target 7.7224e-05) - control: frozen v3 rules
+- control: CLOSED EPEP (target) P&L $68.0 normal, $56.0 pessimistic
+- control: CLOSED WOMAN (stop) P&L $-61.05 normal, $-69.74 pessimistic
 
