@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -103938.44813330872,
+   "cash": -104138.3045793684,
    "open": [
     {
      "id": 4808,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4814,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BITPENGU",
-     "mint": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
-     "side": 1,
-     "opened": 1797140741.1645186,
-     "entry": 5.228e-05,
-     "stop": 4.1824000000000005e-05,
-     "target": 7.3192e-05,
-     "size": 3825554.7054322874,
-     "deadline": 1797147941.1645188,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4816,
      "desk": "control",
      "market": "meme",
@@ -66,26 +51,44 @@
      "size": 2088772.8459530028,
      "deadline": 1797149757.5475256,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4817,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "CRAP",
+     "mint": "98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump",
+     "side": 1,
+     "opened": 1797143291.011042,
+     "entry": 6.412e-05,
+     "stop": 5.1296000000000005e-05,
+     "target": 8.9768e-05,
+     "size": 3119151.590767311,
+     "deadline": 1797150491.0110424,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4817,
+ "next_id": 4818,
  "runs": 174,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump": 1797143278.9010532,
-  "seen:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797143278.9010532,
-  "seen:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797143457.2571387,
-  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797143457.2571387,
-  "control:AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1797143457.5475278,
-  "seen:AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1797143640.0179548,
   "seen:GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump": 1797143823.489591,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797143823.489591,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797143823.489591,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797143823.489591,
   "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797144008.2959461,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797144008.2959461
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797144008.2959461,
+  "seen:FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump": 1797144190.9789746,
+  "seen:98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump": 1797144190.9789746,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797144190.9789746,
+  "seen:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797144190.9789746,
+  "control:98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump": 1797144191.0110443,
+  "seen:ATcAH414TmiiKLbPxoT8RaG2KFRUzGy4swXDn8ropump": 1797144375.7214167,
+  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797144375.7214167,
+  "seen:AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1797144558.9523551,
+  "seen:6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump": 1797144558.9523551
  },
  "talks": {
   "2026-10-21": 109
@@ -126,15 +129,15 @@
  ],
  "last_review": 1797073065.5732632,
  "news": {
-  "t": 1797142557.2698185,
+  "t": 1797143475.7342863,
   "crypto": [
    "Here\u2019s what happened in crypto today (17h ago)",
    "Coinbase chief Armstrong says crypto will become preferred currency of AI (18h ago)",
    "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report (21h ago)",
    "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says (24h ago)",
-   "US lawmaker moves to block CFTC\u2019s prediction market framework (32h ago)",
+   "US lawmaker moves to block CFTC\u2019s prediction market framework (33h ago)",
    "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (33h ago)",
-   "Ledger finds 7 more apps affected by private key vulnerability (34h ago)",
+   "Ledger finds 7 more apps affected by private key vulnerability (35h ago)",
    "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (37h ago)",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (37h ago)",
    "Robinhood event contracts increase 117% as crypto trading volume nearly halves (41h ago)"
