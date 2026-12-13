@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -104378.65104376296,
+   "cash": -104430.14746868635,
    "open": [
-    {
-     "id": 4839,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ZK256",
-     "mint": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
-     "side": 1,
-     "opened": 1797189787.0115662,
-     "entry": 5.874e-05,
-     "stop": 4.6992e-05,
-     "target": 8.223599999999999e-05,
-     "size": 3404834.865509023,
-     "deadline": 1797196987.0115664,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4842,
      "desk": "control",
@@ -36,34 +21,64 @@
      "size": 895255.1477170993,
      "deadline": 1797199740.1167135,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4843,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "CONCENTRIC",
+     "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+     "side": 1,
+     "opened": 1797192954.4046597,
+     "entry": 8.462e-05,
+     "stop": 6.769600000000001e-05,
+     "target": 0.00011846799999999999,
+     "size": 2363507.445048452,
+     "deadline": 1797200154.40466,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4844,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "xQc",
+     "mint": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+     "side": 1,
+     "opened": 1797193212.2614913,
+     "entry": 0.0001156,
+     "stop": 9.248000000000002e-05,
+     "target": 0.00016183999999999998,
+     "size": 1730103.8062283737,
+     "deadline": 1797200412.2614915,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4843,
+ "next_id": 4845,
  "runs": 175,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797192565.4821417,
-  "seen:56CQkMFLufVaBWtKAQFBDuwqQVju39RSjRKEptgUbaxt": 1797192764.615547,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797192764.615547,
-  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797192764.615547,
-  "seen:39gKWMAKGXrVYw1EUGzjPtWcdQWTDuKrBasKYL7Tpump": 1797192764.615547,
-  "seen:5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": 1797192764.615547,
-  "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1797192764.615547,
-  "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1797192764.615547,
-  "seen:CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU": 1797192764.615547,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797192933.058178,
-  "seen:6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump": 1797192933.058178,
-  "control:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797192933.1447077,
-  "seen:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797193129.7603385,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797193129.7603385,
-  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797193129.7603385,
-  "seen:DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump": 1797193129.7603385,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797193129.7603385,
   "seen:2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump": 1797193314.236911,
   "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797193440.0644727,
-  "control:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797193440.1167166
+  "control:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797193440.1167166,
+  "seen:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797193652.3890626,
+  "seen:RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE": 1797193652.3890626,
+  "seen:56CQkMFLufVaBWtKAQFBDuwqQVju39RSjRKEptgUbaxt": 1797193853.925765,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797193853.925765,
+  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797193853.925765,
+  "seen:39gKWMAKGXrVYw1EUGzjPtWcdQWTDuKrBasKYL7Tpump": 1797193853.925765,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797193853.925765,
+  "seen:5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": 1797193853.925765,
+  "seen:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ": 1797193853.925765,
+  "seen:GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump": 1797193853.925765,
+  "control:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797193854.4046633,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797194112.0391722,
+  "seen:Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump": 1797194112.0391722,
+  "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1797194112.0391722,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797194112.0391722,
+  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1797194112.0391722,
+  "control:2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump": 1797194112.261495
  },
  "talks": {
   "2026-10-21": 109
@@ -104,7 +119,7 @@
  ],
  "last_review": 1797182746.8894088,
  "news": {
-  "t": 1797191864.6369047,
+  "t": 1797192953.9470701,
   "crypto": [
    "Here\u2019s what happened in crypto today (6h ago)",
    "Sports betting reportedly linked to increases in US bankruptcy, suicide (8h ago)",
@@ -112,9 +127,9 @@
    "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit (13h ago)",
    "Coinbase chief Armstrong says crypto will become preferred currency of AI (32h ago)",
    "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report (35h ago)",
-   "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says (37h ago)",
+   "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says (38h ago)",
    "US lawmaker moves to block CFTC\u2019s prediction market framework (46h ago)",
-   "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (46h ago)",
+   "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (47h ago)",
    "Ledger finds 7 more apps affected by private key vulnerability (48h ago)"
   ],
   "macro": [],
@@ -148,5 +163,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797191864.6366103
+ "last_macro_macro": 1797193212.060082
 }
