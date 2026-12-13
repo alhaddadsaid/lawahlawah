@@ -6,29 +6,61 @@
   },
   "control": {
    "cash": -103691.94351276552,
-   "open": []
+   "open": [
+    {
+     "id": 4796,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "FAUCAT",
+     "mint": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+     "side": 1,
+     "opened": 1797130519.6811705,
+     "entry": 6.284e-05,
+     "stop": 5.0272e-05,
+     "target": 8.7976e-05,
+     "size": 3182686.187141948,
+     "deadline": 1797137719.6811707,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4797,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "JEWDOLPH",
+     "mint": "Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump",
+     "side": 1,
+     "opened": 1797130701.5412512,
+     "entry": 5.775e-05,
+     "stop": 4.6200000000000005e-05,
+     "target": 8.085e-05,
+     "size": 3463203.4632034632,
+     "deadline": 1797137901.5412512,
+     "thesis": "control: frozen v3 rules"
+    }
+   ]
   }
  },
- "next_id": 4796,
+ "next_id": 4798,
  "runs": 174,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump": 1797130692.2834935,
-  "seen:8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM": 1797130692.2834935,
-  "seen:DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump": 1797130692.2834935,
-  "seen:H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump": 1797130692.2834935,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797130692.2834935,
-  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797130692.2834935,
-  "seen:7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump": 1797130692.2834935,
-  "seen:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797130692.2834935,
-  "control:3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump": 1797130692.7035732,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797130873.9545035,
   "seen:FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump": 1797130873.9545035,
   "seen:3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump": 1797130873.9545035,
   "seen:647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump": 1797130873.9545035,
   "control:H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump": 1797130873.9903321,
   "seen:5UfUvTL12SFMLkEvbhfba5MZFRLpB64DQDdaQT5tpump": 1797131055.6032648,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797131055.6032648
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797131055.6032648,
+  "seen:AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1797131419.6486049,
+  "seen:Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump": 1797131419.6486049,
+  "control:AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo": 1797131419.6811736,
+  "seen:8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM": 1797131601.0561223,
+  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797131601.0561223,
+  "seen:AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump": 1797131601.0561223,
+  "seen:DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump": 1797131601.0561223,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797131601.0561223,
+  "seen:7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump": 1797131601.0561223,
+  "control:Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump": 1797131601.5412538
  },
  "talks": {
   "2026-10-21": 109
@@ -69,9 +101,9 @@
  ],
  "last_review": 1797073065.5732632,
  "news": {
-  "t": 1797129792.2980473,
+  "t": 1797130701.0705369,
   "crypto": [
-   "Here\u2019s what happened in crypto today (13h ago)",
+   "Here\u2019s what happened in crypto today (14h ago)",
    "Coinbase chief Armstrong says crypto will become preferred currency of AI (15h ago)",
    "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report (18h ago)",
    "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says (20h ago)",
@@ -80,7 +112,7 @@
    "Ledger finds 7 more apps affected by private key vulnerability (31h ago)",
    "Bitcoin eyes $45K as oil tumbles, tech stocks rebound (33h ago)",
    "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook (34h ago)",
-   "Robinhood event contracts increase 117% as crypto trading volume nearly halves (37h ago)"
+   "Robinhood event contracts increase 117% as crypto trading volume nearly halves (38h ago)"
   ],
   "macro": [],
   "calendar": []
