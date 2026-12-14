@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-14 11:38 UTC. Runs so far: 176. Model: claude-haiku-5-5.
+Updated 2026-12-14 11:53 UTC. Runs so far: 176. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4743 | 31 | -115070.68 | -160766.26 |
+| control | meme | 4745 | 31 | -115195.04 | -160907.94 |
 | control | macro | 102 | 47 | -166.68 | -651.99 |
-| control | all | 4845 | 32 | -115237.36 | -161418.25 |
+| control | all | 4847 | 32 | -115361.72 | -161559.93 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: Rizzmas long at 1.155e-06, stop 9.24e-07, target 1.617e-06, opened 2026-12-14 09:54 UTC
 - control: Vibed long at 9.648e-05, stop 7.7184e-05, target 0.000135072, opened 2026-12-14 10:00 UTC
-- control: JEPA long at 5.478e-05, stop 4.3824e-05, target 7.6692e-05, opened 2026-12-14 11:29 UTC
-- control: snowball long at 6.02e-05, stop 4.816e-05, target 8.428e-05, opened 2026-12-14 11:38 UTC
+- control: RUNE long at 5.331e-05, stop 4.2648e-05, target 7.4634e-05, opened 2026-12-14 11:47 UTC
 
 ## Team
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-14 11:38 UTC control: OPENED snowball long at 6.02e-05 (stop 4.816e-05, target 8.428e-05) - control: frozen v3 rules
+- control: order Rizzmas REJECTED by guardrails: Rizzmas already open
 
