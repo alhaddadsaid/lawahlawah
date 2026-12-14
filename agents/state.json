@@ -5,98 +5,61 @@
    "open": []
   },
   "control": {
-   "cash": -104986.62918862964,
+   "cash": -105297.13187516863,
    "open": [
     {
-     "id": 4848,
+     "id": 4853,
      "desk": "control",
      "market": "meme",
-     "symbol": "ADAM",
-     "mint": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
+     "symbol": "Vibed",
+     "mint": "3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump",
      "side": 1,
-     "opened": 1797199184.488675,
-     "entry": 0.0001784,
-     "stop": 0.00014272,
-     "target": 0.00024975999999999997,
-     "size": 1121076.2331838566,
-     "deadline": 1797206384.4886754,
+     "opened": 1797234042.8996215,
+     "entry": 5.569e-05,
+     "stop": 4.4552e-05,
+     "target": 7.796599999999999e-05,
+     "size": 3591309.032142216,
+     "deadline": 1797241242.8996217,
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4850,
+     "id": 4854,
      "desk": "control",
-     "market": "meme",
-     "symbol": "FIONA",
-     "mint": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-     "side": 1,
-     "opened": 1797200656.9745765,
-     "entry": 0.0002953,
-     "stop": 0.00023624000000000006,
-     "target": 0.00041342,
-     "size": 677277.3450728073,
-     "deadline": 1797207856.9745767,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4851,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BRUME",
-     "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
-     "side": 1,
-     "opened": 1797202538.174706,
-     "entry": 5.668e-05,
-     "stop": 4.5344000000000005e-05,
-     "target": 7.9352e-05,
-     "size": 3528581.5102328863,
-     "deadline": 1797209738.1747065,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4852,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "MARKET",
-     "mint": "7ZyYXGe5UNdzbGoTb6w1o4YDwYeQEEq7fgswpqG9Rc39",
-     "side": 1,
-     "opened": 1797203397.26199,
-     "entry": 6.156e-05,
-     "stop": 4.924800000000001e-05,
-     "target": 8.6184e-05,
-     "size": 3248862.897985705,
-     "deadline": 1797210597.2619903,
-     "thesis": "control: frozen v3 rules"
+     "market": "macro",
+     "symbol": "EURUSD",
+     "mint": "",
+     "side": -1,
+     "opened": 1797234043.0098984,
+     "entry": 1.0780508518218994,
+     "stop": 1.0787321669714791,
+     "target": 1.0770288790975298,
+     "size": 146774.95438298982,
+     "deadline": 1797320443.009899,
+     "thesis": "control: random direction"
     }
    ]
   }
  },
- "next_id": 4853,
- "runs": 175,
+ "next_id": 4855,
+ "runs": 176,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7ZyYXGe5UNdzbGoTb6w1o4YDwYeQEEq7fgswpqG9Rc39": 1797203438.0571203,
-  "seen:Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": 1797203438.0571203,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797203438.0571203,
-  "seen:6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump": 1797203438.0571203,
-  "control:6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump": 1797203438.1747096,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797203626.2828174,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797203626.2828174,
-  "seen:QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump": 1797203787.3790762,
-  "seen:CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump": 1797203787.3790762,
-  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797203787.3790762,
-  "seen:9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": 1797203787.3790762,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797203931.3245273,
-  "seen:CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1797203931.3245273,
-  "seen:85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": 1797204114.92754,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797204114.92754,
-  "seen:5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": 1797204114.92754,
-  "control:7ZyYXGe5UNdzbGoTb6w1o4YDwYeQEEq7fgswpqG9Rc39": 1797204297.2619941
+  "seen:9RZYzE1pHxaQXU8dBbQiNWsQhX54eCMEeTW5Pq7UX7oP": 1797234942.3915358,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797234942.3915358,
+  "seen:42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump": 1797234942.3915358,
+  "seen:83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump": 1797234942.3915358,
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797234942.3915358,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797234942.3915358,
+  "seen:8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump": 1797234942.3915358,
+  "seen:9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump": 1797234942.3915358,
+  "control:3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": 1797234942.8996263,
+  "control:EURUSD": 1797234943.0099037
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499223,
+ "ctrl_macro_hour": 499231,
  "team": [
   {
    "name": "Lead",
@@ -131,24 +94,26 @@
  ],
  "last_review": 1797182746.8894088,
  "news": {
-  "t": 1797202887.4009535,
+  "t": 1797234042.4133308,
   "crypto": [
-   "Here\u2019s what happened in crypto today (9h ago)",
-   "Sports betting reportedly linked to increases in US bankruptcy, suicide (11h ago)",
-   "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20 (13h ago)",
-   "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit (16h ago)",
-   "Coinbase chief Armstrong says crypto will become preferred currency of AI (35h ago)",
-   "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report (38h ago)",
-   "ECB considering adaptable digital euro protected by \u2018cryptoagility,\u2019 report says (40h ago)",
-   "US lawmaker moves to block CFTC\u2019s prediction market framework (49h ago)",
-   "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network (49h ago)",
-   "Ledger finds 7 more apps affected by private key vulnerability (51h ago)"
+   "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks (0h ago)",
+   "Here\u2019s what happened in crypto today (2h ago)",
+   "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week (5h ago)",
+   "Bitcoin snaps 9-week losing streak with nearly 3% gain (8h ago)",
+   "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest (8h ago)",
+   "Sports betting reportedly linked to increases in US bankruptcy, suicide (19h ago)",
+   "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20 (21h ago)",
+   "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit (25h ago)",
+   "Coinbase chief Armstrong says crypto will become preferred currency of AI (44h ago)",
+   "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report (46h ago)"
   ],
   "macro": [],
-  "calendar": []
+  "calendar": [
+   "GBP Unemployment Rate in 23.3h, forecast 4.6%, previous 4.6%"
+  ]
  },
  "spend": {
-  "2026-12-13": 0.0
+  "2026-12-14": 0.0
  },
  "last_meme_all": 1792657775.803504,
  "last_macro_all": 1792657227.9469385,
@@ -175,5 +140,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797202213.5747113
+ "last_macro_macro": 1797234042.4129217
 }
