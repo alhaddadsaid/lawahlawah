@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-14 12:33 UTC. Runs so far: 176. Model: claude-haiku-5-5.
+Updated 2026-12-14 12:43 UTC. Runs so far: 176. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4748 | 31 | -115153.67 | -160898.39 |
+| control | meme | 4750 | 31 | -115137.59 | -160903.23 |
 | control | macro | 102 | 47 | -166.68 | -651.99 |
-| control | all | 4850 | 32 | -115320.35 | -161550.38 |
+| control | all | 4852 | 32 | -115304.27 | -161555.22 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: RUNE long at 6.564e-05, stop 5.2512e-05, target 9.1896e-05, opened 2026-12-14 12:05 UTC
-- control: JEPA long at 5.492e-05, stop 4.3936e-05, target 7.6888e-05, opened 2026-12-14 12:08 UTC
 - control: BCAT long at 0.0003415, stop 0.0002732, target 0.0004781, opened 2026-12-14 12:14 UTC
 
 ## Team
@@ -32,5 +30,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order BCAT REJECTED by guardrails: BCAT already open
+- control: CLOSED JEPA (target) P&L $68.0 normal, $56.0 pessimistic
 
