@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -105508.33572342616,
+   "cash": -105557.91040527479,
    "open": [
     {
      "id": 4873,
@@ -21,21 +21,6 @@
      "size": 2182929.4913774286,
      "deadline": 1797317747.9587617,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4874,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "FRENS",
-     "mint": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
-     "side": 1,
-     "opened": 1797310731.713851,
-     "entry": 0.0001493,
-     "stop": 0.00011944000000000001,
-     "target": 0.00020901999999999997,
-     "size": 1339584.7287340926,
-     "deadline": 1797317931.7138512,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -44,22 +29,19 @@
  "runs": 177,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:By7wHAPSZsjCT29UzpuNk73AVUkUhWE9sE5QE7pJesjv": 1797311447.4105313,
-  "seen:6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": 1797311447.4105313,
-  "seen:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797311447.4105313,
-  "seen:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797311447.4105313,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797311447.4105313,
-  "seen:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797311447.4105313,
-  "seen:9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump": 1797311447.4105313,
-  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797311447.4105313,
-  "control:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797311447.9587657,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797311631.6577492,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797311631.6577492,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797311631.6577492,
-  "control:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797311631.7138548,
   "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797311835.7612507,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797311835.7612507,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797311835.7612507
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797311835.7612507,
+  "seen:By7wHAPSZsjCT29UzpuNk73AVUkUhWE9sE5QE7pJesjv": 1797312364.0009787,
+  "seen:A2bWv2gRpdwAty19ChALrV3TnVTCqpLziF2fEDLc9Teu": 1797312364.0009787,
+  "seen:6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": 1797312364.0009787,
+  "seen:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797312364.0009787,
+  "seen:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797312364.0009787,
+  "seen:9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump": 1797312364.0009787,
+  "seen:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797312364.0009787,
+  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797312364.0009787,
+  "seen:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797312547.8876064,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797312547.8876064
  },
  "talks": {
   "2026-10-21": 109
@@ -100,24 +82,24 @@
  ],
  "last_review": 1797310547.431095,
  "news": {
-  "t": 1797310547.5076106,
+  "t": 1797311464.0198114,
   "crypto": [
    "US states sue to block CFTC\u2019s new prediction market rule (3h ago)",
-   "Trezor says more data leaked from Skladon, affecting 114K customers (5h ago)",
+   "Trezor says more data leaked from Skladon, affecting 114K customers (6h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
-   "Massachusetts top court upholds ban on Kalshi sports contracts (6h ago)",
+   "Massachusetts top court upholds ban on Kalshi sports contracts (7h ago)",
    "US regulator kicks off stablecoin licensing under new federal rules (7h ago)",
-   "US disrupts Akira ransomware network following $3M USDT seizure (7h ago)",
+   "US disrupts Akira ransomware network following $3M USDT seizure (8h ago)",
    "Etherscan discloses server breach linked to Microsoft vulnerabilities (9h ago)",
    "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down (11h ago)",
-   "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks (11h ago)",
+   "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks (12h ago)",
    "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B (16h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Unemployment Rate in 2.1h, forecast 4.6%, previous 4.6%",
-   "USD Core PPI m/m in 8.6h, forecast 0.2%, previous 0.3%",
-   "USD PPI m/m in 8.6h, forecast -0.1%, previous 0.3%"
+   "GBP Unemployment Rate in 1.8h, forecast 4.6%, previous 4.6%",
+   "USD Core PPI m/m in 8.3h, forecast 0.2%, previous 0.3%",
+   "USD PPI m/m in 8.3h, forecast -0.1%, previous 0.3%"
   ]
  },
  "spend": {
