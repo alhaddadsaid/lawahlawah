@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -105505.27123749781,
+   "cash": -105605.0918012049,
    "open": [
-    {
-     "id": 4875,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "FRENS",
-     "mint": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
-     "side": 1,
-     "opened": 1797312194.9966788,
-     "entry": 0.0001245,
-     "stop": 9.96e-05,
-     "target": 0.00017429999999999998,
-     "size": 1606425.702811245,
-     "deadline": 1797319394.996679,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4879,
      "desk": "control",
@@ -53,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4883,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "TWENIGHT",
-     "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
-     "side": 1,
-     "opened": 1797316397.7082324,
-     "entry": 6.335e-05,
-     "stop": 5.068e-05,
-     "target": 8.868999999999998e-05,
-     "size": 3157063.930544594,
-     "deadline": 1797323597.7082326,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4884,
      "desk": "control",
      "market": "meme",
@@ -81,25 +51,44 @@
      "size": 172413.79310344826,
      "deadline": 1797325061.3267493,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4885,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "FRENS",
+     "mint": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+     "side": 1,
+     "opened": 1797318774.857773,
+     "entry": 0.0001032,
+     "stop": 8.256e-05,
+     "target": 0.00014447999999999997,
+     "size": 1937984.496124031,
+     "deadline": 1797325974.8577733,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4886,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "TWENIGHT",
+     "mint": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
+     "side": 1,
+     "opened": 1797318957.2898219,
+     "entry": 5.467e-05,
+     "stop": 4.3735999999999996e-05,
+     "target": 7.653799999999999e-05,
+     "size": 3658313.5174684473,
+     "deadline": 1797326157.289822,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4885,
+ "next_id": 4887,
  "runs": 177,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797318576.9973977,
-  "seen:CBLx6CRcCTtbmgTdxpqnF2dP1MpWbMUjngtNbFTApump": 1797318576.9973977,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797318576.9973977,
-  "seen:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797318576.9973977,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797318760.980723,
-  "seen:6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": 1797318760.980723,
-  "seen:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797318760.980723,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797318761.3267524,
-  "seen:By7wHAPSZsjCT29UzpuNk73AVUkUhWE9sE5QE7pJesjv": 1797318943.5289896,
-  "seen:218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS": 1797318943.5289896,
-  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797318943.5289896,
   "seen:HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump": 1797319126.0204282,
   "seen:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797319126.0204282,
   "seen:9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump": 1797319126.0204282,
@@ -107,7 +96,19 @@
   "seen:H8WTvo3ZXSYHJAcYqzCforbG8coR1FDAX2kHFfqHBAGS": 1797319126.0204282,
   "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797319126.0204282,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797319308.2959933,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797319308.2959933
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797319308.2959933,
+  "seen:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797319492.4984212,
+  "seen:3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": 1797319492.4984212,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797319492.4984212,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797319492.4984212,
+  "seen:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797319674.5815747,
+  "seen:6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": 1797319674.5815747,
+  "seen:8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": 1797319674.5815747,
+  "control:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797319674.8577762,
+  "seen:218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS": 1797319857.2430348,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797319857.2430348,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797319857.2430348,
+  "control:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797319857.2898252
  },
  "talks": {
   "2026-10-21": 109
@@ -148,24 +149,25 @@
  ],
  "last_review": 1797310547.431095,
  "news": {
-  "t": 1797317860.9988842,
+  "t": 1797318774.5997314,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
-   "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security (1h ago)",
+   "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security (2h ago)",
    "US states sue to block CFTC\u2019s new prediction market rule (5h ago)",
-   "Trezor says more data leaked from Skladon, affecting 114K customers (7h ago)",
-   "Massachusetts top court upholds ban on Kalshi sports contracts (8h ago)",
+   "Trezor says more data leaked from Skladon, affecting 114K customers (8h ago)",
+   "Massachusetts top court upholds ban on Kalshi sports contracts (9h ago)",
    "US regulator kicks off stablecoin licensing under new federal rules (9h ago)",
    "US disrupts Akira ransomware network following $3M USDT seizure (10h ago)",
    "Etherscan discloses server breach linked to Microsoft vulnerabilities (11h ago)",
    "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down (13h ago)",
-   "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks (13h ago)"
+   "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks (14h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Unemployment Rate in 0.0h, forecast 4.6%, previous 4.6%",
-   "USD Core PPI m/m in 6.5h, forecast 0.2%, previous 0.3%",
-   "USD PPI m/m in 6.5h, forecast -0.1%, previous 0.3%"
+   "GBP Unemployment Rate was 0.2h, forecast 4.6%, previous 4.6%",
+   "USD Core PPI m/m in 6.3h, forecast 0.2%, previous 0.3%",
+   "USD PPI m/m in 6.3h, forecast -0.1%, previous 0.3%",
+   "GBP CPI y/y in 23.8h, forecast 3.7%, previous 3.6%"
   ]
  },
  "spend": {
