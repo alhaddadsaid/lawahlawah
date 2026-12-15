@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -105557.91040527479,
+   "cash": -105607.00655912094,
    "open": [
     {
      "id": 4873,
@@ -36,34 +36,52 @@
      "size": 1606425.702811245,
      "deadline": 1797319394.996679,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4877,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Estela",
+     "mint": "GsrXm67SpGiyuS1jXxabjVkoVa7iGwkHcmtu38mLa2Sy",
+     "side": 1,
+     "opened": 1797312924.4181104,
+     "entry": 6.258e-05,
+     "stop": 5.0064e-05,
+     "target": 8.761199999999999e-05,
+     "size": 3195909.2361776927,
+     "deadline": 1797320124.4181106,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4876,
+ "next_id": 4878,
  "runs": 177,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:By7wHAPSZsjCT29UzpuNk73AVUkUhWE9sE5QE7pJesjv": 1797312364.0009787,
-  "seen:A2bWv2gRpdwAty19ChALrV3TnVTCqpLziF2fEDLc9Teu": 1797312364.0009787,
-  "seen:6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": 1797312364.0009787,
-  "seen:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797312364.0009787,
-  "seen:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797312364.0009787,
-  "seen:9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump": 1797312364.0009787,
-  "seen:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797312364.0009787,
-  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797312364.0009787,
-  "seen:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797312547.8876064,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797312547.8876064,
-  "seen:9y4TcHQyHfenAW2DTuH9ijLyCbd22jMFvakQC4V5w6r5": 1797312731.356028,
-  "seen:4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump": 1797312731.356028,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797312731.356028,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797312913.1167982,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797312913.1167982,
   "seen:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797313094.9470522,
   "seen:Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": 1797313094.9470522,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797313094.9470522,
   "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797313094.9470522,
-  "control:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797313094.996682
+  "control:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797313094.996682,
+  "seen:By7wHAPSZsjCT29UzpuNk73AVUkUhWE9sE5QE7pJesjv": 1797313278.5278509,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1797313278.5278509,
+  "seen:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797313278.5278509,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797313278.5278509,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797313278.5278509,
+  "seen:6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": 1797313278.5278509,
+  "seen:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797313278.5278509,
+  "seen:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797313278.5278509,
+  "control:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797313278.8768961,
+  "seen:GsrXm67SpGiyuS1jXxabjVkoVa7iGwkHcmtu38mLa2Sy": 1797313461.013621,
+  "seen:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797313461.013621,
+  "seen:CpKmaX9WdKqJFVZC25XDTxwRkkkfjcHxtdg2ZyxSpump": 1797313461.013621,
+  "seen:9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump": 1797313461.013621,
+  "seen:Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH": 1797313642.8445358,
+  "seen:9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc": 1797313642.8445358,
+  "seen:EWY4owSJYMpwN33qGDu5gGxpkQkpMJu8ZUsQJaNZG5dv": 1797313824.3646388,
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797313824.3646388,
+  "control:GsrXm67SpGiyuS1jXxabjVkoVa7iGwkHcmtu38mLa2Sy": 1797313824.4181132
  },
  "talks": {
   "2026-10-21": 109
@@ -104,13 +122,13 @@
  ],
  "last_review": 1797310547.431095,
  "news": {
-  "t": 1797311464.0198114,
+  "t": 1797312378.545633,
   "crypto": [
-   "US states sue to block CFTC\u2019s new prediction market rule (3h ago)",
+   "US states sue to block CFTC\u2019s new prediction market rule (4h ago)",
    "Trezor says more data leaked from Skladon, affecting 114K customers (6h ago)",
-   "Here\u2019s what happened in crypto today (6h ago)",
+   "Here\u2019s what happened in crypto today (7h ago)",
    "Massachusetts top court upholds ban on Kalshi sports contracts (7h ago)",
-   "US regulator kicks off stablecoin licensing under new federal rules (7h ago)",
+   "US regulator kicks off stablecoin licensing under new federal rules (8h ago)",
    "US disrupts Akira ransomware network following $3M USDT seizure (8h ago)",
    "Etherscan discloses server breach linked to Microsoft vulnerabilities (9h ago)",
    "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down (11h ago)",
@@ -119,9 +137,9 @@
   ],
   "macro": [],
   "calendar": [
-   "GBP Unemployment Rate in 1.8h, forecast 4.6%, previous 4.6%",
-   "USD Core PPI m/m in 8.3h, forecast 0.2%, previous 0.3%",
-   "USD PPI m/m in 8.3h, forecast -0.1%, previous 0.3%"
+   "GBP Unemployment Rate in 1.6h, forecast 4.6%, previous 4.6%",
+   "USD Core PPI m/m in 8.1h, forecast 0.2%, previous 0.3%",
+   "USD PPI m/m in 8.1h, forecast -0.1%, previous 0.3%"
   ]
  },
  "spend": {
