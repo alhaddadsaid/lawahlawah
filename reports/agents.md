@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-14 13:25 UTC. Runs so far: 176. Model: claude-haiku-5-5.
+Updated 2026-12-15 05:02 UTC. Runs so far: 177. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,15 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4750 | 31 | -115137.59 | -160903.23 |
+| control | meme | 4751 | 31 | -115341.79 | -161112.45 |
 | control | macro | 102 | 47 | -166.68 | -651.99 |
-| control | all | 4852 | 32 | -115304.27 | -161555.22 |
+| control | all | 4853 | 32 | -115508.47 | -161764.44 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: BCAT long at 0.0003415, stop 0.0002732, target 0.0004781, opened 2026-12-14 12:14 UTC
+- control: BI long at 9.162e-05, stop 7.3296e-05, target 0.000128268, opened 2026-12-15 04:55 UTC
+- control: FRENS long at 0.0001493, stop 0.00011944, target 0.00020902, opened 2026-12-15 04:58 UTC
 
 ## Team
 
@@ -30,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-14 13:25 UTC
+- control: GOLD skipped, no live price
 
