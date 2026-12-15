@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -106019.87861539001,
+   "cash": -105881.23046034676,
    "open": [
     {
      "id": 4879,
@@ -20,21 +20,6 @@
      "target": 3741.7820260184153,
      "size": 7.2878949823280585,
      "deadline": 1797400968.4585485,
-     "thesis": "control: random direction"
-    },
-    {
-     "id": 4891,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": -1,
-     "opened": 1797325354.1697013,
-     "entry": 1.2835158109664917,
-     "stop": 1.2843967250415258,
-     "target": 1.2821944398539407,
-     "size": 113518.44956743252,
-     "deadline": 1797411754.1697016,
      "thesis": "control: random direction"
     },
     {
@@ -89,25 +74,23 @@
  "runs": 177,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:AJgPFQeXcECauVF2qHRDK9KQdZ21UqyNHdb1xERwf7Ps": 1797327724.4442258,
-  "seen:r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump": 1797327724.4442258,
-  "seen:3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": 1797327724.4442258,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1797327724.4442258,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797327908.7430162,
-  "seen:218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS": 1797327908.7430162,
-  "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1797327908.7430162,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797328092.2933755,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797328092.2933755,
-  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797328092.2933755,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797328092.2933755,
-  "seen:Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": 1797328092.2933755,
   "seen:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797328273.7387264,
   "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797328273.7387264,
   "seen:9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump": 1797328273.7387264,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797328455.2392044,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797328455.2392044,
   "seen:Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": 1797328455.2392044,
-  "control:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797328455.3119738
+  "control:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797328455.3119738,
+  "seen:r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump": 1797328638.058653,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1797328638.058653,
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797328819.1050858,
+  "seen:218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS": 1797328819.1050858,
+  "seen:3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": 1797328819.1050858,
+  "seen:Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1797329001.750919,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797329001.750919,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797329001.750919,
+  "seen:Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": 1797329001.750919,
+  "seen:H8WTvo3ZXSYHJAcYqzCforbG8coR1FDAX2kHFfqHBAGS": 1797329001.750919
  },
  "talks": {
   "2026-10-21": 109
@@ -148,7 +131,7 @@
  ],
  "last_review": 1797310547.431095,
  "news": {
-  "t": 1797327008.7614126,
+  "t": 1797327919.1234233,
   "crypto": [
    "Bitcoin falls below $45K as tech sell-off spreads to Asia (2h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
@@ -158,15 +141,15 @@
    "Massachusetts top court upholds ban on Kalshi sports contracts (11h ago)",
    "US regulator kicks off stablecoin licensing under new federal rules (12h ago)",
    "US disrupts Akira ransomware network following $3M USDT seizure (12h ago)",
-   "Etherscan discloses server breach linked to Microsoft vulnerabilities (13h ago)",
+   "Etherscan discloses server breach linked to Microsoft vulnerabilities (14h ago)",
    "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down (15h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Unemployment Rate was 2.5h, forecast 4.6%, previous 4.6%",
-   "USD Core PPI m/m in 4.0h, forecast 0.2%, previous 0.3%",
-   "USD PPI m/m in 4.0h, forecast -0.1%, previous 0.3%",
-   "GBP CPI y/y in 21.5h, forecast 3.7%, previous 3.6%"
+   "GBP Unemployment Rate was 2.8h, forecast 4.6%, previous 4.6%",
+   "USD Core PPI m/m in 3.7h, forecast 0.2%, previous 0.3%",
+   "USD PPI m/m in 3.7h, forecast -0.1%, previous 0.3%",
+   "GBP CPI y/y in 21.2h, forecast 3.7%, previous 3.6%"
   ]
  },
  "spend": {

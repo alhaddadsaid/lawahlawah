@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-15 09:39 UTC. Runs so far: 177. Model: claude-haiku-5-5.
+Updated 2026-12-15 09:48 UTC. Runs so far: 177. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -10,15 +10,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
 | control | meme | 4768 | 31 | -115853.32 | -161785.24 |
-| control | macro | 102 | 47 | -166.68 | -651.99 |
-| control | all | 4870 | 32 | -116020.0 | -162437.23 |
+| control | macro | 103 | 48 | -28.03 | -520.15 |
+| control | all | 4871 | 32 | -115881.35 | -162305.39 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GOLD long at 3721.2, stop 3707.48, target 3741.78, opened 2026-12-15 06:02 UTC
-- control: GBPUSD short at 1.28352, stop 1.2844, target 1.28219, opened 2026-12-15 09:02 UTC
 - control: BAGSPAY long at 0.0003914, stop 0.00031312, target 0.00054796, opened 2026-12-15 09:05 UTC
 - control: LUCI long at 7.687e-05, stop 6.1496e-05, target 0.000107618, opened 2026-12-15 09:11 UTC
 - control: BI long at 0.0001068, stop 8.544e-05, target 0.00014952, opened 2026-12-15 09:39 UTC
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-15 09:39 UTC control: OPENED BI long at 0.0001068 (stop 8.544e-05, target 0.00014952) - control: frozen v3 rules
+- control: order BAGSPAY REJECTED by guardrails: BAGSPAY already open
 
