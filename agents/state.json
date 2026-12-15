@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -105881.23046034676,
+   "cash": -105745.23046034676,
    "open": [
     {
      "id": 4879,
@@ -38,36 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4893,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "LUCI",
-     "mint": "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump",
-     "side": 1,
-     "opened": 1797325908.0202067,
-     "entry": 7.687e-05,
-     "stop": 6.1496e-05,
-     "target": 0.00010761799999999999,
-     "size": 2601795.238714713,
-     "deadline": 1797333108.020207,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4894,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BI",
-     "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-     "side": 1,
-     "opened": 1797327555.3119707,
-     "entry": 0.0001068,
-     "stop": 8.544e-05,
-     "target": 0.00014952,
-     "size": 1872659.1760299627,
-     "deadline": 1797334755.3119712,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4895,
      "desk": "control",
      "market": "macro",
@@ -81,28 +51,46 @@
      "size": 97395.53661023937,
      "deadline": 1797415234.139992,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 4896,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Bluvvy",
+     "mint": "9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump",
+     "side": 1,
+     "opened": 1797329933.7978196,
+     "entry": 8.255e-05,
+     "stop": 6.604e-05,
+     "target": 0.00011556999999999999,
+     "size": 2422774.0763173834,
+     "deadline": 1797337133.7978199,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4896,
+ "next_id": 4897,
  "runs": 177,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797329551.4591842,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797329733.7585266,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797329733.7585266,
-  "control:GBPUSD": 1797329734.139996,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797329916.9558022,
-  "seen:Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": 1797329916.9558022,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797329916.9558022,
   "seen:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797330097.4417026,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797330097.4417026,
   "seen:9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump": 1797330097.4417026,
   "seen:r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump": 1797330097.4417026,
   "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797330283.8507493,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797330283.8507493,
-  "seen:Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH": 1797330283.8507493
+  "seen:Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH": 1797330283.8507493,
+  "seen:3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump": 1797330467.8111236,
+  "seen:9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump": 1797330467.8111236,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797330467.8111236,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797330467.8111236,
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797330650.622545,
+  "seen:5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH": 1797330650.622545,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797330833.7122543,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797330833.7122543,
+  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797330833.7122543,
+  "control:9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump": 1797330833.797823
  },
  "talks": {
   "2026-10-21": 109
@@ -143,14 +131,14 @@
  ],
  "last_review": 1797310547.431095,
  "news": {
-  "t": 1797328833.7767973,
+  "t": 1797329750.6408682,
   "crypto": [
    "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK (0h ago)",
    "Bitcoin falls below $45K as tech sell-off spreads to Asia (2h ago)",
-   "Here\u2019s what happened in crypto today (4h ago)",
-   "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security (4h ago)",
-   "US states sue to block CFTC\u2019s new prediction market rule (8h ago)",
-   "Trezor says more data leaked from Skladon, affecting 114K customers (10h ago)",
+   "Here\u2019s what happened in crypto today (5h ago)",
+   "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security (5h ago)",
+   "US states sue to block CFTC\u2019s new prediction market rule (9h ago)",
+   "Trezor says more data leaked from Skladon, affecting 114K customers (11h ago)",
    "Massachusetts top court upholds ban on Kalshi sports contracts (12h ago)",
    "US regulator kicks off stablecoin licensing under new federal rules (12h ago)",
    "US disrupts Akira ransomware network following $3M USDT seizure (13h ago)",
@@ -158,9 +146,9 @@
   ],
   "macro": [],
   "calendar": [
-   "USD Core PPI m/m in 3.5h, forecast 0.2%, previous 0.3%",
-   "USD PPI m/m in 3.5h, forecast -0.1%, previous 0.3%",
-   "GBP CPI y/y in 21.0h, forecast 3.7%, previous 3.6%"
+   "USD Core PPI m/m in 3.2h, forecast 0.2%, previous 0.3%",
+   "USD PPI m/m in 3.2h, forecast -0.1%, previous 0.3%",
+   "GBP CPI y/y in 20.7h, forecast 3.7%, previous 3.6%"
   ]
  },
  "spend": {
@@ -191,5 +179,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797328468.9389017
+ "last_macro_macro": 1797329750.640584
 }
