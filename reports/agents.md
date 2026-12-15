@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-15 10:40 UTC control: OPENED BI long at 0.000132 (stop 0.0001056, target 0.0001848) - control: frozen v3 rules
+## Run ended 2026-12-15 10:40 UTC
 
