@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -105660.28386266455,
+   "cash": -105709.54839754828,
    "open": [
     {
      "id": 4879,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4885,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "FRENS",
-     "mint": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
-     "side": 1,
-     "opened": 1797318774.857773,
-     "entry": 0.0001032,
-     "stop": 8.256e-05,
-     "target": 0.00014447999999999997,
-     "size": 1937984.496124031,
-     "deadline": 1797325974.8577733,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4887,
      "desk": "control",
      "market": "meme",
@@ -89,18 +74,6 @@
  "runs": 177,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:By7wHAPSZsjCT29UzpuNk73AVUkUhWE9sE5QE7pJesjv": 1797320405.9499147,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797320405.9499147,
-  "seen:E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump": 1797320405.9499147,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797320405.9499147,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797320405.9499147,
-  "seen:6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": 1797320589.7855647,
-  "seen:3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump": 1797320589.7855647,
-  "seen:3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump": 1797320589.7855647,
-  "seen:8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump": 1797320589.7855647,
-  "seen:6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": 1797320589.7855647,
-  "seen:HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump": 1797320772.0685942,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797320772.0685942,
   "seen:HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump": 1797320954.3053544,
   "seen:218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS": 1797320954.3053544,
   "seen:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797320954.3053544,
@@ -111,7 +84,14 @@
   "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797321136.46189,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797321136.46189,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797321136.46189,
-  "control:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797321136.54616
+  "control:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": 1797321136.54616,
+  "seen:By7wHAPSZsjCT29UzpuNk73AVUkUhWE9sE5QE7pJesjv": 1797321320.8369315,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797321320.8369315,
+  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797321320.8369315,
+  "seen:6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump": 1797321503.2074168,
+  "seen:9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump": 1797321503.2074168,
+  "seen:Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH": 1797321503.2074168,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797321685.75886
  },
  "talks": {
   "2026-10-21": 109
@@ -152,7 +132,7 @@
  ],
  "last_review": 1797310547.431095,
  "news": {
-  "t": 1797319689.8037202,
+  "t": 1797320603.2256148,
   "crypto": [
    "Here\u2019s what happened in crypto today (2h ago)",
    "\u2018Rip that bandaid off\u2019: Vitalik Buterin pitches 160-bit Ethereum security (2h ago)",
@@ -161,16 +141,16 @@
    "Massachusetts top court upholds ban on Kalshi sports contracts (9h ago)",
    "US regulator kicks off stablecoin licensing under new federal rules (10h ago)",
    "US disrupts Akira ransomware network following $3M USDT seizure (10h ago)",
-   "Etherscan discloses server breach linked to Microsoft vulnerabilities (11h ago)",
+   "Etherscan discloses server breach linked to Microsoft vulnerabilities (12h ago)",
    "Drift\u2019s $150M recovery plan falls apart as successor exchange shuts down (13h ago)",
    "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks (14h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Unemployment Rate was 0.5h, forecast 4.6%, previous 4.6%",
-   "USD Core PPI m/m in 6.0h, forecast 0.2%, previous 0.3%",
-   "USD PPI m/m in 6.0h, forecast -0.1%, previous 0.3%",
-   "GBP CPI y/y in 23.5h, forecast 3.7%, previous 3.6%"
+   "GBP Unemployment Rate was 0.7h, forecast 4.6%, previous 4.6%",
+   "USD Core PPI m/m in 5.8h, forecast 0.2%, previous 0.3%",
+   "USD PPI m/m in 5.8h, forecast -0.1%, previous 0.3%",
+   "GBP CPI y/y in 23.3h, forecast 3.7%, previous 3.6%"
   ]
  },
  "spend": {
@@ -201,5 +181,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797319505.9682708
+ "last_macro_macro": 1797320785.7767725
 }
