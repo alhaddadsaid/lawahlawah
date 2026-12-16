@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -108146.38857328471,
+   "cash": -108198.6242561041,
    "open": [
     {
      "id": 4923,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4934,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SAKURA ",
-     "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-     "side": 1,
-     "opened": 1797429665.0760992,
-     "entry": 0.0001362,
-     "stop": 0.00010896000000000001,
-     "target": 0.00019067999999999998,
-     "size": 1468428.7812041116,
-     "deadline": 1797436865.0760994,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4935,
      "desk": "control",
      "market": "macro",
@@ -89,26 +74,24 @@
  "runs": 179,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D": 1797430564.1796608,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797430564.1796608,
-  "seen:45sVa4QGxQSjPUi4KcFETNTPY9UXFnMLGAZ3Tqwhpump": 1797430564.1796608,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797430564.1796608,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797430564.1796608,
-  "control:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797430565.076103,
-  "control:GBPUSD": 1797430565.252077,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797430744.8074803,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797430744.8074803,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797430744.8074803,
-  "seen:DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump": 1797430744.8074803,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797430926.5830162,
-  "seen:duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump": 1797430926.5830162,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797430926.5830162,
-  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797430926.5830162,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797430926.5830162,
-  "seen:8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797430926.5830162,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797431106.7457922,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797431106.7457922,
-  "seen:BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": 1797431291.6385827
+  "seen:BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": 1797431291.6385827,
+  "seen:Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D": 1797431472.7963421,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797431472.7963421,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797431472.7963421,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797431653.0781515,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797431653.0781515,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797431653.0781515,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797431653.0781515,
+  "seen:3Fss1H1M51ydVMyQxEjWKHSWogEQskLWSKG1NMnLpump": 1797431653.0781515,
+  "seen:BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump": 1797431835.8439837,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797431835.8439837,
+  "seen:duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump": 1797431835.8439837,
+  "seen:8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797431835.8439837,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797431835.8439837,
+  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797431835.8439837,
+  "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1797432021.3354526,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797432021.3354526,
+  "seen:8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": 1797432021.3354526
  },
  "talks": {
   "2026-10-21": 109
@@ -149,29 +132,29 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797429664.1951241,
+  "t": 1797430572.8124785,
   "crypto": [
-   "Here\u2019s what happened in crypto today (0h ago)",
+   "Here\u2019s what happened in crypto today (1h ago)",
    "Ethereum staking holds up despite 1.5M ETH exit queue: Figment (1h ago)",
    "AI paper claims cryptographic advance, poses no immediate Bitcoin threat (1h ago)",
    "ZKsync votes to end mandatory tokenholder approval for protocol upgrades (4h ago)",
    "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (4h ago)",
-   "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (5h ago)",
+   "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (6h ago)",
    "Zcash updates Zebra, clears key hurdle for quantum-resistant payments (6h ago)",
-   "Crypto insurers could scrutinize post-quantum plans at next renewals (9h ago)",
+   "Crypto insurers could scrutinize post-quantum plans at next renewals (10h ago)",
    "Ava Labs CEO denies promoting prediction markets amid Turkey probe (11h ago)",
    "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says (12h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core Retail Sales m/m was 0.5h, forecast -0.1%, previous 0.6%",
-   "USD Retail Sales m/m was 0.5h, forecast 0.0%, previous 0.2%",
-   "GBP Monetary Policy Summary in 22.0h",
-   "GBP MPC Official Bank Rate Votes in 22.0h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 22.0h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 23.2h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 23.2h",
-   "EUR ECB Press Conference in 23.7h"
+   "USD Core Retail Sales m/m was 0.8h, forecast -0.1%, previous 0.6%",
+   "USD Retail Sales m/m was 0.8h, forecast 0.0%, previous 0.2%",
+   "GBP Monetary Policy Summary in 21.7h",
+   "GBP MPC Official Bank Rate Votes in 21.7h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 21.7h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 23.0h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 23.0h",
+   "EUR ECB Press Conference in 23.5h"
   ]
  },
  "spend": {
@@ -202,5 +185,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797429664.194747
+ "last_macro_macro": 1797430935.8591259
 }
