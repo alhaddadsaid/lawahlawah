@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -108564.94606561396,
+   "cash": -108421.92635114823,
    "open": [
-    {
-     "id": 4935,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": -1,
-     "opened": 1797429665.252073,
-     "entry": 1.276356816291809,
-     "stop": 1.2777894224439348,
-     "target": 1.2742079070636205,
-     "size": 69802.85534277499,
-     "deadline": 1797516065.2520735,
-     "thesis": "control: random direction"
-    },
     {
      "id": 4936,
      "desk": "control",
@@ -89,20 +74,23 @@
  "runs": 179,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump": 1797436590.6100683,
-  "seen:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797436590.6100683,
-  "seen:8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": 1797436590.6100683,
-  "control:8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": 1797436590.706929,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797436775.2543225,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797436956.2646008,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797436956.2646008,
-  "seen:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797436956.2646008,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797437141.5666904,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797437141.5666904,
   "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797437326.447982,
   "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797437326.447982,
   "seen:BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": 1797437326.447982,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797437326.447982
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797437326.447982,
+  "seen:duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump": 1797437510.6411853,
+  "seen:DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump": 1797437510.6411853,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797437510.6411853,
+  "seen:8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797437510.6411853,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797437510.6411853,
+  "seen:BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp": 1797437693.6939714,
+  "seen:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797437877.024192,
+  "seen:EWY4owSJYMpwN33qGDu5gGxpkQkpMJu8ZUsQJaNZG5dv": 1797437877.024192,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797437877.024192,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797438060.6962817,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797438060.6962817,
+  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797438060.6962817,
+  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797438060.6962817
  },
  "talks": {
   "2026-10-21": 109
@@ -143,29 +131,29 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797436056.278432,
+  "t": 1797436977.043737,
   "crypto": [
    "Here\u2019s what happened in crypto today (2h ago)",
    "Ethereum staking holds up despite 1.5M ETH exit queue: Figment (3h ago)",
    "AI paper claims cryptographic advance, poses no immediate Bitcoin threat (3h ago)",
-   "ZKsync votes to end mandatory tokenholder approval for protocol upgrades (5h ago)",
+   "ZKsync votes to end mandatory tokenholder approval for protocol upgrades (6h ago)",
    "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (6h ago)",
    "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (7h ago)",
    "Zcash updates Zebra, clears key hurdle for quantum-resistant payments (8h ago)",
-   "Crypto insurers could scrutinize post-quantum plans at next renewals (11h ago)",
-   "Ava Labs CEO denies promoting prediction markets amid Turkey probe (12h ago)",
+   "Crypto insurers could scrutinize post-quantum plans at next renewals (12h ago)",
+   "Ava Labs CEO denies promoting prediction markets amid Turkey probe (13h ago)",
    "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says (14h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core Retail Sales m/m was 2.3h, forecast -0.1%, previous 0.6%",
-   "USD Retail Sales m/m was 2.3h, forecast 0.0%, previous 0.2%",
-   "GBP Monetary Policy Summary in 20.2h",
-   "GBP MPC Official Bank Rate Votes in 20.2h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 20.2h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 21.5h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 21.5h",
-   "EUR ECB Press Conference in 22.0h"
+   "USD Core Retail Sales m/m was 2.5h, forecast -0.1%, previous 0.6%",
+   "USD Retail Sales m/m was 2.5h, forecast 0.0%, previous 0.2%",
+   "GBP Monetary Policy Summary in 20.0h",
+   "GBP MPC Official Bank Rate Votes in 20.0h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 20.0h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 21.2h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 21.2h",
+   "EUR ECB Press Conference in 21.7h"
   ]
  },
  "spend": {
