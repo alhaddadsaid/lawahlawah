@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -106472.56001395032,
+   "cash": -106490.79041085255,
    "open": [
-    {
-     "id": 4901,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Looksmaxing",
-     "mint": "2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump",
-     "side": 1,
-     "opened": 1797382852.4353344,
-     "entry": 0.0001033,
-     "stop": 8.264000000000002e-05,
-     "target": 0.00014462,
-     "size": 1936108.422071636,
-     "deadline": 1797390052.4353347,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4903,
      "desk": "control",
@@ -81,32 +66,47 @@
      "size": 938967.1361502347,
      "deadline": 1797396434.0283353,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4908,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "GIVEMAS",
+     "mint": "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump",
+     "side": 1,
+     "opened": 1797390152.38874,
+     "entry": 8.351e-05,
+     "stop": 6.6808e-05,
+     "target": 0.000116914,
+     "size": 2394922.7637408692,
+     "deadline": 1797397352.38874,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4908,
+ "next_id": 4909,
  "runs": 178,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797389587.5312982,
-  "seen:8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump": 1797389587.5312982,
-  "seen:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797389587.5312982,
-  "seen:DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump": 1797389770.9360008,
-  "seen:AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc": 1797389770.9360008,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797389770.9360008,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797389770.9360008,
-  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797389949.6979249,
-  "seen:8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797389949.6979249,
-  "seen:9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump": 1797390133.335598,
-  "seen:3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump": 1797390133.335598,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797390133.335598,
-  "control:DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump": 1797390134.0283382,
   "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797390318.3421583,
   "seen:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797390318.3421583,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797390318.3421583,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797390318.3421583,
-  "seen:2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump": 1797390318.3421583
+  "seen:2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump": 1797390318.3421583,
+  "seen:eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump": 1797390498.9181528,
+  "seen:8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump": 1797390498.9181528,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797390498.9181528,
+  "seen:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797390498.9181528,
+  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797390498.9181528,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797390683.1978402,
+  "seen:DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump": 1797390867.35571,
+  "seen:5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": 1797390867.35571,
+  "seen:3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump": 1797391051.8372765,
+  "seen:9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump": 1797391051.8372765,
+  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797391051.8372765,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797391051.8372765,
+  "control:8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump": 1797391052.388743
  },
  "talks": {
   "2026-10-21": 109
@@ -147,24 +147,24 @@
  ],
  "last_review": 1797310547.431095,
  "news": {
-  "t": 1797389233.351477,
+  "t": 1797390151.8533666,
   "crypto": [
    "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says (1h ago)",
-   "Here\u2019s what happened in crypto today (4h ago)",
+   "Here\u2019s what happened in crypto today (5h ago)",
    "Bitcoin dormant for 15 years moves at record pace: Galaxy (5h ago)",
    "WisdomTree secures SEC relief for tokenized ETF shares (5h ago)",
    "Aave proposal seeks to scale back token borrowing as risks outweigh revenue (6h ago)",
    "Bank of England lays out final terms for sterling stablecoins (6h ago)",
    "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal (8h ago)",
-   "US stablecoin rules could push Circle and SoFi toward Treasurys (8h ago)",
+   "US stablecoin rules could push Circle and SoFi toward Treasurys (9h ago)",
    "US producer prices fall less than expected as Bitcoin slides to $44K (9h ago)",
    "Google Cloud shuts down blockchain node services amid institutional push (9h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP CPI y/y in 4.2h, forecast 3.7%, previous 3.6%",
-   "USD Core Retail Sales m/m in 10.7h, forecast -0.1%, previous 0.6%",
-   "USD Retail Sales m/m in 10.7h, forecast 0.0%, previous 0.2%"
+   "GBP CPI y/y in 4.0h, forecast 3.7%, previous 3.6%",
+   "USD Core Retail Sales m/m in 10.5h, forecast -0.1%, previous 0.6%",
+   "USD Retail Sales m/m in 10.5h, forecast 0.0%, previous 0.2%"
   ]
  },
  "spend": {
