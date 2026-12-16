@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -106947.49080440735,
+   "cash": -107040.18673074106,
    "open": [
     {
      "id": 4910,
@@ -51,23 +51,29 @@
      "size": 1953125.0,
      "deadline": 1797408307.6703975,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4919,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "HAMX",
+     "mint": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump",
+     "side": 1,
+     "opened": 1797401470.1750903,
+     "entry": 5.619e-05,
+     "stop": 4.4952000000000006e-05,
+     "target": 7.8666e-05,
+     "size": 3559352.197899982,
+     "deadline": 1797408670.1750908,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4918,
+ "next_id": 4920,
  "runs": 178,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797401284.1827934,
-  "seen:9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump": 1797401284.1827934,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797401284.1827934,
-  "control:CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump": 1797401284.7617078,
-  "seen:3EBjbDhAVztZU4cRMb45ESRVYk46UswtdSjrdEAp9C5W": 1797401466.6174436,
-  "seen:3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump": 1797401466.6174436,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797401466.6174436,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797401466.6174436,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797401646.9612865,
   "seen:8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797401827.5969577,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797401827.5969577,
   "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797401827.5969577,
@@ -77,7 +83,17 @@
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797402007.6105292,
   "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797402007.6105292,
   "seen:jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump": 1797402007.6105292,
-  "control:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797402007.6704
+  "control:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797402007.6704,
+  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1797402189.5332878,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797402189.5332878,
+  "control:3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump": 1797402190.1304543,
+  "seen:3EBjbDhAVztZU4cRMb45ESRVYk46UswtdSjrdEAp9C5W": 1797402370.1095598,
+  "seen:3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump": 1797402370.1095598,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797402370.1095598,
+  "seen:Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": 1797402370.1095598,
+  "control:Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": 1797402370.1750937,
+  "seen:6jY4YLFEAqrUFqaQW4iaHN2UMz8XhdMethcpFm7wRcv3": 1797402550.2171164,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797402550.2171164
  },
  "talks": {
   "2026-10-21": 109
@@ -118,12 +134,12 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797400384.1990423,
+  "t": 1797401289.5494459,
   "crypto": [
-   "Crypto insurers could scrutinize post-quantum plans at next renewals (1h ago)",
-   "Ava Labs CEO denies promoting prediction markets amid Turkey probe (2h ago)",
+   "Here\u2019s what happened in crypto today (0h ago)",
+   "Crypto insurers could scrutinize post-quantum plans at next renewals (2h ago)",
+   "Ava Labs CEO denies promoting prediction markets amid Turkey probe (3h ago)",
    "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says (4h ago)",
-   "Here\u2019s what happened in crypto today (7h ago)",
    "Bitcoin dormant for 15 years moves at record pace: Galaxy (8h ago)",
    "WisdomTree secures SEC relief for tokenized ETF shares (8h ago)",
    "Aave proposal seeks to scale back token borrowing as risks outweigh revenue (9h ago)",
@@ -133,9 +149,9 @@
   ],
   "macro": [],
   "calendar": [
-   "GBP CPI y/y in 1.1h, forecast 3.7%, previous 3.6%",
-   "USD Core Retail Sales m/m in 7.6h, forecast -0.1%, previous 0.6%",
-   "USD Retail Sales m/m in 7.6h, forecast 0.0%, previous 0.2%"
+   "GBP CPI y/y in 0.9h, forecast 3.7%, previous 3.6%",
+   "USD Core Retail Sales m/m in 7.4h, forecast -0.1%, previous 0.6%",
+   "USD Retail Sales m/m in 7.4h, forecast 0.0%, previous 0.2%"
   ]
  },
  "spend": {
