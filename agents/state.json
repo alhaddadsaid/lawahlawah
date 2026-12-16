@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -108092.29904369442,
+   "cash": -108146.38857328471,
    "open": [
     {
      "id": 4923,
@@ -53,52 +53,67 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4933,
+     "id": 4934,
      "desk": "control",
      "market": "meme",
      "symbol": "SAKURA ",
      "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
      "side": 1,
-     "opened": 1797428752.429148,
-     "entry": 0.0001318,
-     "stop": 0.00010544000000000001,
-     "target": 0.00018452,
-     "size": 1517450.6828528072,
-     "deadline": 1797435952.4291482,
+     "opened": 1797429665.0760992,
+     "entry": 0.0001362,
+     "stop": 0.00010896000000000001,
+     "target": 0.00019067999999999998,
+     "size": 1468428.7812041116,
+     "deadline": 1797436865.0760994,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4935,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "GBPUSD",
+     "mint": "",
+     "side": -1,
+     "opened": 1797429665.252073,
+     "entry": 1.276356816291809,
+     "stop": 1.2777894224439348,
+     "target": 1.2742079070636205,
+     "size": 69802.85534277499,
+     "deadline": 1797516065.2520735,
+     "thesis": "control: random direction"
     }
    ]
   }
  },
- "next_id": 4934,
+ "next_id": 4936,
  "runs": 179,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D": 1797429102.0035655,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797429102.0035655,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797429102.0035655,
-  "seen:duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump": 1797429102.0035655,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797429286.277608,
-  "seen:8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump": 1797429286.277608,
-  "seen:8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797429470.6127715,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797429470.6127715,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797429470.6127715,
-  "seen:8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": 1797429470.6127715,
-  "seen:ATLASXmbPQxBUYbxPsV97usA3fPQYEqzQBUHgiFCUsXx": 1797429470.6127715,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797429651.8847852,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797429651.8847852,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797429651.8847852,
-  "seen:45sVa4QGxQSjPUi4KcFETNTPY9UXFnMLGAZ3Tqwhpump": 1797429651.8847852,
-  "control:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797429652.4291518,
   "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1797429831.1089308,
   "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797429831.1089308,
-  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797429831.1089308
+  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797429831.1089308,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797430014.791398,
+  "seen:duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump": 1797430014.791398,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797430014.791398,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797430014.791398,
+  "seen:3Fss1H1M51ydVMyQxEjWKHSWogEQskLWSKG1NMnLpump": 1797430014.791398,
+  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797430199.176908,
+  "seen:8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump": 1797430199.176908,
+  "seen:BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump": 1797430380.4166524,
+  "seen:GpXKFmoAkQpgLH8Srsin1syTQJUHsHyNkggcH5gYpump": 1797430380.4166524,
+  "seen:Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D": 1797430564.1796608,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797430564.1796608,
+  "seen:45sVa4QGxQSjPUi4KcFETNTPY9UXFnMLGAZ3Tqwhpump": 1797430564.1796608,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797430564.1796608,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797430564.1796608,
+  "control:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797430565.076103,
+  "control:GBPUSD": 1797430565.252077
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499285,
+ "ctrl_macro_hour": 499286,
  "team": [
   {
    "name": "Lead",
@@ -133,29 +148,29 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797428751.8985476,
+  "t": 1797429664.1951241,
   "crypto": [
+   "Here\u2019s what happened in crypto today (0h ago)",
    "Ethereum staking holds up despite 1.5M ETH exit queue: Figment (1h ago)",
    "AI paper claims cryptographic advance, poses no immediate Bitcoin threat (1h ago)",
-   "ZKsync votes to end mandatory tokenholder approval for protocol upgrades (3h ago)",
+   "ZKsync votes to end mandatory tokenholder approval for protocol upgrades (4h ago)",
    "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (4h ago)",
    "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (5h ago)",
    "Zcash updates Zebra, clears key hurdle for quantum-resistant payments (6h ago)",
-   "Here\u2019s what happened in crypto today (8h ago)",
    "Crypto insurers could scrutinize post-quantum plans at next renewals (9h ago)",
-   "Ava Labs CEO denies promoting prediction markets amid Turkey probe (10h ago)",
+   "Ava Labs CEO denies promoting prediction markets amid Turkey probe (11h ago)",
    "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says (12h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core Retail Sales m/m was 0.3h, forecast -0.1%, previous 0.6%",
-   "USD Retail Sales m/m was 0.3h, forecast 0.0%, previous 0.2%",
-   "GBP Monetary Policy Summary in 22.2h",
-   "GBP MPC Official Bank Rate Votes in 22.2h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 22.2h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 23.5h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 23.5h",
-   "EUR ECB Press Conference in 24.0h"
+   "USD Core Retail Sales m/m was 0.5h, forecast -0.1%, previous 0.6%",
+   "USD Retail Sales m/m was 0.5h, forecast 0.0%, previous 0.2%",
+   "GBP Monetary Policy Summary in 22.0h",
+   "GBP MPC Official Bank Rate Votes in 22.0h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 22.0h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 23.2h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 23.2h",
+   "EUR ECB Press Conference in 23.7h"
   ]
  },
  "spend": {
@@ -186,5 +201,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797428386.2910821
+ "last_macro_macro": 1797429664.194747
 }
