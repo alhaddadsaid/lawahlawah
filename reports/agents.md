@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-16 06:45 UTC. Runs so far: 178. Model: claude-haiku-5-5.
+Updated 2026-12-16 12:20 UTC. Runs so far: 179. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4794 | 31 | -116709.35 | -162885.98 |
-| control | macro | 105 | 47 | -245.43 | -747.04 |
-| control | all | 4899 | 32 | -116954.78 | -163633.02 |
+| control | meme | 4797 | 31 | -116752.36 | -162958.65 |
+| control | macro | 106 | 46 | -1034.71 | -1542.56 |
+| control | all | 4903 | 32 | -117787.07 | -164501.21 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: GBPUSD long at 1.28231, stop 1.28135, target 1.28376, opened 2026-12-16 04:00 UTC
-- control: Chud long at 0.0004521, stop 0.00036168, target 0.00063294, opened 2026-12-16 05:37 UTC
-- control: HAMX long at 5.619e-05, stop 4.4952e-05, target 7.8666e-05, opened 2026-12-16 06:11 UTC
-- control: Punch long at 0.00119, stop 0.000952, target 0.001666, opened 2026-12-16 06:41 UTC
+- control: EURUSD long at 1.07055, stop 1.06973, target 1.07178, opened 2026-12-16 12:14 UTC
+- control: TITS long at 5.464e-05, stop 4.3712e-05, target 7.6496e-05, opened 2026-12-16 12:20 UTC
 
 ## Team
 
@@ -33,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-16 06:45 UTC
+- 2026-12-16 12:20 UTC control: OPENED TITS long at 5.464e-05 (stop 4.3712e-05, target 7.6496e-05) - control: frozen v3 rules
 
