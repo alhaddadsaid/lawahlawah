@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-16 03:02 UTC. Runs so far: 178. Model: claude-haiku-5-5.
+Updated 2026-12-16 03:11 UTC. Runs so far: 178. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4779 | 31 | -116245.48 | -162280.16 |
+| control | meme | 4781 | 31 | -116296.9 | -162350.78 |
 | control | macro | 105 | 47 | -245.43 | -747.04 |
-| control | all | 4884 | 32 | -116490.91 | -163027.2 |
+| control | all | 4886 | 32 | -116542.33 | -163097.82 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Zach long at 0.0001524, stop 0.00012192, target 0.00021336, opened 2026-12-16 01:06 UTC
-- control: HAMX long at 8.536e-05, stop 6.8288e-05, target 0.000119504, opened 2026-12-16 01:09 UTC
 - control: Singularity long at 0.0001076, stop 8.608e-05, target 0.00015064, opened 2026-12-16 01:43 UTC
 - control: Albert long at 0.000213, stop 0.0001704, target 0.0002982, opened 2026-12-16 02:47 UTC
 - control: GIVEMAS long at 8.351e-05, stop 6.6808e-05, target 0.000116914, opened 2026-12-16 03:02 UTC
+- control: Zach long at 0.0001366, stop 0.00010928, target 0.00019124, opened 2026-12-16 03:11 UTC
 
 ## Team
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-16 03:02 UTC control: OPENED GIVEMAS long at 8.351e-05 (stop 6.6808e-05, target 0.000116914) - control: frozen v3 rules
+- 2026-12-16 03:11 UTC control: OPENED Zach long at 0.0001366 (stop 0.00010928, target 0.00019124) - control: frozen v3 rules
 
