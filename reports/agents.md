@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-15 10:40 UTC. Runs so far: 177. Model: claude-haiku-5-5.
+Updated 2026-12-16 01:09 UTC. Runs so far: 178. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4772 | 31 | -115818.8 | -161792.63 |
+| control | meme | 4776 | 31 | -116240.79 | -162244.82 |
 | control | macro | 104 | 47 | -140.49 | -638.45 |
-| control | all | 4876 | 32 | -115959.29 | -162431.08 |
+| control | all | 4880 | 32 | -116381.28 | -162883.27 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GOLD long at 3721.2, stop 3707.48, target 3741.78, opened 2026-12-15 06:02 UTC
-- control: BAGSPAY long at 0.0003914, stop 0.00031312, target 0.00054796, opened 2026-12-15 09:05 UTC
-- control: Poppy long at 0.0001499, stop 0.00011992, target 0.00020986, opened 2026-12-15 10:28 UTC
-- control: LUCI long at 0.0001016, stop 8.128e-05, target 0.00014224, opened 2026-12-15 10:37 UTC
-- control: BI long at 0.000132, stop 0.0001056, target 0.0001848, opened 2026-12-15 10:40 UTC
+- control: Looksmaxing long at 0.0001033, stop 8.264e-05, target 0.00014462, opened 2026-12-16 01:00 UTC
+- control: Albert long at 0.0001769, stop 0.00014152, target 0.00024766, opened 2026-12-16 01:03 UTC
+- control: Zach long at 0.0001524, stop 0.00012192, target 0.00021336, opened 2026-12-16 01:06 UTC
+- control: HAMX long at 8.536e-05, stop 6.8288e-05, target 0.000119504, opened 2026-12-16 01:09 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-15 10:40 UTC
+- 2026-12-16 01:09 UTC control: OPENED HAMX long at 8.536e-05 (stop 6.8288e-05, target 0.000119504) - control: frozen v3 rules
 
