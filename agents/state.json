@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -108649.78131508805,
+   "cash": -108631.44377153405,
    "open": [
     {
      "id": 4948,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4955,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BEANIE",
-     "mint": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
-     "side": 1,
-     "opened": 1797464068.3905096,
-     "entry": 6.888e-05,
-     "stop": 5.5104000000000006e-05,
-     "target": 9.6432e-05,
-     "size": 2903600.464576074,
-     "deadline": 1797471268.3905098,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4956,
      "desk": "control",
      "market": "meme",
@@ -66,21 +51,6 @@
      "size": 204310.96128307283,
      "deadline": 1797471819.266271,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4957,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SHIBU",
-     "mint": "7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump",
-     "side": 1,
-     "opened": 1797464987.2690475,
-     "entry": 8.622e-05,
-     "stop": 6.8976e-05,
-     "target": 0.000120708,
-     "size": 2319647.413593134,
-     "deadline": 1797472187.2690477,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,13 +59,6 @@
  "runs": 180,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": 1797465152.7711012,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797465152.7711012,
-  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797465152.7711012,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797465152.7711012,
-  "seen:7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump": 1797465334.1038485,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797465334.1038485,
-  "seen:7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump": 1797465334.1038485,
   "seen:FggbkfxxsbWyuwsfkyZvxhrnyXHF58J8ixiYEtxhpump": 1797465519.1901267,
   "seen:H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump": 1797465519.1901267,
   "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797465519.1901267,
@@ -107,7 +70,16 @@
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797465703.210453,
   "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797465703.210453,
   "seen:9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797465887.180602,
-  "control:7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump": 1797465887.2690513
+  "control:7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump": 1797465887.2690513,
+  "seen:76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump": 1797466068.1866906,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797466068.1866906,
+  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797466068.1866906,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797466068.1866906,
+  "seen:Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D": 1797466251.9132981,
+  "seen:7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump": 1797466251.9132981,
+  "seen:5C9HX4KyapFyGPaSvLhvwUbn5b1fGsj6K94kWCmWpump": 1797466251.9132981,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797466251.9132981,
+  "seen:7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump": 1797466251.9132981
  },
  "talks": {
   "2026-10-21": 109
@@ -148,27 +120,27 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797464434.1195657,
+  "t": 1797465351.9289546,
   "crypto": [
-   "Here\u2019s what happened in crypto today (1h ago)",
+   "Here\u2019s what happened in crypto today (2h ago)",
    "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (2h ago)",
-   "Commodity markets split on 24/7 trading as crypto platforms gain ground (2h ago)",
-   "Drift Foundation says recovery efforts will continue despite Velocity closure (3h ago)",
+   "Commodity markets split on 24/7 trading as crypto platforms gain ground (3h ago)",
+   "Drift Foundation says recovery efforts will continue despite Velocity closure (4h ago)",
    "Gemini seeks $50M debt raise, flags potential Bitcoin sales (5h ago)",
-   "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (5h ago)",
-   "Bitcoin sinks below $43K as investors pull $780M from ETFs (7h ago)",
-   "Ethereum staking holds up despite 1.5M ETH exit queue: Figment (10h ago)",
+   "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (6h ago)",
+   "Bitcoin sinks below $43K as investors pull $780M from ETFs (8h ago)",
+   "Ethereum staking holds up despite 1.5M ETH exit queue: Figment (11h ago)",
    "AI paper claims cryptographic advance, poses no immediate Bitcoin threat (11h ago)",
    "ZKsync votes to end mandatory tokenholder approval for protocol upgrades (13h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Monetary Policy Summary in 12.3h",
-   "GBP MPC Official Bank Rate Votes in 12.3h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 12.3h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 13.6h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 13.6h",
-   "EUR ECB Press Conference in 14.1h"
+   "GBP Monetary Policy Summary in 12.1h",
+   "GBP MPC Official Bank Rate Votes in 12.1h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 12.1h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 13.3h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 13.3h",
+   "EUR ECB Press Conference in 13.8h"
   ]
  },
  "spend": {
