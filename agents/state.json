@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -107897.47193879036,
+   "cash": -107960.00025324739,
    "open": [
     {
      "id": 4923,
@@ -36,33 +36,51 @@
      "size": 180180.18018018018,
      "deadline": 1797432107.5229092,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4928,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Matrioshka",
+     "mint": "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump",
+     "side": 1,
+     "opened": 1797425640.8675709,
+     "entry": 9.398e-05,
+     "stop": 7.518400000000002e-05,
+     "target": 0.000131572,
+     "size": 2128112.3643328366,
+     "deadline": 1797432840.8675709,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4927,
+ "next_id": 4929,
  "runs": 179,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797425073.4782317,
-  "seen:9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797425073.4782317,
-  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797425073.4782317,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797425073.4782317,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797425073.4782317,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797425073.4782317,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797425073.4782317,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797425256.0955932,
-  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797425256.0955932,
-  "seen:duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump": 1797425440.694279,
-  "seen:BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": 1797425440.694279,
-  "seen:2e7K6UZ1nqWwygrDvsJLkeg3jyQ6tyMf5X7f2ka9pump": 1797425440.694279,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797425440.694279,
-  "control:2e7K6UZ1nqWwygrDvsJLkeg3jyQ6tyMf5X7f2ka9pump": 1797425440.8729625,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797425624.1456056,
-  "seen:8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": 1797425624.1456056,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797425807.4413595,
   "seen:8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": 1797425807.4413595,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797425807.5229123
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797425807.5229123,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797425988.365207,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797425988.365207,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797425988.365207,
+  "seen:9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797425988.365207,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797425988.365207,
+  "seen:G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": 1797425988.365207,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797425988.365207,
+  "control:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797425988.751942,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797426172.5543664,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797426172.5543664,
+  "seen:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797426172.5543664,
+  "seen:4dHeKKnwG4ucq7aMc9WgxNqByzeSx4nZR1fU2SKPDVtb": 1797426356.582611,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797426356.582611,
+  "seen:duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump": 1797426356.582611,
+  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797426540.792359,
+  "seen:8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump": 1797426540.792359,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797426540.792359,
+  "seen:5yAoDHwF67QEb7LVQhjBqmbQz3YFgx9CHaabE5miq4GW": 1797426540.792359,
+  "control:9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797426540.8675745
  },
  "talks": {
   "2026-10-21": 109
@@ -103,26 +121,26 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797424173.4928226,
+  "t": 1797425088.38526,
   "crypto": [
    "ZKsync votes to end mandatory tokenholder approval for protocol upgrades (2h ago)",
-   "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (2h ago)",
+   "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns (3h ago)",
    "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says (4h ago)",
-   "Zcash updates Zebra, clears key hurdle for quantum-resistant payments (4h ago)",
+   "Zcash updates Zebra, clears key hurdle for quantum-resistant payments (5h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
    "Crypto insurers could scrutinize post-quantum plans at next renewals (8h ago)",
    "Ava Labs CEO denies promoting prediction markets amid Turkey probe (9h ago)",
    "Rushing to quantum-safe wallets isn\u2019t worth the risk, Ethereum dev says (11h ago)",
-   "Bitcoin dormant for 15 years moves at record pace: Galaxy (14h ago)",
+   "Bitcoin dormant for 15 years moves at record pace: Galaxy (15h ago)",
    "WisdomTree secures SEC relief for tokenized ETF shares (15h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core Retail Sales m/m in 1.0h, forecast -0.1%, previous 0.6%",
-   "USD Retail Sales m/m in 1.0h, forecast 0.0%, previous 0.2%",
-   "GBP Monetary Policy Summary in 23.5h",
-   "GBP MPC Official Bank Rate Votes in 23.5h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 23.5h, forecast 4.25%, previous 4.00%"
+   "USD Core Retail Sales m/m in 0.8h, forecast -0.1%, previous 0.6%",
+   "USD Retail Sales m/m in 0.8h, forecast 0.0%, previous 0.2%",
+   "GBP Monetary Policy Summary in 23.3h",
+   "GBP MPC Official Bank Rate Votes in 23.3h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 23.3h, forecast 4.25%, previous 4.00%"
   ]
  },
  "spend": {
