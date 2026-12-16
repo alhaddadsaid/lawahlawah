@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-16 16:33 UTC. Runs so far: 179. Model: claude-haiku-5-5.
+Updated 2026-12-16 16:47 UTC. Runs so far: 179. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4810 | 31 | -117342.56 | -163667.03 |
+| control | meme | 4811 | 31 | -117274.56 | -163611.03 |
 | control | macro | 108 | 46 | -1011.5 | -1529.61 |
-| control | all | 4918 | 32 | -118354.06 | -165196.64 |
+| control | all | 4919 | 32 | -118286.06 | -165140.64 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: paws long at 0.0002198, stop 0.00017584, target 0.00030772, opened 2026-12-16 15:04 UTC
 - control: Rizzmas long at 7.281e-07, stop 5.8248e-07, target 1.01934e-06, opened 2026-12-16 15:13 UTC
 - control: Punch long at 0.0009566, stop 0.00076528, target 0.00133924, opened 2026-12-16 15:32 UTC
-- control: TETSUO long at 0.0002003, stop 0.00016024, target 0.00028042, opened 2026-12-16 15:41 UTC
 
 ## Team
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Punch REJECTED by guardrails: Punch already open
+- control: CLOSED TETSUO (target) P&L $68.0 normal, $56.0 pessimistic
 
