@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -108473.95172493528,
+   "cash": -108486.88712113013,
    "open": [
-    {
-     "id": 4938,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Punch",
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "side": 1,
-     "opened": 1797435141.1481087,
-     "entry": 0.0009566,
-     "stop": 0.00076528,
-     "target": 0.00133924,
-     "size": 209073.8030524775,
-     "deadline": 1797442341.148109,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4943,
      "desk": "control",
@@ -51,22 +36,29 @@
      "size": 1454545.4545454544,
      "deadline": 1797448571.7477329,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4946,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Punch",
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "side": 1,
+     "opened": 1797442463.7101393,
+     "entry": 0.0009269,
+     "stop": 0.0007415200000000001,
+     "target": 0.00129766,
+     "size": 215773.00679684972,
+     "deadline": 1797449663.7101398,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4946,
+ "next_id": 4947,
  "runs": 179,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump": 1797442271.6722174,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797442271.6722174,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797442271.6722174,
-  "control:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797442271.7477376,
-  "seen:6dvHmN7PLNzPoFfMnBueSvtE9PSE5SDTsWiUhDPZpump": 1797442452.0916336,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797442452.0916336,
-  "seen:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797442452.0916336,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797442452.0916336,
   "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797442634.5084085,
   "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1797442634.5084085,
   "seen:6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump": 1797442817.005463,
@@ -76,7 +68,14 @@
   "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797443000.3567572,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797443000.3567572,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797443000.3567572,
-  "seen:8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": 1797443000.3567572
+  "seen:8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": 1797443000.3567572,
+  "seen:482yDSYQ6TqDL45J5ut94CZRe2LGh688qvKKjGWNpump": 1797443180.1443717,
+  "seen:52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump": 1797443180.1443717,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797443180.1443717,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797443180.1443717,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797443362.85145,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797443362.85145,
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797443363.7101433
  },
  "talks": {
   "2026-10-21": 109
@@ -117,7 +116,7 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797441552.1057606,
+  "t": 1797442462.865332,
   "crypto": [
    "Bitcoin sinks below $43K as investors pull $780M from ETFs (1h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
@@ -132,12 +131,12 @@
   ],
   "macro": [],
   "calendar": [
-   "GBP Monetary Policy Summary in 18.7h",
-   "GBP MPC Official Bank Rate Votes in 18.7h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 18.7h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 19.9h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 19.9h",
-   "EUR ECB Press Conference in 20.4h"
+   "GBP Monetary Policy Summary in 18.4h",
+   "GBP MPC Official Bank Rate Votes in 18.4h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 18.4h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 19.7h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 19.7h",
+   "EUR ECB Press Conference in 20.2h"
   ]
  },
  "spend": {
@@ -168,5 +167,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797441186.793245
+ "last_macro_macro": 1797442462.8649664
 }
