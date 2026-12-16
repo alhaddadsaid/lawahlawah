@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-16 01:31 UTC. Runs so far: 178. Model: claude-haiku-5-5.
+Updated 2026-12-16 01:40 UTC. Runs so far: 178. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -10,14 +10,13 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
 | control | meme | 4776 | 31 | -116240.79 | -162244.82 |
-| control | macro | 104 | 47 | -140.49 | -638.45 |
-| control | all | 4880 | 32 | -116381.28 | -162883.27 |
+| control | macro | 105 | 47 | -245.43 | -747.04 |
+| control | all | 4881 | 32 | -116486.22 | -162991.86 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: GOLD long at 3721.2, stop 3707.48, target 3741.78, opened 2026-12-15 06:02 UTC
 - control: Looksmaxing long at 0.0001033, stop 8.264e-05, target 0.00014462, opened 2026-12-16 01:00 UTC
 - control: Albert long at 0.0001769, stop 0.00014152, target 0.00024766, opened 2026-12-16 01:03 UTC
 - control: Zach long at 0.0001524, stop 0.00012192, target 0.00021336, opened 2026-12-16 01:06 UTC
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order ∅ REJECTED by guardrails: desk already has the maximum open positions
+- control: order Zach REJECTED by guardrails: Zach already open
 
