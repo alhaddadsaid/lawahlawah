@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -108840.09714200419,
+   "cash": -108810.6086242589,
    "open": [
-    {
-     "id": 4961,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "DOOMSDAY",
-     "mint": "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump",
-     "side": 1,
-     "opened": 1797469017.928269,
-     "entry": 0.0002874,
-     "stop": 0.00022992,
-     "target": 0.00040235999999999994,
-     "size": 695894.2240779402,
-     "deadline": 1797476217.9282691,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4963,
      "desk": "control",
@@ -89,23 +74,20 @@
  "runs": 180,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump": 1797476151.1266925,
-  "seen:GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH": 1797476151.1266925,
-  "seen:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": 1797476151.1266925,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797476151.1266925,
-  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797476331.9925802,
-  "seen:9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump": 1797476331.9925802,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797476331.9925802,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797476331.9925802,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797476331.9925802,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797476516.6616168,
-  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797476516.6616168,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797476516.6616168,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797476699.4910789,
   "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797476699.4910789,
   "seen:52a6B3qpwGN9daQBTu8kvbXQVgThuiGMJE1mmCEgpump": 1797476881.6923418,
   "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797476881.6923418,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797476881.6923418
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797476881.6923418,
+  "seen:A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump": 1797477066.6807632,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797477066.6807632,
+  "seen:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": 1797477066.6807632,
+  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797477248.9265795,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797477248.9265795,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797477248.9265795,
+  "seen:9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump": 1797477433.9812813,
+  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797477433.9812813,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797477433.9812813
  },
  "talks": {
   "2026-10-21": 109
@@ -146,27 +128,27 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797475432.0085087,
+  "t": 1797476348.942678,
   "crypto": [
    "SEC staff says certain DeFi lending activities don\u2019t require registration (2h ago)",
    "Robinhood joins crypto firms seeking US national bank charters (3h ago)",
-   "Here\u2019s what happened in crypto today (4h ago)",
+   "Here\u2019s what happened in crypto today (5h ago)",
    "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (5h ago)",
-   "Commodity markets split on 24/7 trading as crypto platforms gain ground (5h ago)",
-   "Drift Foundation says recovery efforts will continue despite Velocity closure (6h ago)",
+   "Commodity markets split on 24/7 trading as crypto platforms gain ground (6h ago)",
+   "Drift Foundation says recovery efforts will continue despite Velocity closure (7h ago)",
    "Gemini seeks $50M debt raise, flags potential Bitcoin sales (8h ago)",
-   "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (8h ago)",
-   "Bitcoin sinks below $43K as investors pull $780M from ETFs (10h ago)",
-   "Ethereum staking holds up despite 1.5M ETH exit queue: Figment (13h ago)"
+   "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (9h ago)",
+   "Bitcoin sinks below $43K as investors pull $780M from ETFs (11h ago)",
+   "Ethereum staking holds up despite 1.5M ETH exit queue: Figment (14h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Monetary Policy Summary in 9.3h",
-   "GBP MPC Official Bank Rate Votes in 9.3h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 9.3h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 10.5h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 10.5h",
-   "EUR ECB Press Conference in 11.0h"
+   "GBP Monetary Policy Summary in 9.0h",
+   "GBP MPC Official Bank Rate Votes in 9.0h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 9.0h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 10.3h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 10.3h",
+   "EUR ECB Press Conference in 10.8h"
   ]
  },
  "spend": {
@@ -197,5 +179,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797475067.2023444
+ "last_macro_macro": 1797476348.9422877
 }
