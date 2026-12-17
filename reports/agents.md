@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-17 04:03 UTC. Runs so far: 181. Model: claude-haiku-5-5.
+Updated 2026-12-17 04:09 UTC. Runs so far: 181. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4841 | 31 | -117814.0 | -164444.37 |
+| control | meme | 4843 | 31 | -117800.49 | -164451.72 |
 | control | macro | 109 | 46 | -1124.5 | -1647.28 |
-| control | all | 4950 | 32 | -118938.5 | -166091.65 |
+| control | all | 4952 | 32 | -118924.99 | -166099.0 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GOLD long at 3684, stop 3666.91, target 3709.63, opened 2026-12-17 02:01 UTC
-- control: POICHONK long at 0.0001981, stop 0.00015848, target 0.00027734, opened 2026-12-17 03:51 UTC
-- control: JIMMY long at 0.000205, stop 0.000164, target 0.000287, opened 2026-12-17 03:57 UTC
 - control: BI long at 0.0001697, stop 0.00013576, target 0.00023758, opened 2026-12-17 04:00 UTC
 - control: BROK long at 0.000175, stop 0.00014, target 0.000245, opened 2026-12-17 04:03 UTC
+- control: POICHONK long at 0.0001529, stop 0.00012232, target 0.00021406, opened 2026-12-17 04:09 UTC
 
 ## Team
 
@@ -34,6 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- 2026-12-17 04:03 UTC control: OPENED BROK long at 0.000175 (stop 0.00014, target 0.000245) - control: frozen v3 rules
+- 2026-12-17 04:09 UTC control: OPENED POICHONK long at 0.0001529 (stop 0.00012232, target 0.00021406) - control: frozen v3 rules
 
