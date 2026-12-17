@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-17 03:32 UTC. Runs so far: 181. Model: claude-haiku-5-5.
+Updated 2026-12-17 03:42 UTC. Runs so far: 181. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4837 | 31 | -117705.44 | -164297.56 |
+| control | meme | 4838 | 31 | -117761.14 | -164362.09 |
 | control | macro | 109 | 46 | -1124.5 | -1647.28 |
-| control | all | 4946 | 32 | -118829.94 | -165944.84 |
+| control | all | 4947 | 32 | -118885.64 | -166009.37 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: Punch long at 0.001024, stop 0.0008192, target 0.0014336, opened 2026-12-17 01:58 UTC
 - control: GOLD long at 3684, stop 3666.91, target 3709.63, opened 2026-12-17 02:01 UTC
 - control: DOOMSDAY long at 0.0003286, stop 0.00026288, target 0.00046004, opened 2026-12-17 03:14 UTC
-- control: Pablo long at 5.628e-05, stop 4.5024e-05, target 7.8792e-05, opened 2026-12-17 03:26 UTC
 
 ## Team
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order JIMMY REJECTED by guardrails: desk already has the maximum open positions
+- team: model call failed:  HTTP 401: invalid x-api-key
 
