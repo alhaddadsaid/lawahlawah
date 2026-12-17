@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -108743.56507188654,
+   "cash": -108796.07348744081,
    "open": [
     {
      "id": 4948,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 4962,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "whale",
-     "mint": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump",
-     "side": 1,
-     "opened": 1797469748.8940022,
-     "entry": 8.615e-05,
-     "stop": 6.892e-05,
-     "target": 0.00012060999999999999,
-     "size": 2321532.211259431,
-     "deadline": 1797476948.8940024,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4963,
      "desk": "control",
      "market": "meme",
@@ -81,31 +66,48 @@
      "size": 1473839.3515106854,
      "deadline": 1797477133.5574489,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4964,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "whale",
+     "mint": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump",
+     "side": 1,
+     "opened": 1797470664.6163883,
+     "entry": 7.136e-05,
+     "stop": 5.7088e-05,
+     "target": 9.9904e-05,
+     "size": 2802690.5829596417,
+     "deadline": 1797477864.6163886,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4964,
+ "next_id": 4965,
  "runs": 180,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797470466.4293818,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797470466.4293818,
-  "seen:76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump": 1797470648.811932,
-  "control:76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump": 1797470648.8940065,
-  "seen:AgKQQgJTvECzHsRpkqe9gPYZmxbDfTL6AHh6Y2aypump": 1797470832.9374113,
-  "seen:4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump": 1797470832.9374113,
-  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797470832.9374113,
-  "seen:9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797470832.9374113,
-  "control:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797470833.5574532,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797471018.028738,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797471018.028738,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797471018.028738,
   "seen:7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": 1797471200.250773,
   "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797471200.250773,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797471200.250773,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797471200.250773,
-  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797471200.250773
+  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797471200.250773,
+  "seen:6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump": 1797471383.9627755,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797471383.9627755,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797471383.9627755,
+  "seen:FonvvPpH1tdqrdpYgCueJiAXWVHFAUQaEu6xe6Hkpump": 1797471564.5403976,
+  "seen:4zyzwnRCHNPJSSbxrJTTbwYXX4qYKWivXbeqU5GfEagc": 1797471564.5403976,
+  "seen:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797471564.5403976,
+  "seen:76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump": 1797471564.5403976,
+  "control:76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump": 1797471564.6163924,
+  "seen:6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump": 1797471748.8056724,
+  "seen:4ZxjoBVQCBQet2T7MEBxDYixZbTFGMpbs95AcHTrpump": 1797471748.8056724,
+  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797471748.8056724,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797471932.6324635,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797471932.6324635,
+  "seen:9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797471932.6324635
  },
  "talks": {
   "2026-10-21": 109
@@ -146,27 +148,27 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797469932.953603,
+  "t": 1797470848.822195,
   "crypto": [
-   "SEC staff says certain DeFi lending activities don\u2019t require registration (0h ago)",
-   "Robinhood joins crypto firms seeking US national bank charters (1h ago)",
+   "SEC staff says certain DeFi lending activities don\u2019t require registration (1h ago)",
+   "Robinhood joins crypto firms seeking US national bank charters (2h ago)",
    "Here\u2019s what happened in crypto today (3h ago)",
-   "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (3h ago)",
+   "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (4h ago)",
    "Commodity markets split on 24/7 trading as crypto platforms gain ground (4h ago)",
    "Drift Foundation says recovery efforts will continue despite Velocity closure (5h ago)",
-   "Gemini seeks $50M debt raise, flags potential Bitcoin sales (6h ago)",
+   "Gemini seeks $50M debt raise, flags potential Bitcoin sales (7h ago)",
    "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (7h ago)",
    "Bitcoin sinks below $43K as investors pull $780M from ETFs (9h ago)",
    "Ethereum staking holds up despite 1.5M ETH exit queue: Figment (12h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Monetary Policy Summary in 10.8h",
-   "GBP MPC Official Bank Rate Votes in 10.8h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 10.8h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 12.0h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 12.0h",
-   "EUR ECB Press Conference in 12.5h"
+   "GBP Monetary Policy Summary in 10.5h",
+   "GBP MPC Official Bank Rate Votes in 10.5h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 10.5h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 11.8h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 11.8h",
+   "EUR ECB Press Conference in 12.3h"
   ]
  },
  "spend": {
