@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-17 01:36 UTC. Runs so far: 180. Model: claude-haiku-5-5.
+Updated 2026-12-17 01:51 UTC. Runs so far: 180. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,15 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4833 | 31 | -117716.69 | -164267.49 |
+| control | meme | 4834 | 31 | -117715.71 | -164276.8 |
 | control | macro | 109 | 46 | -1124.5 | -1647.28 |
-| control | all | 4942 | 32 | -118841.19 | -165914.77 |
+| control | all | 4943 | 32 | -118840.21 | -165924.08 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Punch long at 0.0009789, stop 0.00078312, target 0.00137046, opened 2026-12-16 23:43 UTC
 - control: DOOMSDAY long at 0.0002874, stop 0.00022992, target 0.00040236, opened 2026-12-17 00:56 UTC
 - control: BROK long at 0.0001357, stop 0.00010856, target 0.00018998, opened 2026-12-17 01:12 UTC
 
@@ -32,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED EURUSD (stop) P&L $-113.0 normal, $-117.67 pessimistic
+- control: order BROK REJECTED by guardrails: BROK already open
 

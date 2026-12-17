@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -108841.07323762172,
+   "cash": -108840.09714200419,
    "open": [
-    {
-     "id": 4956,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Punch",
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "side": 1,
-     "opened": 1797464619.2662709,
-     "entry": 0.0009789,
-     "stop": 0.0007831200000000001,
-     "target": 0.00137046,
-     "size": 204310.96128307283,
-     "deadline": 1797471819.266271,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4961,
      "desk": "control",
@@ -59,26 +44,22 @@
  "runs": 180,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump": 1797471383.9627755,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797471383.9627755,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797471383.9627755,
-  "seen:FonvvPpH1tdqrdpYgCueJiAXWVHFAUQaEu6xe6Hkpump": 1797471564.5403976,
-  "seen:4zyzwnRCHNPJSSbxrJTTbwYXX4qYKWivXbeqU5GfEagc": 1797471564.5403976,
-  "seen:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1797471564.5403976,
-  "seen:76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump": 1797471564.5403976,
-  "control:76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump": 1797471564.6163924,
-  "seen:6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump": 1797471748.8056724,
-  "seen:4ZxjoBVQCBQet2T7MEBxDYixZbTFGMpbs95AcHTrpump": 1797471748.8056724,
-  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797471748.8056724,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797471932.6324635,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797471932.6324635,
-  "seen:9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797471932.6324635,
-  "seen:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": 1797472113.5217981,
-  "seen:7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": 1797472113.5217981,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797472113.5217981,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797472113.5217981,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797472113.5217981,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797472113.5217981
+  "seen:76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump": 1797472479.2310388,
+  "seen:2mnrQgUja3vQBpLRU6jV84Z6aRN3uSQp7BSWAWhzpump": 1797472479.2310388,
+  "seen:BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": 1797472479.2310388,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797472663.9173756,
+  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797472663.9173756,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797472663.9173756,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797472847.324294,
+  "seen:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": 1797473030.422933,
+  "seen:7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": 1797473030.422933,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797473030.422933,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797473030.422933,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797473030.422933,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797473030.422933,
+  "seen:6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump": 1797473213.281254,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797473213.281254,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797473213.281254
  },
  "talks": {
   "2026-10-21": 109
@@ -119,7 +100,7 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797470848.822195,
+  "t": 1797471763.9331317,
   "crypto": [
    "SEC staff says certain DeFi lending activities don\u2019t require registration (1h ago)",
    "Robinhood joins crypto firms seeking US national bank charters (2h ago)",
@@ -134,12 +115,12 @@
   ],
   "macro": [],
   "calendar": [
-   "GBP Monetary Policy Summary in 10.5h",
-   "GBP MPC Official Bank Rate Votes in 10.5h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 10.5h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 11.8h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 11.8h",
-   "EUR ECB Press Conference in 12.3h"
+   "GBP Monetary Policy Summary in 10.3h",
+   "GBP MPC Official Bank Rate Votes in 10.3h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 10.3h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 11.5h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 11.5h",
+   "EUR ECB Press Conference in 12.0h"
   ]
  },
  "spend": {
