@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-17 13:48 UTC. Runs so far: 182. Model: claude-haiku-5-5.
+Updated 2026-12-17 13:54 UTC. Runs so far: 182. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4869 | 31 | -118395.85 | -165298.48 |
+| control | meme | 4870 | 31 | -118327.85 | -165242.48 |
 | control | macro | 110 | 46 | -977.43 | -1503.13 |
-| control | all | 4979 | 32 | -119373.28 | -166801.61 |
+| control | all | 4980 | 32 | -119305.28 | -166745.61 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: Achi long at 0.000142, stop 0.0001136, target 0.0001988, opened 2026-12-17 12:44 UTC
 - control: Punch long at 0.001022, stop 0.0008176, target 0.0014308, opened 2026-12-17 12:56 UTC
 - control: JIMMY long at 0.0001866, stop 0.00014928, target 0.00026124, opened 2026-12-17 13:21 UTC
-- control: ASSTRA long at 9.06e-05, stop 7.248e-05, target 0.00012684, opened 2026-12-17 13:48 UTC
 
 ## Team
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-17 13:48 UTC control: OPENED ASSTRA long at 9.06e-05 (stop 7.248e-05, target 0.00012684) - control: frozen v3 rules
+- control: order Punch REJECTED by guardrails: Punch already open
 
