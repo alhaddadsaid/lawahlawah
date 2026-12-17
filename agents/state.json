@@ -5,53 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -109332.37525788069,
+   "cash": -109207.75567206321,
    "open": [
-    {
-     "id": 5000,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "JIMMY",
-     "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-     "side": 1,
-     "opened": 1797513664.5185764,
-     "entry": 0.0001866,
-     "stop": 0.00014928,
-     "target": 0.00026124,
-     "size": 1071811.3612004286,
-     "deadline": 1797520864.5185766,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5004,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "TETSUO",
-     "mint": "8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8",
-     "side": 1,
-     "opened": 1797517669.07836,
-     "entry": 0.0001652,
-     "stop": 0.00013216,
-     "target": 0.00023128,
-     "size": 1210653.7530266345,
-     "deadline": 1797524869.07836,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5005,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": 1,
-     "opened": 1797519675.4901662,
-     "entry": 1.27289617061615,
-     "stop": 1.2712521297591073,
-     "target": 1.2753622319017137,
-     "size": 60825.73895388769,
-     "deadline": 1797606075.490167,
-     "thesis": "control: random direction"
-    },
     {
      "id": 5006,
      "desk": "control",
@@ -66,36 +21,103 @@
      "size": 210327.0585760858,
      "deadline": 1797527964.900321,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5007,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ASSTRA",
+     "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+     "side": 1,
+     "opened": 1797524804.144333,
+     "entry": 0.0001596,
+     "stop": 0.00012768,
+     "target": 0.00022344,
+     "size": 1253132.8320802005,
+     "deadline": 1797532004.1443331,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5008,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "GOLD",
+     "mint": "",
+     "side": -1,
+     "opened": 1797524804.1786757,
+     "entry": 3695.10009765625,
+     "stop": 3707.071515764509,
+     "target": 3677.1429704938614,
+     "size": 8.353229257861289,
+     "deadline": 1797611204.1786761,
+     "thesis": "control: random direction"
+    },
+    {
+     "id": 5009,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Achi",
+     "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+     "side": 1,
+     "opened": 1797524987.7100627,
+     "entry": 0.0001398,
+     "stop": 0.00011184000000000001,
+     "target": 0.00019572,
+     "size": 1430615.1645207438,
+     "deadline": 1797532187.7100627,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5010,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Popcat",
+     "mint": "3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump",
+     "side": 1,
+     "opened": 1797525171.2614572,
+     "entry": 5.828e-05,
+     "stop": 4.6624e-05,
+     "target": 8.159199999999999e-05,
+     "size": 3431708.9910775567,
+     "deadline": 1797532371.2614574,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5007,
- "runs": 182,
+ "next_id": 5011,
+ "runs": 183,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797520938.9463384,
-  "seen:CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn": 1797520938.9463384,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797520938.9463384,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797520938.9463384,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797520938.9463384,
-  "seen:3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": 1797520938.9463384,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797521118.5344305,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797521118.5344305,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797521118.5344305,
-  "seen:2aBhJUWiKVydrEGoAL8qbG9VgtsnTcZLt5TbRbSapump": 1797521304.6102135,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797521304.6102135,
-  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1797521482.765005,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797521664.8258958,
-  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797521664.8258958,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797521664.8258958,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797521664.9003248
+  "seen:8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": 1797525703.6551538,
+  "seen:H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump": 1797525703.6551538,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797525703.6551538,
+  "seen:3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump": 1797525703.6551538,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797525703.6551538,
+  "seen:5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump": 1797525703.6551538,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797525703.6551538,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797525703.6551538,
+  "control:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797525704.1443372,
+  "control:GOLD": 1797525704.178681,
+  "seen:8hc8umfG1XEHEs7Tv4mSj4ad2cjjzY87YribndU6pump": 1797525887.631669,
+  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1797525887.631669,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797525887.631669,
+  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797525887.631669,
+  "seen:MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT": 1797525887.631669,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797525887.631669,
+  "control:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797525887.7100663,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797526071.2157068,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797526071.2157068,
+  "seen:8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": 1797526071.2157068,
+  "control:3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump": 1797526071.2614605,
+  "seen:F2xQeTCTqnczXxXQaBWAfDpUnpxn4wQHRPSqvUYJpump": 1797526254.2001152,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797526254.2001152
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499311,
+ "ctrl_macro_hour": 499312,
  "team": [
   {
    "name": "Lead",
@@ -130,24 +152,22 @@
  ],
  "last_review": 1797483662.1733594,
  "news": {
-  "t": 1797520404.634032,
+  "t": 1797524803.67154,
   "crypto": [
-   "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis (1h ago)",
-   "Here\u2019s what happened in crypto today (2h ago)",
-   "Crypto ETFs face uncertain 2027 recovery after billions in US outflows (2h ago)",
-   "Tokenized stocks find an unlikely growth engine in memecoins (2h ago)",
-   "Fireblocks claims its security tool prevented $500M in potential crypto theft (3h ago)",
-   "Solana co-founder eyes quantum-resistant block finality in Q1 2027 (4h ago)",
-   "EU adopts 22nd Russia sanctions package targeting crypto firms (4h ago)",
-   "Zcash activates quantum-resistant payments in latest network upgrade (6h ago)",
-   "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism (7h ago)",
-   "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019 (10h ago)"
+   "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis (2h ago)",
+   "Here\u2019s what happened in crypto today (3h ago)",
+   "Crypto ETFs face uncertain 2027 recovery after billions in US outflows (3h ago)",
+   "Tokenized stocks find an unlikely growth engine in memecoins (3h ago)",
+   "Fireblocks claims its security tool prevented $500M in potential crypto theft (4h ago)",
+   "Solana co-founder eyes quantum-resistant block finality in Q1 2027 (5h ago)",
+   "EU adopts 22nd Russia sanctions package targeting crypto firms (6h ago)",
+   "Zcash activates quantum-resistant payments in latest network upgrade (7h ago)",
+   "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism (8h ago)",
+   "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019 (11h ago)"
   ],
   "macro": [],
   "calendar": [
-   "EUR Main Refinancing Rate was 2.0h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement was 2.0h",
-   "EUR ECB Press Conference was 1.5h"
+   "EUR ECB Press Conference was 2.7h"
   ]
  },
  "spend": {
@@ -178,5 +198,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797520582.787653
+ "last_macro_macro": 1797524803.6711926
 }

@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-17 15:21 UTC. Runs so far: 182. Model: claude-haiku-5-5.
+Updated 2026-12-17 16:35 UTC. Runs so far: 183. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4873 | 31 | -118355.07 | -165299.77 |
-| control | macro | 110 | 46 | -977.43 | -1503.13 |
-| control | all | 4983 | 32 | -119332.5 | -166802.9 |
+| control | meme | 4875 | 31 | -118374.37 | -165339.08 |
+| control | macro | 111 | 47 | -833.51 | -1362.86 |
+| control | all | 4986 | 32 | -119207.88 | -166701.94 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: JIMMY long at 0.0001866, stop 0.00014928, target 0.00026124, opened 2026-12-17 13:21 UTC
-- control: TETSUO long at 0.0001652, stop 0.00013216, target 0.00023128, opened 2026-12-17 14:27 UTC
-- control: GBPUSD long at 1.2729, stop 1.27125, target 1.27536, opened 2026-12-17 15:01 UTC
 - control: Punch long at 0.0009509, stop 0.00076072, target 0.00133126, opened 2026-12-17 15:19 UTC
+- control: ASSTRA long at 0.0001596, stop 0.00012768, target 0.00022344, opened 2026-12-17 16:26 UTC
+- control: GOLD short at 3695.1, stop 3707.07, target 3677.14, opened 2026-12-17 16:26 UTC
+- control: Achi long at 0.0001398, stop 0.00011184, target 0.00019572, opened 2026-12-17 16:29 UTC
+- control: Popcat long at 5.828e-05, stop 4.6624e-05, target 8.1592e-05, opened 2026-12-17 16:32 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-17 15:21 UTC
+- control: order Impeach REJECTED by guardrails: desk already has the maximum open positions
 
