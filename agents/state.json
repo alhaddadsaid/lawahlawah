@@ -89,12 +89,6 @@
  "runs": 182,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GDai3CstYVwzZFhh1YGsghM2iRDbGt1XtZMryeKopump": 1797506366.8520324,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797506366.8520324,
-  "seen:3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": 1797506545.4745185,
-  "seen:JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump": 1797506545.4745185,
-  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797506545.4745185,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797506545.4745185,
   "seen:5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump": 1797506732.32716,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797506732.32716,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797506732.32716,
@@ -106,7 +100,13 @@
   "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797506914.3005786,
   "seen:2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump": 1797507095.9132018,
   "seen:Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M": 1797507095.9132018,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797507095.9132018
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797507095.9132018,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797507279.543583,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797507279.543583,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797507279.543583,
+  "seen:JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump": 1797507459.715172,
+  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797507459.715172,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797507459.715172
  },
  "talks": {
   "2026-10-21": 109
@@ -147,27 +147,27 @@
  ],
  "last_review": 1797483662.1733594,
  "news": {
-  "t": 1797505645.4969819,
+  "t": 1797506559.7377925,
   "crypto": [
-   "EU adopts 22nd Russia sanctions package targeting crypto firms (0h ago)",
+   "EU adopts 22nd Russia sanctions package targeting crypto firms (1h ago)",
    "Zcash activates quantum-resistant payments in latest network upgrade (2h ago)",
    "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism (3h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
    "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019 (6h ago)",
-   "SEC staff says certain DeFi lending activities don\u2019t require registration (10h ago)",
+   "SEC staff says certain DeFi lending activities don\u2019t require registration (11h ago)",
    "Robinhood joins crypto firms seeking US national bank charters (11h ago)",
-   "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (13h ago)",
+   "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (14h ago)",
    "Commodity markets split on 24/7 trading as crypto platforms gain ground (14h ago)",
    "Drift Foundation says recovery efforts will continue despite Velocity closure (15h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Monetary Policy Summary in 0.9h",
-   "GBP MPC Official Bank Rate Votes in 0.9h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 0.9h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 2.1h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 2.1h",
-   "EUR ECB Press Conference in 2.6h"
+   "GBP Monetary Policy Summary in 0.6h",
+   "GBP MPC Official Bank Rate Votes in 0.6h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 0.6h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 1.9h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 1.9h",
+   "EUR ECB Press Conference in 2.4h"
   ]
  },
  "spend": {
@@ -198,5 +198,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797505285.0097656
+ "last_macro_macro": 1797506559.737199
 }
