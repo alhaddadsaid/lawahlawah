@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -109706.85978474251,
+   "cash": -109638.85978474251,
    "open": [
     {
      "id": 5017,
@@ -51,21 +51,6 @@
      "size": 2043318.3489987738,
      "deadline": 1797541857.8960927,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5020,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SAKURA ",
-     "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
-     "side": 1,
-     "opened": 1797536852.5495884,
-     "entry": 0.0002528,
-     "stop": 0.00020224000000000002,
-     "target": 0.00035391999999999997,
-     "size": 791139.2405063291,
-     "deadline": 1797544052.5495887,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -74,20 +59,21 @@
  "runs": 183,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE": 1797537573.9503496,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797537573.9503496,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797537573.9503496,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797537752.5042043,
-  "control:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797537752.5495915,
-  "seen:BRypAV1xzr9vccEMDu17jDVBpwceyYRxU3uhyntGpump": 1797537934.521809,
-  "seen:3fgkgqHanXxAZeU4VrCQxqahJ6iXBdY5zhtwYoibpump": 1797537934.521809,
-  "seen:6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump": 1797537934.521809,
-  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797537934.521809,
-  "seen:AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump": 1797538121.2501051,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797538121.2501051,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797538121.2501051,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797538301.0404825,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797538301.0404825
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797538301.0404825,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797538482.065214,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797538482.065214,
+  "seen:DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump": 1797538664.2826357,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797538664.2826357,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797538664.2826357,
+  "seen:3fgkgqHanXxAZeU4VrCQxqahJ6iXBdY5zhtwYoibpump": 1797538847.456471,
+  "seen:6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump": 1797538847.456471,
+  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797538847.456471,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797538847.456471,
+  "seen:8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8": 1797538847.456471,
+  "seen:AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump": 1797539030.2656624,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797539030.2656624,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797539030.2656624
  },
  "talks": {
   "2026-10-21": 109
@@ -128,13 +114,13 @@
  ],
  "last_review": 1797483662.1733594,
  "news": {
-  "t": 1797536673.9648974,
+  "t": 1797537582.0796058,
   "crypto": [
    "Russia, Brazil move to close gaps in crypto regulation (1h ago)",
    "Bitcoin holds above $45K as tech stocks rally, ECB raises rates (2h ago)",
    "Crypto lobby resets Washington strategy as Democrats take Congress (3h ago)",
    "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis (6h ago)",
-   "Here\u2019s what happened in crypto today (6h ago)",
+   "Here\u2019s what happened in crypto today (7h ago)",
    "Crypto ETFs face uncertain 2027 recovery after billions in US outflows (7h ago)",
    "Tokenized stocks find an unlikely growth engine in memecoins (7h ago)",
    "Fireblocks claims its security tool prevented $500M in potential crypto theft (7h ago)",
@@ -172,5 +158,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797536304.583193
+ "last_macro_macro": 1797537582.0792608
 }

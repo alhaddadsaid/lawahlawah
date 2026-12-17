@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-17 19:56 UTC. Runs so far: 183. Model: claude-haiku-5-5.
+Updated 2026-12-17 20:08 UTC. Runs so far: 183. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4885 | 31 | -118764.88 | -165822.14 |
+| control | meme | 4886 | 31 | -118696.88 | -165766.14 |
 | control | macro | 112 | 46 | -942.1 | -1475.63 |
-| control | all | 4997 | 31 | -119706.98 | -167297.77 |
+| control | all | 4998 | 32 | -119638.98 | -167241.77 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: BROK long at 0.0001619, stop 0.00012952, target 0.00022666, opened 2026-12-17 18:13 UTC
 - control: DOOM long at 0.0001158, stop 9.264e-05, target 0.00016212, opened 2026-12-17 18:31 UTC
 - control: ASSTRA long at 9.788e-05, stop 7.8304e-05, target 0.000137032, opened 2026-12-17 19:10 UTC
-- control: SAKURA  long at 0.0002528, stop 0.00020224, target 0.00035392, opened 2026-12-17 19:47 UTC
 
 ## Team
 
