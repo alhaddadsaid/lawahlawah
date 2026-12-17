@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -109265.30208714899,
+   "cash": -109332.37525788069,
    "open": [
     {
      "id": 5000,
@@ -20,21 +20,6 @@
      "target": 0.00026124,
      "size": 1071811.3612004286,
      "deadline": 1797520864.5185766,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5003,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ASSTRA",
-     "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-     "side": 1,
-     "opened": 1797516396.968991,
-     "entry": 0.0002255,
-     "stop": 0.00018040000000000002,
-     "target": 0.0003157,
-     "size": 886917.9600886918,
-     "deadline": 1797523596.9689913,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -66,31 +51,45 @@
      "size": 60825.73895388769,
      "deadline": 1797606075.490167,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 5006,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Punch",
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "side": 1,
+     "opened": 1797520764.9003208,
+     "entry": 0.0009509,
+     "stop": 0.00076072,
+     "target": 0.00133126,
+     "size": 210327.0585760858,
+     "deadline": 1797527964.900321,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5006,
+ "next_id": 5007,
  "runs": 182,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797520209.488541,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797520209.488541,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797520391.3925173,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797520391.3925173,
-  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797520391.3925173,
-  "seen:CH7wxkXdmhvwrPksLNs1WF789oMrhsZrniZ6jJK9AMhy": 1797520575.3657885,
-  "seen:5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1797520575.3657885,
-  "control:GBPUSD": 1797520575.4901705,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797520757.8782964,
-  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797520757.8782964,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797520757.8782964,
   "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797520938.9463384,
   "seen:CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn": 1797520938.9463384,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797520938.9463384,
   "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797520938.9463384,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797520938.9463384,
-  "seen:3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": 1797520938.9463384
+  "seen:3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": 1797520938.9463384,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797521118.5344305,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797521118.5344305,
+  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797521118.5344305,
+  "seen:2aBhJUWiKVydrEGoAL8qbG9VgtsnTcZLt5TbRbSapump": 1797521304.6102135,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797521304.6102135,
+  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1797521482.765005,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797521664.8258958,
+  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797521664.8258958,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797521664.8258958,
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797521664.9003248
  },
  "talks": {
   "2026-10-21": 109
@@ -131,14 +130,14 @@
  ],
  "last_review": 1797483662.1733594,
  "news": {
-  "t": 1797519491.4161205,
+  "t": 1797520404.634032,
   "crypto": [
    "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis (1h ago)",
    "Here\u2019s what happened in crypto today (2h ago)",
    "Crypto ETFs face uncertain 2027 recovery after billions in US outflows (2h ago)",
    "Tokenized stocks find an unlikely growth engine in memecoins (2h ago)",
-   "Fireblocks claims its security tool prevented $500M in potential crypto theft (2h ago)",
-   "Solana co-founder eyes quantum-resistant block finality in Q1 2027 (3h ago)",
+   "Fireblocks claims its security tool prevented $500M in potential crypto theft (3h ago)",
+   "Solana co-founder eyes quantum-resistant block finality in Q1 2027 (4h ago)",
    "EU adopts 22nd Russia sanctions package targeting crypto firms (4h ago)",
    "Zcash activates quantum-resistant payments in latest network upgrade (6h ago)",
    "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism (7h ago)",
@@ -146,12 +145,9 @@
   ],
   "macro": [],
   "calendar": [
-   "GBP Monetary Policy Summary was 3.0h",
-   "GBP MPC Official Bank Rate Votes was 3.0h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate was 3.0h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate was 1.7h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement was 1.7h",
-   "EUR ECB Press Conference was 1.2h"
+   "EUR Main Refinancing Rate was 2.0h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement was 2.0h",
+   "EUR ECB Press Conference was 1.5h"
   ]
  },
  "spend": {
@@ -182,5 +178,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797519309.5112472
+ "last_macro_macro": 1797520582.787653
 }
