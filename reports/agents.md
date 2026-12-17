@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-17 09:08 UTC. Runs so far: 181. Model: claude-haiku-5-5.
+Updated 2026-12-17 09:36 UTC. Runs so far: 182. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4859 | 31 | -118466.91 | -165265.15 |
+| control | meme | 4860 | 31 | -118477.2 | -165285.43 |
 | control | macro | 109 | 46 | -1124.5 | -1647.28 |
-| control | all | 4968 | 32 | -119591.41 | -166912.43 |
+| control | all | 4969 | 31 | -119601.7 | -166932.71 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GOLD long at 3684, stop 3666.91, target 3709.63, opened 2026-12-17 02:01 UTC
-- control: GME long at 0.0002675, stop 0.000214, target 0.0003745, opened 2026-12-17 07:17 UTC
 - control: Punch long at 0.001001, stop 0.0008008, target 0.0014014, opened 2026-12-17 08:12 UTC
 - control: Achi long at 0.0001051, stop 8.408e-05, target 0.00014714, opened 2026-12-17 08:37 UTC
 
@@ -33,5 +32,7 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-17 09:08 UTC
+## Run started 2026-12-17 09:36 UTC
+- control: CLOSED GME (time, while away) P&L $-10.29 normal, $-20.28 pessimistic
+- team: model call failed:  HTTP 401: invalid x-api-key
 
