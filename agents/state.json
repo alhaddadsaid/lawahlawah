@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -109606.32070888324,
+   "cash": -109538.32070888324,
    "open": [
     {
      "id": 4967,
@@ -21,21 +21,6 @@
      "size": 5.852849977851764,
      "deadline": 1797559265.0447261,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 4991,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Achi",
-     "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-     "side": 1,
-     "opened": 1797496625.9224143,
-     "entry": 0.0001051,
-     "stop": 8.408000000000001e-05,
-     "target": 0.00014713999999999998,
-     "size": 1902949.5718363465,
-     "deadline": 1797503825.9224145,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 4992,
@@ -59,23 +44,22 @@
  "runs": 182,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump": 1797502910.720975,
-  "seen:3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": 1797502910.720975,
-  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797502910.720975,
-  "seen:5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump": 1797502910.720975,
-  "seen:8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM": 1797502910.720975,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797502910.720975,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797502910.720975,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797503092.5270977,
-  "seen:Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump": 1797503092.5270977,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797503092.5270977,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797503272.657751,
-  "seen:38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH": 1797503272.657751,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797503272.657751,
-  "seen:9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump": 1797503452.6628973,
   "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797503632.8150613,
   "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797503632.8150613,
-  "control:9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump": 1797503632.9401827
+  "control:9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump": 1797503632.9401827,
+  "seen:JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump": 1797503819.7397203,
+  "seen:3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": 1797503819.7397203,
+  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797503819.7397203,
+  "seen:5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump": 1797503819.7397203,
+  "seen:9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797503819.7397203,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797503819.7397203,
+  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797503819.7397203,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797504000.0145411,
+  "seen:9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump": 1797504000.0145411,
+  "seen:Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1797504183.4934905,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797504183.4934905,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797504365.1256514,
+  "seen:38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH": 1797504365.1256514
  },
  "talks": {
   "2026-10-21": 109
@@ -116,27 +100,27 @@
  ],
  "last_review": 1797483662.1733594,
  "news": {
-  "t": 1797502010.744198,
+  "t": 1797502919.7616634,
   "crypto": [
    "Zcash activates quantum-resistant payments in latest network upgrade (1h ago)",
    "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism (2h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
    "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019 (5h ago)",
-   "SEC staff says certain DeFi lending activities don\u2019t require registration (9h ago)",
+   "SEC staff says certain DeFi lending activities don\u2019t require registration (10h ago)",
    "Robinhood joins crypto firms seeking US national bank charters (10h ago)",
-   "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (12h ago)",
+   "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (13h ago)",
    "Commodity markets split on 24/7 trading as crypto platforms gain ground (13h ago)",
    "Drift Foundation says recovery efforts will continue despite Velocity closure (14h ago)",
    "Gemini seeks $50M debt raise, flags potential Bitcoin sales (15h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Monetary Policy Summary in 1.9h",
-   "GBP MPC Official Bank Rate Votes in 1.9h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 1.9h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 3.1h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 3.1h",
-   "EUR ECB Press Conference in 3.6h"
+   "GBP Monetary Policy Summary in 1.6h",
+   "GBP MPC Official Bank Rate Votes in 1.6h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 1.6h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 2.9h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 2.9h",
+   "EUR ECB Press Conference in 3.4h"
   ]
  },
  "spend": {
