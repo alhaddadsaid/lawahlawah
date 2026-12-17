@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -108885.52491832901,
+   "cash": -108938.39024767691,
    "open": [
-    {
-     "id": 4965,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BI",
-     "mint": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
-     "side": 1,
-     "opened": 1797472498.3269367,
-     "entry": 0.0001587,
-     "stop": 0.00012696000000000002,
-     "target": 0.00022218,
-     "size": 1260239.4454946439,
-     "deadline": 1797479698.3269372,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 4966,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Punch",
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "side": 1,
-     "opened": 1797472681.7729046,
-     "entry": 0.001024,
-     "stop": 0.0008192,
-     "target": 0.0014336,
-     "size": 195312.5,
-     "deadline": 1797479881.7729049,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 4967,
      "desk": "control",
@@ -53,21 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 4969,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "DOOMSDAY",
-     "mint": "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump",
-     "side": 1,
-     "opened": 1797477265.5881684,
-     "entry": 0.0003286,
-     "stop": 0.00026288,
-     "target": 0.00046003999999999994,
-     "size": 608642.7267194156,
-     "deadline": 1797484465.5881686,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 4971,
      "desk": "control",
      "market": "meme",
@@ -81,33 +36,77 @@
      "size": 1009591.1155981828,
      "deadline": 1797486667.292082,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4972,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "JIMMY",
+     "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+     "side": 1,
+     "opened": 1797479825.766939,
+     "entry": 0.000205,
+     "stop": 0.000164,
+     "target": 0.000287,
+     "size": 975609.756097561,
+     "deadline": 1797487025.7669392,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4973,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "BI",
+     "mint": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
+     "side": 1,
+     "opened": 1797480011.851198,
+     "entry": 0.0001697,
+     "stop": 0.00013576000000000001,
+     "target": 0.00023757999999999999,
+     "size": 1178550.3830288744,
+     "deadline": 1797487211.8511982,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 4974,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "BROK",
+     "mint": "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH",
+     "side": 1,
+     "opened": 1797480192.5699756,
+     "entry": 0.000175,
+     "stop": 0.00014000000000000001,
+     "target": 0.000245,
+     "size": 1142857.142857143,
+     "deadline": 1797487392.5699759,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 4972,
+ "next_id": 4975,
  "runs": 181,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GbkPW97AH6BZG99a4o23FRzPUzPzgGVo9YPDHvSRd6W6": 1797479634.654764,
-  "seen:Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1797479634.654764,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797479634.654764,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797479634.654764,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797479634.654764,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797479634.654764,
-  "seen:7JJkoGcZp7Kch3uM3mbWynNR1o4G8d9sgziLinWgpump": 1797479634.654764,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797479819.8796573,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797479819.8796573,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797479819.8796573,
-  "seen:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": 1797479819.8796573,
-  "seen:ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump": 1797480001.5797012,
-  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797480001.5797012,
-  "seen:8zFNMngiu7KHYRf4JWNK1vv3BuhmqDAybcj74dU2pump": 1797480001.5797012,
-  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797480181.9356935,
-  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1797480181.9356935,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797480181.9356935,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797480367.199864,
-  "control:ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump": 1797480367.2920876
+  "control:ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump": 1797480367.2920876,
+  "seen:7JJkoGcZp7Kch3uM3mbWynNR1o4G8d9sgziLinWgpump": 1797480544.4830105,
+  "seen:DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump": 1797480544.4830105,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797480544.4830105,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797480725.6226826,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797480725.6226826,
+  "control:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1797480725.7669427,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797480911.06378,
+  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797480911.06378,
+  "seen:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797480911.06378,
+  "seen:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": 1797480911.06378,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797480911.06378,
+  "control:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": 1797480911.8512018,
+  "seen:qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": 1797481092.3314753,
+  "seen:ECDJZcAYkwWfugbRAaMwtKZGawBT2ofE7maNhzbKpump": 1797481092.3314753,
+  "seen:FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump": 1797481092.3314753,
+  "control:2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": 1797481092.5699794
  },
  "talks": {
   "2026-10-21": 109
@@ -148,27 +147,27 @@
  ],
  "last_review": 1797397096.5100746,
  "news": {
-  "t": 1797479101.6024005,
+  "t": 1797480011.0873997,
   "crypto": [
    "SEC staff says certain DeFi lending activities don\u2019t require registration (3h ago)",
    "Robinhood joins crypto firms seeking US national bank charters (4h ago)",
-   "Here\u2019s what happened in crypto today (5h ago)",
+   "Here\u2019s what happened in crypto today (6h ago)",
    "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist (6h ago)",
-   "Commodity markets split on 24/7 trading as crypto platforms gain ground (6h ago)",
-   "Drift Foundation says recovery efforts will continue despite Velocity closure (7h ago)",
+   "Commodity markets split on 24/7 trading as crypto platforms gain ground (7h ago)",
+   "Drift Foundation says recovery efforts will continue despite Velocity closure (8h ago)",
    "Gemini seeks $50M debt raise, flags potential Bitcoin sales (9h ago)",
-   "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (9h ago)",
-   "Bitcoin sinks below $43K as investors pull $780M from ETFs (11h ago)",
+   "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax (10h ago)",
+   "Bitcoin sinks below $43K as investors pull $780M from ETFs (12h ago)",
    "Ethereum staking holds up despite 1.5M ETH exit queue: Figment (15h ago)"
   ],
   "macro": [],
   "calendar": [
-   "GBP Monetary Policy Summary in 8.2h",
-   "GBP MPC Official Bank Rate Votes in 8.2h, forecast 5-0-4, previous 9-0-0",
-   "GBP Official Bank Rate in 8.2h, forecast 4.25%, previous 4.00%",
-   "EUR Main Refinancing Rate in 9.5h, forecast 2.90%, previous 2.65%",
-   "EUR Monetary Policy Statement in 9.5h",
-   "EUR ECB Press Conference in 10.0h"
+   "GBP Monetary Policy Summary in 8.0h",
+   "GBP MPC Official Bank Rate Votes in 8.0h, forecast 5-0-4, previous 9-0-0",
+   "GBP Official Bank Rate in 8.0h, forecast 4.25%, previous 4.00%",
+   "EUR Main Refinancing Rate in 9.2h, forecast 2.90%, previous 2.65%",
+   "EUR Monetary Policy Statement in 9.2h",
+   "EUR ECB Press Conference in 9.7h"
   ]
  },
  "spend": {
@@ -199,5 +198,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797478919.9031663
+ "last_macro_macro": 1797480192.3538957
 }
