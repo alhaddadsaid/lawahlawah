@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-17 22:30 UTC. Runs so far: 184. Model: claude-haiku-5-5.
+Updated 2026-12-17 22:51 UTC. Runs so far: 184. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4892 | 31 | -119001.12 | -166124.12 |
+| control | meme | 4893 | 31 | -119050.79 | -166182.78 |
 | control | macro | 112 | 46 | -942.1 | -1475.63 |
-| control | all | 5004 | 31 | -119943.22 | -167599.75 |
+| control | all | 5005 | 31 | -119992.89 | -167658.41 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: Punch long at 0.0007928, stop 0.00063424, target 0.00110992, opened 2026-12-17 21:18 UTC
 - control: Achi long at 0.0001294, stop 0.00010352, target 0.00018116, opened 2026-12-17 21:21 UTC
 - control: Jesus long at 0.0001871, stop 0.00014968, target 0.00026194, opened 2026-12-17 21:27 UTC
-- control: OTC long at 0.001332, stop 0.0010656, target 0.0018648, opened 2026-12-17 22:30 UTC
+- control: OTC long at 0.001081, stop 0.0008648, target 0.0015134, opened 2026-12-17 22:51 UTC
 
 ## Team
 
@@ -35,5 +35,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 ## Last run
 
 - team: model call failed:  HTTP 401: invalid x-api-key
-- 2026-12-17 22:30 UTC control: OPENED OTC long at 0.001332 (stop 0.0010656, target 0.0018648) - control: frozen v3 rules
+- 2026-12-17 22:51 UTC control: OPENED OTC long at 0.001081 (stop 0.0008648, target 0.0015134) - control: frozen v3 rules
 
