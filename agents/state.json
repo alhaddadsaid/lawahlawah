@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -109683.47052299755,
+   "cash": -109706.85978474251,
    "open": [
-    {
-     "id": 5014,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Jesus",
-     "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-     "side": 1,
-     "opened": 1797529544.0841565,
-     "entry": 0.0001937,
-     "stop": 0.00015496,
-     "target": 0.00027118,
-     "size": 1032524.5224574084,
-     "deadline": 1797536744.0841568,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5017,
      "desk": "control",
@@ -66,28 +51,44 @@
      "size": 2043318.3489987738,
      "deadline": 1797541857.8960927,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5020,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SAKURA ",
+     "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+     "side": 1,
+     "opened": 1797536852.5495884,
+     "entry": 0.0002528,
+     "stop": 0.00020224000000000002,
+     "target": 0.00035391999999999997,
+     "size": 791139.2405063291,
+     "deadline": 1797544052.5495887,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5020,
+ "next_id": 5021,
  "runs": 183,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:F6sekqMpv9jJZnz6fck3mPZC9j7nrKNnv1qTtQf8pump": 1797536472.7236476,
-  "seen:6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump": 1797536472.7236476,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1797536472.7236476,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797536472.7236476,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797536657.843482,
-  "seen:5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump": 1797536657.843482,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797536657.843482,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797536657.843482,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797536837.9919276,
   "seen:6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump": 1797537021.395309,
   "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797537021.395309,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797537204.568868,
   "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797537204.568868,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797537204.568868
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797537204.568868,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797537392.5798144,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797537392.5798144,
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1797537392.5798144,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797537392.5798144,
+  "seen:5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": 1797537392.5798144,
+  "seen:RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE": 1797537573.9503496,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797537573.9503496,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797537573.9503496,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797537752.5042043,
+  "control:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797537752.5495915
  },
  "talks": {
   "2026-10-21": 109
@@ -128,15 +129,15 @@
  ],
  "last_review": 1797483662.1733594,
  "news": {
-  "t": 1797535757.858144,
+  "t": 1797536673.9648974,
   "crypto": [
    "Russia, Brazil move to close gaps in crypto regulation (1h ago)",
    "Bitcoin holds above $45K as tech stocks rally, ECB raises rates (2h ago)",
-   "Crypto lobby resets Washington strategy as Democrats take Congress (2h ago)",
-   "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis (5h ago)",
+   "Crypto lobby resets Washington strategy as Democrats take Congress (3h ago)",
+   "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis (6h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
-   "Crypto ETFs face uncertain 2027 recovery after billions in US outflows (6h ago)",
-   "Tokenized stocks find an unlikely growth engine in memecoins (6h ago)",
+   "Crypto ETFs face uncertain 2027 recovery after billions in US outflows (7h ago)",
+   "Tokenized stocks find an unlikely growth engine in memecoins (7h ago)",
    "Fireblocks claims its security tool prevented $500M in potential crypto theft (7h ago)",
    "Solana co-founder eyes quantum-resistant block finality in Q1 2027 (8h ago)",
    "EU adopts 22nd Russia sanctions package targeting crypto firms (9h ago)"
