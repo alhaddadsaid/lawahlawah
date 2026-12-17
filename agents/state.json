@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -109256.90289237893,
+   "cash": -109311.74311794284,
    "open": [
     {
      "id": 5006,
@@ -20,21 +20,6 @@
      "target": 0.00133126,
      "size": 210327.0585760858,
      "deadline": 1797527964.900321,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5007,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ASSTRA",
-     "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-     "side": 1,
-     "opened": 1797524804.144333,
-     "entry": 0.0001596,
-     "stop": 0.00012768,
-     "target": 0.00022344,
-     "size": 1253132.8320802005,
-     "deadline": 1797532004.1443331,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -66,29 +51,44 @@
      "size": 1430615.1645207438,
      "deadline": 1797532187.7100627,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5011,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ASSTRA",
+     "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+     "side": 1,
+     "opened": 1797527179.830079,
+     "entry": 0.0001107,
+     "stop": 8.855999999999999e-05,
+     "target": 0.00015497999999999998,
+     "size": 1806684.7335140018,
+     "deadline": 1797534379.830079,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5011,
+ "next_id": 5012,
  "runs": 183,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": 1797526613.8874624,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797526613.8874624,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797526613.8874624,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797526613.8874624,
-  "seen:8hc8umfG1XEHEs7Tv4mSj4ad2cjjzY87YribndU6pump": 1797526792.5800588,
-  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797526792.5800588,
-  "seen:MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT": 1797526792.5800588,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797526977.5790443,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797526977.5790443,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797526977.5790443,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797526977.5790443,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797526977.5790443,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797527161.5106394,
   "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797527344.9864707,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797527344.9864707
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797527344.9864707,
+  "seen:8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump": 1797527524.0583656,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797527524.0583656,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797527524.0583656,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797527524.0583656,
+  "seen:9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": 1797527704.1630785,
+  "seen:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797527704.1630785,
+  "seen:8hc8umfG1XEHEs7Tv4mSj4ad2cjjzY87YribndU6pump": 1797527887.597607,
+  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1797527887.597607,
+  "seen:HBoNJ5v8g71s2boRivrHnfSB5MVPLDHHyVjruPfhGkvL": 1797527887.597607,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797527887.597607,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797527887.597607,
+  "seen:3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump": 1797527887.597607,
+  "control:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": 1797528079.8300827
  },
  "talks": {
   "2026-10-21": 109
@@ -129,23 +129,21 @@
  ],
  "last_review": 1797483662.1733594,
  "news": {
-  "t": 1797525713.902928,
+  "t": 1797526624.0730863,
   "crypto": [
    "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis (3h ago)",
-   "Here\u2019s what happened in crypto today (3h ago)",
-   "Crypto ETFs face uncertain 2027 recovery after billions in US outflows (3h ago)",
+   "Here\u2019s what happened in crypto today (4h ago)",
+   "Crypto ETFs face uncertain 2027 recovery after billions in US outflows (4h ago)",
    "Tokenized stocks find an unlikely growth engine in memecoins (4h ago)",
    "Fireblocks claims its security tool prevented $500M in potential crypto theft (4h ago)",
    "Solana co-founder eyes quantum-resistant block finality in Q1 2027 (5h ago)",
    "EU adopts 22nd Russia sanctions package targeting crypto firms (6h ago)",
-   "Zcash activates quantum-resistant payments in latest network upgrade (7h ago)",
-   "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism (8h ago)",
-   "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019 (11h ago)"
+   "Zcash activates quantum-resistant payments in latest network upgrade (8h ago)",
+   "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism (9h ago)",
+   "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019 (12h ago)"
   ],
   "macro": [],
-  "calendar": [
-   "EUR ECB Press Conference was 2.9h"
-  ]
+  "calendar": []
  },
  "spend": {
   "2026-12-17": 0.0
