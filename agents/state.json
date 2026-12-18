@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -110378.18600864406,
+   "cash": -110360.16728995173,
    "open": [
-    {
-     "id": 5054,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Punch",
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "side": 1,
-     "opened": 1797574473.8534641,
-     "entry": 0.0007586,
-     "stop": 0.0006068800000000001,
-     "target": 0.00106204,
-     "size": 263643.55391510675,
-     "deadline": 1797581673.8534644,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5055,
      "desk": "control",
@@ -51,22 +36,59 @@
      "size": 2629503.0239284774,
      "deadline": 1797585522.1785977,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5058,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "katakana",
+     "mint": "AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump",
+     "side": 1,
+     "opened": 1797581602.7211282,
+     "entry": 7.924e-05,
+     "stop": 6.339199999999999e-05,
+     "target": 0.00011093599999999998,
+     "size": 2523977.788995457,
+     "deadline": 1797588802.7211285,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5059,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Punch",
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "side": 1,
+     "opened": 1797581790.6097767,
+     "entry": 0.000892,
+     "stop": 0.0007136000000000001,
+     "target": 0.0012487999999999998,
+     "size": 224215.2466367713,
+     "deadline": 1797588990.6097767,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5060,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Ah-Dai",
+     "mint": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
+     "side": 1,
+     "opened": 1797581971.0202553,
+     "entry": 5.996e-05,
+     "stop": 4.7968000000000006e-05,
+     "target": 8.394400000000001e-05,
+     "size": 3335557.0380253503,
+     "deadline": 1797589171.0202556,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5058,
+ "next_id": 5061,
  "runs": 185,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797581595.9221847,
-  "seen:AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump": 1797581595.9221847,
-  "seen:5epkwZ7BFQjVNjSodLkiz1KwfVnDPnqZ4xABpWr8pump": 1797581778.85166,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797581778.85166,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797581778.85166,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797581778.85166,
-  "seen:Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump": 1797581955.3513136,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797581955.3513136,
   "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797582142.814144,
   "seen:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797582142.814144,
   "seen:44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": 1797582142.814144,
@@ -75,7 +97,18 @@
   "seen:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797582142.814144,
   "seen:7ZtLmjegrUmLZ8rTcQTJik8sS1Xsxsnu7Qx4vSFWnveg": 1797582331.7157726,
   "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797582331.7157726,
-  "seen:GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs": 1797582331.7157726
+  "seen:GmgSfoyQbmriQW3PadGEwJ28FypP8LtGujhKtopAxvAs": 1797582331.7157726,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797582502.4703343,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797582502.4703343,
+  "seen:AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump": 1797582502.4703343,
+  "control:AtVSWHZKEYJPd4yZxHm6t1WSDiximS88yyGQVkN2pump": 1797582502.721131,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797582690.565944,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797582690.565944,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797582690.565944,
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797582690.6097794,
+  "seen:Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump": 1797582870.967626,
+  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797582870.967626,
+  "control:Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump": 1797582871.0202587
  },
  "talks": {
   "2026-10-21": 109
@@ -116,7 +149,7 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797580695.9368875,
+  "t": 1797581602.4849508,
   "crypto": [
    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (1h ago)",
    "Here\u2019s what happened in crypto today (2h ago)",
