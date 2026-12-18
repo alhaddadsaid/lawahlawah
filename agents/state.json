@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -110308.7165380623,
+   "cash": -110364.65241327895,
    "open": [
     {
      "id": 5084,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5088,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CHEPE",
-     "mint": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
-     "side": 1,
-     "opened": 1797611903.9288259,
-     "entry": 7.501e-05,
-     "stop": 6.0008000000000006e-05,
-     "target": 0.000105014,
-     "size": 2666311.1585121984,
-     "deadline": 1797619103.928826,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5089,
      "desk": "control",
      "market": "meme",
@@ -81,24 +66,29 @@
      "size": 1381215.4696132597,
      "deadline": 1797619284.514567,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5090,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "CHEPE",
+     "mint": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+     "side": 1,
+     "opened": 1797612817.0584245,
+     "entry": 6.403e-05,
+     "stop": 5.1223999999999996e-05,
+     "target": 8.964199999999999e-05,
+     "size": 3123535.8425737936,
+     "deadline": 1797620017.058425,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5090,
+ "next_id": 5091,
  "runs": 187,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797612620.0144284,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797612620.0144284,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797612620.0144284,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797612620.0144284,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797612620.0144284,
-  "seen:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797612803.2949963,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797612803.2949963,
-  "seen:5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump": 1797612803.2949963,
-  "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797612803.2949963,
-  "control:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797612803.9288294,
   "seen:EXpkYTnfR78FhQ7KWVyGByACG2iKPzHaWu7vkECyssvr": 1797612984.2420864,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797612984.2420864,
   "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797612984.2420864,
@@ -109,7 +99,18 @@
   "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1797613352.1777337,
   "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797613352.1777337,
   "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797613352.1777337,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797613352.1777337
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797613352.1777337,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797613532.760354,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797613532.760354,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797613532.760354,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797613532.760354,
+  "seen:HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797613532.760354,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797613532.760354,
+  "seen:J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump": 1797613716.562437,
+  "seen:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797613716.562437,
+  "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797613716.562437,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797613716.562437,
+  "control:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797613717.0584285
  },
  "talks": {
   "2026-10-21": 109
@@ -150,7 +151,7 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797611903.31601,
+  "t": 1797612816.583997,
   "crypto": [
    "Here\u2019s what happened in crypto today (2h ago)",
    "Bitget secures Dubai license for spot and margin crypto trading (2h ago)",
@@ -161,7 +162,7 @@
    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (9h ago)",
    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (12h ago)",
    "Coinbase joins OKX in offering retail perpetual futures in Australia (15h ago)",
-   "Block agrees to $964M penalty over Cash App anti-money laundering failures (16h ago)"
+   "Block agrees to $964M penalty over Cash App anti-money laundering failures (17h ago)"
   ],
   "macro": [],
   "calendar": []
