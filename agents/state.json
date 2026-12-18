@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -110255.15421355734,
+   "cash": -110249.4110714127,
    "open": [
-    {
-     "id": 5079,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CatFi",
-     "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
-     "side": 1,
-     "opened": 1797605780.7697787,
-     "entry": 0.0001794,
-     "stop": 0.00014351999999999998,
-     "target": 0.00025116,
-     "size": 1114827.2017837234,
-     "deadline": 1797612980.769779,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5082,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "RTM",
-     "mint": "QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump",
-     "side": 1,
-     "opened": 1797608971.6477673,
-     "entry": 5.213e-05,
-     "stop": 4.1704e-05,
-     "target": 7.298199999999999e-05,
-     "size": 3836562.440053712,
-     "deadline": 1797616171.6477675,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5084,
      "desk": "control",
@@ -66,32 +36,50 @@
      "size": 187090.73900841907,
      "deadline": 1797617088.45026,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5086,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "MULTIPOOL",
+     "mint": "HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3",
+     "side": 1,
+     "opened": 1797611172.4178343,
+     "entry": 7.811e-05,
+     "stop": 6.2488e-05,
+     "target": 0.00010935399999999998,
+     "size": 2560491.614389963,
+     "deadline": 1797618372.4178345,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5086,
+ "next_id": 5087,
  "runs": 187,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CpS878DSosKRx4wxnUNkLPS9Y6GDJdqZTd68P3dBpump": 1797610604.3507438,
-  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797610604.3507438,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797610604.3507438,
-  "seen:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797610604.3507438,
-  "control:7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump": 1797610604.5008166,
-  "seen:HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797610788.338871,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797610788.338871,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797610788.338871,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797610788.338871,
-  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797610788.338871,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797610788.450264,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797610971.8323438,
-  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797610971.8323438,
-  "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797610971.8323438,
   "seen:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797611332.2173262,
   "seen:9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": 1797611332.2173262,
   "seen:5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1797611332.2173262,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797611332.2173262
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797611332.2173262,
+  "seen:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797611519.3195891,
+  "seen:CpS878DSosKRx4wxnUNkLPS9Y6GDJdqZTd68P3dBpump": 1797611519.3195891,
+  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797611519.3195891,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797611519.3195891,
+  "seen:HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797611704.6864803,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797611704.6864803,
+  "seen:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797611704.6864803,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797611704.6864803,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797611704.6864803,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797611704.6864803,
+  "seen:p5a8xqU8yKDQtvER1PjCxVk9wMzRh7BhvLGmcFXpump": 1797611888.4805257,
+  "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797611888.4805257,
+  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797611888.4805257,
+  "seen:9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": 1797611888.4805257,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797612072.3503077,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797612072.3503077,
+  "control:HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3": 1797612072.417838
  },
  "talks": {
   "2026-10-21": 109
@@ -132,17 +120,17 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797610071.8530881,
+  "t": 1797610988.5020382,
   "crypto": [
-   "Here\u2019s what happened in crypto today (1h ago)",
+   "Here\u2019s what happened in crypto today (2h ago)",
    "Bitget secures Dubai license for spot and margin crypto trading (2h ago)",
-   "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (2h ago)",
+   "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (3h ago)",
    "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (4h ago)",
    "OKX credits regulated derivatives for its European volume surge (5h ago)",
    "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft (6h ago)",
    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (9h ago)",
-   "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (11h ago)",
-   "Coinbase joins OKX in offering retail perpetual futures in Australia (14h ago)",
+   "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (12h ago)",
+   "Coinbase joins OKX in offering retail perpetual futures in Australia (15h ago)",
    "Block agrees to $964M penalty over Cash App anti-money laundering failures (16h ago)"
   ],
   "macro": [],
@@ -176,5 +164,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797609520.9448922
+ "last_macro_macro": 1797610804.707215
 }
