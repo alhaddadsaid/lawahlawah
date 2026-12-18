@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -110386.49351685258,
+   "cash": -110240.6063323927,
    "open": [
-    {
-     "id": 5070,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GOLD",
-     "mint": "",
-     "side": -1,
-     "opened": 1797595208.3393395,
-     "entry": 3665.699951171875,
-     "stop": 3677.8570731026784,
-     "target": 3647.46426827567,
-     "size": 8.22563108021663,
-     "deadline": 1797681608.3393404,
-     "thesis": "control: random direction"
-    },
     {
      "id": 5073,
      "desk": "control",
@@ -81,31 +66,48 @@
      "size": 402657.53976243205,
      "deadline": 1797610444.0249507,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5079,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "CatFi",
+     "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
+     "side": 1,
+     "opened": 1797605780.7697787,
+     "entry": 0.0001794,
+     "stop": 0.00014351999999999998,
+     "target": 0.00025116,
+     "size": 1114827.2017837234,
+     "deadline": 1797612980.769779,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5079,
+ "next_id": 5080,
  "runs": 186,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": 1797605230.9247718,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797605230.9247718,
-  "seen:3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump": 1797605230.9247718,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797605230.9247718,
-  "seen:DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump": 1797605411.3754044,
-  "seen:BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": 1797605411.3754044,
-  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797605594.0243878,
-  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797605594.0243878,
-  "seen:WENWENvqqNya429ubCdR81ZmD69brwQaaBYY6p3LCpk": 1797605594.0243878,
-  "seen:F6GjFETEbcTt2nvTswhLDZf75p6ELcPazVM6pSP1xnKo": 1797605774.248229,
-  "seen:Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump": 1797605774.248229,
-  "seen:d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump": 1797605774.248229,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797605774.248229,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797605774.248229,
   "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797605954.680793,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797605954.680793,
-  "seen:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797605954.680793
+  "seen:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797605954.680793,
+  "seen:9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": 1797606139.0211396,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797606139.0211396,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797606139.0211396,
+  "seen:DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump": 1797606319.4306078,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797606319.4306078,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797606319.4306078,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797606500.4899416,
+  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797606500.4899416,
+  "seen:2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH": 1797606500.4899416,
+  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797606500.4899416,
+  "seen:Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump": 1797606680.5881538,
+  "seen:QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump": 1797606680.5881538,
+  "seen:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797606680.5881538,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797606680.5881538,
+  "seen:d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump": 1797606680.5881538,
+  "control:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797606680.769783
  },
  "talks": {
   "2026-10-21": 109
@@ -146,18 +148,18 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797604511.3952482,
+  "t": 1797605419.4501352,
   "crypto": [
+   "Here\u2019s what happened in crypto today (0h ago)",
+   "Bitget secures Dubai license for spot and margin crypto trading (0h ago)",
    "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (1h ago)",
    "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (3h ago)",
    "OKX credits regulated derivatives for its European volume surge (4h ago)",
    "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft (5h ago)",
    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (7h ago)",
-   "Here\u2019s what happened in crypto today (9h ago)",
    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (10h ago)",
    "Coinbase joins OKX in offering retail perpetual futures in Australia (13h ago)",
-   "Block agrees to $964M penalty over Cash App anti-money laundering failures (14h ago)",
-   "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express (17h ago)"
+   "Block agrees to $964M penalty over Cash App anti-money laundering failures (15h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -190,5 +192,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797604330.944161
+ "last_macro_macro": 1797605600.5093288
 }
