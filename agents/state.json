@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -110451.89266350295,
+   "cash": -110449.86860355028,
    "open": [
-    {
-     "id": 5056,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Blanda",
-     "mint": "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c",
-     "side": 1,
-     "opened": 1797578322.1785977,
-     "entry": 7.606e-05,
-     "stop": 6.0848000000000004e-05,
-     "target": 0.00010648399999999999,
-     "size": 2629503.0239284774,
-     "deadline": 1797585522.1785977,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5059,
      "desk": "control",
@@ -51,20 +36,29 @@
      "size": 972289.7423432182,
      "deadline": 1797592284.2459965,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5063,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Achi",
+     "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+     "side": 1,
+     "opened": 1797585258.3904011,
+     "entry": 0.0001502,
+     "stop": 0.00012016,
+     "target": 0.00021027999999999997,
+     "size": 1331557.9227696406,
+     "deadline": 1797592458.3904011,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5063,
+ "next_id": 5064,
  "runs": 185,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797585248.6732354,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797585248.6732354,
-  "seen:BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk": 1797585428.8527296,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797585428.8527296,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797585428.8527296,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797585428.8527296,
   "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797585609.8425953,
   "seen:6u2HCanwja2na4HFW5J4natrhVhbLasNrw1sDTkhkKN5": 1797585789.6257744,
   "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797585789.6257744,
@@ -78,7 +72,13 @@
   "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797585984.0887353,
   "seen:BDJvaYYTjSFz1h4XPEBujYVfbmwHL4sjd61tXMzwpump": 1797585984.0887353,
   "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797585984.0887353,
-  "control:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797585984.246
+  "control:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797585984.246,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797586158.0090642,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797586158.0090642,
+  "control:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797586158.3904045,
+  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797586340.7423317,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797586340.7423317,
+  "seen:BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk": 1797586340.7423317
  },
  "talks": {
   "2026-10-21": 109
@@ -119,15 +119,15 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797584348.6881952,
+  "t": 1797585258.0239005,
   "crypto": [
    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (2h ago)",
    "Here\u2019s what happened in crypto today (3h ago)",
-   "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (4h ago)",
+   "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (5h ago)",
    "Coinbase joins OKX in offering retail perpetual futures in Australia (7h ago)",
    "Block agrees to $964M penalty over Cash App anti-money laundering failures (9h ago)",
    "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express (11h ago)",
-   "Base forms quantum security group with Coinbase, Ledger and Uniswap (11h ago)",
+   "Base forms quantum security group with Coinbase, Ledger and Uniswap (12h ago)",
    "Japan\u2019s megabanks near stablecoin trading approval: Report (12h ago)",
    "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (13h ago)",
    "Russia, Brazil move to close gaps in crypto regulation (14h ago)"
