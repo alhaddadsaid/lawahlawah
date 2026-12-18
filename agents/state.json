@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -110404.2354700595,
+   "cash": -110412.13730321571,
    "open": [
-    {
-     "id": 5046,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Punch",
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "side": 1,
-     "opened": 1797565256.457588,
-     "entry": 0.0007528,
-     "stop": 0.00060224,
-     "target": 0.0010539199999999999,
-     "size": 265674.8140276302,
-     "deadline": 1797572456.4575884,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5049,
      "desk": "control",
@@ -74,22 +59,23 @@
  "runs": 185,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1797572452.3980453,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797572452.3980453,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797572452.3980453,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797572452.3980453,
-  "seen:5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": 1797572633.2492511,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797572633.2492511,
-  "seen:76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump": 1797572633.2492511,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797572819.3250027,
-  "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797572819.3250027,
   "seen:BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797572998.494921,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797572998.494921,
   "seen:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": 1797573180.008787,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797573180.008787,
   "seen:BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk": 1797573180.008787,
   "seen:3BgwJ8b7b9hHX4sgfZ2KJhv9496CoVfsMK2YePevsBRw": 1797573180.008787,
-  "seen:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797573180.008787
+  "seen:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797573180.008787,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797573364.787891,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797573364.787891,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797573548.115093,
+  "seen:8aMvTHWBKHtXcXBee9Yep7t8rcjr9yJ1S7CfsxY1v9Yo": 1797573548.115093,
+  "seen:5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": 1797573548.115093,
+  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797573733.9494188,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797573733.9494188,
+  "seen:7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c": 1797573733.9494188,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797573733.9494188,
+  "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797573733.9494188
  },
  "talks": {
   "2026-10-21": 109
@@ -130,15 +116,15 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797571552.4127288,
+  "t": 1797572464.8025184,
   "crypto": [
    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (1h ago)",
    "Coinbase joins OKX in offering retail perpetual futures in Australia (4h ago)",
    "Block agrees to $964M penalty over Cash App anti-money laundering failures (5h ago)",
-   "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express (7h ago)",
+   "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express (8h ago)",
    "Base forms quantum security group with Coinbase, Ledger and Uniswap (8h ago)",
    "Japan\u2019s megabanks near stablecoin trading approval: Report (9h ago)",
-   "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (9h ago)",
+   "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (10h ago)",
    "Russia, Brazil move to close gaps in crypto regulation (11h ago)",
    "Bitcoin holds above $45K as tech stocks rally, ECB raises rates (12h ago)",
    "Crypto lobby resets Washington strategy as Democrats take Congress (12h ago)"
