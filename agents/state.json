@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -110487.17297574758,
+   "cash": -110419.17297574758,
    "open": [
     {
      "id": 5062,
@@ -36,21 +36,6 @@
      "size": 1331557.9227696406,
      "deadline": 1797592458.3904011,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5064,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CatFi",
-     "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
-     "side": 1,
-     "opened": 1797589538.8423665,
-     "entry": 0.0001503,
-     "stop": 0.00012024,
-     "target": 0.00021041999999999998,
-     "size": 1330671.9893546242,
-     "deadline": 1797596738.8423667,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -59,23 +44,21 @@
  "runs": 186,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7ZtLmjegrUmLZ8rTcQTJik8sS1Xsxsnu7Qx4vSFWnveg": 1797589706.1920407,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797589706.1920407,
-  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797589706.1920407,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797589706.1920407,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797589706.1920407,
-  "seen:AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH": 1797589706.1920407,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797589885.7314353,
-  "seen:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH": 1797590070.6024,
-  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797590070.6024,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797590070.6024,
-  "seen:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797590251.3466544,
-  "seen:Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1797590251.3466544,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797590438.7731287,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797590438.7731287,
-  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797590438.7731287,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797590438.7731287,
-  "control:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797590438.8423722
+  "seen:7ZtLmjegrUmLZ8rTcQTJik8sS1Xsxsnu7Qx4vSFWnveg": 1797590620.4212418,
+  "seen:HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump": 1797590620.4212418,
+  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1797590620.4212418,
+  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797590620.4212418,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797590801.6974745,
+  "seen:EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid": 1797590801.6974745,
+  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797590985.79631,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797590985.79631,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797590985.79631,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797590985.79631,
+  "seen:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797591169.2348902,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797591169.2348902,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797591348.7741287,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797591348.7741287,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797591348.7741287
  },
  "talks": {
   "2026-10-21": 109
@@ -116,17 +99,17 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797588985.7507248,
+  "t": 1797589901.7171946,
   "crypto": [
-   "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft (0h ago)",
+   "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft (1h ago)",
    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (3h ago)",
-   "Here\u2019s what happened in crypto today (4h ago)",
+   "Here\u2019s what happened in crypto today (5h ago)",
    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (6h ago)",
    "Coinbase joins OKX in offering retail perpetual futures in Australia (9h ago)",
    "Block agrees to $964M penalty over Cash App anti-money laundering failures (10h ago)",
    "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express (12h ago)",
    "Base forms quantum security group with Coinbase, Ledger and Uniswap (13h ago)",
-   "Japan\u2019s megabanks near stablecoin trading approval: Report (13h ago)",
+   "Japan\u2019s megabanks near stablecoin trading approval: Report (14h ago)",
    "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (14h ago)"
   ],
   "macro": [],
@@ -160,5 +143,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797588985.7502763
+ "last_macro_macro": 1797590269.2537916
 }
