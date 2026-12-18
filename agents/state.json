@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -112233.58944002146,
+   "cash": -112165.58944002146,
    "open": [
     {
      "id": 5112,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5117,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Worgl",
-     "mint": "CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump",
-     "side": 1,
-     "opened": 1797631515.0811021,
-     "entry": 7.476e-05,
-     "stop": 5.9808e-05,
-     "target": 0.00010466399999999999,
-     "size": 2675227.3943285183,
-     "deadline": 1797638715.0811024,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5118,
      "desk": "control",
      "market": "meme",
@@ -81,22 +66,29 @@
      "size": 1561280.24980484,
      "deadline": 1797639445.930285,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5119,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ATTENTION",
+     "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+     "side": 1,
+     "opened": 1797634793.2308555,
+     "entry": 9.177e-05,
+     "stop": 7.3416e-05,
+     "target": 0.00012847799999999999,
+     "size": 2179361.447096001,
+     "deadline": 1797641993.2308557,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5119,
+ "next_id": 5120,
  "runs": 188,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797634602.295259,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797634602.295259,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797634602.295259,
-  "seen:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797634779.7492733,
-  "seen:HcaQSKarJ4YLZPTo7MkQH5fS883iDLPG5ZjCERs5pump": 1797634965.786505,
-  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797634965.786505,
-  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1797634965.786505,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797634965.786505,
   "seen:Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump": 1797635148.0966125,
   "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797635148.0966125,
   "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797635148.0966125,
@@ -105,7 +97,18 @@
   "seen:8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797635327.2793438,
   "seen:Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump": 1797635327.2793438,
   "seen:AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump": 1797635327.2793438,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797635327.2793438
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797635327.2793438,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797635510.7087169,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797635510.7087169,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797635510.7087169,
+  "seen:HdCMts4VbRP859dLAHYTBE2WchRzENUC7TAuUTsGpump": 1797635692.916652,
+  "seen:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797635692.916652,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797635692.916652,
+  "control:AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump": 1797635693.2308586,
+  "seen:4X5uYN9fgMZEPnFf9JQsTmAN1kW2m8JeGm2TLKKXpump": 1797635875.4506416,
+  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797635875.4506416,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1797635875.4506416,
+  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1797635875.4506416
  },
  "talks": {
   "2026-10-21": 109
@@ -146,7 +149,7 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797633879.7680736,
+  "t": 1797634792.9357634,
   "crypto": [
    "Binance restricts KuCoin transactions following EU sanctions (1h ago)",
    "Here\u2019s what happened in crypto today (1h ago)",
