@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -110233.98465254605,
+   "cash": -110165.98465254605,
    "open": [
     {
      "id": 5068,
@@ -51,21 +51,6 @@
      "size": 8.22563108021663,
      "deadline": 1797681608.3393404,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 5071,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "e/opt",
-     "mint": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
-     "side": 1,
-     "opened": 1797596490.6387064,
-     "entry": 0.0002102,
-     "stop": 0.00016816,
-     "target": 0.00029427999999999995,
-     "size": 951474.7859181733,
-     "deadline": 1797603690.6387067,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -74,14 +59,6 @@
  "runs": 186,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797598666.9366508,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797598666.9366508,
-  "seen:BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1": 1797598859.3593194,
-  "seen:d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump": 1797598859.3593194,
-  "seen:9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": 1797598859.3593194,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797598859.3593194,
-  "seen:B9XBKMLMvThP2MbhPvieEjZxRVWvPGTigC7EWWKYpump": 1797599040.0113091,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797599040.0113091,
   "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797599220.2887044,
   "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797599220.2887044,
   "seen:8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": 1797599220.2887044,
@@ -89,7 +66,19 @@
   "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797599220.2887044,
   "seen:FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump": 1797599405.870327,
   "seen:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797599405.870327,
-  "seen:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797599405.870327
+  "seen:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797599405.870327,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797599589.6826644,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797599589.6826644,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797599589.6826644,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797599589.6826644,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797599589.6826644,
+  "seen:9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": 1797599769.7215707,
+  "seen:BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1": 1797599769.7215707,
+  "seen:d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump": 1797599769.7215707,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797599769.7215707,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797599769.7215707,
+  "seen:3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump": 1797599954.8752747,
+  "seen:HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump": 1797599954.8752747
  },
  "talks": {
   "2026-10-21": 109
@@ -130,12 +119,12 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797598140.031041,
+  "t": 1797599054.8948555,
   "crypto": [
    "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (1h ago)",
    "OKX credits regulated derivatives for its European volume surge (2h ago)",
    "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft (3h ago)",
-   "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (5h ago)",
+   "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (6h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (8h ago)",
    "Coinbase joins OKX in offering retail perpetual futures in Australia (11h ago)",
