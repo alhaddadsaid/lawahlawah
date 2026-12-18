@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -110233.26144604504,
+   "cash": -110270.78838570022,
    "open": [
-    {
-     "id": 5038,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "e/acc",
-     "mint": "CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU",
-     "side": 1,
-     "opened": 1797557950.513571,
-     "entry": 0.0002784,
-     "stop": 0.00022272,
-     "target": 0.00038975999999999995,
-     "size": 718390.8045977012,
-     "deadline": 1797565150.5135713,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5040,
      "desk": "control",
@@ -81,23 +66,29 @@
      "size": 182149.36247723133,
      "deadline": 1797572089.6093888,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5046,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Punch",
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "side": 1,
+     "opened": 1797565256.457588,
+     "entry": 0.0007528,
+     "stop": 0.00060224,
+     "target": 0.0010539199999999999,
+     "size": 265674.8140276302,
+     "deadline": 1797572456.4575884,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5046,
+ "next_id": 5047,
  "runs": 184,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump": 1797565052.884922,
-  "seen:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797565052.884922,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797565052.884922,
-  "seen:7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c": 1797565052.884922,
-  "control:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797565053.2466383,
-  "seen:5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": 1797565240.6653106,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797565240.6653106,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797565240.6653106,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797565240.6653106,
   "seen:2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump": 1797565424.77681,
   "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797565424.77681,
   "seen:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": 1797565607.1277673,
@@ -107,7 +98,16 @@
   "seen:4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump": 1797565789.5089052,
   "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797565789.5089052,
   "seen:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1797565789.5089052,
-  "control:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1797565789.609393
+  "control:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1797565789.609393,
+  "seen:4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump": 1797565973.6376286,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797565973.6376286,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797565973.6376286,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797566156.4090114,
+  "seen:5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": 1797566156.4090114,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797566156.4090114,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797566156.4090114,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797566156.4090114,
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797566156.4575922
  },
  "talks": {
   "2026-10-21": 109
@@ -148,15 +148,15 @@
  ],
  "last_review": 1797483662.1733594,
  "news": {
-  "t": 1797564152.9088583,
+  "t": 1797565073.6621978,
   "crypto": [
    "Coinbase joins OKX in offering retail perpetual futures in Australia (2h ago)",
    "Block agrees to $964M penalty over Cash App anti-money laundering failures (3h ago)",
-   "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express (5h ago)",
-   "Here\u2019s what happened in crypto today (5h ago)",
+   "North Korean hackers\u2019 record $8B haul, AI IPOs could hit crypto: Asia Express (6h ago)",
+   "Here\u2019s what happened in crypto today (6h ago)",
    "Base forms quantum security group with Coinbase, Ledger and Uniswap (6h ago)",
-   "Japan\u2019s megabanks near stablecoin trading approval: Report (6h ago)",
-   "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (7h ago)",
+   "Japan\u2019s megabanks near stablecoin trading approval: Report (7h ago)",
+   "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (8h ago)",
    "Russia, Brazil move to close gaps in crypto regulation (9h ago)",
    "Bitcoin holds above $45K as tech stocks rally, ECB raises rates (10h ago)",
    "Crypto lobby resets Washington strategy as Democrats take Congress (10h ago)"
