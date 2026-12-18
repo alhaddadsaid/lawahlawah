@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -110202.78838570022,
+   "cash": -110304.00513535213,
    "open": [
-    {
-     "id": 5040,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Blanda",
-     "mint": "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c",
-     "side": 1,
-     "opened": 1797560868.4621682,
-     "entry": 7.549e-05,
-     "stop": 6.0392e-05,
-     "target": 0.00010568599999999999,
-     "size": 2649357.530798781,
-     "deadline": 1797568068.4621687,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5041,
      "desk": "control",
@@ -66,21 +51,6 @@
      "size": 265674.8140276302,
      "deadline": 1797572456.4575884,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5047,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Ollie",
-     "mint": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
-     "side": 1,
-     "opened": 1797566434.4423614,
-     "entry": 9.378e-05,
-     "stop": 7.5024e-05,
-     "target": 0.000131292,
-     "size": 2132650.8850501175,
-     "deadline": 1797573634.4423616,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,23 +59,25 @@
  "runs": 185,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": 1797566522.852931,
-  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1797566522.852931,
-  "seen:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797566522.852931,
-  "seen:4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump": 1797566705.0699613,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797566705.0699613,
-  "seen:76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump": 1797566705.0699613,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797566887.3289287,
-  "seen:4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump": 1797566887.3289287,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797566887.3289287,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797567069.705335,
-  "seen:5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": 1797567069.705335,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797567069.705335,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797567151.3862236,
   "seen:4dpZuLSWtU7RSz3ARwKPssqaMqTjQrZpE56nLkrBpump": 1797567334.3960824,
   "seen:44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": 1797567334.3960824,
   "seen:2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump": 1797567334.3960824,
-  "control:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797567334.4423647
+  "control:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797567334.4423647,
+  "seen:Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump": 1797567517.1634889,
+  "seen:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": 1797567517.1634889,
+  "seen:4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump": 1797567699.5989332,
+  "seen:6jvb4CegxfaKRUSYotF5eF5BJkRNXbuSM7ujBUpX3urS": 1797567699.5989332,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797567699.5989332,
+  "seen:4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump": 1797567699.5989332,
+  "seen:76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump": 1797567699.5989332,
+  "seen:4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump": 1797567884.3085864,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797567884.3085864,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797568068.2207136,
+  "seen:5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K": 1797568068.2207136,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797568068.2207136,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797568068.2207136,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797568068.2207136,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797568068.2207136
  },
  "talks": {
   "2026-10-21": 109
@@ -146,7 +118,7 @@
  ],
  "last_review": 1797483662.1733594,
  "news": {
-  "t": 1797565987.352648,
+  "t": 1797566984.3239589,
   "crypto": [
    "Coinbase joins OKX in offering retail perpetual futures in Australia (2h ago)",
    "Block agrees to $964M penalty over Cash App anti-money laundering failures (4h ago)",
@@ -156,7 +128,7 @@
    "Japan\u2019s megabanks near stablecoin trading approval: Report (7h ago)",
    "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (8h ago)",
    "Russia, Brazil move to close gaps in crypto regulation (9h ago)",
-   "Bitcoin holds above $45K as tech stocks rally, ECB raises rates (10h ago)",
+   "Bitcoin holds above $45K as tech stocks rally, ECB raises rates (11h ago)",
    "Crypto lobby resets Washington strategy as Democrats take Congress (11h ago)"
   ],
   "macro": [],
@@ -190,5 +162,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797565805.09369
+ "last_macro_macro": 1797567168.2353554
 }
