@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -110808.17164466556,
+   "cash": -110859.2656599457,
    "open": [
     {
      "id": 5093,
@@ -51,35 +51,71 @@
      "size": 157232.70440251572,
      "deadline": 1797625877.5279982,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5099,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "EURUSD",
+     "mint": "",
+     "side": 1,
+     "opened": 1797620503.3359025,
+     "entry": 1.0688328742980957,
+     "stop": 1.06764589037214,
+     "target": 1.0706133501870292,
+     "size": 84247.13916785551,
+     "deadline": 1797706903.335903,
+     "thesis": "control: random direction"
+    },
+    {
+     "id": 5101,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "vibe",
+     "mint": "5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump",
+     "side": 1,
+     "opened": 1797621053.327523,
+     "entry": 7.711e-05,
+     "stop": 6.1688e-05,
+     "target": 0.00010795399999999999,
+     "size": 2593697.3155232784,
+     "deadline": 1797628253.3275232,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5099,
+ "next_id": 5102,
  "runs": 187,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm": 1797620492.358925,
-  "seen:A8C3xuqscfmyLrte3VmTqrAq8kgMASius9AFNANwpump": 1797620492.358925,
-  "seen:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797620492.358925,
-  "seen:G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump": 1797620674.0507925,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797620674.0507925,
-  "seen:CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump": 1797620674.0507925,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797620674.0507925,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797620674.0507925,
-  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797620859.2748127,
-  "seen:5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1797620859.2748127,
-  "seen:HS8yeyDrF95LdXhBnN4dqdvnutD6LhWAkDfZM7Sqpump": 1797621039.6540098,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797621039.6540098,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797621223.170005,
   "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797621223.170005,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797621223.170005
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797621223.170005,
+  "seen:4jNAnpqzfVRodbzQw7Qv1i7tNYtQzdgT9azm4vfUpump": 1797621403.1496756,
+  "seen:5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump": 1797621403.1496756,
+  "seen:Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm": 1797621403.1496756,
+  "seen:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797621403.1496756,
+  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797621403.1496756,
+  "seen:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797621403.1496756,
+  "control:EURUSD": 1797621403.3359067,
+  "seen:G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump": 1797621588.1990988,
+  "seen:CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump": 1797621588.1990988,
+  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797621588.1990988,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797621588.1990988,
+  "control:G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump": 1797621588.2698162,
+  "seen:G1qp7cxcUhgeckvNGhXuAXo1mkQnR25XjPL4XPM9pump": 1797621767.986676,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797621767.986676,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797621767.986676,
+  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797621767.986676,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797621952.7107663,
+  "control:5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump": 1797621953.3275268
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499336,
+ "ctrl_macro_hour": 499339,
  "team": [
   {
    "name": "Lead",
@@ -114,11 +150,11 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797620139.6757672,
+  "t": 1797621052.7321706,
   "crypto": [
-   "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (1h ago)",
+   "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (2h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
-   "Bitget secures Dubai license for spot and margin crypto trading (4h ago)",
+   "Bitget secures Dubai license for spot and margin crypto trading (5h ago)",
    "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (5h ago)",
    "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (7h ago)",
    "OKX credits regulated derivatives for its European volume surge (8h ago)",
@@ -158,5 +194,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797619774.0719116
+ "last_macro_macro": 1797621052.7316413
 }
