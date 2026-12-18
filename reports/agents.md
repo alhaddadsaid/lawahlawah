@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-18 20:21 UTC. Runs so far: 187. Model: claude-haiku-5-5.
+Updated 2026-12-18 20:31 UTC. Runs so far: 187. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4970 | 31 | -120361.55 | -168249.66 |
+| control | meme | 4972 | 31 | -120570.2 | -168473.47 |
 | control | macro | 113 | 47 | -796.21 | -1333.86 |
-| control | all | 5083 | 31 | -121157.76 | -169583.52 |
+| control | all | 5085 | 31 | -121366.41 | -169807.33 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Punch long at 0.001272, stop 0.0010176, target 0.0017808, opened 2026-12-18 18:31 UTC
 - control: EURUSD long at 1.06883, stop 1.06765, target 1.07061, opened 2026-12-18 19:01 UTC
 - control: WALTER long at 0.0002194, stop 0.00017552, target 0.00030716, opened 2026-12-18 19:20 UTC
 - control: UP long at 9.539e-05, stop 7.6312e-05, target 0.000133546, opened 2026-12-18 19:53 UTC
-- control: 2SAKURAS long at 8.831e-05, stop 7.0648e-05, target 0.000123634, opened 2026-12-18 19:59 UTC
 
 ## Team
 
@@ -34,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order CLANKER REJECTED by guardrails: desk already has the maximum open positions
+- control: CLOSED Punch (time) P&L $-10.31 normal, $-20.3 pessimistic
 
