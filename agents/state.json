@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -110449.55771031184,
+   "cash": -110431.36419046223,
    "open": [
-    {
-     "id": 5051,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Achi",
-     "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-     "side": 1,
-     "opened": 1797571181.6813397,
-     "entry": 7.68e-05,
-     "stop": 6.144e-05,
-     "target": 0.00010751999999999999,
-     "size": 2604166.666666667,
-     "deadline": 1797578381.68134,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5052,
      "desk": "control",
@@ -38,21 +23,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5053,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Blanda",
-     "mint": "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c",
-     "side": 1,
-     "opened": 1797573200.5921295,
-     "entry": 9.043e-05,
-     "stop": 7.2344e-05,
-     "target": 0.000126602,
-     "size": 2211655.4240849274,
-     "deadline": 1797580400.5921297,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5054,
      "desk": "control",
      "market": "meme",
@@ -66,29 +36,64 @@
      "size": 263643.55391510675,
      "deadline": 1797581673.8534644,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5055,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Achi",
+     "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+     "side": 1,
+     "opened": 1797578138.8139322,
+     "entry": 0.0001144,
+     "stop": 9.152000000000002e-05,
+     "target": 0.00016016,
+     "size": 1748251.7482517483,
+     "deadline": 1797585338.8139327,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5056,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Blanda",
+     "mint": "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c",
+     "side": 1,
+     "opened": 1797578322.1785977,
+     "entry": 7.606e-05,
+     "stop": 6.0848000000000004e-05,
+     "target": 0.00010648399999999999,
+     "size": 2629503.0239284774,
+     "deadline": 1797585522.1785977,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5055,
+ "next_id": 5057,
  "runs": 185,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4a9wYBdSPWUDPfUpkpY6ZSNEtTZM7sScLYmgob3uYuH2": 1797577930.2291172,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797577930.2291172,
-  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1797578118.760298,
-  "seen:AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump": 1797578118.760298,
-  "seen:Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump": 1797578118.760298,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797578118.760298,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797578118.760298,
-  "seen:2sP2ZBLQNEFoSW4R1EwHkNqkEEJ2iEG6mv1mAde8pump": 1797578310.3693802,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797578310.3693802,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797578310.3693802,
   "seen:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": 1797578483.3827038,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797578483.3827038,
   "seen:AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump": 1797578483.3827038,
   "seen:ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump": 1797578665.3312576,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797578665.3312576
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797578665.3312576,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797578850.3760881,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797578850.3760881,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797578850.3760881,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797579038.6703057,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797579038.6703057,
+  "seen:CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt": 1797579038.6703057,
+  "seen:Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump": 1797579038.6703057,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797579038.6703057,
+  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1797579038.6703057,
+  "control:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797579038.8139353,
+  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797579222.0456429,
+  "seen:2sP2ZBLQNEFoSW4R1EwHkNqkEEJ2iEG6mv1mAde8pump": 1797579222.0456429,
+  "seen:7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c": 1797579222.0456429,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797579222.0456429,
+  "control:7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c": 1797579222.1786
  },
  "talks": {
   "2026-10-21": 109
@@ -129,7 +134,7 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797577030.243982,
+  "t": 1797577950.390934,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (2h ago)",
@@ -140,7 +145,7 @@
    "Japan\u2019s megabanks near stablecoin trading approval: Report (10h ago)",
    "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base (11h ago)",
    "Russia, Brazil move to close gaps in crypto regulation (12h ago)",
-   "Bitcoin holds above $45K as tech stocks rally, ECB raises rates (13h ago)"
+   "Bitcoin holds above $45K as tech stocks rally, ECB raises rates (14h ago)"
   ],
   "macro": [],
   "calendar": []
