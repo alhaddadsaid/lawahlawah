@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-18 21:22 UTC. Runs so far: 188. Model: claude-haiku-5-5.
+Updated 2026-12-18 21:31 UTC. Runs so far: 188. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4977 | 31 | -121006.47 | -168949.84 |
+| control | meme | 4978 | 31 | -121055.51 | -169007.88 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5091 | 31 | -121923.92 | -170409.15 |
+| control | all | 5092 | 31 | -121972.96 | -170467.19 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: PQCA long at 0.0002656, stop 0.00021248, target 0.00037184, opened 2026-12-18 20:42 UTC
-- control: CatFi long at 0.0001042, stop 8.336e-05, target 0.00014588, opened 2026-12-18 20:55 UTC
 - control: Punch long at 0.001171, stop 0.0009368, target 0.0016394, opened 2026-12-18 21:10 UTC
+- control: WALTER long at 0.0001468, stop 0.00011744, target 0.00020552, opened 2026-12-18 21:25 UTC
+- control: Luigi long at 0.0003021, stop 0.00024168, target 0.00042294, opened 2026-12-18 21:28 UTC
+- control: SCAM long at 8.933e-05, stop 7.1464e-05, target 0.000125062, opened 2026-12-18 21:31 UTC
 
 ## Team
 
@@ -32,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order PQCA REJECTED by guardrails: PQCA already open
+- 2026-12-18 21:31 UTC control: OPENED SCAM long at 8.933e-05 (stop 7.1464e-05, target 0.000125062) - control: frozen v3 rules
 
