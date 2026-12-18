@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -111623.43014556471,
+   "cash": -111824.13005688587,
    "open": [
-    {
-     "id": 5099,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "EURUSD",
-     "mint": "",
-     "side": 1,
-     "opened": 1797620503.3359025,
-     "entry": 1.0688328742980957,
-     "stop": 1.06764589037214,
-     "target": 1.0706133501870292,
-     "size": 84247.13916785551,
-     "deadline": 1797706903.335903,
-     "thesis": "control: random direction"
-    },
     {
      "id": 5102,
      "desk": "control",
@@ -53,36 +38,27 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5110,
+     "id": 5111,
      "desk": "control",
      "market": "meme",
-     "symbol": "Retail",
-     "mint": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump",
+     "symbol": "CatFi",
+     "mint": "5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump",
      "side": 1,
-     "opened": 1797627124.4081094,
-     "entry": 6.867e-05,
-     "stop": 5.4936000000000004e-05,
-     "target": 9.613800000000001e-05,
-     "size": 2912479.97670016,
-     "deadline": 1797634324.4081097,
+     "opened": 1797627305.8502498,
+     "entry": 0.0001042,
+     "stop": 8.336e-05,
+     "target": 0.00014587999999999998,
+     "size": 1919385.7965451055,
+     "deadline": 1797634505.85025,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5111,
+ "next_id": 5112,
  "runs": 187,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:G237wk9pab5NBREcax4YKGMjpUfNThktvWEb4H6D5oXM": 1797627289.5938673,
-  "seen:UPSqUeMHcWbkdg784XuBUEF9DtySSnW9ur5LAVdcuB9": 1797627289.5938673,
-  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1797627289.5938673,
-  "seen:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797627473.749366,
-  "seen:2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump": 1797627473.749366,
-  "seen:H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": 1797627473.749366,
-  "seen:J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump": 1797627473.749366,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797627473.749366,
-  "control:2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump": 1797627474.244335,
   "seen:EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump": 1797627655.5132434,
   "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797627655.5132434,
   "seen:G4DENxhwNvrxaZYjKb5KjcqmfxJVz3Uu831wHMLvM1K9": 1797627839.867551,
@@ -94,7 +70,17 @@
   "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797628024.3432598,
   "seen:3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump": 1797628024.3432598,
   "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797628024.3432598,
-  "control:iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump": 1797628024.4081123
+  "control:iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump": 1797628024.4081123,
+  "seen:4wNLv7Y3U13p84pLB2ox3X23BTgHu18L4Mo3CCXggNJm": 1797628205.7816646,
+  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797628205.7816646,
+  "seen:Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm": 1797628205.7816646,
+  "control:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797628205.850253,
+  "seen:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797628389.088452,
+  "seen:EuexfF2nGuACmkCZCC7NjCosU9mhd95bsEqfhEoWpump": 1797628389.088452,
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797628389.088452,
+  "seen:2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump": 1797628389.088452,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797628389.088452,
+  "seen:H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": 1797628389.088452
  },
  "talks": {
   "2026-10-21": 109
@@ -135,8 +121,10 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797626573.7704449,
+  "t": 1797627489.1090007,
   "crypto": [
+   "French Parliament passes 2027 budget without stablecoin swap tax (0h ago)",
+   "SEC staff grants relief for Bullish, Equiniti stock tokenization (0h ago)",
    "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (3h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "Bitget secures Dubai license for spot and margin crypto trading (6h ago)",
@@ -144,9 +132,7 @@
    "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (9h ago)",
    "OKX credits regulated derivatives for its European volume surge (10h ago)",
    "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft (11h ago)",
-   "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (13h ago)",
-   "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (16h ago)",
-   "Coinbase joins OKX in offering retail perpetual futures in Australia (19h ago)"
+   "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (14h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -179,5 +165,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797626205.1986368
+ "last_macro_macro": 1797627489.1084266
 }
