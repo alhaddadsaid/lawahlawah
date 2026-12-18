@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-18 23:42 UTC. Runs so far: 188. Model: claude-haiku-5-5.
+Updated 2026-12-18 23:54 UTC. Runs so far: 188. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4986 | 31 | -121243.65 | -169273.24 |
+| control | meme | 4989 | 31 | -121276.2 | -169335.72 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5100 | 31 | -122161.1 | -170732.55 |
+| control | all | 5103 | 31 | -122193.65 | -170795.03 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Achi long at 0.0001281, stop 0.00010248, target 0.00017934, opened 2026-12-18 22:17 UTC
-- control: Worgl long at 7.473e-05, stop 5.9784e-05, target 0.000104622, opened 2026-12-18 23:12 UTC
-- control: ATTENTION long at 9.425e-05, stop 7.54e-05, target 0.00013195, opened 2026-12-18 23:24 UTC
 - control: CLANKER long at 0.0002152, stop 0.00017216, target 0.00030128, opened 2026-12-18 23:27 UTC
 - control: TRD long at 7.771e-05, stop 6.2168e-05, target 0.000108794, opened 2026-12-18 23:36 UTC
+- control: e/opt long at 8.916e-05, stop 7.1328e-05, target 0.000124824, opened 2026-12-18 23:51 UTC
+- control: ATTENTION long at 6.975e-05, stop 5.58e-05, target 9.765e-05, opened 2026-12-18 23:54 UTC
 
 ## Team
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order AGI REJECTED by guardrails: desk already has the maximum open positions
+- 2026-12-18 23:54 UTC control: OPENED ATTENTION long at 6.975e-05 (stop 5.58e-05, target 9.765e-05) - control: frozen v3 rules
 
