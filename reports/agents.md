@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-18 04:14 UTC. Runs so far: 185. Model: claude-haiku-5-5.
+Updated 2026-12-18 04:34 UTC. Runs so far: 185. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4913 | 31 | -119362.02 | -166691.15 |
+| control | meme | 4915 | 31 | -119445.86 | -166793.35 |
 | control | macro | 112 | 46 | -942.1 | -1475.63 |
-| control | all | 5025 | 31 | -120304.12 | -168166.78 |
+| control | all | 5027 | 31 | -120387.96 | -168268.98 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: DOOM long at 0.0001071, stop 8.568e-05, target 0.00014994, opened 2026-12-18 02:33 UTC
 - control: OTC long at 0.001098, stop 0.0008784, target 0.0015372, opened 2026-12-18 03:34 UTC
 - control: Punch long at 0.0007528, stop 0.00060224, target 0.00105392, opened 2026-12-18 03:40 UTC
+- control: JIMMY long at 0.0001321, stop 0.00010568, target 0.00018494, opened 2026-12-18 04:31 UTC
 
 ## Team
 
@@ -32,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Blanda (stop) P&L $-50.5 normal, $-59.46 pessimistic
+- control: CLOSED DOOM (time) P&L $-31.32 normal, $-40.77 pessimistic
 
