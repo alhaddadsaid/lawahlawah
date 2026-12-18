@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-18 15:14 UTC. Runs so far: 186. Model: claude-haiku-5-5.
+Updated 2026-12-18 15:26 UTC. Runs so far: 186. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 4942 | 31 | -119444.51 | -167068.96 |
+| control | meme | 4943 | 31 | -119494.49 | -167127.91 |
 | control | macro | 113 | 47 | -796.21 | -1333.86 |
-| control | all | 5055 | 32 | -120240.72 | -168402.82 |
+| control | all | 5056 | 32 | -120290.7 | -168461.77 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Achi long at 0.0001395, stop 0.0001116, target 0.0001953, opened 2026-12-18 13:43 UTC
 - control: Ah-Dai long at 5.501e-05, stop 4.4008e-05, target 7.7014e-05, opened 2026-12-18 13:52 UTC
 - control: Punch long at 0.0009573, stop 0.00076584, target 0.00134022, opened 2026-12-18 13:58 UTC
 - control: DCTY long at 0.0004967, stop 0.00039736, target 0.00069538, opened 2026-12-18 14:14 UTC
 - control: CatFi long at 0.0001794, stop 0.00014352, target 0.00025116, opened 2026-12-18 14:56 UTC
+- control: LIPREADER long at 5.613e-05, stop 4.4904e-05, target 7.8582e-05, opened 2026-12-18 15:23 UTC
 
 ## Team
 
@@ -34,6 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- control: order LIPREADER REJECTED by guardrails: desk already has the maximum open positions
+- control: order RTM REJECTED by guardrails: desk already has the maximum open positions
 

@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -110240.6063323927,
+   "cash": -110290.58482701636,
    "open": [
-    {
-     "id": 5073,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Achi",
-     "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-     "side": 1,
-     "opened": 1797601428.7468295,
-     "entry": 0.0001395,
-     "stop": 0.0001116,
-     "target": 0.0001953,
-     "size": 1433691.7562724014,
-     "deadline": 1797608628.7468297,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5075,
      "desk": "control",
@@ -81,33 +66,46 @@
      "size": 1114827.2017837234,
      "deadline": 1797612980.769779,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5080,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "LIPREADER",
+     "mint": "Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump",
+     "side": 1,
+     "opened": 1797607435.823708,
+     "entry": 5.613e-05,
+     "stop": 4.4904e-05,
+     "target": 7.858199999999999e-05,
+     "size": 3563156.9570639585,
+     "deadline": 1797614635.8237085,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5080,
+ "next_id": 5081,
  "runs": 186,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": 1797607050.3505862,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797607050.3505862,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797607050.3505862,
-  "seen:MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1": 1797607050.3505862,
-  "seen:44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": 1797607050.3505862,
-  "seen:5rC2x2GFCfNuxjAEPfsNrhZjtwqe1S41JREfETJVtGrQ": 1797607235.877777,
-  "seen:DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump": 1797607235.877777,
-  "seen:HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump": 1797607235.877777,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797607235.877777,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797607416.8859608,
-  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797607416.8859608,
-  "seen:Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump": 1797607601.4676306,
-  "seen:QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump": 1797607601.4676306,
-  "seen:d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump": 1797607601.4676306,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797607601.4676306,
-  "seen:9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": 1797607601.4676306,
-  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797607601.4676306,
   "seen:BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": 1797607785.8644724,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797607785.8644724
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797607785.8644724,
+  "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797607966.6886373,
+  "seen:9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": 1797607966.6886373,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797607966.6886373,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797607966.6886373,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797607966.6886373,
+  "seen:DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump": 1797608150.9671519,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797608150.9671519,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797608335.6493351,
+  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797608335.6493351,
+  "control:Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump": 1797608335.8237126,
+  "seen:Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump": 1797608519.9476638,
+  "seen:d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump": 1797608519.9476638,
+  "seen:QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump": 1797608519.9476638,
+  "seen:HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump": 1797608519.9476638,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797608519.9476638
  },
  "talks": {
   "2026-10-21": 109
@@ -148,17 +146,17 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797606335.8981662,
+  "t": 1797607250.9869351,
   "crypto": [
-   "Here\u2019s what happened in crypto today (0h ago)",
+   "Here\u2019s what happened in crypto today (1h ago)",
    "Bitget secures Dubai license for spot and margin crypto trading (1h ago)",
    "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (1h ago)",
    "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (3h ago)",
    "OKX credits regulated derivatives for its European volume surge (4h ago)",
    "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft (5h ago)",
    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (8h ago)",
-   "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (10h ago)",
-   "Coinbase joins OKX in offering retail perpetual futures in Australia (13h ago)",
+   "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (11h ago)",
+   "Coinbase joins OKX in offering retail perpetual futures in Australia (14h ago)",
    "Block agrees to $964M penalty over Cash App anti-money laundering failures (15h ago)"
   ],
   "macro": [],
