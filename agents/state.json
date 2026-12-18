@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -110641.0191887347,
+   "cash": -110834.38987670976,
    "open": [
     {
      "id": 5089,
@@ -20,21 +20,6 @@
      "target": 0.00020271999999999998,
      "size": 1381215.4696132597,
      "deadline": 1797619284.514567,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5091,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BITCAT",
-     "mint": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
-     "side": 1,
-     "opened": 1797613730.9794574,
-     "entry": 5.131e-05,
-     "stop": 4.1048000000000004e-05,
-     "target": 7.1834e-05,
-     "size": 3897875.6577665173,
-     "deadline": 1797620930.9794576,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -66,33 +51,46 @@
      "size": 3101256.0086835166,
      "deadline": 1797624960.7466974,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5097,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Punch",
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "side": 1,
+     "opened": 1797618677.527998,
+     "entry": 0.001272,
+     "stop": 0.0010175999999999998,
+     "target": 0.0017807999999999997,
+     "size": 157232.70440251572,
+     "deadline": 1797625877.5279982,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5097,
+ "next_id": 5098,
  "runs": 187,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm": 1797618660.6792758,
-  "seen:FSCCECcTVteMvziTkdHxxoATfcXQmdnqpq4ZXx68pump": 1797618660.6792758,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797618660.6792758,
-  "seen:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797618660.6792758,
-  "control:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797618660.7467008,
-  "seen:G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump": 1797618845.0492718,
-  "seen:CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump": 1797618845.0492718,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797618845.0492718,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797618845.0492718,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797618845.0492718,
-  "control:G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump": 1797618845.1452982,
-  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797619025.7701974,
-  "seen:5AKD6AqoaHxuePTZUfSkiHM6gpCT4tJ6UMrNwDZGpump": 1797619025.7701974,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797619025.7701974,
-  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797619209.1018727,
-  "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797619209.1018727,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797619209.1018727,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797619391.755471,
-  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797619391.755471
+  "seen:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": 1797619391.755471,
+  "seen:Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm": 1797619577.4590845,
+  "seen:7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump": 1797619577.4590845,
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797619577.5280013,
+  "seen:CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump": 1797619760.9896889,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797619760.9896889,
+  "seen:PrekqLJvJ3qVdXmBGDiexvwUTF4rLFDa6HWS4HJbw9S": 1797619760.9896889,
+  "seen:G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump": 1797619760.9896889,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797619760.9896889,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797619760.9896889,
+  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797619944.367073,
+  "seen:BLKKYfF41c6xRPrtX1rdYbxLE1xxEdZUnxQsB5hcZ8Nf": 1797620127.8904648,
+  "seen:LLYuwZ33keFihgwoxXsBawy31AiRFLFSva32TYq5TvD": 1797620127.8904648,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797620127.8904648,
+  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797620127.8904648,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797620127.8904648
  },
  "talks": {
   "2026-10-21": 109
@@ -133,14 +131,14 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797618309.1233194,
+  "t": 1797619227.9111729,
   "crypto": [
    "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (1h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
    "Bitget secures Dubai license for spot and margin crypto trading (4h ago)",
    "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (5h ago)",
-   "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (6h ago)",
-   "OKX credits regulated derivatives for its European volume surge (7h ago)",
+   "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (7h ago)",
+   "OKX credits regulated derivatives for its European volume surge (8h ago)",
    "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft (9h ago)",
    "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K (11h ago)",
    "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade (14h ago)",
