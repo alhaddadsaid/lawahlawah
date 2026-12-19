@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -112534.34523466534,
+   "cash": -112569.8365700374,
    "open": [
     {
      "id": 5134,
@@ -35,21 +35,6 @@
      "target": 0.00025227999999999996,
      "size": 1109877.913429523,
      "deadline": 1797652582.0278668,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5138,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Claude",
-     "mint": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
-     "side": 1,
-     "opened": 1797647396.8696272,
-     "entry": 0.000259,
-     "stop": 0.0002072,
-     "target": 0.00036260000000000003,
-     "size": 772200.7722007722,
-     "deadline": 1797654596.8696275,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -85,23 +70,10 @@
    ]
   }
  },
- "next_id": 5141,
- "runs": 188,
+ "next_id": 5142,
+ "runs": 189,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump": 1797649208.2171571,
-  "seen:3JHrZ3jacqEnqHk5joNAdHo5fqz87dkAgjwPfF8ipump": 1797649208.2171571,
-  "seen:ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": 1797649208.2171571,
-  "seen:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797649208.2171571,
-  "control:Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump": 1797649208.2886188,
-  "seen:HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump": 1797649392.3868618,
-  "seen:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797649392.3868618,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797649392.3868618,
-  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797649392.3868618,
-  "seen:41tVY23WEWqpqKfu7jYBxWeELPH9NXvoi2Qfc1SzKtoW": 1797649575.1950696,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797649575.1950696,
-  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797649575.1950696,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797649575.1950696,
   "seen:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797649757.3512723,
   "seen:Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump": 1797649757.3512723,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797649757.3512723,
@@ -109,7 +81,20 @@
   "seen:C7bUWnaT3J8CUuvcoNZk9wi4c9uX2Nojob5gQoPzpump": 1797649757.3512723,
   "seen:6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump": 1797649939.2910168,
   "seen:31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM": 1797649939.2910168,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797649939.2910168
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797649939.2910168,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797650041.335809,
+  "seen:CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump": 1797650222.7115402,
+  "seen:ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": 1797650222.7115402,
+  "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797650222.7115402,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797650222.7115402,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797650222.7115402,
+  "control:31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM": 1797650222.834982,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797650404.5604093,
+  "seen:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797650404.5604093,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797650586.4746647,
+  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797650586.4746647,
+  "seen:2nWxGCCfGYiDjb99LeEpu1ww4mqvgYpWioSUvDE4pump": 1797650586.4746647,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797650586.4746647
  },
  "talks": {
   "2026-10-21": 109
@@ -150,11 +135,11 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797648492.4061348,
+  "t": 1797649504.5754476,
   "crypto": [
    "Binance restricts KuCoin transactions following EU sanctions (5h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
-   "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (5h ago)",
+   "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (6h ago)",
    "Texas adopts new power grid fees for Bitcoin miners, AI data centers (6h ago)",
    "French Parliament passes 2027 budget without stablecoin swap tax (6h ago)",
    "SEC staff grants relief for Bullish, Equiniti stock tokenization (6h ago)",
@@ -194,5 +179,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797647942.6939092
+ "last_macro_macro": 1797649322.7267702
 }
