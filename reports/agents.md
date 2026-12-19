@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-19 03:08 UTC. Runs so far: 189. Model: claude-haiku-5-5.
+Updated 2026-12-19 03:17 UTC. Runs so far: 189. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5004 | 31 | -121652.52 | -169856.22 |
+| control | meme | 5005 | 31 | -121704.4 | -169917.02 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5118 | 31 | -122569.97 | -171315.53 |
+| control | all | 5119 | 31 | -122621.85 | -171376.33 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: Punch long at 0.001229, stop 0.0009832, target 0.0017206, opened 2026-12-19 01:19 UTC
-- control: CLANKER long at 0.0001802, stop 0.00014416, target 0.00025228, opened 2026-12-19 01:56 UTC
 - control: NOAH long at 0.001061, stop 0.0008488, target 0.0014854, opened 2026-12-19 02:42 UTC
 - control: TRD long at 0.0001085, stop 8.68e-05, target 0.0001519, opened 2026-12-19 02:45 UTC
+- control: CLANKER long at 0.0001452, stop 0.00011616, target 0.00020328, opened 2026-12-19 03:14 UTC
+- control: CLAVICULAR long at 0.0002198, stop 0.00017584, target 0.00030772, opened 2026-12-19 03:17 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order TRD REJECTED by guardrails: TRD already open
+- 2026-12-19 03:17 UTC control: OPENED CLAVICULAR long at 0.0002198 (stop 0.00017584, target 0.00030772) - control: frozen v3 rules
 
