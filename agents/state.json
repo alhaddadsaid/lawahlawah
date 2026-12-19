@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -114400.49024615243,
+   "cash": -114408.35203373371,
    "open": [
-    {
-     "id": 5219,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Rizzmas",
-     "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-     "side": 1,
-     "opened": 1797715132.9573236,
-     "entry": 7.843e-07,
-     "stop": 6.2744e-07,
-     "target": 1.0980199999999998e-06,
-     "size": 255004462.57809514,
-     "deadline": 1797722332.9573238,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5222,
      "desk": "control",
@@ -81,34 +66,49 @@
      "size": 200843.5428800964,
      "deadline": 1797728725.6979275,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5227,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STONKMAS",
+     "mint": "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump",
+     "side": 1,
+     "opened": 1797722624.2759721,
+     "entry": 9.535e-05,
+     "stop": 7.628000000000001e-05,
+     "target": 0.00013348999999999997,
+     "size": 2097535.395909806,
+     "deadline": 1797729824.2759721,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5227,
+ "next_id": 5228,
  "runs": 192,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump": 1797722241.716049,
-  "seen:HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump": 1797722241.716049,
-  "seen:5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": 1797722425.0769684,
-  "seen:EK6tgcfXs5KLwf3pNr9Av6rA2ny7x7qVyUioVKbLzmyM": 1797722425.0769684,
-  "seen:As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump": 1797722425.0769684,
-  "seen:595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": 1797722425.0769684,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797722425.0769684,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797722425.6979303,
-  "seen:HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump": 1797722605.6530607,
-  "seen:F1Jsibk8Wu6SsgiBYTfq4U2SGaa4z1QAMBPgottCpump": 1797722605.6530607,
-  "seen:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1797722605.6530607,
-  "seen:8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797722605.6530607,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797722788.5738358,
-  "seen:HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime": 1797722788.5738358,
   "seen:EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump": 1797722971.599709,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797722971.599709,
   "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797722971.599709,
   "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797722971.599709,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797722971.599709,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797722971.599709
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797722971.599709,
+  "seen:Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump": 1797723158.064201,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797723158.064201,
+  "seen:5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": 1797723340.0212643,
+  "seen:EK6tgcfXs5KLwf3pNr9Av6rA2ny7x7qVyUioVKbLzmyM": 1797723340.0212643,
+  "seen:As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump": 1797723340.0212643,
+  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797723340.0212643,
+  "seen:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1797723524.2111301,
+  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1797723524.2111301,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797723524.2111301,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797723524.2111301,
+  "control:Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump": 1797723524.2759748,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797723707.556391,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797723707.556391,
+  "seen:EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": 1797723707.556391
  },
  "talks": {
   "2026-10-21": 109
@@ -149,16 +149,16 @@
  ],
  "last_review": 1797656607.0852618,
  "news": {
-  "t": 1797721525.091,
+  "t": 1797722440.035229,
   "crypto": [
    "Binance restricts KuCoin transactions following EU sanctions (25h ago)",
    "Here\u2019s what happened in crypto today (25h ago)",
    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (26h ago)",
    "Texas adopts new power grid fees for Bitcoin miners, AI data centers (26h ago)",
-   "French Parliament passes 2027 budget without stablecoin swap tax (26h ago)",
-   "SEC staff grants relief for Bullish, Equiniti stock tokenization (26h ago)",
-   "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (29h ago)",
-   "Bitget secures Dubai license for spot and margin crypto trading (32h ago)",
+   "French Parliament passes 2027 budget without stablecoin swap tax (27h ago)",
+   "SEC staff grants relief for Bullish, Equiniti stock tokenization (27h ago)",
+   "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (30h ago)",
+   "Bitget secures Dubai license for spot and margin crypto trading (33h ago)",
    "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (33h ago)",
    "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (35h ago)"
   ],
