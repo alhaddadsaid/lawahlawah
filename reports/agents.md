@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-19 02:26 UTC. Runs so far: 188. Model: claude-haiku-5-5.
+Updated 2026-12-19 02:35 UTC. Runs so far: 188. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5000 | 31 | -121568.54 | -169733.37 |
+| control | meme | 5001 | 31 | -121617.8 | -169791.62 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5114 | 31 | -122485.99 | -171192.68 |
+| control | all | 5115 | 31 | -122535.25 | -171250.93 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: CatFi long at 7.769e-05, stop 6.2152e-05, target 0.000108766, opened 2026-12-19 00:37 UTC
 - control: Punch long at 0.001229, stop 0.0009832, target 0.0017206, opened 2026-12-19 01:19 UTC
-- control: Claude long at 0.0003283, stop 0.00026264, target 0.00045962, opened 2026-12-19 01:53 UTC
 - control: CLANKER long at 0.0001802, stop 0.00014416, target 0.00025228, opened 2026-12-19 01:56 UTC
+- control: Claude long at 0.000259, stop 0.0002072, target 0.0003626, opened 2026-12-19 02:29 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Claude REJECTED by guardrails: Claude already open
+- control: order CLANKER REJECTED by guardrails: CLANKER already open
 

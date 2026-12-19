@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -112485.85168341879,
+   "cash": -112535.11302974836,
    "open": [
     {
      "id": 5131,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5136,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Claude",
-     "mint": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
-     "side": 1,
-     "opened": 1797645194.7238266,
-     "entry": 0.0003283,
-     "stop": 0.00026264,
-     "target": 0.00045962,
-     "size": 609198.9034419737,
-     "deadline": 1797652394.723827,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5137,
      "desk": "control",
      "market": "meme",
@@ -66,33 +51,45 @@
      "size": 1109877.913429523,
      "deadline": 1797652582.0278668,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5138,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Claude",
+     "mint": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
+     "side": 1,
+     "opened": 1797647396.8696272,
+     "entry": 0.000259,
+     "stop": 0.0002072,
+     "target": 0.00036260000000000003,
+     "size": 772200.7722007722,
+     "deadline": 1797654596.8696275,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5138,
+ "next_id": 5139,
  "runs": 188,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3r34MPk8vMdS6S2F1bT7k7w7sSdDavUvYsNwwZrNaqdC": 1797647376.4640756,
-  "seen:ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": 1797647376.4640756,
-  "seen:HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": 1797647376.4640756,
-  "seen:EHM4tzpA6Ea3W5TGDNG3RJwPGqNx2VWEpenvHjqfDmyn": 1797647376.4640756,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797647560.5017083,
-  "seen:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797647560.5017083,
-  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797647560.5017083,
-  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797647560.5017083,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797647560.5017083,
-  "seen:AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": 1797647560.5017083,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797647744.8876238,
-  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797647744.8876238,
-  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1797647744.8876238,
   "seen:uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump": 1797647928.8115444,
   "seen:Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump": 1797647928.8115444,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797647928.8115444,
   "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797647928.8115444,
   "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797648112.986893,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797648112.986893
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797648112.986893,
+  "seen:ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": 1797648296.8162544,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797648296.8162544,
+  "control:ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump": 1797648296.8696296,
+  "seen:3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump": 1797648479.1734326,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797648479.1734326,
+  "seen:G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump": 1797648479.1734326,
+  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797648479.1734326,
+  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797648479.1734326,
+  "seen:6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump": 1797648658.5600197,
+  "seen:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": 1797648658.5600197
  },
  "talks": {
   "2026-10-21": 109
@@ -133,18 +130,18 @@
  ],
  "last_review": 1797570112.3271387,
  "news": {
-  "t": 1797646660.5209343,
+  "t": 1797647579.1927292,
   "crypto": [
    "Binance restricts KuCoin transactions following EU sanctions (4h ago)",
-   "Here\u2019s what happened in crypto today (4h ago)",
+   "Here\u2019s what happened in crypto today (5h ago)",
    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (5h ago)",
    "Texas adopts new power grid fees for Bitcoin miners, AI data centers (5h ago)",
-   "French Parliament passes 2027 budget without stablecoin swap tax (5h ago)",
+   "French Parliament passes 2027 budget without stablecoin swap tax (6h ago)",
    "SEC staff grants relief for Bullish, Equiniti stock tokenization (6h ago)",
    "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (9h ago)",
    "Bitget secures Dubai license for spot and margin crypto trading (12h ago)",
-   "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (12h ago)",
-   "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (14h ago)"
+   "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (13h ago)",
+   "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (15h ago)"
   ],
   "macro": [],
   "calendar": []
