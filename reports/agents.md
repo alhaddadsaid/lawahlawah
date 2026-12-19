@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-19 17:50 UTC. Runs so far: 191. Model: claude-haiku-5-5.
+Updated 2026-12-19 17:59 UTC. Runs so far: 191. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5060 | 31 | -123186.42 | -171925.15 |
+| control | meme | 5062 | 31 | -123202.89 | -171961.71 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5174 | 31 | -124103.87 | -173384.46 |
+| control | all | 5176 | 31 | -124120.34 | -173421.02 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: Punch long at 0.001071, stop 0.0008568, target 0.0014994, opened 2026-12-19 16:09 UTC
-- control: WILDER long at 7.965e-05, stop 6.372e-05, target 0.00011151, opened 2026-12-19 17:19 UTC
-- control: Santa long at 7.104e-05, stop 5.6832e-05, target 9.9456e-05, opened 2026-12-19 17:22 UTC
 - control: PIKACHU long at 7.163e-05, stop 5.7304e-05, target 0.000100282, opened 2026-12-19 17:41 UTC
+- control: Achi long at 0.0001373, stop 0.00010984, target 0.00019222, opened 2026-12-19 17:59 UTC
 
 ## Team
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Santa REJECTED by guardrails: Santa already open
+- 2026-12-19 17:59 UTC control: OPENED Achi long at 0.0001373 (stop 0.00010984, target 0.00019222) - control: frozen v3 rules
 
