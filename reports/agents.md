@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-19 14:38 UTC. Runs so far: 191. Model: claude-haiku-5-5.
+Updated 2026-12-19 14:49 UTC. Runs so far: 191. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,15 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5045 | 31 | -122788.74 | -171383.82 |
+| control | meme | 5046 | 31 | -122849.74 | -171453.52 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5159 | 31 | -123706.19 | -172843.13 |
+| control | all | 5160 | 31 | -123767.19 | -172912.83 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: NOAH long at 0.001034, stop 0.0008272, target 0.0014476, opened 2026-12-19 13:23 UTC
+- control: PQAI long at 5.482e-05, stop 4.3856e-05, target 7.6748e-05, opened 2026-12-19 14:44 UTC
 
 ## Team
 
@@ -30,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Punch (time) P&L $-13.35 normal, $-23.26 pessimistic
+- control: CLOSED COMPUTE (stop) P&L $-61.0 normal, $-69.7 pessimistic
 

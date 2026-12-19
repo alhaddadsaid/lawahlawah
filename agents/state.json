@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -113706.06452749284,
+   "cash": -113767.0674401142,
    "open": [
     {
      "id": 5179,
@@ -21,32 +21,46 @@
      "size": 193423.59767891682,
      "deadline": 1797693839.6390288,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5180,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PQAI",
+     "mint": "92DBgLaRu5Gsdb26HPppa8bwxAvzn9Tp2bppCfYCjnfp",
+     "side": 1,
+     "opened": 1797691487.5373755,
+     "entry": 5.482e-05,
+     "stop": 4.3856e-05,
+     "target": 7.674799999999999e-05,
+     "size": 3648303.5388544328,
+     "deadline": 1797698687.5373757,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5180,
+ "next_id": 5182,
  "runs": 191,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": 1797691201.3507063,
-  "seen:8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797691201.3507063,
-  "seen:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": 1797691201.3507063,
-  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1797691201.3507063,
-  "seen:Ct3Los3DZCsC2dkkA3vNsY74b3jZgWwzziK1XJAryeBa": 1797691384.6890423,
-  "seen:6eryCz3FrdA3sratNNisp7NBKqLVRC6A4CYDDkQQctDH": 1797691384.6890423,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797691384.6890423,
-  "seen:7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump": 1797691478.576103,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797691478.576103,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797691478.576103,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797691659.9947877,
-  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797691659.9947877,
   "seen:595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8": 1797691841.3282568,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797691841.3282568,
   "seen:Hty9KDv53u5vgi81oYeF8Qc2UAX5pavt1MpioK7VjdCU": 1797692022.828976,
   "seen:92DBgLaRu5Gsdb26HPppa8bwxAvzn9Tp2bppCfYCjnfp": 1797692022.828976,
   "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797692022.828976,
-  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797692022.828976
+  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797692022.828976,
+  "seen:8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": 1797692206.0005698,
+  "seen:EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump": 1797692206.0005698,
+  "seen:6eryCz3FrdA3sratNNisp7NBKqLVRC6A4CYDDkQQctDH": 1797692387.3522856,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797692387.3522856,
+  "seen:FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H": 1797692387.3522856,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797692387.3522856,
+  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1797692387.3522856,
+  "control:92DBgLaRu5Gsdb26HPppa8bwxAvzn9Tp2bppCfYCjnfp": 1797692387.5373785,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1797692569.299992,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797692569.299992,
+  "control:FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H": 1797692569.3345242
  },
  "talks": {
   "2026-10-21": 109
@@ -87,18 +101,18 @@
  ],
  "last_review": 1797656607.0852618,
  "news": {
-  "t": 1797690301.3651984,
+  "t": 1797691306.0213854,
   "crypto": [
-   "Binance restricts KuCoin transactions following EU sanctions (16h ago)",
-   "Here\u2019s what happened in crypto today (16h ago)",
+   "Binance restricts KuCoin transactions following EU sanctions (17h ago)",
+   "Here\u2019s what happened in crypto today (17h ago)",
    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (17h ago)",
-   "Texas adopts new power grid fees for Bitcoin miners, AI data centers (17h ago)",
+   "Texas adopts new power grid fees for Bitcoin miners, AI data centers (18h ago)",
    "French Parliament passes 2027 budget without stablecoin swap tax (18h ago)",
    "SEC staff grants relief for Bullish, Equiniti stock tokenization (18h ago)",
    "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high (21h ago)",
    "Bitget secures Dubai license for spot and margin crypto trading (24h ago)",
    "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs (25h ago)",
-   "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (26h ago)"
+   "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum (27h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -131,5 +145,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797690118.2531316
+ "last_macro_macro": 1797691487.3723066
 }
