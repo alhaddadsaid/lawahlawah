@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-20 14:20 UTC. Runs so far: 195. Model: claude-haiku-5-5.
+Updated 2026-12-20 14:39 UTC. Runs so far: 195. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,15 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5143 | 31 | -125553.73 | -175083.05 |
+| control | meme | 5144 | 31 | -125614.06 | -175152.08 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5257 | 31 | -126471.18 | -176542.36 |
+| control | all | 5258 | 31 | -126531.51 | -176611.39 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: Punch long at 0.0009477, stop 0.00075816, target 0.00132678, opened 2026-12-20 13:10 UTC
+- control: KIN3TIQ long at 0.0001177, stop 9.416e-05, target 0.00016478, opened 2026-12-20 14:39 UTC
 
 ## Team
 
@@ -30,9 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run started 2026-12-20 14:20 UTC
-- control: CLOSED WAVE (stop, while away) P&L $-204.16 normal, $-209.19 pessimistic
-- control: CLOSED ANIME (stop, while away) P&L $-127.37 normal, $-134.36 pessimistic
-- team: model call failed:  HTTP 401: invalid x-api-key
-- control: order GBPUSD REJECTED by guardrails: GBPUSD market closed or data stale
+- 2026-12-20 14:39 UTC control: OPENED KIN3TIQ long at 0.0001177 (stop 9.416e-05, target 0.00016478) - control: frozen v3 rules
 
