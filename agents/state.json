@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -116748.65660599803,
+   "cash": -116729.84666447756,
    "open": [
     {
      "id": 5282,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5286,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "slopcannon",
-     "mint": "55Vr2VpSwxsDkB6uGGHAvRv86K6zax2Zb4TT8ivwDEzW",
-     "side": 1,
-     "opened": 1797785566.2112765,
-     "entry": 0.0001026,
-     "stop": 8.207999999999999e-05,
-     "target": 0.00014364,
-     "size": 1949317.738791423,
-     "deadline": 1797792766.2112768,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5287,
      "desk": "control",
      "market": "meme",
@@ -66,21 +51,6 @@
      "size": 293685.7562408223,
      "deadline": 1797794224.2301087,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5288,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SI",
-     "mint": "HtZLTV8JLWd51VrCDkA8Qe4ARFvc4z8UNmyxvs9rpump",
-     "side": 1,
-     "opened": 1797787206.356138,
-     "entry": 6.002e-05,
-     "stop": 4.8015999999999996e-05,
-     "target": 8.4028e-05,
-     "size": 3332222.592469177,
-     "deadline": 1797794406.3561382,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,22 +59,21 @@
  "runs": 195,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797787381.277536,
-  "seen:HtZLTV8JLWd51VrCDkA8Qe4ARFvc4z8UNmyxvs9rpump": 1797787381.277536,
-  "seen:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797787381.277536,
-  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797787381.277536,
-  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797787381.277536,
-  "seen:5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": 1797787381.277536,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797787381.277536,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797787556.8873692,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797787740.3715615,
-  "seen:4ufPARHMPtmYuxVf53RjLRD55wjgCQVrPz6v8rNvpump": 1797787924.156827,
-  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797787924.156827,
-  "control:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797787924.2301118,
   "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797788106.3099773,
   "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797788106.3099773,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797788106.3099773,
-  "control:HtZLTV8JLWd51VrCDkA8Qe4ARFvc4z8UNmyxvs9rpump": 1797788106.3561423
+  "control:HtZLTV8JLWd51VrCDkA8Qe4ARFvc4z8UNmyxvs9rpump": 1797788106.3561423,
+  "seen:HtZLTV8JLWd51VrCDkA8Qe4ARFvc4z8UNmyxvs9rpump": 1797788288.7719162,
+  "seen:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797788288.7719162,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797788288.7719162,
+  "seen:BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797788288.7719162,
+  "seen:5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": 1797788288.7719162,
+  "seen:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": 1797788470.9633973,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797788470.9633973,
+  "seen:9G6EdZ9Kz789YtGikT8qRGDsDmBi4Q3yPAKkWtoAiden": 1797788470.9633973,
+  "seen:9x2Hpx32bST6z4yA3Q3Mhaw71cv4L9gwBUZ8fZsAhpU": 1797788655.702911,
+  "seen:CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D": 1797788655.702911,
+  "seen:4ufPARHMPtmYuxVf53RjLRD55wjgCQVrPz6v8rNvpump": 1797788837.6700292
  },
  "talks": {
   "2026-10-21": 109
@@ -145,18 +114,18 @@
  ],
  "last_review": 1797743177.7527325,
  "news": {
-  "t": 1797786481.301406,
+  "t": 1797787388.795282,
   "crypto": [
    "How the fight against financial crime is helping criminals (3h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
-   "Microsoft accelerates post-quantum encryption development: Reuters (5h ago)",
+   "Microsoft accelerates post-quantum encryption development: Reuters (6h ago)",
    "Ethereum wallets should be quantum-safe without moving funds in 2027 (8h ago)",
-   "Korean crypto investors feeling quantum anxiety as they near retirement: Report (9h ago)",
+   "Korean crypto investors feeling quantum anxiety as they near retirement: Report (10h ago)",
    "Binance restricts KuCoin transactions following EU sanctions (43h ago)",
    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (44h ago)",
    "Texas adopts new power grid fees for Bitcoin miners, AI data centers (44h ago)",
-   "French Parliament passes 2027 budget without stablecoin swap tax (44h ago)",
-   "SEC staff grants relief for Bullish, Equiniti stock tokenization (44h ago)"
+   "French Parliament passes 2027 budget without stablecoin swap tax (45h ago)",
+   "SEC staff grants relief for Bullish, Equiniti stock tokenization (45h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -189,5 +158,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797786656.9105713
+ "last_macro_macro": 1797787937.6933734
 }
