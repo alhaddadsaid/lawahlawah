@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-20 04:30 UTC. Runs so far: 193. Model: claude-haiku-5-5.
+Updated 2026-12-20 04:39 UTC. Runs so far: 193. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5113 | 31 | -124216.25 | -173472.17 |
+| control | meme | 5114 | 31 | -124418.73 | -173679.71 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5227 | 32 | -125133.7 | -174931.48 |
+| control | all | 5228 | 32 | -125336.18 | -175139.02 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: Santa long at 7.722e-05, stop 6.1776e-05, target 0.000108108, opened 2026-12-20 03:31 UTC
 - control: LOLCOIN long at 5.845e-05, stop 4.676e-05, target 8.183e-05, opened 2026-12-20 03:40 UTC
-- control: DECLAUDE long at 0.0002049, stop 0.00016392, target 0.00028686, opened 2026-12-20 04:14 UTC
 
 ## Team
 
@@ -32,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Punch (time) P&L $0.38 normal, $-9.88 pessimistic
+- control: CLOSED DECLAUDE (stop) P&L $-202.48 normal, $-207.54 pessimistic
 
