@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -116759.43996418586,
+   "cash": -116812.33288614593,
    "open": [
     {
      "id": 5301,
@@ -20,21 +20,6 @@
      "target": 0.0009101399999999999,
      "size": 307644.97769573913,
      "deadline": 1797803509.2873316,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5304,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "KIN3TIQ",
-     "mint": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
-     "side": 1,
-     "opened": 1797798809.099369,
-     "entry": 0.0001102,
-     "stop": 8.816e-05,
-     "target": 0.00015428,
-     "size": 1814882.0326678767,
-     "deadline": 1797806009.099369,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -81,33 +66,49 @@
      "size": 1126760.5633802817,
      "deadline": 1797807826.8520703,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5308,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "KIN3TIQ",
+     "mint": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
+     "side": 1,
+     "opened": 1797801351.7902977,
+     "entry": 9.426e-05,
+     "stop": 7.5408e-05,
+     "target": 0.000131964,
+     "size": 2121790.7914279653,
+     "deadline": 1797808551.7902982,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5308,
+ "next_id": 5309,
  "runs": 196,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797800800.6284797,
-  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797800800.6284797,
-  "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797800800.6284797,
-  "seen:ALkeSRYe6JaHgzw9rm4GLU3D5b2hPwYB2sQQCUCWpump": 1797800981.402437,
-  "seen:5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": 1797800981.402437,
-  "seen:HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump": 1797800981.402437,
-  "seen:J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH": 1797801163.7203517,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797801163.7203517,
-  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797801344.8582969,
-  "seen:GGtYg9gf69hBFJYEyTFA9VSBdP5Ssd2LKKYTgv6fpump": 1797801344.8582969,
-  "seen:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": 1797801344.8582969,
-  "seen:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797801344.8582969,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797801344.8582969,
   "seen:BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797801526.6595895,
   "seen:BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": 1797801526.6595895,
   "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797801526.6595895,
   "seen:5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": 1797801526.6595895,
   "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797801526.6595895,
-  "control:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": 1797801526.8520744
+  "control:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": 1797801526.8520744,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797801709.6989825,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797801709.6989825,
+  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797801709.6989825,
+  "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797801709.6989825,
+  "seen:Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": 1797801890.785818,
+  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797801890.785818,
+  "seen:J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH": 1797802070.2906315,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797802070.2906315,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797802070.2906315,
+  "seen:FDUwcSrr75y5n8tQNQvM3iEBMtGUj2YXfXYV3WdXpump": 1797802251.7177513,
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797802251.7177513,
+  "seen:5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": 1797802251.7177513,
+  "seen:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": 1797802251.7177513,
+  "control:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797802251.7903006
  },
  "talks": {
   "2026-10-21": 109
@@ -148,7 +149,7 @@
  ],
  "last_review": 1797743177.7527325,
  "news": {
-  "t": 1797800263.735492,
+  "t": 1797801170.3055933,
   "crypto": [
    "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (2h ago)",
    "How the fight against financial crime is helping criminals (7h ago)",
@@ -157,7 +158,7 @@
    "Ethereum wallets should be quantum-safe without moving funds in 2027 (12h ago)",
    "Korean crypto investors feeling quantum anxiety as they near retirement: Report (13h ago)",
    "Binance restricts KuCoin transactions following EU sanctions (47h ago)",
-   "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (47h ago)",
+   "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (48h ago)",
    "Texas adopts new power grid fees for Bitcoin miners, AI data centers (48h ago)",
    "French Parliament passes 2027 budget without stablecoin swap tax (48h ago)"
   ],
