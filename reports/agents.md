@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-20 05:31 UTC. Runs so far: 193. Model: claude-haiku-5-5.
+Updated 2026-12-20 05:42 UTC. Runs so far: 193. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5118 | 31 | -124651.27 | -173947.3 |
+| control | meme | 5121 | 31 | -124703.0 | -174028.48 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5232 | 31 | -125568.72 | -175406.61 |
+| control | all | 5235 | 31 | -125620.45 | -175487.79 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: Jesus long at 0.0001608, stop 0.00012864, target 0.00022512, opened 2026-12-20 04:59 UTC
 - control: WHOSRIGHT long at 8.698e-05, stop 6.9584e-05, target 0.000121772, opened 2026-12-20 05:09 UTC
-- control: NOSAAS long at 5.11e-05, stop 4.088e-05, target 7.154e-05, opened 2026-12-20 05:21 UTC
-- control: LOLCOIN long at 4.433e-05, stop 3.5464e-05, target 6.2062e-05, opened 2026-12-20 05:27 UTC
 
 ## Team
 
@@ -33,5 +31,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Santa (time) P&L $-27.2 normal, $-36.76 pessimistic
+- control: CLOSED LOLCOIN (target) P&L $68.0 normal, $56.0 pessimistic
+- control: CLOSED Claudn't (stop) P&L $-52.15 normal, $-61.07 pessimistic
 
