@@ -9,15 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5108 | 31 | -124130.41 | -173337.26 |
+| control | meme | 5109 | 31 | -124133.33 | -173350.36 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5222 | 32 | -125047.86 | -174796.57 |
+| control | all | 5223 | 32 | -125050.78 | -174809.67 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: WHOSRIGHT long at 9.006e-05, stop 7.2048e-05, target 0.000126084, opened 2026-12-20 01:10 UTC
 - control: JIMMY long at 0.0002311, stop 0.00018488, target 0.00032354, opened 2026-12-20 01:53 UTC
 - control: e/opt long at 0.0001014, stop 8.112e-05, target 0.00014196, opened 2026-12-20 02:27 UTC
 - control: Punch long at 0.0009523, stop 0.00076184, target 0.00133322, opened 2026-12-20 02:30 UTC
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
+- control: CLOSED WHOSRIGHT (time) P&L $-2.92 normal, $-13.1 pessimistic
 
