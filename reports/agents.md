@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-20 11:15 UTC. Runs so far: 194. Model: claude-haiku-5-5.
+Updated 2026-12-20 11:25 UTC. Runs so far: 194. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,15 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5135 | 31 | -125087.74 | -174546.95 |
+| control | meme | 5136 | 31 | -125073.1 | -174542.94 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5249 | 31 | -126005.19 | -176006.26 |
+| control | all | 5250 | 31 | -125990.55 | -176002.25 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: WHOSRIGHT long at 7.012e-05, stop 5.6096e-05, target 9.8168e-05, opened 2026-12-20 09:25 UTC
 - control: BUCK long at 0.0002547, stop 0.00020376, target 0.00035658, opened 2026-12-20 09:52 UTC
 - control: Punch long at 0.000932, stop 0.0007456, target 0.0013048, opened 2026-12-20 10:11 UTC
 - control: SENSE long at 0.0007503, stop 0.00060024, target 0.00105042, opened 2026-12-20 11:12 UTC
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order WHOSRIGHT REJECTED by guardrails: WHOSRIGHT already open
+- control: CLOSED WHOSRIGHT (time) P&L $14.64 normal, $4.01 pessimistic
 
