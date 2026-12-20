@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -116589.77428068785,
+   "cash": -116641.10761402118,
    "open": [
     {
      "id": 5280,
@@ -20,21 +20,6 @@
      "target": 0.00102284,
      "size": 273747.6047084588,
      "deadline": 1797785471.4802837,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5281,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "RATTLE",
-     "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-     "side": 1,
-     "opened": 1797779365.6014824,
-     "entry": 0.000117,
-     "stop": 9.36e-05,
-     "target": 0.00016379999999999997,
-     "size": 1709401.7094017095,
-     "deadline": 1797786565.6014829,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -66,27 +51,42 @@
      "size": 204981.039253869,
      "deadline": 1797788389.7818198,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5284,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "RATTLE",
+     "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+     "side": 1,
+     "opened": 1797782104.7393272,
+     "entry": 9.121e-05,
+     "stop": 7.296800000000001e-05,
+     "target": 0.000127694,
+     "size": 2192742.023900888,
+     "deadline": 1797789304.7393274,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5284,
+ "next_id": 5285,
  "runs": 195,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": 1797781560.89868,
-  "seen:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1797781729.1390667,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797781729.1390667,
-  "control:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1797781729.1807096,
-  "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797781916.8261375,
-  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797781916.8261375,
-  "seen:BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797781916.8261375,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797781916.8261375,
-  "seen:98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump": 1797782089.7389023,
-  "control:98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump": 1797782089.7818234,
   "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797782277.3758519,
   "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797782277.3758519,
-  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797782277.3758519
+  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797782277.3758519,
+  "seen:BDXJpNtW566gTBD1sGtuTYWfv6AwWCyrp1MfaBJonx8t": 1797782642.0732996,
+  "seen:5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump": 1797782642.0732996,
+  "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797782820.8151476,
+  "seen:T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump": 1797782820.8151476,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797782820.8151476,
+  "seen:BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797782820.8151476,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797782820.8151476,
+  "seen:81RiFNWve6mSEHmXB8mH35KWAbXig9kdhWS8PTAEpump": 1797783004.6205246,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797783004.6205246,
+  "control:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797783004.7393315
  },
  "talks": {
   "2026-10-21": 109
@@ -127,16 +127,16 @@
  ],
  "last_review": 1797743177.7527325,
  "news": {
-  "t": 1797781016.8498466,
+  "t": 1797781920.8385823,
   "crypto": [
    "How the fight against financial crime is helping criminals (2h ago)",
-   "Here\u2019s what happened in crypto today (3h ago)",
+   "Here\u2019s what happened in crypto today (4h ago)",
    "Microsoft accelerates post-quantum encryption development: Reuters (4h ago)",
    "Ethereum wallets should be quantum-safe without moving funds in 2027 (7h ago)",
    "Korean crypto investors feeling quantum anxiety as they near retirement: Report (8h ago)",
    "Binance restricts KuCoin transactions following EU sanctions (42h ago)",
    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (42h ago)",
-   "Texas adopts new power grid fees for Bitcoin miners, AI data centers (42h ago)",
+   "Texas adopts new power grid fees for Bitcoin miners, AI data centers (43h ago)",
    "French Parliament passes 2027 budget without stablecoin swap tax (43h ago)",
    "SEC staff grants relief for Bullish, Equiniti stock tokenization (43h ago)"
   ],
