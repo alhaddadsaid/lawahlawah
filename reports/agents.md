@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 10:47 UTC. Runs so far: 198. Model: claude-haiku-5-5.
+Updated 2026-12-21 10:56 UTC. Runs so far: 198. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -10,15 +10,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
 | control | meme | 5220 | 31 | -127153.38 | -177431.46 |
-| control | macro | 117 | 46 | -1020.71 | -1577.67 |
-| control | all | 5337 | 31 | -128174.09 | -179009.13 |
+| control | macro | 118 | 47 | -878.96 | -1441.82 |
+| control | all | 5338 | 31 | -128032.34 | -178873.28 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: BUTTHOLE long at 0.0002972, stop 0.00023776, target 0.00041608, opened 2026-12-21 09:34 UTC
-- control: EURUSD long at 1.06963, stop 1.06879, target 1.07091, opened 2026-12-21 10:02 UTC
 
 ## Team
 
@@ -31,5 +30,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
+- team: model call failed:  HTTP 401: invalid x-api-key
 - control: order BUTTHOLE REJECTED by guardrails: BUTTHOLE already open
 
