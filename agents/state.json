@@ -21,36 +21,51 @@
      "size": 672947.5100942126,
      "deadline": 1797852898.2103913,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5357,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "EURUSD",
+     "mint": "",
+     "side": 1,
+     "opened": 1797847339.9247649,
+     "entry": 1.06963312625885,
+     "stop": 1.0687850287982397,
+     "target": 1.0709052724497659,
+     "size": 117910.97679743494,
+     "deadline": 1797933739.924765,
+     "thesis": "control: random direction"
     }
    ]
   }
  },
- "next_id": 5357,
+ "next_id": 5358,
  "runs": 198,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797847145.7258828,
-  "seen:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": 1797847145.7258828,
-  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797847145.7258828,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797847145.7258828,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797847145.7258828,
-  "seen:BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797847145.7258828,
-  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797847326.8562238,
-  "seen:GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": 1797847326.8562238,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797847326.8562238,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797847326.8562238,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797847508.1338391,
-  "seen:8dSCD9MzNdWyDx1N7mVYNPPFkH99oZEJ9wvB6KXapump": 1797847508.1338391,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797847508.1338391,
   "seen:6f4pEnk8pYheRasQaS93TKh8kpAmpYno9fF2LBaQeort": 1797847872.6849823,
   "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797847872.6849823,
-  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797847872.6849823
+  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797847872.6849823,
+  "seen:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": 1797848053.7949934,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797848053.7949934,
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797848053.7949934,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797848053.7949934,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797848053.7949934,
+  "seen:GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": 1797848239.6257818,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797848239.6257818,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797848239.6257818,
+  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797848239.6257818,
+  "control:EURUSD": 1797848239.9247682,
+  "seen:8dSCD9MzNdWyDx1N7mVYNPPFkH99oZEJ9wvB6KXapump": 1797848421.4708948,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797848421.4708948,
+  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797848421.4708948
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499400,
+ "ctrl_macro_hour": 499402,
  "team": [
   {
    "name": "Lead",
@@ -85,12 +100,12 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797846426.8803759,
+  "t": 1797847339.6501105,
   "crypto": [
    "Bitget secures MiCA license in Austria, eyes European expansion (1h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
    "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (6h ago)",
-   "Microsoft CEO warns AI risks tipping the scales in favor of hackers (8h ago)",
+   "Microsoft CEO warns AI risks tipping the scales in favor of hackers (9h ago)",
    "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (15h ago)",
    "How the fight against financial crime is helping criminals (20h ago)",
    "Microsoft accelerates post-quantum encryption development: Reuters (22h ago)",
