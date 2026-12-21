@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -117376.36093833666,
+   "cash": -117308.36093833666,
    "open": [
     {
      "id": 5326,
@@ -53,45 +53,65 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 5330,
+     "id": 5331,
      "desk": "control",
      "market": "meme",
-     "symbol": "BUTTHOLE",
-     "mint": "5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump",
+     "symbol": "ETHCH",
+     "mint": "J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH",
      "side": 1,
-     "opened": 1797815019.2940097,
-     "entry": 0.000257,
-     "stop": 0.0002056,
-     "target": 0.0003598,
-     "size": 778210.1167315175,
-     "deadline": 1797822219.29401,
+     "opened": 1797815387.819704,
+     "entry": 5.538e-05,
+     "stop": 4.430400000000001e-05,
+     "target": 7.7532e-05,
+     "size": 3611412.062116287,
+     "deadline": 1797822587.819704,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5332,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Punch",
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "side": 1,
+     "opened": 1797815941.7405407,
+     "entry": 0.0008155,
+     "stop": 0.0006524,
+     "target": 0.0011417,
+     "size": 245248.3139178418,
+     "deadline": 1797823141.740541,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5331,
+ "next_id": 5333,
  "runs": 196,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7rKmRknEd6yNkTnVXtX9NRDXLi6MUup2fhKfTMki8U4E": 1797815185.527033,
-  "seen:4VNFnAP42rcyjv2bkQ2pAAnbQVVkCh3fNbaAsEpbpump": 1797815185.527033,
-  "seen:HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump": 1797815185.527033,
-  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797815185.527033,
-  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797815370.2617562,
-  "seen:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797815370.2617562,
-  "seen:J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH": 1797815370.2617562,
-  "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797815370.2617562,
-  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797815553.9771163,
-  "seen:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797815553.9771163,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797815553.9771163,
-  "seen:5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump": 1797815734.3795142,
-  "control:EURUSD": 1797815734.488665,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797815918.8250191,
-  "seen:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": 1797815918.8250191,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797815918.8250191,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797815918.8250191,
-  "control:5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump": 1797815919.294013
+  "seen:7rKmRknEd6yNkTnVXtX9NRDXLi6MUup2fhKfTMki8U4E": 1797816101.8863814,
+  "seen:GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump": 1797816101.8863814,
+  "seen:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797816287.7421303,
+  "seen:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": 1797816287.7421303,
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797816287.7421303,
+  "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797816287.7421303,
+  "seen:J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH": 1797816287.7421303,
+  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797816287.7421303,
+  "control:J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH": 1797816287.8197064,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797816478.1423633,
+  "seen:9aSX8tBNHQguGzKkDCdhKrG87bdZuUTqARELFFRkpump": 1797816478.1423633,
+  "seen:BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": 1797816478.1423633,
+  "seen:CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn": 1797816478.1423633,
+  "seen:5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump": 1797816656.5011437,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797816656.5011437,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797816840.9552274,
+  "seen:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": 1797816840.9552274,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1797816840.9552274,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797816840.9552274,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797816840.9552274,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797816840.9552274,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797816840.9552274,
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1797816841.740544
  },
  "talks": {
   "2026-10-21": 109
@@ -132,18 +152,18 @@
  ],
  "last_review": 1797743177.7527325,
  "news": {
-  "t": 1797815018.8405488,
+  "t": 1797815940.9713879,
   "crypto": [
    "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (6h ago)",
    "How the fight against financial crime is helping criminals (11h ago)",
    "Here\u2019s what happened in crypto today (13h ago)",
    "Microsoft accelerates post-quantum encryption development: Reuters (13h ago)",
    "Ethereum wallets should be quantum-safe without moving funds in 2027 (16h ago)",
-   "Korean crypto investors feeling quantum anxiety as they near retirement: Report (17h ago)",
+   "Korean crypto investors feeling quantum anxiety as they near retirement: Report (18h ago)",
    "Binance restricts KuCoin transactions following EU sanctions (51h ago)",
    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (52h ago)",
    "Texas adopts new power grid fees for Bitcoin miners, AI data centers (52h ago)",
-   "French Parliament passes 2027 budget without stablecoin swap tax (52h ago)"
+   "French Parliament passes 2027 budget without stablecoin swap tax (53h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -176,5 +196,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797814654.0064673
+ "last_macro_macro": 1797815940.9710953
 }
