@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -117709.59437487736,
+   "cash": -117895.20975896776,
    "open": [
     {
      "id": 5326,
@@ -23,51 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 5329,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "EURUSD",
-     "mint": "",
-     "side": 1,
-     "opened": 1797814834.4886608,
-     "entry": 1.0691757202148438,
-     "stop": 1.068008737904685,
-     "target": 1.070926193680082,
-     "size": 85691.101852602,
-     "deadline": 1797901234.4886613,
-     "thesis": "control: random direction"
-    },
-    {
-     "id": 5344,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Jesus",
-     "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-     "side": 1,
-     "opened": 1797829765.6399722,
-     "entry": 0.0001328,
-     "stop": 0.00010624000000000001,
-     "target": 0.00018591999999999998,
-     "size": 1506024.096385542,
-     "deadline": 1797836965.6399724,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5346,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SANTAMOUSE",
-     "mint": "F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr",
-     "side": 1,
-     "opened": 1797833939.1623363,
-     "entry": 7.251e-05,
-     "stop": 5.8008e-05,
-     "target": 0.00010151399999999999,
-     "size": 2758240.2427251413,
-     "deadline": 1797841139.1623363,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5347,
      "desk": "control",
      "market": "meme",
@@ -81,28 +36,62 @@
      "size": 311284.04669260705,
      "deadline": 1797843511.428658,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5348,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SLOP",
+     "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump",
+     "side": 1,
+     "opened": 1797837045.1904037,
+     "entry": 0.0001066,
+     "stop": 8.528000000000001e-05,
+     "target": 0.00014924,
+     "size": 1876172.6078799248,
+     "deadline": 1797844245.1904037,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5349,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "RATTLE",
+     "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+     "side": 1,
+     "opened": 1797837230.1413906,
+     "entry": 0.0001195,
+     "stop": 9.56e-05,
+     "target": 0.0001673,
+     "size": 1673640.1673640166,
+     "deadline": 1797844430.1413908,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5348,
+ "next_id": 5350,
  "runs": 197,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797836661.4468098,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797836661.4468098,
-  "seen:4pGHTCq3u9MpiRLLYSvMHf7xTMY71L7Cc6UN1Gpxh4KV": 1797836845.312795,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797836845.312795,
-  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797836845.312795,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797837022.4126415,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797837022.4126415,
-  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797837210.8712733,
-  "seen:GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": 1797837210.8712733,
-  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797837210.8712733,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797837210.8712733,
-  "control:GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": 1797837211.4286613,
   "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797837387.6502752,
-  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797837387.6502752
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797837387.6502752,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797837573.3679576,
+  "seen:CrhQDo7BB9dyAeRu4QRdVV9c4rP3sg4o7ukMioXPpump": 1797837573.3679576,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797837759.0622165,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797837759.0622165,
+  "seen:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797837945.0848808,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797837945.0848808,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797837945.0848808,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797837945.0848808,
+  "control:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797837945.1904066,
+  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797838129.5396395,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797838129.5396395,
+  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797838129.5396395,
+  "seen:6AqAEgGPEGrmfm7XNCRcs8WQFGsujSGCVEuDC3hcpump": 1797838129.5396395,
+  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797838129.5396395,
+  "seen:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797838129.5396395,
+  "control:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797838130.141394
  },
  "talks": {
   "2026-10-21": 109
@@ -143,18 +132,18 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797836310.8908217,
+  "t": 1797837229.559356,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
    "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (3h ago)",
-   "Microsoft CEO warns AI risks tipping the scales in favor of hackers (5h ago)",
+   "Microsoft CEO warns AI risks tipping the scales in favor of hackers (6h ago)",
    "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (12h ago)",
    "How the fight against financial crime is helping criminals (17h ago)",
    "Microsoft accelerates post-quantum encryption development: Reuters (19h ago)",
    "Ethereum wallets should be quantum-safe without moving funds in 2027 (22h ago)",
-   "Korean crypto investors feeling quantum anxiety as they near retirement: Report (23h ago)",
+   "Korean crypto investors feeling quantum anxiety as they near retirement: Report (24h ago)",
    "Binance restricts KuCoin transactions following EU sanctions (57h ago)",
-   "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (57h ago)"
+   "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (58h ago)"
   ],
   "macro": [],
   "calendar": []

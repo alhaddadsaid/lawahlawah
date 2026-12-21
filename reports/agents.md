@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 07:01 UTC. Runs so far: 197. Model: claude-haiku-5-5.
+Updated 2026-12-21 07:13 UTC. Runs so far: 197. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5209 | 31 | -126792.28 | -176966.8 |
-| control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5323 | 31 | -127709.73 | -178426.11 |
+| control | meme | 5211 | 31 | -126864.27 | -177057.46 |
+| control | macro | 115 | 46 | -1031.08 | -1577.22 |
+| control | all | 5326 | 31 | -127895.35 | -178634.68 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GBPUSD short at 1.27818, stop 1.27944, target 1.2763, opened 2026-12-21 00:02 UTC
-- control: EURUSD long at 1.06918, stop 1.06801, target 1.07093, opened 2026-12-21 01:00 UTC
-- control: Jesus long at 0.0001328, stop 0.00010624, target 0.00018592, opened 2026-12-21 05:09 UTC
-- control: SANTAMOUSE long at 7.251e-05, stop 5.8008e-05, target 0.000101514, opened 2026-12-21 06:18 UTC
 - control: SENSE long at 0.0006425, stop 0.000514, target 0.0008995, opened 2026-12-21 06:58 UTC
+- control: SLOP long at 0.0001066, stop 8.528e-05, target 0.00014924, opened 2026-12-21 07:10 UTC
+- control: RATTLE long at 0.0001195, stop 9.56e-05, target 0.0001673, opened 2026-12-21 07:13 UTC
 
 ## Team
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-21 07:13 UTC control: OPENED RATTLE long at 0.0001195 (stop 9.56e-05, target 0.0001673) - control: frozen v3 rules
 
