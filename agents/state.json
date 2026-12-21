@@ -36,30 +36,46 @@
      "size": 117910.97679743494,
      "deadline": 1797933739.924765,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 5358,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PumpMas",
+     "mint": "BxNtpEFtS1YCb4uYnhZwhoVaL1MsTvvYbxP4FJw29c5g",
+     "side": 1,
+     "opened": 1797848250.1742988,
+     "entry": 5.098e-05,
+     "stop": 4.078400000000001e-05,
+     "target": 7.137200000000001e-05,
+     "size": 3923107.1008238522,
+     "deadline": 1797855450.1742992,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5358,
+ "next_id": 5359,
  "runs": 198,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6f4pEnk8pYheRasQaS93TKh8kpAmpYno9fF2LBaQeort": 1797847872.6849823,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797847872.6849823,
-  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797847872.6849823,
-  "seen:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": 1797848053.7949934,
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797848053.7949934,
-  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797848053.7949934,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797848053.7949934,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797848053.7949934,
-  "seen:GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": 1797848239.6257818,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797848239.6257818,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797848239.6257818,
-  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797848239.6257818,
-  "control:EURUSD": 1797848239.9247682,
   "seen:8dSCD9MzNdWyDx1N7mVYNPPFkH99oZEJ9wvB6KXapump": 1797848421.4708948,
   "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797848421.4708948,
-  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797848421.4708948
+  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797848421.4708948,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797848604.685476,
+  "seen:6f4pEnk8pYheRasQaS93TKh8kpAmpYno9fF2LBaQeort": 1797848786.6142037,
+  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797848786.6142037,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797848786.6142037,
+  "seen:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": 1797848968.035676,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797848968.035676,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797848968.035676,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797848968.035676,
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797848968.035676,
+  "seen:BxNtpEFtS1YCb4uYnhZwhoVaL1MsTvvYbxP4FJw29c5g": 1797849149.7685282,
+  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797849149.7685282,
+  "seen:FyiAEmp6GcQxVbKcmtSP7hcM6oDXmv4hShjBYSbv7qeq": 1797849149.7685282,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797849149.7685282,
+  "control:BxNtpEFtS1YCb4uYnhZwhoVaL1MsTvvYbxP4FJw29c5g": 1797849150.174302
  },
  "talks": {
   "2026-10-21": 109
@@ -100,7 +116,7 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797847339.6501105,
+  "t": 1797848249.792291,
   "crypto": [
    "Bitget secures MiCA license in Austria, eyes European expansion (1h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
@@ -110,7 +126,7 @@
    "How the fight against financial crime is helping criminals (20h ago)",
    "Microsoft accelerates post-quantum encryption development: Reuters (22h ago)",
    "Ethereum wallets should be quantum-safe without moving funds in 2027 (25h ago)",
-   "Korean crypto investors feeling quantum anxiety as they near retirement: Report (26h ago)",
+   "Korean crypto investors feeling quantum anxiety as they near retirement: Report (27h ago)",
    "Binance restricts KuCoin transactions following EU sanctions (60h ago)"
   ],
   "macro": [],
@@ -144,5 +160,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797846781.6499786
+ "last_macro_macro": 1797848068.0590057
 }
