@@ -5,66 +5,99 @@
    "open": []
   },
   "control": {
-   "cash": -118328.90542779789,
+   "cash": -118382.61381645192,
    "open": [
     {
-     "id": 5360,
+     "id": 5366,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "testicle",
+     "mint": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
+     "side": 1,
+     "opened": 1797864876.7763867,
+     "entry": 0.0003721,
+     "stop": 0.00029768000000000004,
+     "target": 0.00052094,
+     "size": 537489.9220639613,
+     "deadline": 1797872076.776387,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5367,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "EURUSD",
+     "mint": "",
+     "side": -1,
+     "opened": 1797864876.9568944,
+     "entry": 1.0715816020965576,
+     "stop": 1.072521175657,
+     "target": 1.0701722417558943,
+     "size": 106431.26223446317,
+     "deadline": 1797951276.9568949,
+     "thesis": "control: random direction"
+    },
+    {
+     "id": 5368,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "MIRIN",
+     "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
+     "side": 1,
+     "opened": 1797865056.0560744,
+     "entry": 9.97e-05,
+     "stop": 7.976000000000001e-05,
+     "target": 0.00013958000000000002,
+     "size": 2006018.0541624876,
+     "deadline": 1797872256.0560749,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5369,
      "desk": "control",
      "market": "meme",
      "symbol": "FROGBOY",
      "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
      "side": 1,
-     "opened": 1797856818.1276274,
-     "entry": 0.0001266,
-     "stop": 0.00010127999999999998,
-     "target": 0.00017723999999999998,
-     "size": 1579778.8309636652,
-     "deadline": 1797864018.1276276,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5361,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BUTTHOLE",
-     "mint": "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump",
-     "side": 1,
-     "opened": 1797857011.8136747,
-     "entry": 0.0003334,
-     "stop": 0.00026672,
-     "target": 0.00046676,
-     "size": 599880.0239952009,
-     "deadline": 1797864211.813675,
+     "opened": 1797865240.6974232,
+     "entry": 0.0001146,
+     "stop": 9.167999999999999e-05,
+     "target": 0.00016043999999999997,
+     "size": 1745200.6980802794,
+     "deadline": 1797872440.6974232,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5366,
- "runs": 198,
+ "next_id": 5370,
+ "runs": 199,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797859374.1610327,
-  "seen:5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump": 1797859374.1610327,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797859374.1610327,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797859557.1037188,
-  "control:5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump": 1797859557.1420448,
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797859735.6321986,
-  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797859735.6321986,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797859735.6321986,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797859735.6321986,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797859735.6321986,
-  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797859735.6321986,
-  "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797859920.643764,
-  "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797859920.643764,
-  "seen:54ZSc1Nk5NFoGEZZ7w2cXcqk5UePhez9kDRYH9jSpump": 1797860105.897107,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797860105.897107
+  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797865775.9986162,
+  "seen:6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn": 1797865775.9986162,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797865775.9986162,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797865775.9986162,
+  "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797865775.9986162,
+  "seen:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": 1797865775.9986162,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797865775.9986162,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797865775.9986162,
+  "control:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797865776.7763915,
+  "control:EURUSD": 1797865776.9568996,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797865955.965038,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797865955.965038,
+  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1797865955.965038,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797865955.965038,
+  "control:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": 1797865956.0560782,
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797866140.6246026,
+  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797866140.6246026,
+  "control:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797866140.6974268
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499402,
+ "ctrl_macro_hour": 499406,
  "team": [
   {
    "name": "Lead",
@@ -99,18 +132,18 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797859205.9220994,
+  "t": 1797864876.0155325,
   "crypto": [
-   "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards (0h ago)",
-   "Coinbase, Kakao Pay partner on Korean won stablecoin business (1h ago)",
-   "US Senate confirms four new SEC, CFTC commissioners (3h ago)",
-   "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report (3h ago)",
-   "Bitcoin slips below $46k after $900M in weekly ETF outflows (3h ago)",
-   "Bitget secures MiCA license in Austria, eyes European expansion (4h ago)",
-   "Here\u2019s what happened in crypto today (7h ago)",
-   "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (9h ago)",
-   "Microsoft CEO warns AI risks tipping the scales in favor of hackers (12h ago)",
-   "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (18h ago)"
+   "Here\u2019s what happened in crypto today (1h ago)",
+   "Aptos community approves post-quantum signatures with 100% support (1h ago)",
+   "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (1h ago)",
+   "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards (2h ago)",
+   "Coinbase, Kakao Pay partner on Korean won stablecoin business (3h ago)",
+   "US Senate confirms four new SEC, CFTC commissioners (4h ago)",
+   "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report (5h ago)",
+   "Bitcoin slips below $46k after $900M in weekly ETF outflows (5h ago)",
+   "Bitget secures MiCA license in Austria, eyes European expansion (6h ago)",
+   "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (11h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -143,5 +176,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797858290.5899415
+ "last_macro_macro": 1797864876.0151052
 }
