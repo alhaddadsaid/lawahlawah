@@ -36,20 +36,44 @@
      "size": 1850138.7604070306,
      "deadline": 1797820936.6848083,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5329,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "EURUSD",
+     "mint": "",
+     "side": 1,
+     "opened": 1797814834.4886608,
+     "entry": 1.0691757202148438,
+     "stop": 1.068008737904685,
+     "target": 1.070926193680082,
+     "size": 85691.101852602,
+     "deadline": 1797901234.4886613,
+     "thesis": "control: random direction"
+    },
+    {
+     "id": 5330,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "BUTTHOLE",
+     "mint": "5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump",
+     "side": 1,
+     "opened": 1797815019.2940097,
+     "entry": 0.000257,
+     "stop": 0.0002056,
+     "target": 0.0003598,
+     "size": 778210.1167315175,
+     "deadline": 1797822219.29401,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5329,
+ "next_id": 5331,
  "runs": 196,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump": 1797814820.638301,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797814820.638301,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797815004.6654348,
-  "seen:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": 1797815004.6654348,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797815004.6654348,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797815004.6654348,
   "seen:7rKmRknEd6yNkTnVXtX9NRDXLi6MUup2fhKfTMki8U4E": 1797815185.527033,
   "seen:4VNFnAP42rcyjv2bkQ2pAAnbQVVkCh3fNbaAsEpbpump": 1797815185.527033,
   "seen:HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump": 1797815185.527033,
@@ -60,13 +84,20 @@
   "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797815370.2617562,
   "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797815553.9771163,
   "seen:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797815553.9771163,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797815553.9771163
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797815553.9771163,
+  "seen:5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump": 1797815734.3795142,
+  "control:EURUSD": 1797815734.488665,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797815918.8250191,
+  "seen:Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump": 1797815918.8250191,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797815918.8250191,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797815918.8250191,
+  "control:5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump": 1797815919.294013
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499392,
+ "ctrl_macro_hour": 499393,
  "team": [
   {
    "name": "Lead",
@@ -101,7 +132,7 @@
  ],
  "last_review": 1797743177.7527325,
  "news": {
-  "t": 1797814104.6819134,
+  "t": 1797815018.8405488,
   "crypto": [
    "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (6h ago)",
    "How the fight against financial crime is helping criminals (11h ago)",
@@ -110,7 +141,7 @@
    "Ethereum wallets should be quantum-safe without moving funds in 2027 (16h ago)",
    "Korean crypto investors feeling quantum anxiety as they near retirement: Report (17h ago)",
    "Binance restricts KuCoin transactions following EU sanctions (51h ago)",
-   "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (51h ago)",
+   "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (52h ago)",
    "Texas adopts new power grid fees for Bitcoin miners, AI data centers (52h ago)",
    "French Parliament passes 2027 budget without stablecoin swap tax (52h ago)"
   ],
