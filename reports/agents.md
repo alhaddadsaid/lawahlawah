@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 22:47 UTC. Runs so far: 200. Model: claude-haiku-5-5.
+Updated 2026-12-21 22:57 UTC. Runs so far: 200. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5259 | 31 | -128534.95 | -179177.62 |
+| control | meme | 5261 | 31 | -128526.34 | -179189.74 |
 | control | macro | 120 | 47 | -848.65 | -1421.93 |
-| control | all | 5379 | 31 | -129383.6 | -180599.55 |
+| control | all | 5381 | 31 | -129374.99 | -180611.67 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: GBPUSD short at 1.27729, stop 1.27864, target 1.27526, opened 2026-12-21 17:02 UTC
 - control: testicle long at 0.0005576, stop 0.00044608, target 0.00078064, opened 2026-12-21 22:29 UTC
 - control: Cheesemas long at 7.109e-05, stop 5.6872e-05, target 9.9526e-05, opened 2026-12-21 22:44 UTC
-- control: MISANTHROPIC long at 0.0001753, stop 0.00014024, target 0.00024542, opened 2026-12-21 22:47 UTC
+- control: SLOP long at 0.0001134, stop 9.072e-05, target 0.00015876, opened 2026-12-21 22:57 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED ZOL (stop) P&L $-51.38 normal, $-60.32 pessimistic
+- control: CLOSED ZOL (target) P&L $68.0 normal, $56.0 pessimistic
 
