@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -117895.20975896776,
+   "cash": -117951.49024677264,
    "open": [
     {
      "id": 5326,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5348,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SLOP",
-     "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump",
-     "side": 1,
-     "opened": 1797837045.1904037,
-     "entry": 0.0001066,
-     "stop": 8.528000000000001e-05,
-     "target": 0.00014924,
-     "size": 1876172.6078799248,
-     "deadline": 1797844245.1904037,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5349,
      "desk": "control",
      "market": "meme",
@@ -74,23 +59,20 @@
  "runs": 197,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797837945.0848808,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797837945.0848808,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797837945.0848808,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797837945.0848808,
-  "control:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797837945.1904066,
-  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797838129.5396395,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797838129.5396395,
-  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797838129.5396395,
-  "seen:6AqAEgGPEGrmfm7XNCRcs8WQFGsujSGCVEuDC3hcpump": 1797838129.5396395,
-  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797838129.5396395,
-  "seen:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797838129.5396395,
-  "control:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797838130.141394,
-  "seen:7gKKy2p1SaMkRFPX7caF96YpfuMMpDj82ZpjaffuvaU5": 1797838310.9496093,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797838310.9496093,
   "seen:CrhQDo7BB9dyAeRu4QRdVV9c4rP3sg4o7ukMioXPpump": 1797838490.3145785,
   "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797838490.3145785,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797838676.259652
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797838676.259652,
+  "seen:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797838861.5422208,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797838861.5422208,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797838861.5422208,
+  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797839045.400435,
+  "seen:8q6YXf92iCDoq55dj58zhsPxiLvY3cfi9wfzFn1Ypump": 1797839045.400435,
+  "seen:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1797839045.400435,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797839045.400435,
+  "seen:6AqAEgGPEGrmfm7XNCRcs8WQFGsujSGCVEuDC3hcpump": 1797839045.400435,
+  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797839045.400435,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797839229.9726777,
+  "seen:GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": 1797839229.9726777
  },
  "talks": {
   "2026-10-21": 109
@@ -131,14 +113,14 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797837229.559356,
+  "t": 1797838145.4207559,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
-   "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (3h ago)",
+   "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (4h ago)",
    "Microsoft CEO warns AI risks tipping the scales in favor of hackers (6h ago)",
    "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (12h ago)",
    "How the fight against financial crime is helping criminals (17h ago)",
-   "Microsoft accelerates post-quantum encryption development: Reuters (19h ago)",
+   "Microsoft accelerates post-quantum encryption development: Reuters (20h ago)",
    "Ethereum wallets should be quantum-safe without moving funds in 2027 (22h ago)",
    "Korean crypto investors feeling quantum anxiety as they near retirement: Report (24h ago)",
    "Binance restricts KuCoin transactions following EU sanctions (57h ago)",
