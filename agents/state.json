@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -117530.65759830335,
+   "cash": -117594.02188561595,
    "open": [
     {
      "id": 5326,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5338,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "KIN3TIQ",
-     "mint": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
-     "side": 1,
-     "opened": 1797823721.14213,
-     "entry": 8.938e-05,
-     "stop": 7.150400000000001e-05,
-     "target": 0.000125132,
-     "size": 2237637.0552696353,
-     "deadline": 1797830921.14213,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5340,
      "desk": "control",
      "market": "meme",
@@ -81,27 +66,43 @@
      "size": 3862495.171881035,
      "deadline": 1797834036.3153522,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5341,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "KIN3TIQ",
+     "mint": "9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY",
+     "side": 1,
+     "opened": 1797828105.7417977,
+     "entry": 6.616e-05,
+     "stop": 5.2928000000000006e-05,
+     "target": 9.2624e-05,
+     "size": 3022974.607013301,
+     "deadline": 1797835305.741798,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5341,
+ "next_id": 5342,
  "runs": 197,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797827736.2512357,
-  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797827736.2512357,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797827736.2512357,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797827736.2512357,
-  "control:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797827736.315355,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797827916.5575173,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797827916.5575173,
   "seen:5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u": 1797828276.5307186,
   "seen:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797828276.5307186,
   "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797828460.5448966,
   "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797828460.5448966,
   "seen:Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH": 1797828460.5448966,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797828460.5448966
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797828460.5448966,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797828644.6139162,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797828644.6139162,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797828644.6139162,
+  "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797828644.6139162,
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797828644.6139162,
+  "seen:9BVn3Y8tPghbnGuuuxoj2mGekqgSQV1M7nALF7brpump": 1797828644.6139162,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797828824.71111,
+  "control:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797829005.741801
  },
  "talks": {
   "2026-10-21": 109
@@ -142,17 +143,17 @@
  ],
  "last_review": 1797743177.7527325,
  "news": {
-  "t": 1797827016.577065,
+  "t": 1797827924.7308948,
   "crypto": [
    "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (1h ago)",
    "Microsoft CEO warns AI risks tipping the scales in favor of hackers (3h ago)",
-   "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (9h ago)",
-   "How the fight against financial crime is helping criminals (14h ago)",
+   "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (10h ago)",
+   "How the fight against financial crime is helping criminals (15h ago)",
    "Here\u2019s what happened in crypto today (16h ago)",
    "Microsoft accelerates post-quantum encryption development: Reuters (17h ago)",
-   "Ethereum wallets should be quantum-safe without moving funds in 2027 (19h ago)",
+   "Ethereum wallets should be quantum-safe without moving funds in 2027 (20h ago)",
    "Korean crypto investors feeling quantum anxiety as they near retirement: Report (21h ago)",
-   "Binance restricts KuCoin transactions following EU sanctions (54h ago)",
+   "Binance restricts KuCoin transactions following EU sanctions (55h ago)",
    "Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 (55h ago)"
   ],
   "macro": [],
