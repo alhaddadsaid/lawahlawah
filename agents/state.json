@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -118170.37112189952,
+   "cash": -118328.90542779789,
    "open": [
     {
      "id": 5360,
@@ -36,47 +36,29 @@
      "size": 599880.0239952009,
      "deadline": 1797864211.813675,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5364,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "POPCAT",
-     "mint": "66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH",
-     "side": 1,
-     "opened": 1797858290.9215353,
-     "entry": 6.22e-05,
-     "stop": 4.976e-05,
-     "target": 8.707999999999999e-05,
-     "size": 3215434.0836012866,
-     "deadline": 1797865490.9215355,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5365,
+ "next_id": 5366,
  "runs": 198,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump": 1797858463.698201,
-  "seen:5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump": 1797858463.698201,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797858463.698201,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797858642.085488,
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797858826.9645681,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797858826.9645681,
-  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797858826.9645681,
-  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797858826.9645681,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797858826.9645681,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797858826.9645681,
-  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797858826.9645681,
-  "seen:GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": 1797859008.7543936,
-  "seen:66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH": 1797859008.7543936,
-  "control:4XfYgrsTUM4y9Qx8i7JQnDT4REvC7uyEtedw8Ra9pump": 1797859008.7997289,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797859190.5654752,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797859190.5654752,
-  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797859190.5654752,
-  "control:66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH": 1797859190.9215386
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1797859374.1610327,
+  "seen:5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump": 1797859374.1610327,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797859374.1610327,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797859557.1037188,
+  "control:5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump": 1797859557.1420448,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797859735.6321986,
+  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797859735.6321986,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797859735.6321986,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797859735.6321986,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797859735.6321986,
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797859735.6321986,
+  "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797859920.643764,
+  "seen:9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY": 1797859920.643764,
+  "seen:54ZSc1Nk5NFoGEZZ7w2cXcqk5UePhez9kDRYH9jSpump": 1797860105.897107,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797860105.897107
  },
  "talks": {
   "2026-10-21": 109
@@ -117,7 +99,7 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797858290.5903761,
+  "t": 1797859205.9220994,
   "crypto": [
    "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards (0h ago)",
    "Coinbase, Kakao Pay partner on Korean won stablecoin business (1h ago)",
