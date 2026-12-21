@@ -6,17 +6,75 @@
   },
   "control": {
    "cash": -118084.2555352095,
-   "open": []
+   "open": [
+    {
+     "id": 5360,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "FROGBOY",
+     "mint": "6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump",
+     "side": 1,
+     "opened": 1797856818.1276274,
+     "entry": 0.0001266,
+     "stop": 0.00010127999999999998,
+     "target": 0.00017723999999999998,
+     "size": 1579778.8309636652,
+     "deadline": 1797864018.1276276,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5361,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "BUTTHOLE",
+     "mint": "GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump",
+     "side": 1,
+     "opened": 1797857011.8136747,
+     "entry": 0.0003334,
+     "stop": 0.00026672,
+     "target": 0.00046676,
+     "size": 599880.0239952009,
+     "deadline": 1797864211.813675,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5362,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "POPCAT",
+     "mint": "66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH",
+     "side": 1,
+     "opened": 1797857198.6193671,
+     "entry": 4.759e-05,
+     "stop": 3.8072e-05,
+     "target": 6.662599999999998e-05,
+     "size": 4202563.563773902,
+     "deadline": 1797864398.6193674,
+     "thesis": "control: frozen v3 rules"
+    }
+   ]
   }
  },
- "next_id": 5360,
+ "next_id": 5363,
  "runs": 198,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797855897.5248249,
-  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797856260.188767,
-  "seen:F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr": 1797856443.9907858,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797856624.9457674
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797857531.1370463,
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797857718.0826473,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797857718.0826473,
+  "control:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797857718.1276302,
+  "seen:GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": 1797857911.6919627,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797857911.6919627,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797857911.6919627,
+  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797857911.6919627,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797857911.6919627,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797857911.6919627,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797857911.6919627,
+  "control:GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": 1797857911.8136778,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797858098.541769,
+  "seen:66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH": 1797858098.541769,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797858098.541769,
+  "control:66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH": 1797858098.6193707
  },
  "talks": {
   "2026-10-21": 109
@@ -57,18 +115,18 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797855544.0160413,
+  "t": 1797856451.5556285,
   "crypto": [
+   "Coinbase, Kakao Pay partner on Korean won stablecoin business (0h ago)",
    "US Senate confirms four new SEC, CFTC commissioners (2h ago)",
    "Late Ondo founder\u2019s mother wins key ruling in battle for control: Report (2h ago)",
    "Bitcoin slips below $46k after $900M in weekly ETF outflows (2h ago)",
-   "Bitget secures MiCA license in Austria, eyes European expansion (3h ago)",
-   "Here\u2019s what happened in crypto today (6h ago)",
-   "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (8h ago)",
+   "Bitget secures MiCA license in Austria, eyes European expansion (4h ago)",
+   "Here\u2019s what happened in crypto today (7h ago)",
+   "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (9h ago)",
    "Microsoft CEO warns AI risks tipping the scales in favor of hackers (11h ago)",
-   "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (17h ago)",
-   "How the fight against financial crime is helping criminals (22h ago)",
-   "Microsoft accelerates post-quantum encryption development: Reuters (24h ago)"
+   "Hodler\u2019s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything (18h ago)",
+   "How the fight against financial crime is helping criminals (23h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -101,5 +159,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797855724.9693909
+ "last_macro_macro": 1797857011.7155213
 }
