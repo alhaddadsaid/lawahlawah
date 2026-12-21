@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 20:20 UTC. Runs so far: 199. Model: claude-haiku-5-5.
+Updated 2026-12-21 20:36 UTC. Runs so far: 199. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: MIRIN long at 5.844e-05, stop 4.6752e-05, target 8.1816e-05, opened 2026-12-21 19:17 UTC
 - control: testicle long at 0.0004245, stop 0.0003396, target 0.0005943, opened 2026-12-21 20:02 UTC
 - control: EURUSD short at 1.07032, stop 1.0713, target 1.06885, opened 2026-12-21 20:02 UTC
+- control: SPEPE long at 5.779e-05, stop 4.6232e-05, target 8.0906e-05, opened 2026-12-21 20:33 UTC
 
 ## Team
 
@@ -33,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order testicle REJECTED by guardrails: testicle already open
+- team: model call failed:  HTTP 401: invalid x-api-key
+- control: order MISANTHROPIC REJECTED by guardrails: desk already has the maximum open positions
 
