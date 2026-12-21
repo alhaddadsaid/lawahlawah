@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 08:15 UTC. Runs so far: 198. Model: claude-haiku-5-5.
+Updated 2026-12-21 08:22 UTC. Runs so far: 198. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5213 | 31 | -126970.89 | -177181.86 |
+| control | meme | 5214 | 31 | -127171.94 | -177388.01 |
 | control | macro | 116 | 47 | -889.03 | -1439.94 |
-| control | all | 5329 | 31 | -127859.92 | -178621.8 |
+| control | all | 5330 | 31 | -128060.97 | -178827.95 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,8 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: SENSE long at 0.0006425, stop 0.000514, target 0.0008995, opened 2026-12-21 06:58 UTC
 - control: RATTLE long at 0.0001195, stop 9.56e-05, target 0.0001673, opened 2026-12-21 07:13 UTC
 - control: SLOP long at 8.12e-05, stop 6.496e-05, target 0.00011368, opened 2026-12-21 07:35 UTC
-- control: SCLAUDE long at 8.817e-05, stop 7.0536e-05, target 0.000123438, opened 2026-12-21 08:00 UTC
 - control: GBPUSD short at 1.27647, stop 1.27746, target 1.27498, opened 2026-12-21 08:00 UTC
+- control: BUTTHOLE long at 0.0004527, stop 0.00036216, target 0.00063378, opened 2026-12-21 08:22 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order BUTTHOLE REJECTED by guardrails: desk already has the maximum open positions
+- 2026-12-21 08:22 UTC control: OPENED BUTTHOLE long at 0.0004527 (stop 0.00036216, target 0.00063378) - control: frozen v3 rules
 
