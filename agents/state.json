@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -118923.44989117306,
+   "cash": -118917.97197054702,
    "open": [
     {
      "id": 5381,
@@ -23,21 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 5387,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "\u306b\u304f\u307e\u308b",
-     "mint": "DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn",
-     "side": 1,
-     "opened": 1797876407.2446113,
-     "entry": 5.367e-05,
-     "stop": 4.2936000000000004e-05,
-     "target": 7.5138e-05,
-     "size": 3726476.6163592325,
-     "deadline": 1797883607.2446115,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5391,
      "desk": "control",
      "market": "meme",
@@ -51,39 +36,71 @@
      "size": 3422313.4839151264,
      "deadline": 1797887835.9653294,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5394,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "testicle",
+     "mint": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
+     "side": 1,
+     "opened": 1797883367.8803902,
+     "entry": 0.0004245,
+     "stop": 0.0003396,
+     "target": 0.0005943,
+     "size": 471142.52061248524,
+     "deadline": 1797890567.8803904,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5395,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "EURUSD",
+     "mint": "",
+     "side": -1,
+     "opened": 1797883368.0543103,
+     "entry": 1.0703200101852417,
+     "stop": 1.0713019030434745,
+     "target": 1.0688471708978926,
+     "size": 101844.10565932689,
+     "deadline": 1797969768.0543108,
+     "thesis": "control: random direction"
     }
    ]
   }
  },
- "next_id": 5394,
+ "next_id": 5396,
  "runs": 199,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:ondohH8Vssxiqcy5u6Efi4AYN17KZrzQtv2a91dnrgW": 1797882995.139203,
-  "seen:6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump": 1797882995.139203,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797882995.139203,
-  "seen:gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump": 1797882995.139203,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797882995.139203,
-  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797883180.0103388,
-  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797883180.0103388,
-  "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797883180.0103388,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797883180.0103388,
-  "seen:B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump": 1797883360.309955,
-  "seen:GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump": 1797883360.309955,
-  "seen:GZKqHfH2hsLWwUndtF7noR4JXsaBYcEoZNdN2j11yX2q": 1797883542.0800023,
-  "seen:cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump": 1797883542.0800023,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797883542.0800023,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797883542.0800023,
-  "control:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797883542.1584294,
   "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797883726.96805,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797883726.96805,
-  "control:6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump": 1797883727.2698894
+  "control:6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump": 1797883727.2698894,
+  "seen:27CvgzFdWgU8kza1XC8kzqdCW9QnpW1T2U9UGiihpump": 1797883908.198992,
+  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797883908.198992,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797883908.198992,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797883908.198992,
+  "seen:gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump": 1797883908.198992,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797883908.198992,
+  "seen:EYRCHymaeEZwYTvUFst4cCujbPZ3ww6AKToR4mfppump": 1797884087.6439927,
+  "seen:CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko": 1797884087.6439927,
+  "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797884087.6439927,
+  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797884087.6439927,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797884087.6439927,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797884087.6439927,
+  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797884267.822821,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797884267.822821,
+  "control:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797884267.8803933,
+  "control:EURUSD": 1797884268.0543153,
+  "seen:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": 1797884448.4274044,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797884448.4274044
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499409,
+ "ctrl_macro_hour": 499412,
  "team": [
   {
    "name": "Lead",
@@ -118,17 +135,17 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797882280.026512,
+  "t": 1797883187.6595905,
   "crypto": [
-   "BlackRock, VanEck funds rank highest in Solana token risk assessment (0h ago)",
-   "Bitmine reaches 5% of Ether supply despite $11B in paper losses (1h ago)",
+   "BlackRock, VanEck funds rank highest in Solana token risk assessment (1h ago)",
+   "Bitmine reaches 5% of Ether supply despite $11B in paper losses (2h ago)",
    "Bitcoin falls toward $45K as Iran vows to break US naval blockade (2h ago)",
    "TAC bridge suffers 3rd security breach of 2026 as token plunges 88% (3h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "Aptos community approves post-quantum signatures with 100% support (6h ago)",
-   "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (6h ago)",
+   "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (7h ago)",
    "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards (7h ago)",
-   "Coinbase, Kakao Pay partner on Korean won stablecoin business (7h ago)",
+   "Coinbase, Kakao Pay partner on Korean won stablecoin business (8h ago)",
    "US Senate confirms four new SEC, CFTC commissioners (9h ago)"
   ],
   "macro": [],
