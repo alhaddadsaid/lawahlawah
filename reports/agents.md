@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 20:06 UTC. Runs so far: 199. Model: claude-haiku-5-5.
+Updated 2026-12-21 20:17 UTC. Runs so far: 199. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5253 | 31 | -128181.71 | -178771.88 |
+| control | meme | 5254 | 31 | -128231.19 | -178830.35 |
 | control | macro | 119 | 47 | -736.41 | -1304.59 |
-| control | all | 5372 | 31 | -128918.12 | -180076.47 |
+| control | all | 5373 | 31 | -128967.6 | -180134.94 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: MIRIN long at 5.844e-05, stop 4.6752e-05, target 8.1816e-05, opened 2026-12-21 19:17 UTC
 - control: testicle long at 0.0004245, stop 0.0003396, target 0.0005943, opened 2026-12-21 20:02 UTC
 - control: EURUSD short at 1.07032, stop 1.0713, target 1.06885, opened 2026-12-21 20:02 UTC
+- control: SPEPE long at 7.112e-05, stop 5.6896e-05, target 9.9568e-05, opened 2026-12-21 20:17 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED にくまる (time) P&L $5.48 normal, $-4.92 pessimistic
+- 2026-12-21 20:17 UTC control: OPENED SPEPE long at 7.112e-05 (stop 5.6896e-05, target 9.9568e-05) - control: frozen v3 rules
 
