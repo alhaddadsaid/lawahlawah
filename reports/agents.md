@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 03:19 UTC. Runs so far: 197. Model: claude-haiku-5-5.
+Updated 2026-12-21 03:28 UTC. Runs so far: 197. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5199 | 31 | -126589.77 | -176666.9 |
+| control | meme | 5200 | 31 | -126521.77 | -176610.9 |
 | control | macro | 114 | 46 | -917.45 | -1459.31 |
-| control | all | 5313 | 31 | -127507.22 | -178126.21 |
+| control | all | 5314 | 31 | -127439.22 | -178070.21 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: EURUSD long at 1.06918, stop 1.06801, target 1.07093, opened 2026-12-21 01:00 UTC
 - control: RUNES long at 0.0001139, stop 9.112e-05, target 0.00015946, opened 2026-12-21 01:51 UTC
 - control: FROGBOY long at 0.0001135, stop 9.08e-05, target 0.0001589, opened 2026-12-21 03:01 UTC
+- control: KIN3TIQ long at 8.938e-05, stop 7.1504e-05, target 0.000125132, opened 2026-12-21 03:28 UTC
 
 ## Team
 
@@ -33,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order FROGBOY REJECTED by guardrails: FROGBOY already open
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-21 03:28 UTC control: OPENED KIN3TIQ long at 8.938e-05 (stop 7.1504e-05, target 0.000125132) - control: frozen v3 rules
 
