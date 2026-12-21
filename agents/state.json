@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -117951.49024677264,
+   "cash": -117859.77965600797,
    "open": [
-    {
-     "id": 5326,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": -1,
-     "opened": 1797811359.0028863,
-     "entry": 1.278183937072754,
-     "stop": 1.279442046369825,
-     "target": 1.276296773127147,
-     "size": 79484.3502331614,
-     "deadline": 1797897759.002887,
-     "thesis": "control: random direction"
-    },
     {
      "id": 5347,
      "desk": "control",
@@ -68,51 +53,66 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5351,
+     "id": 5352,
      "desk": "control",
      "market": "meme",
      "symbol": "SCLAUDE",
      "mint": "7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump",
      "side": 1,
-     "opened": 1797838766.0813177,
-     "entry": 0.0001047,
-     "stop": 8.376000000000001e-05,
-     "target": 0.00014658,
-     "size": 1910219.6752626554,
-     "deadline": 1797845966.0813181,
+     "opened": 1797840048.777362,
+     "entry": 8.817e-05,
+     "stop": 7.0536e-05,
+     "target": 0.00012343800000000002,
+     "size": 2268345.2421458545,
+     "deadline": 1797847248.7773626,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5353,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "GBPUSD",
+     "mint": "",
+     "side": -1,
+     "opened": 1797840048.787521,
+     "entry": 1.2764707803726196,
+     "stop": 1.2774632232529777,
+     "target": 1.2749821160520827,
+     "size": 100761.46645731662,
+     "deadline": 1797926448.7875211,
+     "thesis": "control: random direction"
     }
    ]
   }
  },
- "next_id": 5352,
+ "next_id": 5354,
  "runs": 198,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": 1797839853.4227064,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797839853.4227064,
-  "seen:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797839853.4227064,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797839853.4227064,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797839853.4227064,
-  "seen:8q6YXf92iCDoq55dj58zhsPxiLvY3cfi9wfzFn1Ypump": 1797840034.8915138,
-  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797840034.8915138,
-  "seen:pznawa7Bgdsfqmdnf6pkBXmdQyPp6UCi7BMfZDFpump": 1797840034.8915138,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797840034.8915138,
-  "seen:5FjRb48KiGemXPcCpgZHKa5Z5QaakfY61xKq94rKo2es": 1797840219.0511053,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797840219.0511053,
-  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797840219.0511053,
-  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797840219.0511053,
   "seen:eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump": 1797840400.5877821,
   "seen:CrhQDo7BB9dyAeRu4QRdVV9c4rP3sg4o7ukMioXPpump": 1797840400.5877821,
   "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797840400.5877821,
   "seen:GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun": 1797840400.5877821,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797840582.1472874
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797840582.1472874,
+  "seen:GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump": 1797840763.6253576,
+  "seen:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797840763.6253576,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797840763.6253576,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797840763.6253576,
+  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797840948.584254,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1797840948.584254,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797840948.584254,
+  "control:7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump": 1797840948.777366,
+  "control:GBPUSD": 1797840948.7875245,
+  "seen:Dyv6cKX4ZDhRxWBc8oYCFBXt11oc9mjn8SGLHygypump": 1797841130.665541,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797841130.665541,
+  "seen:5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": 1797841130.665541,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797841130.665541
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499396,
+ "ctrl_macro_hour": 499400,
  "team": [
   {
    "name": "Lead",
@@ -147,7 +147,7 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797839134.9174995,
+  "t": 1797840048.6091897,
   "crypto": [
    "Here\u2019s what happened in crypto today (2h ago)",
    "Michael Saylor sees \u2018no case\u2019 for forcing Bitcoin holders to migrate (4h ago)",
