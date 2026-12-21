@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -119219.84412006217,
+   "cash": -119383.47057432917,
    "open": [
     {
      "id": 5381,
@@ -20,21 +20,6 @@
      "target": 1.2752607549939836,
      "size": 74063.18551031908,
      "deadline": 1797958950.4066207,
-     "thesis": "control: random direction"
-    },
-    {
-     "id": 5395,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "EURUSD",
-     "mint": "",
-     "side": -1,
-     "opened": 1797883368.0543103,
-     "entry": 1.0703200101852417,
-     "stop": 1.0713019030434745,
-     "target": 1.0688471708978926,
-     "size": 101844.10565932689,
-     "deadline": 1797969768.0543108,
      "thesis": "control: random direction"
     },
     {
@@ -53,45 +38,63 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5400,
+     "id": 5401,
      "desk": "control",
      "market": "meme",
-     "symbol": "ZOL",
-     "mint": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
+     "symbol": "Cheesemas",
+     "mint": "FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump",
      "side": 1,
-     "opened": 1797892545.5931082,
-     "entry": 0.0001555,
-     "stop": 0.00012440000000000002,
-     "target": 0.0002177,
-     "size": 1286173.6334405143,
-     "deadline": 1797899745.5931082,
+     "opened": 1797893094.171602,
+     "entry": 7.109e-05,
+     "stop": 5.6872e-05,
+     "target": 9.9526e-05,
+     "size": 2813335.208890139,
+     "deadline": 1797900294.171602,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5402,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "MISANTHROPIC",
+     "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
+     "side": 1,
+     "opened": 1797893273.7795427,
+     "entry": 0.0001753,
+     "stop": 0.00014024000000000003,
+     "target": 0.00024542,
+     "size": 1140901.3120365087,
+     "deadline": 1797900473.779543,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5401,
+ "next_id": 5403,
  "runs": 200,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797893079.260412,
-  "seen:9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump": 1797893079.260412,
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797893079.260412,
-  "seen:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797893079.260412,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797893079.260412,
-  "seen:7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump": 1797893079.260412,
-  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797893079.260412,
-  "seen:B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump": 1797893079.260412,
-  "control:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797893080.0644403,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797893260.1581616,
-  "seen:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1797893260.1581616,
-  "seen:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": 1797893260.1581616,
-  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797893260.1581616,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797893260.1581616,
   "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797893445.5199244,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797893445.5199244,
   "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797893445.5199244,
-  "control:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797893445.593112
+  "control:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797893445.593112,
+  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797893626.0669417,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797893626.0669417,
+  "seen:ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun": 1797893808.8584082,
+  "seen:4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump": 1797893808.8584082,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797893808.8584082,
+  "seen:9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump": 1797893993.7025557,
+  "seen:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797893993.7025557,
+  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797893993.7025557,
+  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797893993.7025557,
+  "seen:B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump": 1797893993.7025557,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797893993.7025557,
+  "control:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797893994.171605,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797894173.6942253,
+  "seen:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": 1797894173.6942253,
+  "seen:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1797894173.6942253,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797894173.6942253,
+  "control:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797894173.779546
  },
  "talks": {
   "2026-10-21": 109
@@ -132,11 +135,11 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797892179.2775278,
+  "t": 1797893093.7190187,
   "crypto": [
    "Here\u2019s what happened in crypto today (0h ago)",
    "US Congress passes bill to ban prediction market bets on war, death (1h ago)",
-   "AI models cast doubt on agentic payments gaining traction in 2027 (1h ago)",
+   "AI models cast doubt on agentic payments gaining traction in 2027 (2h ago)",
    "JPMorgan extends blockchain deposit services to Japanese lenders: Report (2h ago)",
    "BlackRock, VanEck funds rank highest in Solana token risk assessment (3h ago)",
    "Bitmine reaches 5% of Ether supply despite $11B in paper losses (4h ago)",
