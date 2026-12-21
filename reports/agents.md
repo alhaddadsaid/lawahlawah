@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 16:54 UTC. Runs so far: 199. Model: claude-haiku-5-5.
+Updated 2026-12-21 17:05 UTC. Runs so far: 199. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5238 | 31 | -127460.37 | -177915.19 |
+| control | meme | 5239 | 31 | -127511.26 | -177975.03 |
 | control | macro | 119 | 47 | -736.41 | -1304.59 |
-| control | all | 5357 | 31 | -128196.78 | -179219.78 |
+| control | all | 5358 | 31 | -128247.67 | -179279.62 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: MIRIN long at 0.0001164, stop 9.312e-05, target 0.00016296, opened 2026-12-21 16:38 UTC
 - control: SLOP long at 8.884e-05, stop 7.1072e-05, target 0.000124376, opened 2026-12-21 16:47 UTC
 - control: FROGBOY long at 0.0001227, stop 9.816e-05, target 0.00017178, opened 2026-12-21 16:50 UTC
+- control: BUTTHOLE long at 0.000351, stop 0.0002808, target 0.0004914, opened 2026-12-21 17:02 UTC
+- control: GBPUSD short at 1.27729, stop 1.27864, target 1.27526, opened 2026-12-21 17:02 UTC
 
 ## Team
 
@@ -32,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED testicle (time) P&L $-3.13 normal, $-13.31 pessimistic
+- control: CLOSED MIRIN (stop) P&L $-50.89 normal, $-59.84 pessimistic
 
