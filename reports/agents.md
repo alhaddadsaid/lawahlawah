@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 19:01 UTC. Runs so far: 199. Model: claude-haiku-5-5.
+Updated 2026-12-21 19:17 UTC. Runs so far: 199. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5247 | 31 | -127862.59 | -178399.4 |
+| control | meme | 5248 | 31 | -127913.19 | -178458.96 |
 | control | macro | 119 | 47 | -736.41 | -1304.59 |
-| control | all | 5366 | 31 | -128599.0 | -179703.99 |
+| control | all | 5367 | 31 | -128649.6 | -179763.55 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,8 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: GBPUSD short at 1.27729, stop 1.27864, target 1.27526, opened 2026-12-21 17:02 UTC
 - control: FROGBOY long at 7.088e-05, stop 5.6704e-05, target 9.9232e-05, opened 2026-12-21 17:54 UTC
 - control: にくまる long at 5.367e-05, stop 4.2936e-05, target 7.5138e-05, opened 2026-12-21 18:06 UTC
-- control: MIRIN long at 6.595e-05, stop 5.276e-05, target 9.233e-05, opened 2026-12-21 18:46 UTC
 - control: SLOP long at 5.401e-05, stop 4.3208e-05, target 7.5614e-05, opened 2026-12-21 18:52 UTC
+- control: MIRIN long at 5.844e-05, stop 4.6752e-05, target 8.1816e-05, opened 2026-12-21 19:17 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order MIRIN REJECTED by guardrails: desk already has the maximum open positions
+- 2026-12-21 19:17 UTC control: OPENED MIRIN long at 5.844e-05 (stop 4.6752e-05, target 8.1816e-05) - control: frozen v3 rules
 
