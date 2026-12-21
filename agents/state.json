@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -119022.86091731567,
+   "cash": -119219.84412006217,
    "open": [
     {
      "id": 5381,
@@ -23,36 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 5391,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "MIRIN",
-     "mint": "cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump",
-     "side": 1,
-     "opened": 1797880635.9653294,
-     "entry": 5.844e-05,
-     "stop": 4.6752e-05,
-     "target": 8.181599999999999e-05,
-     "size": 3422313.4839151264,
-     "deadline": 1797887835.9653294,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5394,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "testicle",
-     "mint": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
-     "side": 1,
-     "opened": 1797883367.8803902,
-     "entry": 0.0004245,
-     "stop": 0.0003396,
-     "target": 0.0005943,
-     "size": 471142.52061248524,
-     "deadline": 1797890567.8803904,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5395,
      "desk": "control",
      "market": "macro",
@@ -68,45 +38,60 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 5398,
+     "id": 5399,
      "desk": "control",
      "market": "meme",
-     "symbol": "SPEPE",
-     "mint": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
+     "symbol": "testicle",
+     "mint": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
      "side": 1,
-     "opened": 1797885184.4386773,
-     "entry": 5.779e-05,
-     "stop": 4.6232e-05,
-     "target": 8.0906e-05,
-     "size": 3460806.3678837167,
-     "deadline": 1797892384.4386775,
+     "opened": 1797892180.064437,
+     "entry": 0.0005576,
+     "stop": 0.00044608,
+     "target": 0.00078064,
+     "size": 358680.05738880916,
+     "deadline": 1797899380.0644372,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5400,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ZOL",
+     "mint": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
+     "side": 1,
+     "opened": 1797892545.5931082,
+     "entry": 0.0001555,
+     "stop": 0.00012440000000000002,
+     "target": 0.0002177,
+     "size": 1286173.6334405143,
+     "deadline": 1797899745.5931082,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5399,
- "runs": 199,
+ "next_id": 5401,
+ "runs": 200,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc": 1797885719.9819758,
-  "seen:ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump": 1797885719.9819758,
-  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797885719.9819758,
-  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797885719.9819758,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797885719.9819758,
-  "seen:PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m": 1797885719.9819758,
-  "seen:gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump": 1797885902.7358253,
-  "seen:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797885902.7358253,
-  "seen:6An27FoFuVbxz8Vh5cH6jRy7zrJfrgpMtCpgVskru7Cd": 1797886084.3270593,
-  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797886084.3270593,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797886084.3270593,
-  "control:2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump": 1797886084.438681,
-  "seen:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": 1797886265.4134266,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797886265.4134266,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797886265.4134266,
-  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797886265.4134266,
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797886448.0628784,
-  "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1797886448.0628784
+  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797893079.260412,
+  "seen:9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump": 1797893079.260412,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797893079.260412,
+  "seen:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797893079.260412,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797893079.260412,
+  "seen:7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump": 1797893079.260412,
+  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797893079.260412,
+  "seen:B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump": 1797893079.260412,
+  "control:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797893080.0644403,
+  "seen:BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": 1797893260.1581616,
+  "seen:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1797893260.1581616,
+  "seen:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": 1797893260.1581616,
+  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797893260.1581616,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797893260.1581616,
+  "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797893445.5199244,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797893445.5199244,
+  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797893445.5199244,
+  "control:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797893445.593112
  },
  "talks": {
   "2026-10-21": 109
@@ -147,18 +132,18 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797885002.7523751,
+  "t": 1797892179.2775278,
   "crypto": [
-   "BlackRock, VanEck funds rank highest in Solana token risk assessment (1h ago)",
-   "Bitmine reaches 5% of Ether supply despite $11B in paper losses (2h ago)",
-   "Bitcoin falls toward $45K as Iran vows to break US naval blockade (3h ago)",
-   "TAC bridge suffers 3rd security breach of 2026 as token plunges 88% (4h ago)",
-   "Here\u2019s what happened in crypto today (6h ago)",
-   "Aptos community approves post-quantum signatures with 100% support (7h ago)",
-   "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (7h ago)",
-   "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards (8h ago)",
-   "Coinbase, Kakao Pay partner on Korean won stablecoin business (8h ago)",
-   "US Senate confirms four new SEC, CFTC commissioners (10h ago)"
+   "Here\u2019s what happened in crypto today (0h ago)",
+   "US Congress passes bill to ban prediction market bets on war, death (1h ago)",
+   "AI models cast doubt on agentic payments gaining traction in 2027 (1h ago)",
+   "JPMorgan extends blockchain deposit services to Japanese lenders: Report (2h ago)",
+   "BlackRock, VanEck funds rank highest in Solana token risk assessment (3h ago)",
+   "Bitmine reaches 5% of Ether supply despite $11B in paper losses (4h ago)",
+   "Bitcoin falls toward $45K as Iran vows to break US naval blockade (5h ago)",
+   "TAC bridge suffers 3rd security breach of 2026 as token plunges 88% (6h ago)",
+   "Aptos community approves post-quantum signatures with 100% support (9h ago)",
+   "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M (9h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -191,5 +176,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797885365.428995
+ "last_macro_macro": 1797892179.2772648
 }
