@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 23:18 UTC. Runs so far: 200. Model: claude-haiku-5-5.
+Updated 2026-12-21 23:27 UTC. Runs so far: 200. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5263 | 31 | -128509.56 | -179193.9 |
+| control | meme | 5264 | 31 | -128559.03 | -179252.36 |
 | control | macro | 120 | 47 | -848.65 | -1421.93 |
-| control | all | 5383 | 31 | -129358.21 | -180615.83 |
+| control | all | 5384 | 31 | -129407.68 | -180674.29 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: GBPUSD short at 1.27729, stop 1.27864, target 1.27526, opened 2026-12-21 17:02 UTC
 - control: testicle long at 0.0005576, stop 0.00044608, target 0.00078064, opened 2026-12-21 22:29 UTC
 - control: PsyopAnime long at 0.0005115, stop 0.0004092, target 0.0007161, opened 2026-12-21 23:03 UTC
-- control: StonksC long at 8.557e-05, stop 6.8456e-05, target 0.000119798, opened 2026-12-21 23:15 UTC
+- control: SLOP long at 9.295e-05, stop 7.436e-05, target 0.00013013, opened 2026-12-21 23:21 UTC
+- control: FROGBOY long at 4.942e-05, stop 3.9536e-05, target 6.9188e-05, opened 2026-12-21 23:24 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED SLOP (stop) P&L $-51.22 normal, $-60.16 pessimistic
+- control: order MEMEC REJECTED by guardrails: desk already has the maximum open positions
 
