@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-21 11:21 UTC. Runs so far: 198. Model: claude-haiku-5-5.
+Updated 2026-12-21 11:37 UTC. Runs so far: 198. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5220 | 31 | -127153.38 | -177431.46 |
+| control | meme | 5222 | 31 | -127205.43 | -177502.69 |
 | control | macro | 118 | 47 | -878.96 | -1441.82 |
-| control | all | 5338 | 31 | -128032.34 | -178873.28 |
+| control | all | 5340 | 31 | -128084.39 | -178944.51 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: BUTTHOLE long at 0.0002972, stop 0.00023776, target 0.00041608, opened 2026-12-21 09:34 UTC
-- control: SANTAMOUSE long at 8.152e-05, stop 6.5216e-05, target 0.000114128, opened 2026-12-21 11:21 UTC
 
 ## Team
 
@@ -31,5 +29,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-21 11:21 UTC control: OPENED SANTAMOUSE long at 8.152e-05 (stop 6.5216e-05, target 0.000114128) - control: frozen v3 rules
+- control: CLOSED SANTAMOUSE (stop) P&L $-51.24 normal, $-60.18 pessimistic
 
