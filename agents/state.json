@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -119756.92416999691,
+   "cash": -119877.72170626822,
    "open": [
-    {
-     "id": 5437,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GOLD",
-     "mint": "",
-     "side": 1,
-     "opened": 1797919292.8130329,
-     "entry": 3618.89990234375,
-     "stop": 3607.80704171317,
-     "target": 3635.5391932896205,
-     "size": 9.014807210714045,
-     "deadline": 1798005692.813033,
-     "thesis": "control: random direction"
-    },
     {
      "id": 5438,
      "desk": "control",
@@ -51,30 +36,43 @@
      "size": 105137.34042362364,
      "deadline": 1798009346.1469147,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 5442,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "oli",
+     "mint": "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump",
+     "side": 1,
+     "opened": 1797924213.4789753,
+     "entry": 7.391e-05,
+     "stop": 5.9128e-05,
+     "target": 0.00010347399999999998,
+     "size": 2705993.7762143146,
+     "deadline": 1797931413.4789755,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5442,
+ "next_id": 5443,
  "runs": 201,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797923665.555352,
-  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797923665.555352,
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797923665.555352,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797923665.555352,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797923665.555352,
-  "seen:2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": 1797923845.7673173,
-  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797923845.7673173,
-  "control:GBPUSD": 1797923846.1469183,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797924026.6502,
-  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797924026.6502,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797924026.6502,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797924026.6502,
-  "control:2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": 1797924026.7283986,
   "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797924386.1731026,
   "seen:DzKbm41ZuztSpwjddZJ9LnKfPm8fgHEheiqQBxKK2PCn": 1797924386.1731026,
-  "seen:31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT": 1797924386.1731026
+  "seen:31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT": 1797924386.1731026,
+  "seen:C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": 1797924567.5003948,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797924567.5003948,
+  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797924567.5003948,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797924567.5003948,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797924567.5003948,
+  "seen:2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": 1797924753.9084234,
+  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797924753.9084234,
+  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797924753.9084234,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797924753.9084234,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797924931.2617917,
+  "control:2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": 1797925113.4789789
  },
  "talks": {
   "2026-10-21": 109
@@ -115,16 +113,16 @@
  ],
  "last_review": 1797916018.689143,
  "news": {
-  "t": 1797922765.581146,
+  "t": 1797923667.5249486,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
-   "BitGo wins $100M ruling against Galaxy Digital over failed merger (3h ago)",
+   "BitGo wins $100M ruling against Galaxy Digital over failed merger (4h ago)",
    "Bitcoin wallet provider Casa warns of phishing after customer data breach (7h ago)",
    "Bangladesh banks begin restoring online services after cyberattack fears (7h ago)",
    "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (8h ago)",
-   "US Congress passes bill to ban prediction market bets on war, death (9h ago)",
+   "US Congress passes bill to ban prediction market bets on war, death (10h ago)",
    "AI models cast doubt on agentic payments gaining traction in 2027 (10h ago)",
-   "JPMorgan extends blockchain deposit services to Japanese lenders: Report (10h ago)",
+   "JPMorgan extends blockchain deposit services to Japanese lenders: Report (11h ago)",
    "BlackRock, VanEck funds rank highest in Solana token risk assessment (12h ago)",
    "Bitmine reaches 5% of Ether supply despite $11B in paper losses (13h ago)"
   ],
@@ -159,5 +157,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797922945.7910738
+ "last_macro_macro": 1797924213.3104124
 }
