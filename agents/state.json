@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -121704.76262766957,
+   "cash": -121636.76262766957,
    "open": [
     {
      "id": 5467,
@@ -21,21 +21,6 @@
      "size": 73419.13365299345,
      "deadline": 1798041628.624428,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 5490,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CLANKER",
-     "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
-     "side": 1,
-     "opened": 1797973304.9780803,
-     "entry": 8.743e-05,
-     "stop": 6.994399999999999e-05,
-     "target": 0.00012240199999999997,
-     "size": 2287544.3211712227,
-     "deadline": 1797980504.9780805,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 5491,
@@ -81,42 +66,54 @@
      "size": 2565089.1368475053,
      "deadline": 1797983991.627741,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5496,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "CLANKER",
+     "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
+     "side": 1,
+     "opened": 1797980085.700414,
+     "entry": 9.938e-05,
+     "stop": 7.950400000000002e-05,
+     "target": 0.00013913199999999998,
+     "size": 2012477.3596297042,
+     "deadline": 1797987285.7004142,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5496,
+ "next_id": 5497,
  "runs": 203,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv": 1797979891.1183374,
-  "seen:Eb99VUFNE9fEvrj6c4vsXAPovoBsGmZjMcKrAWnBpump": 1797979891.1183374,
-  "seen:BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": 1797979891.1183374,
-  "seen:s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash": 1797979891.1183374,
-  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797979891.1183374,
-  "seen:BpeZDJZ1KDj38LYRxMWRYhQDgWWN9LEJCsMfq4q2CS1i": 1797980075.0272381,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797980075.0272381,
-  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1797980256.5478919,
-  "seen:8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump": 1797980256.5478919,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1797980256.5478919,
-  "seen:GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump": 1797980256.5478919,
-  "seen:2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1797980256.5478919,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797980256.5478919,
-  "seen:24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu": 1797980256.5478919,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797980435.7732267,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797980435.7732267,
-  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797980435.7732267,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797980435.7732267,
   "seen:DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW": 1797980620.0768676,
   "seen:6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": 1797980620.0768676,
   "seen:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1797980620.0768676,
-  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797980620.0768676
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1797980620.0768676,
+  "seen:4NZF1KDFv6Dv3Z9ZsQJ5y28NqWLAQNgvQtiDyjYGpump": 1797980804.2443862,
+  "seen:BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": 1797980804.2443862,
+  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797980804.2443862,
+  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797980985.630955,
+  "control:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797980985.7004166,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797981169.93537,
+  "seen:8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump": 1797981169.93537,
+  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1797981169.93537,
+  "seen:R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": 1797981169.93537,
+  "seen:GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump": 1797981169.93537,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797981169.93537,
+  "seen:CyP3jBFfnvTFYocdBzqiVPHeHSzzQDXoS1Ax4WqKB8c9": 1797981354.8768926,
+  "seen:2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1797981354.8768926,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797981354.8768926,
+  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797981354.8768926
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499435,
+ "ctrl_macro_hour": 499439,
  "team": [
   {
    "name": "Lead",
@@ -151,23 +148,23 @@
  ],
  "last_review": 1797916018.689143,
  "news": {
-  "t": 1797979356.563612,
+  "t": 1797980269.9509962,
   "crypto": [
+   "Here\u2019s what happened in crypto today (0h ago)",
    "Gemini expands prediction market business as crypto trading slows (2h ago)",
    "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report (3h ago)",
-   "CoinDesk sale talk surfaces 3 years after Bullish takeover (3h ago)",
+   "CoinDesk sale talk surfaces 3 years after Bullish takeover (4h ago)",
    "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (4h ago)",
-   "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (5h ago)",
+   "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (6h ago)",
    "USDC issuer Circle commits $300M to Arc derivatives deal with Variational (9h ago)",
-   "Here\u2019s what happened in crypto today (9h ago)",
    "Stacks moves up post-quantum upgrade target to Q1 2027 (9h ago)",
    "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says (10h ago)",
-   "Russia passes bill with up to 5 years in prison for illegal crypto mining (10h ago)"
+   "Russia passes bill with up to 5 years in prison for illegal crypto mining (11h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core PCE Price Index m/m in 14.8h, forecast 0.2%, previous 0.3%",
-   "USD Final GDP q/q in 14.8h, forecast 4.3%, previous 4.3%"
+   "USD Core PCE Price Index m/m in 14.5h, forecast 0.2%, previous 0.3%",
+   "USD Final GDP q/q in 14.5h, forecast 4.3%, previous 4.3%"
   ]
  },
  "spend": {
