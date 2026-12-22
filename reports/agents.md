@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-22 23:10 UTC. Runs so far: 203. Model: claude-haiku-5-5.
+Updated 2026-12-22 23:22 UTC. Runs so far: 203. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5347 | 31 | -130444.06 | -181940.37 |
+| control | meme | 5348 | 31 | -130431.13 | -181938.03 |
 | control | macro | 125 | 46 | -1192.82 | -1793.08 |
-| control | all | 5472 | 31 | -131636.88 | -183733.45 |
+| control | all | 5473 | 31 | -131623.95 | -183731.11 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GBPUSD short at 1.27913, stop 1.28049, target 1.27709, opened 2026-12-22 16:00 UTC
-- control: testicle long at 0.0003223, stop 0.00025784, target 0.00045122, opened 2026-12-22 21:13 UTC
 - control: RYOSHI  long at 0.0001066, stop 8.528e-05, target 0.00014924, opened 2026-12-22 21:38 UTC
 - control: PumpMas long at 7.797e-05, stop 6.2376e-05, target 0.000109158, opened 2026-12-22 21:59 UTC
 - control: CLANKER long at 9.938e-05, stop 7.9504e-05, target 0.000139132, opened 2026-12-22 22:54 UTC
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order CLANKER REJECTED by guardrails: desk already has the maximum open positions
+- control: order CLANKER REJECTED by guardrails: CLANKER already open
 
