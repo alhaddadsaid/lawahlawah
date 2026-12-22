@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -119319.78621045982,
+   "cash": -119513.60263373153,
    "open": [
     {
      "id": 5419,
@@ -23,21 +23,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5425,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "J*B",
-     "mint": "9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump",
-     "side": 1,
-     "opened": 1797910837.9133945,
-     "entry": 0.0001716,
-     "stop": 0.00013728000000000001,
-     "target": 0.00024024,
-     "size": 1165501.1655011654,
-     "deadline": 1797918037.9133947,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5426,
      "desk": "control",
      "market": "meme",
@@ -51,37 +36,14 @@
      "size": 409081.6117815504,
      "deadline": 1797918217.1690714,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5428,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "stan",
-     "mint": "2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump",
-     "side": 1,
-     "opened": 1797912479.2307608,
-     "entry": 6.989e-05,
-     "stop": 5.5912e-05,
-     "target": 9.784599999999998e-05,
-     "size": 2861639.7195593077,
-     "deadline": 1797919679.230761,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5429,
- "runs": 200,
+ "next_id": 5430,
+ "runs": 201,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:HW7sf3RtbwsWoCX94NUyn92LBqnn9WbqRDGbMfWupump": 1797913012.7076619,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797913197.358402,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797913197.358402,
-  "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797913197.358402,
-  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797913197.358402,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797913378.6876526,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797913378.6876526,
-  "control:2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": 1797913379.2307646,
   "seen:9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump": 1797913560.3200452,
   "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797913560.3200452,
   "seen:HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump": 1797913560.3200452,
@@ -89,7 +51,13 @@
   "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797913747.7677693,
   "seen:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1797913747.7677693,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797913747.7677693,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797913747.7677693
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797913747.7677693,
+  "seen:HW7sf3RtbwsWoCX94NUyn92LBqnn9WbqRDGbMfWupump": 1797914165.4500842,
+  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797914165.4500842,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797914165.4500842,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797914346.4551344,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797914346.4551344,
+  "control:9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump": 1797914347.015691
  },
  "talks": {
   "2026-10-21": 109
@@ -130,16 +98,16 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797912478.70478,
+  "t": 1797913446.479737,
   "crypto": [
    "BitGo wins $100M ruling against Galaxy Digital over failed merger (1h ago)",
    "Bitcoin wallet provider Casa warns of phishing after customer data breach (4h ago)",
    "Bangladesh banks begin restoring online services after cyberattack fears (4h ago)",
    "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (5h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
-   "US Congress passes bill to ban prediction market bets on war, death (6h ago)",
+   "US Congress passes bill to ban prediction market bets on war, death (7h ago)",
    "AI models cast doubt on agentic payments gaining traction in 2027 (7h ago)",
-   "JPMorgan extends blockchain deposit services to Japanese lenders: Report (7h ago)",
+   "JPMorgan extends blockchain deposit services to Japanese lenders: Report (8h ago)",
    "BlackRock, VanEck funds rank highest in Solana token risk assessment (9h ago)",
    "Bitmine reaches 5% of Ether supply despite $11B in paper losses (10h ago)"
   ],
