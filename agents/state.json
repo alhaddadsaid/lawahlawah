@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -119549.02593347905,
+   "cash": -119481.02593347905,
    "open": [
     {
      "id": 5381,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5415,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "OBLIT",
-     "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
-     "side": 1,
-     "opened": 1797901528.4858346,
-     "entry": 8.548e-05,
-     "stop": 6.8384e-05,
-     "target": 0.00011967199999999999,
-     "size": 2339728.591483388,
-     "deadline": 1797908728.4858348,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5416,
      "desk": "control",
      "market": "meme",
@@ -81,20 +66,29 @@
      "size": 1128031.5848843767,
      "deadline": 1797910926.5330942,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5418,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SLOP",
+     "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump",
+     "side": 1,
+     "opened": 1797904091.7146986,
+     "entry": 7.048e-05,
+     "stop": 5.638400000000001e-05,
+     "target": 9.867199999999999e-05,
+     "size": 2837684.449489217,
+     "deadline": 1797911291.7146988,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5418,
+ "next_id": 5419,
  "runs": 200,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797904073.8261085,
-  "seen:5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": 1797904073.8261085,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797904073.8261085,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797904073.8261085,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797904073.8261085,
-  "seen:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1797904073.8261085,
   "seen:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": 1797904253.8465776,
   "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797904253.8465776,
   "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797904253.8465776,
@@ -107,7 +101,14 @@
   "seen:ED9kSJXMSuSqwWoDqqRBXDsYaXEJiDARkEboGx5Vpump": 1797904626.2754433,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797904626.2754433,
   "seen:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797904626.2754433,
-  "control:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797904626.5330982
+  "control:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797904626.5330982,
+  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797904806.6064768,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797904991.048204,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797904991.048204,
+  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797904991.048204,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797904991.048204,
+  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797904991.048204,
+  "control:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797904991.7147021
  },
  "talks": {
   "2026-10-21": 109
@@ -148,11 +149,11 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797903173.8406518,
+  "t": 1797904091.064578,
   "crypto": [
    "Bitcoin wallet provider Casa warns of phishing after customer data breach (1h ago)",
    "Bangladesh banks begin restoring online services after cyberattack fears (2h ago)",
-   "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (2h ago)",
+   "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (3h ago)",
    "Here\u2019s what happened in crypto today (3h ago)",
    "US Congress passes bill to ban prediction market bets on war, death (4h ago)",
    "AI models cast doubt on agentic payments gaining traction in 2027 (5h ago)",
