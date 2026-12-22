@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -119635.24445991716,
+   "cash": -119712.8038318484,
    "open": [
-    {
-     "id": 5426,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "testicle",
-     "mint": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
-     "side": 1,
-     "opened": 1797911017.1690712,
-     "entry": 0.0004889,
-     "stop": 0.00039112,
-     "target": 0.00068446,
-     "size": 409081.6117815504,
-     "deadline": 1797918217.1690714,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5432,
      "desk": "control",
@@ -66,21 +51,6 @@
      "size": 2424242.4242424243,
      "deadline": 1797923218.874105,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5436,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Loom",
-     "mint": "31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT",
-     "side": 1,
-     "opened": 1797916920.4818192,
-     "entry": 6.543e-05,
-     "stop": 5.2344000000000006e-05,
-     "target": 9.1602e-05,
-     "size": 3056701.818737582,
-     "deadline": 1797924120.4818194,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,22 +59,24 @@
  "runs": 201,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797917105.1420162,
-  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797917105.1420162,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797917105.1420162,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797917105.1420162,
-  "seen:8nnaeWCw8mUypcGAgbmSuzAT85uWx4UN12adDrMhXrGF": 1797917272.9931667,
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797917272.9931667,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797917272.9931667,
-  "seen:9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump": 1797917455.7906506,
-  "seen:31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT": 1797917639.9129107,
-  "seen:NKEda5nHhNGgjrE9nDdMvaEmkmJ96qqxzBVZEcKmjSg": 1797917639.9129107,
-  "seen:HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump": 1797917639.9129107,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797917639.9129107,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797917639.9129107,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797917820.4183023,
-  "seen:2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": 1797917820.4183023,
-  "control:31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT": 1797917820.481823
+  "seen:BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": 1797918374.2953155,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797918374.2953155,
+  "seen:NKEda5nHhNGgjrE9nDdMvaEmkmJ96qqxzBVZEcKmjSg": 1797918558.051386,
+  "seen:31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT": 1797918558.051386,
+  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797918558.051386,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797918558.051386,
+  "seen:AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump": 1797918741.751067,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797918741.751067,
+  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797918922.568952,
+  "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1797918922.568952,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797919104.5338275,
+  "seen:MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": 1797919104.5338275,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797919104.5338275,
+  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797919104.5338275,
+  "seen:CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn": 1797919104.5338275,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797919104.5338275,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797919104.5338275,
+  "seen:H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump": 1797919104.5338275
  },
  "talks": {
   "2026-10-21": 109
@@ -145,15 +117,15 @@
  ],
  "last_review": 1797916018.689143,
  "news": {
-  "t": 1797916205.1662219,
+  "t": 1797918204.5577695,
   "crypto": [
    "BitGo wins $100M ruling against Galaxy Digital over failed merger (2h ago)",
    "Bitcoin wallet provider Casa warns of phishing after customer data breach (5h ago)",
-   "Bangladesh banks begin restoring online services after cyberattack fears (5h ago)",
-   "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (6h ago)",
+   "Bangladesh banks begin restoring online services after cyberattack fears (6h ago)",
+   "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (7h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
-   "US Congress passes bill to ban prediction market bets on war, death (7h ago)",
-   "AI models cast doubt on agentic payments gaining traction in 2027 (8h ago)",
+   "US Congress passes bill to ban prediction market bets on war, death (8h ago)",
+   "AI models cast doubt on agentic payments gaining traction in 2027 (9h ago)",
    "JPMorgan extends blockchain deposit services to Japanese lenders: Report (9h ago)",
    "BlackRock, VanEck funds rank highest in Solana token risk assessment (10h ago)",
    "Bitmine reaches 5% of Ether supply despite $11B in paper losses (11h ago)"
@@ -189,5 +161,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797916555.8142867
+ "last_macro_macro": 1797917841.7752318
 }
