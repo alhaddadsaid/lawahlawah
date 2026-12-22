@@ -51,34 +51,69 @@
      "size": 419375.13105472847,
      "deadline": 1797926858.7141151,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5440,
+     "desk": "control",
+     "market": "macro",
+     "symbol": "GBPUSD",
+     "mint": "",
+     "side": -1,
+     "opened": 1797922946.146914,
+     "entry": 1.2750873565673828,
+     "stop": 1.2760384934289115,
+     "target": 1.2736606512750899,
+     "size": 105137.34042362364,
+     "deadline": 1798009346.1469147,
+     "thesis": "control: random direction"
+    },
+    {
+     "id": 5441,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "oli",
+     "mint": "2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump",
+     "side": 1,
+     "opened": 1797923126.7283952,
+     "entry": 7.018e-05,
+     "stop": 5.6143999999999996e-05,
+     "target": 9.8252e-05,
+     "size": 2849814.7620404675,
+     "deadline": 1797930326.7283952,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5440,
+ "next_id": 5442,
  "runs": 201,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS": 1797922372.5707746,
-  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797922560.545897,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797922560.545897,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797922560.545897,
-  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797922741.9025903,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797922741.9025903,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797922741.9025903,
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797922741.9025903,
-  "seen:2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": 1797922928.3163877,
-  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797922928.3163877,
-  "seen:FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump": 1797922928.3163877,
-  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797923112.565923,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797923112.565923,
-  "control:9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS": 1797923112.645198
+  "seen:9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS": 1797923297.3258808,
+  "seen:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1797923297.3258808,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797923481.7998424,
+  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797923481.7998424,
+  "seen:31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT": 1797923481.7998424,
+  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797923481.7998424,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797923665.555352,
+  "seen:FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump": 1797923665.555352,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797923665.555352,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797923665.555352,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797923665.555352,
+  "seen:2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": 1797923845.7673173,
+  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797923845.7673173,
+  "control:GBPUSD": 1797923846.1469183,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797924026.6502,
+  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797924026.6502,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797924026.6502,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797924026.6502,
+  "control:2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump": 1797924026.7283986
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499422,
+ "ctrl_macro_hour": 499423,
  "team": [
   {
    "name": "Lead",
@@ -113,18 +148,18 @@
  ],
  "last_review": 1797916018.689143,
  "news": {
-  "t": 1797921841.9269462,
+  "t": 1797922765.581146,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
    "BitGo wins $100M ruling against Galaxy Digital over failed merger (3h ago)",
-   "Bitcoin wallet provider Casa warns of phishing after customer data breach (6h ago)",
+   "Bitcoin wallet provider Casa warns of phishing after customer data breach (7h ago)",
    "Bangladesh banks begin restoring online services after cyberattack fears (7h ago)",
    "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (8h ago)",
    "US Congress passes bill to ban prediction market bets on war, death (9h ago)",
    "AI models cast doubt on agentic payments gaining traction in 2027 (10h ago)",
    "JPMorgan extends blockchain deposit services to Japanese lenders: Report (10h ago)",
-   "BlackRock, VanEck funds rank highest in Solana token risk assessment (11h ago)",
-   "Bitmine reaches 5% of Ether supply despite $11B in paper losses (12h ago)"
+   "BlackRock, VanEck funds rank highest in Solana token risk assessment (12h ago)",
+   "Bitmine reaches 5% of Ether supply despite $11B in paper losses (13h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -157,5 +192,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797921660.5695286
+ "last_macro_macro": 1797922945.7910738
 }
