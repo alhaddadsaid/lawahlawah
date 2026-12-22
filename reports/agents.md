@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-22 16:33 UTC. Runs so far: 202. Model: claude-haiku-5-5.
+Updated 2026-12-22 16:40 UTC. Runs so far: 202. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5324 | 31 | -129613.98 | -180895.66 |
+| control | meme | 5325 | 31 | -129674.31 | -180964.7 |
 | control | macro | 125 | 46 | -1192.82 | -1793.08 |
-| control | all | 5449 | 31 | -130806.8 | -182688.74 |
+| control | all | 5450 | 31 | -130867.13 | -182757.78 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: GBPUSD short at 1.27913, stop 1.28049, target 1.27709, opened 2026-12-22 16:00 UTC
 - control: Imagine long at 0.0001734, stop 0.00013872, target 0.00024276, opened 2026-12-22 16:30 UTC
-- control: Trilly long at 7.482e-05, stop 5.9856e-05, target 0.000104748, opened 2026-12-22 16:33 UTC
+- control: SCORE long at 7.845e-05, stop 6.276e-05, target 0.00010983, opened 2026-12-22 16:40 UTC
 
 ## Team
 
@@ -32,5 +32,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED SCORE (target) P&L $68.0 normal, $56.0 pessimistic
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-22 16:40 UTC control: OPENED SCORE long at 7.845e-05 (stop 6.276e-05, target 0.00010983) - control: frozen v3 rules
 
