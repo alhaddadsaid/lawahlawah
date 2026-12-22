@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-22 11:20 UTC. Runs so far: 202. Model: claude-haiku-5-5.
+Updated 2026-12-22 11:38 UTC. Runs so far: 202. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -18,6 +18,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 ## Open positions
 
 - control: GBPUSD short at 1.27831, stop 1.27951, target 1.27652, opened 2026-12-22 11:20 UTC
+- control: testicle long at 0.0004836, stop 0.00038688, target 0.00067704, opened 2026-12-22 11:38 UTC
 
 ## Team
 
@@ -30,9 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run started 2026-12-22 11:19 UTC
-- control: CLOSED Clude (time, while away) P&L $-1.09 normal, $-11.32 pessimistic
-- control: CLOSED jesus (time, while away) P&L $-35.9 normal, $-45.24 pessimistic
-- team: model call failed:  HTTP 401: invalid x-api-key
-- 2026-12-22 11:20 UTC control: OPENED GBPUSD short at 1.27831 (stop 1.27951, target 1.27652) - control: random direction
+- 2026-12-22 11:38 UTC control: OPENED testicle long at 0.0004836 (stop 0.00038688, target 0.00067704) - control: frozen v3 rules
 
