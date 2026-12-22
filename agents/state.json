@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -119481.02593347905,
+   "cash": -119531.22535683321,
    "open": [
     {
      "id": 5381,
@@ -35,21 +35,6 @@
      "target": 0.0006841799999999998,
      "size": 409249.0280335584,
      "deadline": 1797907992.3713906,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5416,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ZOL",
-     "mint": "UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL",
-     "side": 1,
-     "opened": 1797902261.8657796,
-     "entry": 8.324e-05,
-     "stop": 6.6592e-05,
-     "target": 0.00011653599999999998,
-     "size": 2402691.013935608,
-     "deadline": 1797909461.8657799,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -89,21 +74,22 @@
  "runs": 200,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797905723.410506,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1797905723.410506,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797905723.410506,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797905908.4762816,
-  "seen:GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump": 1797905908.4762816,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797905908.4762816,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797905908.4762816,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797905908.4762816,
-  "seen:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797905908.4762816,
-  "seen:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": 1797906093.6639054,
-  "seen:2v76N4afCqzdMfT39pJcTYPUWb2d2Z8dZ3AdgRd4pump": 1797906093.6639054,
-  "seen:9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump": 1797906093.6639054,
   "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797906276.8992584,
   "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1797906276.8992584,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797906276.8992584
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797906276.8992584,
+  "seen:AXtHErAN5QxPNVvvSDad39evw89h26NeaG11Lmt3pump": 1797906640.7955377,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797906640.7955377,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797906640.7955377,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797906823.730848,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797906823.730848,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797906823.730848,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797906823.730848,
+  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797906823.730848,
+  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1797906823.730848,
+  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797906823.730848,
+  "seen:9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump": 1797907006.4239464,
+  "seen:2v76N4afCqzdMfT39pJcTYPUWb2d2Z8dZ3AdgRd4pump": 1797907006.4239464,
+  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797907006.4239464
  },
  "talks": {
   "2026-10-21": 109
@@ -144,18 +130,18 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797905008.4945016,
+  "t": 1797905923.746855,
   "crypto": [
    "Bitcoin wallet provider Casa warns of phishing after customer data breach (2h ago)",
    "Bangladesh banks begin restoring online services after cyberattack fears (2h ago)",
    "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (3h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
-   "US Congress passes bill to ban prediction market bets on war, death (4h ago)",
+   "US Congress passes bill to ban prediction market bets on war, death (5h ago)",
    "AI models cast doubt on agentic payments gaining traction in 2027 (5h ago)",
-   "JPMorgan extends blockchain deposit services to Japanese lenders: Report (5h ago)",
+   "JPMorgan extends blockchain deposit services to Japanese lenders: Report (6h ago)",
    "BlackRock, VanEck funds rank highest in Solana token risk assessment (7h ago)",
    "Bitmine reaches 5% of Ether supply despite $11B in paper losses (8h ago)",
-   "Bitcoin falls toward $45K as Iran vows to break US naval blockade (8h ago)"
+   "Bitcoin falls toward $45K as Iran vows to break US naval blockade (9h ago)"
   ],
   "macro": [],
   "calendar": []

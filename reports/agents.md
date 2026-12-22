@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-22 02:12 UTC. Runs so far: 200. Model: claude-haiku-5-5.
+Updated 2026-12-22 02:22 UTC. Runs so far: 200. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5274 | 31 | -128632.51 | -179426.51 |
+| control | meme | 5275 | 31 | -128682.71 | -179485.68 |
 | control | macro | 120 | 47 | -848.65 | -1421.93 |
-| control | all | 5394 | 31 | -129481.16 | -180848.44 |
+| control | all | 5395 | 31 | -129531.36 | -180907.61 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: GBPUSD short at 1.27729, stop 1.27864, target 1.27526, opened 2026-12-21 17:02 UTC
 - control: testicle long at 0.0004887, stop 0.00039096, target 0.00068418, opened 2026-12-22 00:53 UTC
-- control: ZOL long at 8.324e-05, stop 6.6592e-05, target 0.000116536, opened 2026-12-22 01:17 UTC
 - control: Jesus long at 0.0001773, stop 0.00014184, target 0.00024822, opened 2026-12-22 01:42 UTC
 - control: SLOP long at 7.048e-05, stop 5.6384e-05, target 9.8672e-05, opened 2026-12-22 01:48 UTC
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order ZOL REJECTED by guardrails: desk already has the maximum open positions
+- control: CLOSED ZOL (stop) P&L $-50.2 normal, $-59.17 pessimistic
 
