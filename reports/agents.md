@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-22 03:31 UTC. Runs so far: 200. Model: claude-haiku-5-5.
+Updated 2026-12-22 03:43 UTC. Runs so far: 200. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5280 | 31 | -128575.79 | -179432.79 |
+| control | meme | 5282 | 31 | -128664.37 | -179539.61 |
 | control | macro | 121 | 47 | -706.06 | -1283.78 |
-| control | all | 5401 | 31 | -129281.85 | -180716.57 |
+| control | all | 5403 | 31 | -129370.43 | -180823.39 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Jesus long at 0.0001773, stop 0.00014184, target 0.00024822, opened 2026-12-22 01:42 UTC
 - control: SLOP long at 7.048e-05, stop 5.6384e-05, target 9.8672e-05, opened 2026-12-22 01:48 UTC
 - control: ZOL long at 6.244e-05, stop 4.9952e-05, target 8.7416e-05, opened 2026-12-22 02:24 UTC
-- control: stan long at 8.98e-05, stop 7.184e-05, target 0.00012572, opened 2026-12-22 03:31 UTC
+- control: J*B long at 0.0001716, stop 0.00013728, target 0.00024024, opened 2026-12-22 03:40 UTC
+- control: testicle long at 0.0004889, stop 0.00039112, target 0.00068446, opened 2026-12-22 03:43 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-22 03:31 UTC control: OPENED stan long at 8.98e-05 (stop 7.184e-05, target 0.00012572) - control: frozen v3 rules
+- 2026-12-22 03:43 UTC control: OPENED testicle long at 0.0004889 (stop 0.00039112, target 0.00068446) - control: frozen v3 rules
 
