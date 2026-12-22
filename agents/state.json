@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -121805.20509801047,
+   "cash": -121788.68070776657,
    "open": [
     {
      "id": 5467,
@@ -23,21 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 5494,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "RYOSHI ",
-     "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
-     "side": 1,
-     "opened": 1797975509.9307625,
-     "entry": 0.0001066,
-     "stop": 8.528e-05,
-     "target": 0.00014924,
-     "size": 1876172.6078799248,
-     "deadline": 1797982709.9307628,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5498,
      "desk": "control",
      "market": "meme",
@@ -51,25 +36,44 @@
      "size": 2465483.234714004,
      "deadline": 1797989488.3131032,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5499,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "OBLIT",
+     "mint": "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR",
+     "side": 1,
+     "opened": 1797982468.9589727,
+     "entry": 0.0001404,
+     "stop": 0.00011232000000000002,
+     "target": 0.00019656,
+     "size": 1424501.4245014244,
+     "deadline": 1797989668.958973,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5500,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ROBO",
+     "mint": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+     "side": 1,
+     "opened": 1797982836.9822443,
+     "entry": 0.0003379,
+     "stop": 0.00027032,
+     "target": 0.00047306,
+     "size": 591891.0920390649,
+     "deadline": 1797990036.9822443,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5499,
+ "next_id": 5501,
  "runs": 203,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump": 1797982453.8954017,
-  "seen:7WBBKTmUxkgowjHFAG4niJLUz86ASHnF6HRYQirspump": 1797982453.8954017,
-  "seen:DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW": 1797982453.8954017,
-  "seen:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1797982453.8954017,
-  "seen:6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": 1797982453.8954017,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797982637.94779,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797982637.94779,
-  "seen:BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": 1797982637.94779,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797982818.9246142,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1797982818.9246142,
-  "control:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1797982819.1552486,
   "seen:8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump": 1797983003.101422,
   "seen:R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": 1797983003.101422,
   "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1797983003.101422,
@@ -77,7 +81,18 @@
   "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797983003.101422,
   "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797983188.2280576,
   "seen:2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1797983188.2280576,
-  "control:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797983188.3131053
+  "control:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797983188.3131053,
+  "seen:DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW": 1797983368.8843284,
+  "seen:E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump": 1797983368.8843284,
+  "seen:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1797983368.8843284,
+  "seen:6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": 1797983368.8843284,
+  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797983368.8843284,
+  "control:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797983368.958975,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797983552.9127252,
+  "seen:BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": 1797983552.9127252,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797983552.9127252,
+  "seen:PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m": 1797983736.883819,
+  "control:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1797983736.9822469
  },
  "talks": {
   "2026-10-21": 109
