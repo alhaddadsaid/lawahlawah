@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-22 03:07 UTC. Runs so far: 200. Model: claude-haiku-5-5.
+Updated 2026-12-22 03:19 UTC. Runs so far: 200. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5276 | 31 | -128671.88 | -179485.39 |
+| control | meme | 5278 | 31 | -128711.79 | -179544.79 |
 | control | macro | 121 | 47 | -706.06 | -1283.78 |
-| control | all | 5397 | 31 | -129377.94 | -180769.17 |
+| control | all | 5399 | 31 | -129417.85 | -180828.57 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,8 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: Jesus long at 0.0001773, stop 0.00014184, target 0.00024822, opened 2026-12-22 01:42 UTC
 - control: SLOP long at 7.048e-05, stop 5.6384e-05, target 9.8672e-05, opened 2026-12-22 01:48 UTC
 - control: ZOL long at 6.244e-05, stop 4.9952e-05, target 8.7416e-05, opened 2026-12-22 02:24 UTC
-- control: stan long at 6.025e-05, stop 4.82e-05, target 8.435e-05, opened 2026-12-22 02:58 UTC
-- control: J*B long at 8.313e-05, stop 6.6504e-05, target 0.000116382, opened 2026-12-22 03:04 UTC
+- control: stan long at 8.217e-05, stop 6.5736e-05, target 0.000115038, opened 2026-12-22 03:16 UTC
+- control: J*B long at 0.0001302, stop 0.00010416, target 0.00018228, opened 2026-12-22 03:19 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-22 03:19 UTC control: OPENED J*B long at 0.0001302 (stop 0.00010416, target 0.00018228) - control: frozen v3 rules
 
