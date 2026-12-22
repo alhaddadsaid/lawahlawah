@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -120969.13848617219,
+   "cash": -121077.54373683767,
    "open": [
     {
      "id": 5467,
@@ -38,36 +38,27 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5479,
+     "id": 5481,
      "desk": "control",
      "market": "meme",
-     "symbol": "MUNARA",
-     "mint": "6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump",
+     "symbol": "USERZERO",
+     "mint": "5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump",
      "side": 1,
-     "opened": 1797968172.966039,
-     "entry": 5.202e-05,
-     "stop": 4.1616e-05,
-     "target": 7.2828e-05,
-     "size": 3844675.1249519414,
-     "deadline": 1797975372.966039,
+     "opened": 1797968534.1885765,
+     "entry": 7.466e-05,
+     "stop": 5.9727999999999995e-05,
+     "target": 0.00010452399999999998,
+     "size": 2678810.608090008,
+     "deadline": 1797975734.1885765,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5480,
+ "next_id": 5482,
  "runs": 203,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:57BLg8YJnfnfLtNtxZqwmsmFfMAvmFTENMU8FzbrRRSQ": 1797968338.5440755,
-  "seen:GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump": 1797968338.5440755,
-  "seen:FzeFWDN6BgjBMhDuq7cfNwqFvp9s6eACBdpKAhGnpump": 1797968338.5440755,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797968338.5440755,
-  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1797968338.5440755,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1797968338.5440755,
-  "seen:6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump": 1797968523.5589814,
-  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797968523.5589814,
-  "seen:5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump": 1797968523.5589814,
   "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797968704.7222278,
   "seen:2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": 1797968704.7222278,
   "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797968704.7222278,
@@ -77,7 +68,16 @@
   "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797968888.7711751,
   "seen:ESkDZ93ZHVzHthJMuosNYZny1rDhUNVZ9VGaCrsEpump": 1797969072.911679,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797969072.911679,
-  "control:6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump": 1797969072.9660413
+  "control:6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump": 1797969072.9660413,
+  "seen:FzeFWDN6BgjBMhDuq7cfNwqFvp9s6eACBdpKAhGnpump": 1797969254.5683556,
+  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1797969254.5683556,
+  "seen:GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump": 1797969254.5683556,
+  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797969254.5683556,
+  "control:FzeFWDN6BgjBMhDuq7cfNwqFvp9s6eACBdpKAhGnpump": 1797969255.1047387,
+  "seen:5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump": 1797969434.1083987,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797969434.1083987,
+  "seen:6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump": 1797969434.1083987,
+  "control:5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump": 1797969434.1885793
  },
  "talks": {
   "2026-10-21": 109
@@ -118,23 +118,23 @@
  ],
  "last_review": 1797916018.689143,
  "news": {
-  "t": 1797967438.5607324,
+  "t": 1797968354.584806,
   "crypto": [
+   "CoinDesk sale talk surfaces 3 years after Bullish takeover (0h ago)",
    "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (0h ago)",
    "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (2h ago)",
-   "USDC issuer Circle commits $300M to Arc derivatives deal with Variational (5h ago)",
+   "USDC issuer Circle commits $300M to Arc derivatives deal with Variational (6h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "Stacks moves up post-quantum upgrade target to Q1 2027 (6h ago)",
-   "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says (6h ago)",
+   "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says (7h ago)",
    "Russia passes bill with up to 5 years in prison for illegal crypto mining (7h ago)",
-   "Banks vs crypto: Who is more resilient to AI and quantum threats? (7h ago)",
-   "South Korea\u2019s top Bitcoin treasury firm plans to sell all its Bitcoin (8h ago)",
-   "Eclipse announces wind-down 2 years after mainnet launch (9h ago)"
+   "Banks vs crypto: Who is more resilient to AI and quantum threats? (8h ago)",
+   "South Korea\u2019s top Bitcoin treasury firm plans to sell all its Bitcoin (8h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core PCE Price Index m/m in 18.1h, forecast 0.2%, previous 0.3%",
-   "USD Final GDP q/q in 18.1h, forecast 4.3%, previous 4.3%"
+   "USD Core PCE Price Index m/m in 17.8h, forecast 0.2%, previous 0.3%",
+   "USD Final GDP q/q in 17.8h, forecast 4.3%, previous 4.3%"
   ]
  },
  "spend": {
