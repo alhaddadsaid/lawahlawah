@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -119531.22535683321,
+   "cash": -119377.80294610246,
    "open": [
-    {
-     "id": 5381,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": -1,
-     "opened": 1797872550.4066205,
-     "entry": 1.2772860527038574,
-     "stop": 1.2786362511771066,
-     "target": 1.2752607549939836,
-     "size": 74063.18551031908,
-     "deadline": 1797958950.4066207,
-     "thesis": "control: random direction"
-    },
-    {
-     "id": 5414,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "testicle",
-     "mint": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
-     "side": 1,
-     "opened": 1797900792.3713906,
-     "entry": 0.0004887,
-     "stop": 0.00039096,
-     "target": 0.0006841799999999998,
-     "size": 409249.0280335584,
-     "deadline": 1797907992.3713906,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5417,
      "desk": "control",
@@ -81,31 +51,44 @@
      "size": 3203074.9519538754,
      "deadline": 1797913489.1160085,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5420,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "stan",
+     "mint": "2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump",
+     "side": 1,
+     "opened": 1797908291.1941807,
+     "entry": 6.025e-05,
+     "stop": 4.820000000000001e-05,
+     "target": 8.435e-05,
+     "size": 3319502.0746887964,
+     "deadline": 1797915491.1941807,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5420,
+ "next_id": 5421,
  "runs": 200,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797907743.1914287,
-  "seen:AyrQpt5xsVYiN4BqgZdd2tZJAWswT9yLUZmP1jKqpump": 1797907743.1914287,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797907743.1914287,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1797907743.1914287,
-  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797907743.1914287,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797907743.1914287,
-  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797907743.1914287,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1797907743.1914287,
-  "seen:METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": 1797907919.2565756,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797907919.2565756,
-  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797908094.6006122,
-  "seen:2v76N4afCqzdMfT39pJcTYPUWb2d2Z8dZ3AdgRd4pump": 1797908094.6006122,
-  "seen:2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": 1797908281.090472,
-  "seen:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797908281.090472,
-  "seen:ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": 1797908281.090472,
   "seen:6QDx9oDw9XMCuzNfRogyJgr6XAB2c2AYoEPQGbKmDHQE": 1797908464.360459,
-  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797908464.360459
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1797908464.360459,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797908826.0694256,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797908826.0694256,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797908826.0694256,
+  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797908826.0694256,
+  "seen:AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": 1797908826.0694256,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1797908826.0694256,
+  "seen:Fogp2nRV4jTFjvCUZpXEaszA1Rr7CwLhaY1ViWb7ontL": 1797909009.8507216,
+  "seen:9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump": 1797909009.8507216,
+  "seen:A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump": 1797909009.8507216,
+  "seen:2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": 1797909191.1122947,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797909191.1122947,
+  "seen:UQLWvkwiSsnViuVBy7oArMtzb5RAZyrdJ79amQFrzoL": 1797909191.1122947,
+  "control:2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump": 1797909191.1941833
  },
  "talks": {
   "2026-10-21": 109
@@ -146,12 +129,12 @@
  ],
  "last_review": 1797829583.5250106,
  "news": {
-  "t": 1797906843.2062705,
+  "t": 1797907926.0855267,
   "crypto": [
    "Bitcoin wallet provider Casa warns of phishing after customer data breach (2h ago)",
    "Bangladesh banks begin restoring online services after cyberattack fears (3h ago)",
-   "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (3h ago)",
-   "Here\u2019s what happened in crypto today (4h ago)",
+   "Bank cyber incidents double in Europe as ECB flags AI, crypto risks (4h ago)",
+   "Here\u2019s what happened in crypto today (5h ago)",
    "US Congress passes bill to ban prediction market bets on war, death (5h ago)",
    "AI models cast doubt on agentic payments gaining traction in 2027 (6h ago)",
    "JPMorgan extends blockchain deposit services to Japanese lenders: Report (6h ago)",
