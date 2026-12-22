@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-22 20:57 UTC. Runs so far: 203. Model: claude-haiku-5-5.
+Updated 2026-12-22 21:07 UTC. Runs so far: 203. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -20,6 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: GBPUSD short at 1.27913, stop 1.28049, target 1.27709, opened 2026-12-22 16:00 UTC
 - control: PsyopAnime long at 0.0005527, stop 0.00044216, target 0.00077378, opened 2026-12-22 19:17 UTC
 - control: MONA long at 9.399e-05, stop 7.5192e-05, target 0.000131586, opened 2026-12-22 20:52 UTC
+- control: CLANKER long at 8.743e-05, stop 6.9944e-05, target 0.000122402, opened 2026-12-22 21:01 UTC
 
 ## Team
 
@@ -32,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED botbook (stop) P&L $-54.67 normal, $-63.52 pessimistic
+- control: order MONA REJECTED by guardrails: MONA already open
 
