@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-23 12:48 UTC. Runs so far: 205. Model: claude-haiku-5-5.
+Updated 2026-12-23 14:51 UTC. Runs so far: 206. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5402 | 31 | -132004.86 | -184025.27 |
+| control | meme | 5406 | 31 | -132131.72 | -184189.91 |
 | control | macro | 127 | 46 | -913.53 | -1527.74 |
-| control | all | 5529 | 31 | -132918.39 | -185553.01 |
+| control | all | 5533 | 31 | -133045.25 | -185717.65 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: RYOSHI  long at 8.061e-05, stop 6.4488e-05, target 0.000112854, opened 2026-12-23 10:55 UTC
-- control: FROGBOY long at 5.528e-05, stop 4.4224e-05, target 7.7392e-05, opened 2026-12-23 12:05 UTC
-- control: Pilly long at 0.0002649, stop 0.00021192, target 0.00037086, opened 2026-12-23 12:11 UTC
-- control: HUSS long at 8.682e-05, stop 6.9456e-05, target 0.000121548, opened 2026-12-23 12:33 UTC
+- control: Shoggoth long at 0.0008772, stop 0.00070176, target 0.00122808, opened 2026-12-23 14:48 UTC
+- control: Parker long at 7.193e-05, stop 5.7544e-05, target 0.000100702, opened 2026-12-23 14:51 UTC
 
 ## Team
 
@@ -33,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-23 12:48 UTC
+- 2026-12-23 14:51 UTC control: OPENED Parker long at 7.193e-05 (stop 5.7544e-05, target 0.000100702) - control: frozen v3 rules
 
