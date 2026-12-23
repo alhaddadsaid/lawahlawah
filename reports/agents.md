@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-23 05:16 UTC. Runs so far: 204. Model: claude-haiku-5-5.
+Updated 2026-12-23 05:26 UTC. Runs so far: 204. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5370 | 31 | -131301.46 | -183011.68 |
+| control | meme | 5371 | 31 | -131353.62 | -183072.76 |
 | control | macro | 127 | 46 | -913.53 | -1527.74 |
-| control | all | 5497 | 31 | -132214.99 | -184539.42 |
+| control | all | 5498 | 31 | -132267.15 | -184600.5 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED GCAT (stop) P&L $-49.34 normal, $-58.33 pessimistic
+- control: CLOSED ZEPE (stop) P&L $-52.16 normal, $-61.08 pessimistic
 
