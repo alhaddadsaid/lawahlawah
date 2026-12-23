@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-23 17:08 UTC. Runs so far: 206. Model: claude-haiku-5-5.
+Updated 2026-12-23 17:17 UTC. Runs so far: 206. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5418 | 31 | -132542.03 | -184712.77 |
+| control | meme | 5419 | 31 | -132594.44 | -184774.09 |
 | control | macro | 127 | 46 | -913.53 | -1527.74 |
-| control | all | 5545 | 31 | -133455.56 | -186240.51 |
+| control | all | 5546 | 31 | -133507.97 | -186301.83 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: ROBO long at 8.82e-05, stop 7.056e-05, target 0.00012348, opened 2026-12-23 16:07 UTC
 - control: Pilly long at 0.0001878, stop 0.00015024, target 0.00026292, opened 2026-12-23 16:47 UTC
 - control: CHIPS long at 8.608e-05, stop 6.8864e-05, target 0.000120512, opened 2026-12-23 16:56 UTC
-- control: PAWS long at 7.081e-05, stop 5.6648e-05, target 9.9134e-05, opened 2026-12-23 17:05 UTC
+- control: Grinch long at 0.000158, stop 0.0001264, target 0.0002212, opened 2026-12-23 17:11 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Pilly REJECTED by guardrails: desk already has the maximum open positions
+- team: model call failed:  HTTP 401: invalid x-api-key
 
