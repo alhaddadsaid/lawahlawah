@@ -32,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order KEKIUS REJECTED by guardrails: KEKIUS already open
+## Run ended 2026-12-23 20:32 UTC
 
