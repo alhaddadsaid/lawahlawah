@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -123507.83448871055,
+   "cash": -123594.21242868957,
    "open": [
-    {
-     "id": 5556,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Shoggoth",
-     "mint": "H2c31USxu35MDkBrGph8pUDUnmzo2e4Rf4hnvL2Upump",
-     "side": 1,
-     "opened": 1798039495.7812207,
-     "entry": 0.0006976,
-     "stop": 0.0005580800000000001,
-     "target": 0.00097664,
-     "size": 286697.247706422,
-     "deadline": 1798046695.781221,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5562,
      "desk": "control",
@@ -53,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5567,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CHIPS",
-     "mint": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE",
-     "side": 1,
-     "opened": 1798044978.217311,
-     "entry": 8.608e-05,
-     "stop": 6.886400000000001e-05,
-     "target": 0.00012051199999999999,
-     "size": 2323420.0743494425,
-     "deadline": 1798052178.2173111,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5570,
      "desk": "control",
      "market": "meme",
@@ -81,33 +51,62 @@
      "size": 1265822.7848101268,
      "deadline": 1798053094.8182356,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5571,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "NETCHY",
+     "mint": "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv",
+     "side": 1,
+     "opened": 1798046623.6654608,
+     "entry": 0.0001469,
+     "stop": 0.00011752,
+     "target": 0.00020565999999999998,
+     "size": 1361470.3880190607,
+     "deadline": 1798053823.6654608,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5572,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ZMAS",
+     "mint": "AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump",
+     "side": 1,
+     "opened": 1798046988.0162194,
+     "entry": 9.068e-05,
+     "stop": 7.2544e-05,
+     "target": 0.000126952,
+     "size": 2205558.0061755623,
+     "deadline": 1798054188.0162196,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5571,
+ "next_id": 5573,
  "runs": 206,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2LT2k9HzmZBGfe95Xzy6ssGUnnMGKT8sLurFMfvisWmk": 1798046427.0888877,
-  "seen:AnzR12W9E66kRFnhqHtR8zVRwLornCicYUANaLSipump": 1798046427.0888877,
-  "seen:HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump": 1798046427.0888877,
-  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798046427.0888877,
-  "seen:CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump": 1798046427.0888877,
-  "control:2x3kudsxqCWdWeZA1vSNr9uKkHUBQG81m5mBGRAPpump": 1798046427.580679,
-  "seen:57JrvmosGuL9N9Mr8UKUjarcBsuSURVn2sG8MXjvBnNj": 1798046609.5535157,
-  "seen:2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": 1798046609.5535157,
-  "seen:6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": 1798046609.5535157,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798046609.5535157,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798046794.716964,
-  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798046794.716964,
-  "seen:GQHH1cohR22HnnFvgTYkCzEyzvbvptMdnhMxRd1rYVfo": 1798046794.716964,
-  "control:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798046794.8182385,
-  "seen:AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump": 1798046977.0611587,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798046977.0611587,
-  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1798046977.0611587,
   "seen:7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump": 1798047162.1486928,
-  "seen:DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump": 1798047162.1486928
+  "seen:DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump": 1798047162.1486928,
+  "seen:2LT2k9HzmZBGfe95Xzy6ssGUnnMGKT8sLurFMfvisWmk": 1798047351.277716,
+  "seen:GT2vvHw2Hj6cFjBvCkWxEf63iopwiSsc167X6eq3vWqR": 1798047351.277716,
+  "seen:HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump": 1798047351.277716,
+  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798047351.277716,
+  "seen:R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": 1798047351.277716,
+  "seen:2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": 1798047523.5975845,
+  "seen:56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump": 1798047523.5975845,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798047523.5975845,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798047523.5975845,
+  "control:2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": 1798047523.6654642,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798047706.056242,
+  "seen:CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE": 1798047706.056242,
+  "seen:AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": 1798047706.056242,
+  "seen:AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump": 1798047887.9632301,
+  "seen:BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": 1798047887.9632301,
+  "control:AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump": 1798047888.0162222
  },
  "talks": {
   "2026-10-21": 109
@@ -148,18 +147,18 @@
  ],
  "last_review": 1798002578.727226,
  "news": {
-  "t": 1798045527.109286,
+  "t": 1798046451.2985926,
   "crypto": [
+   "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (0h ago)",
    "UAE investor exits 49% WLFI stake ahead of US probes: Report (4h ago)",
    "Ethereum devs back PQ Orbit for post-quantum consensus upgrade (5h ago)",
-   "Paribu puts hot wallet theft at $13.6M as withdrawals resume (5h ago)",
+   "Paribu puts hot wallet theft at $13.6M as withdrawals resume (6h ago)",
    "How to survive a merry little crypto interrogation this Christmas (6h ago)",
-   "French working group wants Paris to become a tokenized stock hub by 2030 (6h ago)",
-   "Bitcoin pares gains after rallying to $49K on Anthropic quantum review (7h ago)",
+   "French working group wants Paris to become a tokenized stock hub by 2030 (7h ago)",
+   "Bitcoin pares gains after rallying to $49K on Anthropic quantum review (8h ago)",
    "China takes another swing at Bitcoin mining, this time targets rig production (8h ago)",
    "Here\u2019s what happened in crypto today (11h ago)",
-   "Governments take services offline as AI hackers threaten Christmas (13h ago)",
-   "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019 (16h ago)"
+   "Governments take services offline as AI hackers threaten Christmas (13h ago)"
   ],
   "macro": [],
   "calendar": []
