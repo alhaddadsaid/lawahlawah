@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-23 04:35 UTC. Runs so far: 204. Model: claude-haiku-5-5.
+Updated 2026-12-23 04:44 UTC. Runs so far: 204. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: Pilly long at 0.0002561, stop 0.00020488, target 0.00035854, opened 2026-12-23 04:14 UTC
 - control: Goonman long at 5.318e-05, stop 4.2544e-05, target 7.4452e-05, opened 2026-12-23 04:17 UTC
 - control: zANT long at 0.0001219, stop 9.752e-05, target 0.00017066, opened 2026-12-23 04:20 UTC
+- control: ZEPE long at 7.414e-05, stop 5.9312e-05, target 0.000103796, opened 2026-12-23 04:44 UTC
 
 ## Team
 
@@ -33,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Pilly REJECTED by guardrails: Pilly already open
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-23 04:44 UTC control: OPENED ZEPE long at 7.414e-05 (stop 5.9312e-05, target 0.000103796) - control: frozen v3 rules
 
