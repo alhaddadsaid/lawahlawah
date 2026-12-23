@@ -66,25 +66,29 @@
      "size": 591891.0920390649,
      "deadline": 1797990036.9822443,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5504,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "QPM",
+     "mint": "8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump",
+     "side": 1,
+     "opened": 1797985576.6406646,
+     "entry": 7.347e-05,
+     "stop": 5.8776e-05,
+     "target": 0.000102858,
+     "size": 2722199.5372260786,
+     "deadline": 1797992776.6406648,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5504,
+ "next_id": 5505,
  "runs": 203,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797985565.2840514,
-  "seen:BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": 1797985565.2840514,
-  "seen:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1797985565.2840514,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797985565.2840514,
-  "seen:AHuw49z9g7F2BJQb1WmoE4kvHJcEqC3oJmNQT51BzKEE": 1797985745.6324217,
-  "seen:8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump": 1797985745.6324217,
-  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1797985745.6324217,
-  "seen:BjcRmwm8e25RgjkyaFE56fc7bxRgGPw96JUkXRJFEroT": 1797985745.6324217,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1797985926.6488864,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797985926.6488864,
-  "seen:R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": 1797985926.6488864,
   "seen:E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump": 1797986108.2975652,
   "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1797986108.2975652,
   "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797986108.2975652,
@@ -92,7 +96,17 @@
   "seen:wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump": 1797986291.348128,
   "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797986291.348128,
   "seen:2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1797986291.348128,
-  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797986291.348128
+  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797986291.348128,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797986476.4973617,
+  "seen:BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": 1797986476.4973617,
+  "control:8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump": 1797986476.6406672,
+  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1797986660.1291642,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797986660.1291642,
+  "seen:8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump": 1797986660.1291642,
+  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797986844.4814036,
+  "seen:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1797986844.4814036,
+  "seen:C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": 1797986844.4814036,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1797986844.4814036
  },
  "talks": {
   "2026-10-21": 109
@@ -133,12 +147,12 @@
  ],
  "last_review": 1797916018.689143,
  "news": {
-  "t": 1797984845.6488676,
+  "t": 1797985760.1447666,
   "crypto": [
    "Crypto exchange Paribu halts withdrawals after hot wallet incident (1h ago)",
    "Here\u2019s what happened in crypto today (2h ago)",
    "Gemini expands prediction market business as crypto trading slows (4h ago)",
-   "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report (4h ago)",
+   "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report (5h ago)",
    "CoinDesk sale talk surfaces 3 years after Bullish takeover (5h ago)",
    "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (5h ago)",
    "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (7h ago)",
@@ -148,8 +162,8 @@
   ],
   "macro": [],
   "calendar": [
-   "USD Core PCE Price Index m/m in 13.3h, forecast 0.2%, previous 0.3%",
-   "USD Final GDP q/q in 13.3h, forecast 4.3%, previous 4.3%"
+   "USD Core PCE Price Index m/m in 13.0h, forecast 0.2%, previous 0.3%",
+   "USD Final GDP q/q in 13.0h, forecast 4.3%, previous 4.3%"
   ]
  },
  "spend": {
@@ -180,5 +194,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797984486.5424306
+ "last_macro_macro": 1797985760.1445582
 }
