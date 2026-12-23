@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-23 12:05 UTC. Runs so far: 205. Model: claude-haiku-5-5.
+Updated 2026-12-23 12:11 UTC. Runs so far: 205. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5398 | 31 | -131934.39 | -183915.59 |
+| control | meme | 5399 | 31 | -132010.69 | -184000.19 |
 | control | macro | 127 | 46 | -913.53 | -1527.74 |
-| control | all | 5525 | 31 | -132847.92 | -185443.33 |
+| control | all | 5526 | 31 | -132924.22 | -185527.93 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: Punch long at 0.0006811, stop 0.00054488, target 0.00095354, opened 2026-12-23 10:37 UTC
 - control: RYOSHI  long at 8.061e-05, stop 6.4488e-05, target 0.000112854, opened 2026-12-23 10:55 UTC
-- control: ROBO long at 0.0001275, stop 0.000102, target 0.0001785, opened 2026-12-23 11:23 UTC
 - control: FROGBOY long at 5.528e-05, stop 4.4224e-05, target 7.7392e-05, opened 2026-12-23 12:05 UTC
+- control: Pilly long at 0.0002649, stop 0.00021192, target 0.00037086, opened 2026-12-23 12:11 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-23 12:05 UTC control: OPENED FROGBOY long at 5.528e-05 (stop 4.4224e-05, target 7.7392e-05) - control: frozen v3 rules
+- control: CLOSED ROBO (stop) P&L $-76.3 normal, $-84.6 pessimistic
 

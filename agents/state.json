@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -122847.79251847503,
+   "cash": -122924.09251847504,
    "open": [
     {
      "id": 5541,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5546,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ROBO",
-     "mint": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
-     "side": 1,
-     "opened": 1798024981.2766497,
-     "entry": 0.0001275,
-     "stop": 0.00010200000000000001,
-     "target": 0.0001785,
-     "size": 1568627.450980392,
-     "deadline": 1798032181.27665,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5548,
      "desk": "control",
      "market": "meme",
@@ -66,17 +51,29 @@
      "size": 3617945.0072358903,
      "deadline": 1798034734.2415314,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5549,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Pilly",
+     "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+     "side": 1,
+     "opened": 1798027901.8067226,
+     "entry": 0.0002649,
+     "stop": 0.00021192000000000002,
+     "target": 0.00037086,
+     "size": 755001.8875047188,
+     "deadline": 1798035101.8067229,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5549,
+ "next_id": 5550,
  "runs": 205,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798027701.7216682,
-  "seen:9hyFnYEjat6JMXJ5QNfHoyiYddPYrmkL4Niu64HaFq5b": 1798027889.411016,
-  "seen:6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv": 1798027889.411016,
   "seen:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1798028071.9274535,
   "seen:6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": 1798028071.9274535,
   "seen:7dcyUNeUxKscCbr7i5WmF76jaYN3KHwWW3yeUCpFFjbA": 1798028252.9621236,
@@ -90,7 +87,12 @@
   "seen:HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": 1798028434.165879,
   "seen:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1798028434.165879,
   "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798028434.165879,
-  "control:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1798028434.2415342
+  "control:6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump": 1798028434.2415342,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798028615.631332,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798028615.631332,
+  "seen:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH": 1798028801.735102,
+  "seen:2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH": 1798028801.735102,
+  "control:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798028801.8067265
  },
  "talks": {
   "2026-10-21": 109
@@ -131,23 +133,23 @@
  ],
  "last_review": 1798002578.727226,
  "news": {
-  "t": 1798026801.7469907,
+  "t": 1798027715.6561673,
   "crypto": [
    "Paribu puts hot wallet theft at $13.6M as withdrawals resume (0h ago)",
    "How to survive a merry little crypto interrogation this Christmas (1h ago)",
    "French working group wants Paris to become a tokenized stock hub by 2030 (1h ago)",
-   "Bitcoin pares gains after rallying to $49K on Anthropic quantum review (2h ago)",
+   "Bitcoin pares gains after rallying to $49K on Anthropic quantum review (3h ago)",
    "China takes another swing at Bitcoin mining, this time targets rig production (3h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "Governments take services offline as AI hackers threaten Christmas (8h ago)",
    "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019 (11h ago)",
    "Crypto exchange Paribu to cover losses after hot wallet theft (13h ago)",
-   "Gemini expands prediction market business as crypto trading slows (15h ago)"
+   "Gemini expands prediction market business as crypto trading slows (16h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core PCE Price Index m/m in 1.6h, forecast 0.2%, previous 0.3%",
-   "USD Final GDP q/q in 1.6h, forecast 4.3%, previous 4.3%"
+   "USD Core PCE Price Index m/m in 1.4h, forecast 0.2%, previous 0.3%",
+   "USD Final GDP q/q in 1.4h, forecast 4.3%, previous 4.3%"
   ]
  },
  "spend": {
