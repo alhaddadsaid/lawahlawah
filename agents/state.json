@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -122165.53228485574,
+   "cash": -122214.86957775977,
    "open": [
     {
      "id": 5515,
@@ -66,21 +66,6 @@
      "size": 1640689.0894175554,
      "deadline": 1798006844.0282805,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5520,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "GCAT",
-     "mint": "8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump",
-     "side": 1,
-     "opened": 1798001464.1283865,
-     "entry": 9.597e-05,
-     "stop": 7.6776e-05,
-     "target": 0.00013435799999999998,
-     "size": 2083984.578514119,
-     "deadline": 1798008664.1283867,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,12 +74,6 @@
  "runs": 204,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump": 1798002545.654495,
-  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798002545.654495,
-  "seen:6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv": 1798002545.654495,
-  "seen:DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump": 1798002728.9332702,
-  "seen:2KBKhgoJcXRMdLS6BL5Kzu7ux9Tj3s4KFESwwR9Upump": 1798002728.9332702,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798002728.9332702,
   "seen:F2XVmVrn4xy4vTemvzVjzLxG2EJWjVfrCQRbf9WfEqRj": 1798002928.3977942,
   "seen:HTcVdd3gGtod6VL8fU3syguqnWzDGKyNHpsvug7WKrSE": 1798002928.3977942,
   "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798003112.7233298,
@@ -104,7 +83,12 @@
   "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1798003112.7233298,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798003112.7233298,
   "seen:tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump": 1798003297.3091233,
-  "seen:ELY38jaf6yhdvCro5N1nUXRdJCRkC9M9bWjRynybaEzM": 1798003297.3091233
+  "seen:ELY38jaf6yhdvCro5N1nUXRdJCRkC9M9bWjRynybaEzM": 1798003297.3091233,
+  "seen:AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump": 1798003478.702803,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798003478.702803,
+  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798003478.702803,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798003478.702803,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798003826.5000699
  },
  "talks": {
   "2026-10-21": 109
@@ -143,7 +127,7 @@
    "instructions": "Before any trade, check the hypothesis against the journal and costs. Reject any idea without a pre-registered entry, stop, target, max hold and expected net edge. Track hit rate and net P&L per hypothesis."
   }
  ],
- "last_review": 1797916018.689143,
+ "last_review": 1798002578.727226,
  "news": {
   "t": 1798002212.7480738,
   "crypto": [
