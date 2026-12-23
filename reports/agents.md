@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-23 20:43 UTC. Runs so far: 207. Model: claude-haiku-5-5.
+Updated 2026-12-23 20:52 UTC. Runs so far: 207. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5444 | 31 | -133535.51 | -185947.41 |
+| control | meme | 5445 | 31 | -133614.49 | -186034.62 |
 | control | macro | 127 | 46 | -913.53 | -1527.74 |
-| control | all | 5571 | 31 | -134449.04 | -187475.15 |
+| control | all | 5572 | 31 | -134528.02 | -187562.36 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: KEKIUS long at 8.718e-05, stop 6.9744e-05, target 0.000122052, opened 2026-12-23 19:37 UTC
 - control: GBPUSD long at 1.27466, stop 1.27352, target 1.27638, opened 2026-12-23 20:02 UTC
 - control: Grinch long at 0.0001362, stop 0.00010896, target 0.00019068, opened 2026-12-23 20:20 UTC
-- control: Ollie long at 6.872e-05, stop 5.4976e-05, target 9.6208e-05, opened 2026-12-23 20:43 UTC
 
 ## Team
 
@@ -33,5 +32,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-23 20:43 UTC control: OPENED Ollie long at 6.872e-05 (stop 5.4976e-05, target 9.6208e-05) - control: frozen v3 rules
+- team: model call failed:  HTTP 401: invalid x-api-key
+- control: order KEKIUS REJECTED by guardrails: KEKIUS already open
 
