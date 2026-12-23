@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -124395.05901067694,
+   "cash": -124448.88527748149,
    "open": [
     {
      "id": 5587,
@@ -51,25 +51,29 @@
      "size": 1468428.7812041116,
      "deadline": 1798064430.4617712,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5594,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Ollie",
+     "mint": "2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump",
+     "side": 1,
+     "opened": 1798058592.7647595,
+     "entry": 6.872e-05,
+     "stop": 5.4976000000000004e-05,
+     "target": 9.620800000000001e-05,
+     "size": 2910360.8847497087,
+     "deadline": 1798065792.7647598,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5593,
- "runs": 206,
+ "next_id": 5595,
+ "runs": 207,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:8sWe4GzK1YqG3vyzKHf8ZyB1WB5asofw2o6TqgFePtPo": 1798058130.4031003,
-  "seen:2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump": 1798058130.4031003,
-  "seen:2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798058130.4031003,
-  "control:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798058130.4617743,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798058315.2713451,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798058315.2713451,
-  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1798058315.2713451,
-  "seen:76Efj6sXV47hQF2S3BY4ehXEZFhmM6PWcGX1wtVkogKn": 1798058498.5671363,
-  "seen:E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump": 1798058498.5671363,
-  "seen:GRFSGURDRHW2zZQnKzk826emZR7ddP7KupqdVvwxpump": 1798058498.5671363,
-  "seen:HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": 1798058498.5671363,
   "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798058681.4491673,
   "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798058681.4491673,
   "seen:GR5n8e7X4Yitcujo5ZBfpnRv3KFC7nTuswugfc8dpump": 1798058681.4491673,
@@ -79,7 +83,16 @@
   "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798058864.7020085,
   "seen:DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump": 1798058864.7020085,
   "seen:6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump": 1798058864.7020085,
-  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798058864.7020085
+  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798058864.7020085,
+  "seen:EtjbdNPWBQiV3M15VohbzXLd9fMyuLiNP4az1dD4UVeu": 1798058943.2620316,
+  "control:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798058943.3253613,
+  "seen:3vSAGAfEiS76X4qoAAiMpiw6xzug5TK3Bacc7zULpump": 1798059126.5484498,
+  "seen:2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump": 1798059126.5484498,
+  "seen:GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": 1798059126.5484498,
+  "seen:7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump": 1798059126.5484498,
+  "seen:E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump": 1798059492.7104583,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798059492.7104583,
+  "control:2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump": 1798059492.7647636
  },
  "talks": {
   "2026-10-21": 109
@@ -120,16 +133,16 @@
  ],
  "last_review": 1798002578.727226,
  "news": {
-  "t": 1798057415.2920396,
+  "t": 1798058409.2994854,
   "crypto": [
-   "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition (1h ago)",
-   "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits (2h ago)",
+   "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition (2h ago)",
+   "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits (3h ago)",
    "Bitcoin trades near $47K as US inflation fuels rate hike expectations (3h ago)",
    "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (3h ago)",
-   "UAE investor exits 49% WLFI stake ahead of US probes: Report (7h ago)",
+   "UAE investor exits 49% WLFI stake ahead of US probes: Report (8h ago)",
    "Ethereum devs back PQ Orbit for post-quantum consensus upgrade (8h ago)",
    "Paribu puts hot wallet theft at $13.6M as withdrawals resume (9h ago)",
-   "How to survive a merry little crypto interrogation this Christmas (9h ago)",
+   "How to survive a merry little crypto interrogation this Christmas (10h ago)",
    "French working group wants Paris to become a tokenized stock hub by 2030 (10h ago)",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review (11h ago)"
   ],
