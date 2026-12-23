@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -122639.95879979382,
+   "cash": -122689.02734109435,
    "open": [
     {
      "id": 5538,
@@ -38,45 +38,63 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5542,
+     "id": 5543,
      "desk": "control",
      "market": "meme",
-     "symbol": "ROBO",
-     "mint": "12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump",
+     "symbol": "zANT",
+     "mint": "6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv",
      "side": 1,
-     "opened": 1798022590.3827837,
-     "entry": 0.0002276,
-     "stop": 0.00018208000000000002,
-     "target": 0.00031864,
-     "size": 878734.6221441125,
-     "deadline": 1798029790.382784,
+     "opened": 1798022961.3159578,
+     "entry": 8.809e-05,
+     "stop": 7.047200000000001e-05,
+     "target": 0.000123326,
+     "size": 2270405.26734022,
+     "deadline": 1798030161.3159583,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5544,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "RYOSHI ",
+     "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+     "side": 1,
+     "opened": 1798023328.6480536,
+     "entry": 8.061e-05,
+     "stop": 6.448800000000001e-05,
+     "target": 0.000112854,
+     "size": 2481081.7516437164,
+     "deadline": 1798030528.6480541,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5543,
+ "next_id": 5545,
  "runs": 205,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7dcyUNeUxKscCbr7i5WmF76jaYN3KHwWW3yeUCpFFjbA": 1798022754.9727943,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798022754.9727943,
-  "seen:56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump": 1798022754.9727943,
-  "seen:7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump": 1798022938.0243714,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798023127.515829,
-  "seen:2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1798023127.515829,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798023127.515829,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798023128.348807,
-  "seen:rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump": 1798023311.117069,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798023311.117069,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798023311.117069,
   "seen:Dbp1ZV9furGt4rBqY58zUE6MMMkMuQZ2X2huonhtaA6b": 1798023490.2914767,
   "seen:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1798023490.2914767,
   "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1798023490.2914767,
   "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798023490.2914767,
   "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798023490.2914767,
   "seen:R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": 1798023490.2914767,
-  "control:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1798023490.3827872
+  "control:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1798023490.3827872,
+  "seen:7dcyUNeUxKscCbr7i5WmF76jaYN3KHwWW3yeUCpFFjbA": 1798023677.7882583,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798023677.7882583,
+  "seen:56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump": 1798023677.7882583,
+  "seen:6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv": 1798023677.7882583,
+  "seen:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP": 1798023677.7882583,
+  "seen:6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": 1798023677.7882583,
+  "seen:H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": 1798023677.7882583,
+  "seen:7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump": 1798023861.2303917,
+  "control:6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv": 1798023861.3159616,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798024040.8357844,
+  "seen:FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump": 1798024040.8357844,
+  "seen:E2fQyXSmGu1cMiWmGgWkYpcYj6LFPyA2B3UG9DeNLzPA": 1798024228.5657485,
+  "seen:Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump": 1798024228.5657485,
+  "control:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1798024228.648058
  },
  "talks": {
   "2026-10-21": 109
@@ -117,23 +135,23 @@
  ],
  "last_review": 1798002578.727226,
  "news": {
-  "t": 1798022227.5416389,
+  "t": 1798023140.8617966,
   "crypto": [
+   "French working group wants Paris to become a tokenized stock hub by 2030 (0h ago)",
    "Bitcoin pares gains after rallying to $49K on Anthropic quantum review (1h ago)",
    "China takes another swing at Bitcoin mining, this time targets rig production (2h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
-   "Governments take services offline as AI hackers threaten Christmas (6h ago)",
+   "Governments take services offline as AI hackers threaten Christmas (7h ago)",
    "US lawmakers urge crypto, banks to go post-quantum in \u2018no-fail mission\u2019 (10h ago)",
    "Crypto exchange Paribu to cover losses after hot wallet theft (12h ago)",
    "Gemini expands prediction market business as crypto trading slows (14h ago)",
    "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report (15h ago)",
-   "CoinDesk sale talk surfaces 3 years after Bullish takeover (15h ago)",
-   "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (15h ago)"
+   "CoinDesk sale talk surfaces 3 years after Bullish takeover (15h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core PCE Price Index m/m in 2.9h, forecast 0.2%, previous 0.3%",
-   "USD Final GDP q/q in 2.9h, forecast 4.3%, previous 4.3%"
+   "USD Core PCE Price Index m/m in 2.6h, forecast 0.2%, previous 0.3%",
+   "USD Final GDP q/q in 2.6h, forecast 4.3%, previous 4.3%"
   ]
  },
  "spend": {
