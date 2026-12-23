@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-23 02:03 UTC. Runs so far: 204. Model: claude-haiku-5-5.
+Updated 2026-12-23 02:12 UTC. Runs so far: 204. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5361 | 31 | -130978.7 | -182604.9 |
+| control | meme | 5362 | 31 | -131075.78 | -182709.75 |
 | control | macro | 125 | 46 | -1192.82 | -1793.08 |
-| control | all | 5486 | 31 | -132171.52 | -184397.98 |
+| control | all | 5487 | 31 | -132268.6 | -184502.83 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,8 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: GBPUSD short at 1.27913, stop 1.28049, target 1.27709, opened 2026-12-22 16:00 UTC
 - control: three long at 0.000591, stop 0.0004728, target 0.0008274, opened 2026-12-23 00:53 UTC
 - control: Qavvi long at 0.0001093, stop 8.744e-05, target 0.00015302, opened 2026-12-23 01:27 UTC
-- control: ZAT long at 5.878e-05, stop 4.7024e-05, target 8.2292e-05, opened 2026-12-23 01:36 UTC
 - control: RYOSHI  long at 9.339e-05, stop 7.4712e-05, target 0.000130746, opened 2026-12-23 02:03 UTC
+- control: Pilly long at 0.0002602, stop 0.00020816, target 0.00036428, opened 2026-12-23 02:12 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-23 02:03 UTC control: OPENED RYOSHI  long at 9.339e-05 (stop 7.4712e-05, target 0.000130746) - control: frozen v3 rules
+- 2026-12-23 02:12 UTC control: OPENED Pilly long at 0.0002602 (stop 0.00020816, target 0.00036428) - control: frozen v3 rules
 
