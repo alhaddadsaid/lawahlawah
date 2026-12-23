@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -122014.029442409,
+   "cash": -122184.24566095974,
    "open": [
     {
      "id": 5467,
@@ -21,21 +21,6 @@
      "size": 73419.13365299345,
      "deadline": 1798041628.624428,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 5498,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CLANKER",
-     "mint": "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump",
-     "side": 1,
-     "opened": 1797982288.313103,
-     "entry": 8.112e-05,
-     "stop": 6.489600000000001e-05,
-     "target": 0.000113568,
-     "size": 2465483.234714004,
-     "deadline": 1797989488.3131032,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 5499,
@@ -68,35 +53,27 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5504,
+     "id": 5505,
      "desk": "control",
      "market": "meme",
-     "symbol": "QPM",
-     "mint": "8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump",
+     "symbol": "RYOSHI ",
+     "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
      "side": 1,
-     "opened": 1797985576.6406646,
-     "entry": 7.347e-05,
-     "stop": 5.8776e-05,
-     "target": 0.000102858,
-     "size": 2722199.5372260786,
-     "deadline": 1797992776.6406648,
+     "opened": 1797986858.678556,
+     "entry": 0.0001194,
+     "stop": 9.552000000000001e-05,
+     "target": 0.00016716,
+     "size": 1675041.876046901,
+     "deadline": 1797994058.6785562,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5505,
+ "next_id": 5506,
  "runs": 203,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1797986660.1291642,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797986660.1291642,
-  "seen:8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump": 1797986660.1291642,
-  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797986844.4814036,
-  "seen:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1797986844.4814036,
-  "seen:C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": 1797986844.4814036,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1797986844.4814036,
-  "seen:E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump": 1797987029.659468,
   "seen:46rQJoPgVaUjKmKCELkHVPW3sSCP6YPyBWNctF5jKGrU": 1797987213.0325572,
   "seen:7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1797987213.0325572,
   "seen:DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS": 1797987213.0325572,
@@ -105,7 +82,20 @@
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1797987213.0325572,
   "seen:2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv": 1797987213.0325572,
   "seen:BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": 1797987396.7533,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797987396.7533
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1797987396.7533,
+  "seen:9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump": 1797987575.0907085,
+  "seen:5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump": 1797987575.0907085,
+  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1797987575.0907085,
+  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797987575.0907085,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1797987575.0907085,
+  "seen:R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp": 1797987575.0907085,
+  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1797987758.608397,
+  "seen:BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": 1797987758.608397,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1797987758.608397,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1797987758.608397,
+  "control:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1797987758.6785595,
+  "seen:12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump": 1797987942.2045166,
+  "seen:C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump": 1797987942.2045166
  },
  "talks": {
   "2026-10-21": 109
@@ -146,23 +136,23 @@
  ],
  "last_review": 1797916018.689143,
  "news": {
-  "t": 1797985760.1447666,
+  "t": 1797986675.1067007,
   "crypto": [
-   "Crypto exchange Paribu halts withdrawals after hot wallet incident (1h ago)",
+   "Crypto exchange Paribu halts withdrawals after hot wallet incident (2h ago)",
    "Here\u2019s what happened in crypto today (2h ago)",
    "Gemini expands prediction market business as crypto trading slows (4h ago)",
    "Nomura\u2019s crypto trading freeze sends staff to padel courts: Report (5h ago)",
    "CoinDesk sale talk surfaces 3 years after Bullish takeover (5h ago)",
-   "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (5h ago)",
+   "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout (6h ago)",
    "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data (7h ago)",
-   "USDC issuer Circle commits $300M to Arc derivatives deal with Variational (10h ago)",
+   "USDC issuer Circle commits $300M to Arc derivatives deal with Variational (11h ago)",
    "Stacks moves up post-quantum upgrade target to Q1 2027 (11h ago)",
-   "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says (11h ago)"
+   "Bitcoin\u2019s quantum dilemma could split the network in two, Shaulov says (12h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD Core PCE Price Index m/m in 13.0h, forecast 0.2%, previous 0.3%",
-   "USD Final GDP q/q in 13.0h, forecast 4.3%, previous 4.3%"
+   "USD Core PCE Price Index m/m in 12.8h, forecast 0.2%, previous 0.3%",
+   "USD Final GDP q/q in 12.8h, forecast 4.3%, previous 4.3%"
   ]
  },
  "spend": {
@@ -193,5 +183,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1797985760.1445582
+ "last_macro_macro": 1797987042.2204833
 }
