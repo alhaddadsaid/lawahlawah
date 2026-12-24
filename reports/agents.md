@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-24 02:58 UTC. Runs so far: 208. Model: claude-haiku-5-5.
+Updated 2026-12-24 03:08 UTC. Runs so far: 208. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5470 | 31 | -133958.23 | -186625.96 |
+| control | meme | 5472 | 31 | -134018.05 | -186704.75 |
 | control | macro | 128 | 47 | -772.29 | -1391.76 |
-| control | all | 5598 | 31 | -134730.52 | -188017.72 |
+| control | all | 5600 | 31 | -134790.34 | -188096.51 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: KINS long at 0.0003974, stop 0.00031792, target 0.00055636, opened 2026-12-24 01:05 UTC
-- control: Grinch long at 0.0001473, stop 0.00011784, target 0.00020622, opened 2026-12-24 01:08 UTC
 - control: Monkey long at 0.0001226, stop 9.808e-05, target 0.00017164, opened 2026-12-24 01:14 UTC
 - control: DOUGH long at 8.241e-05, stop 6.5928e-05, target 0.000115374, opened 2026-12-24 02:09 UTC
 - control: BRO long at 8.383e-05, stop 6.7064e-05, target 0.000117362, opened 2026-12-24 02:58 UTC
+- control: Grinch long at 0.000116, stop 9.28e-05, target 0.0001624, opened 2026-12-24 03:01 UTC
+- control: Ladder long at 0.0001002, stop 8.016e-05, target 0.00014028, opened 2026-12-24 03:08 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-24 02:58 UTC control: OPENED BRO long at 8.383e-05 (stop 6.7064e-05, target 0.000117362) - control: frozen v3 rules
+- 2026-12-24 03:08 UTC control: OPENED Ladder long at 0.0001002 (stop 8.016e-05, target 0.00014028) - control: frozen v3 rules
 
