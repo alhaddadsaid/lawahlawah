@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-24 09:38 UTC. Runs so far: 209. Model: claude-haiku-5-5.
+Updated 2026-12-24 09:47 UTC. Runs so far: 209. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5490 | 31 | -134250.36 | -187115.72 |
+| control | meme | 5493 | 31 | -134315.94 | -187210.39 |
 | control | macro | 128 | 47 | -772.29 | -1391.76 |
-| control | all | 5618 | 31 | -135022.65 | -188507.48 |
+| control | all | 5621 | 31 | -135088.23 | -188602.15 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: RYOSHI  long at 0.0001147, stop 9.176e-05, target 0.00016058, opened 2026-12-24 09:05 UTC
 - control: Grinch long at 0.0001619, stop 0.00012952, target 0.00022666, opened 2026-12-24 09:29 UTC
-- control: GOAT long at 5.862e-05, stop 4.6896e-05, target 8.2068e-05, opened 2026-12-24 09:32 UTC
-- control: SA long at 5.643e-05, stop 4.5144e-05, target 7.9002e-05, opened 2026-12-24 09:38 UTC
 
 ## Team
 
@@ -33,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-24 09:38 UTC control: OPENED SA long at 5.643e-05 (stop 4.5144e-05, target 7.9002e-05) - control: frozen v3 rules
+- control: CLOSED GOAT (target) P&L $68.0 normal, $56.0 pessimistic
 
