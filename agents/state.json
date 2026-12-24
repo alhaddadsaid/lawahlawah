@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -124677.30807748098,
+   "cash": -124673.39395644351,
    "open": [
     {
      "id": 5590,
@@ -21,21 +21,6 @@
      "size": 87627.13265633998,
      "deadline": 1798142529.2470922,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 5606,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "KEKIUS",
-     "mint": "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump",
-     "side": 1,
-     "opened": 1798065368.6135037,
-     "entry": 8.675e-05,
-     "stop": 6.94e-05,
-     "target": 0.00012144999999999997,
-     "size": 2305475.504322767,
-     "deadline": 1798072568.613504,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 5607,
@@ -89,16 +74,6 @@
  "runs": 207,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798072123.0857847,
-  "seen:Ev1wSYvjB42ZS7g7cb3cjXJ2FoGnnVehv9DbJWzbpump": 1798072305.925082,
-  "seen:HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": 1798072305.925082,
-  "seen:6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump": 1798072305.925082,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798072305.925082,
-  "control:FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump": 1798072306.0238962,
-  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798072490.3884969,
-  "seen:FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump": 1798072490.3884969,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798072490.3884969,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798072490.3884969,
   "seen:GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": 1798072673.0460184,
   "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798072673.0460184,
   "seen:3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump": 1798072673.0460184,
@@ -109,7 +84,15 @@
   "seen:8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump": 1798072855.2914202,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798072855.2914202,
   "seen:6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump": 1798072855.2914202,
-  "control:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798072855.4720502
+  "control:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798072855.4720502,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798073040.197733,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1798073040.197733,
+  "seen:DXBRRC4NPehFn3tGhJqpsnYYy4LTGpbyVyu2dak9pump": 1798073223.083923,
+  "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798073223.083923,
+  "seen:6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump": 1798073223.083923,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798073223.083923,
+  "seen:H6Y5UZNcgsUawMbs8ovq4Zv8W4cTCLwNUdDBbyRnpump": 1798073405.6934783,
+  "seen:8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu": 1798073405.6934783
  },
  "talks": {
   "2026-10-21": 109
@@ -150,18 +133,18 @@
  ],
  "last_review": 1798002578.727226,
  "news": {
-  "t": 1798071223.1069212,
+  "t": 1798072140.2186663,
   "crypto": [
    "Here\u2019s what happened in crypto today (3h ago)",
    "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition (5h ago)",
    "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits (6h ago)",
    "Bitcoin trades near $47K as US inflation fuels rate hike expectations (7h ago)",
    "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (7h ago)",
-   "UAE investor exits 49% WLFI stake ahead of US probes: Report (11h ago)",
+   "UAE investor exits 49% WLFI stake ahead of US probes: Report (12h ago)",
    "Ethereum devs back PQ Orbit for post-quantum consensus upgrade (12h ago)",
-   "Paribu puts hot wallet theft at $13.6M as withdrawals resume (12h ago)",
+   "Paribu puts hot wallet theft at $13.6M as withdrawals resume (13h ago)",
    "How to survive a merry little crypto interrogation this Christmas (13h ago)",
-   "French working group wants Paris to become a tokenized stock hub by 2030 (13h ago)"
+   "French working group wants Paris to become a tokenized stock hub by 2030 (14h ago)"
   ],
   "macro": [],
   "calendar": []
