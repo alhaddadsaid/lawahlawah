@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-24 19:19 UTC. Runs so far: 210. Model: claude-haiku-5-5.
+Updated 2026-12-24 19:31 UTC. Runs so far: 210. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5534 | 31 | -134659.45 | -187965.6 |
+| control | meme | 5537 | 31 | -134675.09 | -188011.6 |
 | control | macro | 128 | 47 | -772.29 | -1391.76 |
-| control | all | 5662 | 31 | -135431.74 | -189357.36 |
+| control | all | 5665 | 31 | -135447.38 | -189403.36 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Punch long at 0.0008102, stop 0.00064816, target 0.00113428, opened 2026-12-24 17:27 UTC
-- control: JESUS long at 7.939e-05, stop 6.3512e-05, target 0.000111146, opened 2026-12-24 18:40 UTC
 - control: KM long at 0.0002485, stop 0.0001988, target 0.0003479, opened 2026-12-24 18:58 UTC
-- control: XMASS long at 8.475e-05, stop 6.78e-05, target 0.00011865, opened 2026-12-24 19:04 UTC
+- control: JESUS long at 6.286e-05, stop 5.0288e-05, target 8.8004e-05, opened 2026-12-24 19:28 UTC
+- control: SA long at 0.0001485, stop 0.0001188, target 0.0002079, opened 2026-12-24 19:31 UTC
 
 ## Team
 
@@ -33,5 +32,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order XMASS REJECTED by guardrails: XMASS already open
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-24 19:31 UTC control: OPENED SA long at 0.0001485 (stop 0.0001188, target 0.0002079) - control: frozen v3 rules
 
