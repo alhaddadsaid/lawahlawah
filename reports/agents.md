@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-24 00:16 UTC. Runs so far: 207. Model: claude-haiku-5-5.
+Updated 2026-12-24 00:25 UTC. Runs so far: 207. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5457 | 31 | -133754.87 | -186294.48 |
+| control | meme | 5458 | 31 | -133763.93 | -186313.56 |
 | control | macro | 127 | 46 | -913.53 | -1527.74 |
-| control | all | 5584 | 31 | -134668.4 | -187822.22 |
+| control | all | 5585 | 31 | -134677.46 | -187841.3 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GBPUSD long at 1.27466, stop 1.27352, target 1.27638, opened 2026-12-23 20:02 UTC
-- control: Grinch long at 0.0001241, stop 9.928e-05, target 0.00017374, opened 2026-12-23 22:23 UTC
 - control: KEKIUS long at 8.675e-05, stop 6.94e-05, target 0.00012145, opened 2026-12-23 22:36 UTC
 - control: CLANKER long at 0.0001304, stop 0.00010432, target 0.00018256, opened 2026-12-23 23:09 UTC
 - control: QBTC long at 0.0001538, stop 0.00012304, target 0.00021532, opened 2026-12-24 00:16 UTC
+- control: Ladder long at 6.436e-05, stop 5.1488e-05, target 9.0104e-05, opened 2026-12-24 00:25 UTC
 
 ## Team
 
@@ -34,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-24 00:16 UTC control: OPENED QBTC long at 0.0001538 (stop 0.00012304, target 0.00021532) - control: frozen v3 rules
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-24 00:25 UTC control: OPENED Ladder long at 6.436e-05 (stop 5.1488e-05, target 9.0104e-05) - control: frozen v3 rules
 
