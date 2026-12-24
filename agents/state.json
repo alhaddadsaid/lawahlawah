@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -124783.47256698916,
+   "cash": -124794.87881698916,
    "open": [
-    {
-     "id": 5626,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "GRINCH",
-     "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
-     "side": 1,
-     "opened": 1798082237.90207,
-     "entry": 0.0001248,
-     "stop": 9.984e-05,
-     "target": 0.00017472,
-     "size": 1602564.1025641025,
-     "deadline": 1798089437.9020703,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5627,
      "desk": "control",
@@ -74,21 +59,19 @@
  "runs": 208,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798088799.801019,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798088799.801019,
-  "seen:FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump": 1798088982.256147,
-  "seen:Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump": 1798088982.256147,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798088982.256147,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798088982.256147,
-  "seen:G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump": 1798089165.0045848,
-  "seen:4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798089165.0045848,
-  "seen:GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": 1798089165.0045848,
-  "seen:AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": 1798089165.0045848,
-  "seen:EMHT7TU6VYpEs3hYFCrTtnStT5mk1NhxhhZcJrYKFnyi": 1798089347.3875813,
-  "seen:3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": 1798089347.3875813,
   "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798089533.004248,
   "seen:46SBuJAg3XVnwfF42MBy44fmESMdBA8vVwjJhhm8FnKD": 1798089533.004248,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1798089533.004248
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1798089533.004248,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798089712.3214076,
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798089712.3214076,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798089899.2955966,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798089899.2955966,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798089899.2955966,
+  "seen:G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump": 1798090074.9306426,
+  "seen:4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798090074.9306426,
+  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798090074.9306426,
+  "seen:AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": 1798090074.9306426,
+  "seen:3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": 1798090264.0253465
  },
  "talks": {
   "2026-10-21": 109
@@ -127,7 +110,7 @@
    "instructions": "Before any trade, check the hypothesis against the journal and costs. Reject any idea without a pre-registered entry, stop, target, max hold and expected net edge. Track hit rate and net P&L per hypothesis."
   }
  ],
- "last_review": 1798002578.727226,
+ "last_review": 1798088999.3168986,
  "news": {
   "t": 1798088633.025528,
   "crypto": [
