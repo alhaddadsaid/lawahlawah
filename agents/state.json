@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -125749.03335345755,
+   "cash": -125694.56876422242,
    "open": [
-    {
-     "id": 5692,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Jesus",
-     "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-     "side": 1,
-     "opened": 1798144728.601519,
-     "entry": 0.0001765,
-     "stop": 0.00014120000000000002,
-     "target": 0.0002471,
-     "size": 1133144.4759206797,
-     "deadline": 1798151928.6015193,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5696,
      "desk": "control",
@@ -38,21 +23,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5698,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Grinch",
-     "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-     "side": 1,
-     "opened": 1798149962.3748934,
-     "entry": 0.0001653,
-     "stop": 0.00013224000000000002,
-     "target": 0.00023142,
-     "size": 1209921.3551119177,
-     "deadline": 1798157162.3748937,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5700,
      "desk": "control",
      "market": "meme",
@@ -66,32 +36,63 @@
      "size": 2292526.3640531865,
      "deadline": 1798158435.9182382,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5701,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SA",
+     "mint": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
+     "side": 1,
+     "opened": 1798151963.0773492,
+     "entry": 0.0003338,
+     "stop": 0.00026703999999999996,
+     "target": 0.00046731999999999996,
+     "size": 599161.1743559018,
+     "deadline": 1798159163.0773494,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5702,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Desk",
+     "mint": "3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump",
+     "side": 1,
+     "opened": 1798152144.9097834,
+     "entry": 9.502e-05,
+     "stop": 7.6016e-05,
+     "target": 0.00013302800000000001,
+     "size": 2104820.0378867607,
+     "deadline": 1798159344.9097836,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5701,
+ "next_id": 5703,
  "runs": 211,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798151591.3149703,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798151591.3149703,
-  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798151591.3149703,
-  "seen:58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ": 1798151591.3149703,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798151591.3149703,
-  "seen:Cx4UMogxkGw3CsSd2vZ4zPdMBxsbdLdLvqZKwv6vLUta": 1798151772.5740297,
-  "seen:3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump": 1798151772.5740297,
-  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798151772.5740297,
-  "seen:9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump": 1798151954.055398,
-  "seen:5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": 1798151954.055398,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798151954.055398,
-  "seen:7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": 1798152135.5814884,
-  "seen:2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": 1798152135.5814884,
-  "seen:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798152135.5814884,
-  "control:9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump": 1798152135.9182405,
-  "seen:2rM46oENiy8wy245bqiHjcVSYbHkdKkhNwg7UZEWBH7X": 1798152317.5005784,
-  "seen:6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump": 1798152317.5005784,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798152317.5005784
+  "seen:Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798152498.9639397,
+  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798152498.9639397,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798152498.9639397,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798152498.9639397,
+  "seen:3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump": 1798152681.7576742,
+  "seen:7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump": 1798152681.7576742,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798152681.7576742,
+  "seen:9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump": 1798152863.0233972,
+  "seen:5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": 1798152863.0233972,
+  "seen:5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC": 1798152863.0233972,
+  "control:7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": 1798152863.0773528,
+  "seen:2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": 1798153044.5200722,
+  "seen:7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": 1798153044.5200722,
+  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798153044.5200722,
+  "control:3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump": 1798153044.909787,
+  "seen:99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR": 1798153226.2587347,
+  "seen:8abkE18aE7mFnWgng9tsvz5FBvFV9fK7enLb3yqppump": 1798153226.2587347,
+  "seen:6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump": 1798153226.2587347,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798153226.2587347
  },
  "talks": {
   "2026-10-21": 109
@@ -132,15 +133,15 @@
  ],
  "last_review": 1798088999.3168986,
  "news": {
-  "t": 1798151235.6081176,
+  "t": 1798152144.5464938,
   "crypto": [
-   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (4h ago)",
+   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (5h ago)",
    "Butter Network urges users to revoke token approvals as exploit losses top $3 million (5h ago)",
    "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (6h ago)",
    "Here\u2019s what happened in crypto today (9h ago)",
    "Russia\u2019s largest bank Sberbank rolls out crypto trading (10h ago)",
    "US Treasury finalizes rules for state oversight of stablecoins (12h ago)",
-   "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce (13h ago)",
+   "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce (14h ago)",
    "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (18h ago)",
    "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours (20h ago)",
    "Evernode to shut down and relaunch after hack, warns against buying EVR (21h ago)"
@@ -176,5 +177,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798150872.5991662
+ "last_macro_macro": 1798152144.545775
 }
