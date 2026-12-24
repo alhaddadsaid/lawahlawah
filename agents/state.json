@@ -6,29 +6,60 @@
   },
   "control": {
    "cash": -124905.48240348438,
-   "open": []
+   "open": [
+    {
+     "id": 5636,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SA",
+     "mint": "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC",
+     "side": 1,
+     "opened": 1798102569.490921,
+     "entry": 7.552e-05,
+     "stop": 6.0416e-05,
+     "target": 0.00010572799999999999,
+     "size": 2648305.084745763,
+     "deadline": 1798109769.4909213,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5637,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "GOAT",
+     "mint": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
+     "side": 1,
+     "opened": 1798102751.5343027,
+     "entry": 8.602e-05,
+     "stop": 6.881600000000001e-05,
+     "target": 0.000120428,
+     "size": 2325040.6882120436,
+     "deadline": 1798109951.5343027,
+     "thesis": "control: frozen v3 rules"
+    }
+   ]
   }
  },
- "next_id": 5636,
+ "next_id": 5638,
  "runs": 209,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump": 1798102557.4271042,
-  "seen:6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": 1798102557.4271042,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798102557.4271042,
-  "seen:JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC": 1798102557.4271042,
-  "seen:4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798102557.4271042,
-  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798102557.4271042,
-  "seen:3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": 1798102557.4271042,
-  "seen:GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": 1798102557.4271042,
-  "control:3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump": 1798102557.8912141,
-  "seen:63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9": 1798102741.3791537,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798102741.3791537,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798102741.3791537,
-  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798102741.3791537,
-  "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798102741.3791537,
   "seen:5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": 1798102922.880036,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798102922.880036
+  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798102922.880036,
+  "seen:CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn": 1798103104.1280942,
+  "seen:eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump": 1798103104.1280942,
+  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1798103104.1280942,
+  "seen:6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": 1798103469.1687038,
+  "seen:3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": 1798103469.1687038,
+  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798103469.1687038,
+  "seen:4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798103469.1687038,
+  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798103469.1687038,
+  "seen:JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC": 1798103469.1687038,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798103469.1687038,
+  "control:JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC": 1798103469.4909248,
+  "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798103651.479811,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798103651.479811,
+  "control:6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": 1798103651.534305
  },
  "talks": {
   "2026-10-21": 109
@@ -69,17 +100,17 @@
  ],
  "last_review": 1798088999.3168986,
  "news": {
-  "t": 1798101657.4510827,
+  "t": 1798102569.190871,
   "crypto": [
    "Here\u2019s what happened in crypto today (3h ago)",
    "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (4h ago)",
    "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours (6h ago)",
    "Evernode to shut down and relaunch after hack, warns against buying EVR (7h ago)",
-   "5 unsettling ways AI could change privacy forever (8h ago)",
+   "5 unsettling ways AI could change privacy forever (9h ago)",
    "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition (14h ago)",
    "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits (15h ago)",
    "Bitcoin trades near $47K as US inflation fuels rate hike expectations (15h ago)",
-   "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (15h ago)",
+   "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (16h ago)",
    "UAE investor exits 49% WLFI stake ahead of US probes: Report (20h ago)"
   ],
   "macro": [],
