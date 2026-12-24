@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-24 01:48 UTC. Runs so far: 207. Model: claude-haiku-5-5.
+Updated 2026-12-24 01:57 UTC. Runs so far: 207. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5463 | 31 | -133728.82 | -186330.62 |
+| control | meme | 5465 | 31 | -133717.66 | -186340.26 |
 | control | macro | 128 | 47 | -772.29 | -1391.76 |
-| control | all | 5591 | 31 | -134501.11 | -187722.38 |
+| control | all | 5593 | 31 | -134489.95 | -187732.02 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: QBTC long at 0.0001538, stop 0.00012304, target 0.00021532, opened 2026-12-24 00:16 UTC
 - control: KINS long at 0.0003974, stop 0.00031792, target 0.00055636, opened 2026-12-24 01:05 UTC
 - control: Grinch long at 0.0001473, stop 0.00011784, target 0.00020622, opened 2026-12-24 01:08 UTC
 - control: Monkey long at 0.0001226, stop 9.808e-05, target 0.00017164, opened 2026-12-24 01:14 UTC
+- control: DOUGH long at 0.0001171, stop 9.368e-05, target 0.00016394, opened 2026-12-24 01:54 UTC
+- control: CLANKER long at 8.435e-05, stop 6.748e-05, target 0.00011809, opened 2026-12-24 01:57 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Monkey REJECTED by guardrails: Monkey already open
+- 2026-12-24 01:57 UTC control: OPENED CLANKER long at 8.435e-05 (stop 6.748e-05, target 0.00011809) - control: frozen v3 rules
 
