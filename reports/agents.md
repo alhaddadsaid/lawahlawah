@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-24 10:21 UTC. Runs so far: 209. Model: claude-haiku-5-5.
+Updated 2026-12-24 10:31 UTC. Runs so far: 209. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5495 | 31 | -134300.57 | -187215.93 |
+| control | meme | 5496 | 31 | -134359.23 | -187283.34 |
 | control | macro | 128 | 47 | -772.29 | -1391.76 |
-| control | all | 5623 | 31 | -135072.86 | -188607.69 |
+| control | all | 5624 | 31 | -135131.52 | -188675.1 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,6 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: RYOSHI  long at 0.0001147, stop 9.176e-05, target 0.00016058, opened 2026-12-24 09:05 UTC
 - control: Grinch long at 0.0001619, stop 0.00012952, target 0.00022666, opened 2026-12-24 09:29 UTC
 - control: SPC long at 0.000125, stop 0.0001, target 0.000175, opened 2026-12-24 09:56 UTC
+- control: PAIR long at 9.171e-05, stop 7.3368e-05, target 0.000128394, opened 2026-12-24 10:30 UTC
 
 ## Team
 
@@ -32,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order SPC REJECTED by guardrails: SPC already open
+- control: CLOSED ZECT (stop) P&L $-58.66 normal, $-67.41 pessimistic
 
