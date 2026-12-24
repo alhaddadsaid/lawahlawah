@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -124812.64067043744,
+   "cash": -124783.47256698916,
    "open": [
-    {
-     "id": 5623,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Grinch",
-     "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
-     "side": 1,
-     "opened": 1798081319.1934512,
-     "entry": 0.000116,
-     "stop": 9.28e-05,
-     "target": 0.0001624,
-     "size": 1724137.9310344828,
-     "deadline": 1798088519.1934512,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5626,
      "desk": "control",
@@ -89,23 +74,21 @@
  "runs": 208,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:EMHT7TU6VYpEs3hYFCrTtnStT5mk1NhxhhZcJrYKFnyi": 1798087891.842718,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798087891.842718,
-  "seen:FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump": 1798088072.3039002,
-  "seen:Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump": 1798088072.3039002,
-  "seen:FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump": 1798088072.3039002,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798088072.3039002,
-  "seen:AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": 1798088072.3039002,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798088072.3039002,
-  "seen:G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump": 1798088255.9635677,
-  "seen:4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798088255.9635677,
-  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1798088255.9635677,
-  "seen:8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu": 1798088255.9635677,
-  "seen:9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump": 1798088438.1259973,
-  "seen:3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": 1798088438.1259973,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798088438.1259973,
-  "seen:8TVr3U85V3Uazkxd5DJbmzdUWaxhQdEGNNGJ7eNTpump": 1798088438.1259973,
-  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1798088619.0056612
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798088799.801019,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798088799.801019,
+  "seen:FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump": 1798088982.256147,
+  "seen:Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump": 1798088982.256147,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798088982.256147,
+  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798088982.256147,
+  "seen:G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump": 1798089165.0045848,
+  "seen:4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798089165.0045848,
+  "seen:GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": 1798089165.0045848,
+  "seen:AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": 1798089165.0045848,
+  "seen:EMHT7TU6VYpEs3hYFCrTtnStT5mk1NhxhhZcJrYKFnyi": 1798089347.3875813,
+  "seen:3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": 1798089347.3875813,
+  "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798089533.004248,
+  "seen:46SBuJAg3XVnwfF42MBy44fmESMdBA8vVwjJhhm8FnKD": 1798089533.004248,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1798089533.004248
  },
  "talks": {
   "2026-10-21": 109
@@ -146,18 +129,18 @@
  ],
  "last_review": 1798002578.727226,
  "news": {
-  "t": 1798087719.0264156,
+  "t": 1798088633.025528,
   "crypto": [
-   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (0h ago)",
+   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (1h ago)",
    "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours (2h ago)",
-   "Evernode to shut down and relaunch after hack, warns against buying EVR (3h ago)",
-   "5 unsettling ways AI could change privacy forever (4h ago)",
+   "Evernode to shut down and relaunch after hack, warns against buying EVR (4h ago)",
+   "5 unsettling ways AI could change privacy forever (5h ago)",
    "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition (10h ago)",
    "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits (11h ago)",
    "Bitcoin trades near $47K as US inflation fuels rate hike expectations (11h ago)",
    "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout (12h ago)",
    "UAE investor exits 49% WLFI stake ahead of US probes: Report (16h ago)",
-   "Ethereum devs back PQ Orbit for post-quantum consensus upgrade (16h ago)"
+   "Ethereum devs back PQ Orbit for post-quantum consensus upgrade (17h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -190,5 +173,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798087355.984486
+ "last_macro_macro": 1798088633.0250514
 }
