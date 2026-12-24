@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-24 13:51 UTC. Runs so far: 209. Model: claude-haiku-5-5.
+Updated 2026-12-24 14:03 UTC. Runs so far: 209. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5513 | 31 | -134356.29 | -187454.84 |
+| control | meme | 5515 | 31 | -134465.96 | -187582.21 |
 | control | macro | 128 | 47 | -772.29 | -1391.76 |
-| control | all | 5641 | 31 | -135128.58 | -188846.6 |
+| control | all | 5643 | 31 | -135238.25 | -188973.97 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: PAIR long at 0.0001043, stop 8.344e-05, target 0.00014602, opened 2026-12-24 13:11 UTC
-- control: ZECT long at 0.0001354, stop 0.00010832, target 0.00018956, opened 2026-12-24 13:29 UTC
+- control: Grinch long at 0.0001722, stop 0.00013776, target 0.00024108, opened 2026-12-24 14:03 UTC
 
 ## Team
 
@@ -31,5 +30,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order PAIR REJECTED by guardrails: PAIR already open
+- 2026-12-24 14:03 UTC control: OPENED Grinch long at 0.0001722 (stop 0.00013776, target 0.00024108) - control: frozen v3 rules
 
