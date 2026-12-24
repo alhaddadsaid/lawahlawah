@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -125400.42845654296,
+   "cash": -125332.42845654296,
    "open": [
-    {
-     "id": 5656,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "GOAT",
-     "mint": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
-     "side": 1,
-     "opened": 1798113689.6607096,
-     "entry": 0.0001004,
-     "stop": 8.032000000000002e-05,
-     "target": 0.00014056,
-     "size": 1992031.87250996,
-     "deadline": 1798120889.6607096,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5657,
      "desk": "control",
@@ -59,28 +44,29 @@
  "runs": 209,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump": 1798116964.428854,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798116964.428854,
-  "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798116964.428854,
-  "seen:ExjECeW9bXMuC6C4ZcjsyTVo46fBS1CC28khXebQKXqw": 1798117144.9609408,
-  "seen:3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump": 1798117144.9609408,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798117144.9609408,
-  "seen:6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": 1798117144.9609408,
-  "seen:4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798117329.2934709,
-  "seen:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": 1798117329.2934709,
-  "seen:CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH": 1798117329.2934709,
   "control:3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump": 1798117513.3340614,
   "seen:61mWQR2WhsUje7n9k58feofLrRjoQdHUnpdkSQopSXSZ": 1798117698.8279893,
   "seen:G28GnkWB4ngs9fZCfcYy41wNn2M773hXaoBmJyanSTNK": 1798117698.8279893,
   "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798117698.8279893,
   "seen:GnFMf6JVRhAqPbA9r8yW16xycynKNkXfbaYbusLEpump": 1798117698.8279893,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798117698.8279893
+  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798117698.8279893,
+  "seen:efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump": 1798117882.7922227,
+  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798117882.7922227,
+  "seen:GD8uC37LwtUNSLKJ6n2EvVxRjDh5mppfdegetSY98V6Z": 1798117882.7922227,
+  "seen:jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": 1798117882.7922227,
+  "seen:3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump": 1798118064.8208313,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798118064.8208313,
+  "seen:6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": 1798118064.8208313,
+  "seen:HTJKotaFtAmc66UuWHqxnr6Z3tdMWWEn5mP6X69SLKYB": 1798118064.8208313,
+  "seen:HdfPguMHwysFNBu9tnTSKoLTBYsXto7Hsb1RVvNYtdSq": 1798118245.6725535,
+  "seen:4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": 1798118245.6725535,
+  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798118245.6725535
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499474,
+ "ctrl_macro_hour": 499477,
  "team": [
   {
    "name": "Lead",
@@ -115,16 +101,16 @@
  ],
  "last_review": 1798088999.3168986,
  "news": {
-  "t": 1798116244.981943,
+  "t": 1798117164.8459086,
   "crypto": [
-   "Russia\u2019s largest bank Sberbank rolls out crypto trading (0h ago)",
+   "Russia\u2019s largest bank Sberbank rolls out crypto trading (1h ago)",
    "US Treasury finalizes rules for state oversight of stablecoins (2h ago)",
    "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce (4h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
-   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (8h ago)",
+   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (9h ago)",
    "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours (10h ago)",
-   "Evernode to shut down and relaunch after hack, warns against buying EVR (11h ago)",
-   "5 unsettling ways AI could change privacy forever (12h ago)",
+   "Evernode to shut down and relaunch after hack, warns against buying EVR (12h ago)",
+   "5 unsettling ways AI could change privacy forever (13h ago)",
    "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition (18h ago)",
    "Zelenskyy signs law regulating Ukraine\u2019s crypto market, taxing profits (19h ago)"
   ],
@@ -159,5 +145,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798115701.713339
+ "last_macro_macro": 1798116982.8126535
 }
