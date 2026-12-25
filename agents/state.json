@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -126731.89453778334,
+   "cash": -126838.76202688257,
    "open": [
     {
      "id": 5739,
@@ -20,21 +20,6 @@
      "target": 0.00013470799999999998,
      "size": 2078569.9438786115,
      "deadline": 1798187559.7435303,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5740,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "ULTRON",
-     "mint": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
-     "side": 1,
-     "opened": 1798183269.3957963,
-     "entry": 9.403e-05,
-     "stop": 7.5224e-05,
-     "target": 0.00013164199999999998,
-     "size": 2126980.750824205,
-     "deadline": 1798190469.3957965,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -66,25 +51,62 @@
      "size": 338123.41504649195,
      "deadline": 1798192848.956981,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5743,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Grinch",
+     "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+     "side": 1,
+     "opened": 1798186018.6329527,
+     "entry": 0.0001699,
+     "stop": 0.00013592,
+     "target": 0.00023786,
+     "size": 1177163.0370806355,
+     "deadline": 1798193218.6329527,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5744,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ULTRON",
+     "mint": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
+     "side": 1,
+     "opened": 1798186379.182822,
+     "entry": 0.0001044,
+     "stop": 8.352000000000001e-05,
+     "target": 0.00014616,
+     "size": 1915708.8122605362,
+     "deadline": 1798193579.1828222,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5743,
+ "next_id": 5745,
  "runs": 212,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": 1798185996.5779552,
-  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798186177.9256952,
-  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798186365.390777,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798186365.390777,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798186365.390777,
-  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798186365.390777,
   "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798186548.8779573,
   "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798186548.8779573,
   "seen:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798186548.8779573,
   "control:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798186548.9569838,
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798186731.0029893
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798186731.0029893,
+  "seen:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": 1798186918.0308557,
+  "seen:CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump": 1798186918.0308557,
+  "seen:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": 1798186918.0308557,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798186918.0308557,
+  "control:FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": 1798186918.6329558,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798187100.4252737,
+  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798187100.4252737,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798187100.4252737,
+  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798187100.4252737,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798187279.1057649,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798187279.1057649,
+  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798187279.1057649,
+  "control:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": 1798187279.1828253
  },
  "talks": {
   "2026-10-21": 109
@@ -125,17 +147,17 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798185096.5991476,
+  "t": 1798186018.0524006,
   "crypto": [
    "Here\u2019s what happened in crypto today (2h ago)",
    "6 of the biggest crypto security questions this year (6h ago)",
    "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (14h ago)",
-   "Butter Network urges users to revoke token approvals as exploit losses top $3 million (14h ago)",
-   "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (15h ago)",
-   "Russia\u2019s largest bank Sberbank rolls out crypto trading (19h ago)",
+   "Butter Network urges users to revoke token approvals as exploit losses top $3 million (15h ago)",
+   "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (16h ago)",
+   "Russia\u2019s largest bank Sberbank rolls out crypto trading (20h ago)",
    "US Treasury finalizes rules for state oversight of stablecoins (21h ago)",
    "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce (23h ago)",
-   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (27h ago)",
+   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (28h ago)",
    "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours (29h ago)"
   ],
   "macro": [],
