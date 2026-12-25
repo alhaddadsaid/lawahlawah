@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -126518.97612039805,
+   "cash": -126503.30990457715,
    "open": [
-    {
-     "id": 5719,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SANTAKEK",
-     "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
-     "side": 1,
-     "opened": 1798163454.56303,
-     "entry": 0.0005747,
-     "stop": 0.0004597600000000001,
-     "target": 0.0008045799999999999,
-     "size": 348007.6561684357,
-     "deadline": 1798170654.5630302,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5720,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Ladder",
-     "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
-     "side": 1,
-     "opened": 1798163823.8018758,
-     "entry": 0.0001003,
-     "stop": 8.024e-05,
-     "target": 0.00014042,
-     "size": 1994017.9461615155,
-     "deadline": 1798171023.801876,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5721,
      "desk": "control",
@@ -66,19 +36,29 @@
      "size": 398962.6969878317,
      "deadline": 1798175948.0176985,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5732,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SANTAKEK",
+     "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
+     "side": 1,
+     "opened": 1798171233.981034,
+     "entry": 0.0005492,
+     "stop": 0.00043935999999999997,
+     "target": 0.00076888,
+     "size": 364166.0597232338,
+     "deadline": 1798178433.9810343,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5730,
- "runs": 211,
+ "next_id": 5733,
+ "runs": 212,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798170748.9490895,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798170748.9490895,
-  "seen:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798170932.9543867,
-  "seen:eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump": 1798170932.9543867,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798171115.0320897,
   "seen:HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump": 1798171300.2626946,
   "seen:8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump": 1798171300.2626946,
   "seen:6bsz1UmZvA8gV1XwidEcqZ7cK8kTTovUPeYYFGNdpump": 1798171300.2626946,
@@ -87,13 +67,24 @@
   "seen:8rwRtsFangcKCQPgwujBWc63i1YvAVXVu8KjrKbeL6K1": 1798171481.9133258,
   "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798171481.9133258,
   "seen:2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump": 1798171481.9133258,
-  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798171481.9133258
+  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798171481.9133258,
+  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798171583.7467623,
+  "seen:D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1798171583.7467623,
+  "control:HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump": 1798171583.8118687,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798171763.2456443,
+  "seen:Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798171763.2456443,
+  "seen:DV5AAqUSATJRSYhDhYmxrkvcR7Hget1mFWbYJHM1pump": 1798171763.2456443,
+  "seen:2GDKok8kwNcfLWrtZ6AMeiecqt5WapzJhcLXaL4Qpump": 1798171946.0661063,
+  "seen:eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump": 1798171946.0661063,
+  "control:7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump": 1798171946.1307638,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798172133.7339535,
+  "control:8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump": 1798172133.9810367
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499490,
+ "ctrl_macro_hour": 499492,
  "team": [
   {
    "name": "Lead",
@@ -172,5 +163,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798170032.979724
+ "last_macro_macro": 1798171233.7559752
 }
