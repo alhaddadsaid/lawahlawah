@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-25 12:53 UTC. Runs so far: 213. Model: claude-haiku-5-5.
+Updated 2026-12-25 13:03 UTC. Runs so far: 213. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5614 | 31 | -136843.66 | -190914.29 |
+| control | meme | 5615 | 31 | -136775.66 | -190858.29 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5744 | 31 | -137622.87 | -192325.61 |
+| control | all | 5745 | 31 | -137554.87 | -192269.61 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: KEKMAS long at 0.0001696, stop 0.00013568, target 0.00023744, opened 2026-12-25 11:19 UTC
 - control: Grinch long at 0.0001387, stop 0.00011096, target 0.00019418, opened 2026-12-25 12:11 UTC
 - control: Jesus long at 0.0001621, stop 0.00012968, target 0.00022694, opened 2026-12-25 12:32 UTC
 - control: Ladder long at 8.619e-05, stop 6.8952e-05, target 0.000120666, opened 2026-12-25 12:35 UTC
+- control: RACCT long at 0.0001001, stop 8.008e-05, target 0.00014014, opened 2026-12-25 12:56 UTC
+- control: KEKMAS long at 0.0002179, stop 0.00017432, target 0.00030506, opened 2026-12-25 13:03 UTC
 
 ## Team
 
@@ -33,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED RACCT (stop) P&L $-49.67 normal, $-58.66 pessimistic
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-25 13:03 UTC control: OPENED KEKMAS long at 0.0002179 (stop 0.00017432, target 0.00030506) - control: frozen v3 rules
 
