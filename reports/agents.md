@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-25 10:40 UTC. Runs so far: 213. Model: claude-haiku-5-5.
+Updated 2026-12-25 10:52 UTC. Runs so far: 213. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: RACCT long at 0.0001078, stop 8.624e-05, target 0.00015092, opened 2026-12-25 10:15 UTC
 - control: ULTRON long at 0.0001609, stop 0.00012872, target 0.00022526, opened 2026-12-25 10:21 UTC
 - control: KEKIUS long at 0.000114, stop 9.12e-05, target 0.0001596, opened 2026-12-25 10:28 UTC
+- control: STAMP long at 0.000104, stop 8.32e-05, target 0.0001456, opened 2026-12-25 10:52 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order ULTRON REJECTED by guardrails: ULTRON already open
+- 2026-12-25 10:52 UTC control: OPENED STAMP long at 0.000104 (stop 8.32e-05, target 0.0001456) - control: frozen v3 rules
 
