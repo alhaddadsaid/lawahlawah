@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -126057.60407715284,
+   "cash": -126136.34380211032,
    "open": [
     {
      "id": 5701,
@@ -20,36 +20,6 @@
      "target": 0.00046731999999999996,
      "size": 599161.1743559018,
      "deadline": 1798159163.0773494,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5705,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": 1,
-     "opened": 1798153239.024418,
-     "entry": 1.279983639717102,
-     "stop": 1.2788672702653068,
-     "target": 1.281658193894795,
-     "size": 89576.08060591985,
-     "deadline": 1798239639.0244186,
-     "thesis": "control: random direction"
-    },
-    {
-     "id": 5708,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Ladder",
-     "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
-     "side": 1,
-     "opened": 1798155244.1901107,
-     "entry": 9.563e-05,
-     "stop": 7.650400000000001e-05,
-     "target": 0.000133882,
-     "size": 2091393.91404371,
-     "deadline": 1798162444.190111,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -74,15 +44,6 @@
  "runs": 211,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:C945GjMr9HvdMJoe8HhkmV7qVZNsggzwiR3PeuyXpump": 1798156691.3572426,
-  "seen:AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump": 1798156691.3572426,
-  "seen:7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": 1798156691.3572426,
-  "seen:2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": 1798156691.3572426,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798156691.3572426,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798156691.3572426,
-  "seen:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798156691.3572426,
-  "seen:4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack": 1798156873.418111,
-  "seen:6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": 1798156873.418111,
   "seen:6mMKUXbz1pZnsPT2iktQDZtQos9ayytCKyBRJy2Vpump": 1798157056.8779495,
   "seen:3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump": 1798157056.8779495,
   "seen:Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798157056.8779495,
@@ -94,13 +55,20 @@
   "seen:DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump": 1798157238.8171308,
   "seen:4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump": 1798157238.8171308,
   "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798157420.6614363,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798157420.6614363
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798157420.6614363,
+  "seen:7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": 1798157603.9466465,
+  "seen:2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": 1798157603.9466465,
+  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798157603.9466465,
+  "seen:58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ": 1798157603.9466465,
+  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798157603.9466465,
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798157603.9466465,
+  "seen:4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack": 1798157789.5968337
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499487,
+ "ctrl_macro_hour": 499488,
  "team": [
   {
    "name": "Lead",
@@ -135,16 +103,16 @@
  ],
  "last_review": 1798088999.3168986,
  "news": {
-  "t": 1798155791.3821666,
+  "t": 1798156703.9722435,
   "crypto": [
    "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (6h ago)",
    "Butter Network urges users to revoke token approvals as exploit losses top $3 million (6h ago)",
-   "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (7h ago)",
-   "Here\u2019s what happened in crypto today (10h ago)",
-   "Russia\u2019s largest bank Sberbank rolls out crypto trading (11h ago)",
+   "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (8h ago)",
+   "Here\u2019s what happened in crypto today (11h ago)",
+   "Russia\u2019s largest bank Sberbank rolls out crypto trading (12h ago)",
    "US Treasury finalizes rules for state oversight of stablecoins (13h ago)",
    "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce (15h ago)",
-   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (19h ago)",
+   "Over 70% of surveyed Korean banks, brokers eye stablecoin deals (20h ago)",
    "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours (21h ago)",
    "Evernode to shut down and relaunch after hack, warns against buying EVR (22h ago)"
   ],
