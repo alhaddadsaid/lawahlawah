@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -126858.62698143761,
+   "cash": -126840.30501104528,
    "open": [
     {
      "id": 5721,
@@ -21,36 +21,6 @@
      "size": 145384.95401031105,
      "deadline": 1798250406.1402059,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 5735,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "GOAT",
-     "mint": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
-     "side": 1,
-     "opened": 1798175806.2659361,
-     "entry": 6.038e-05,
-     "stop": 4.8304000000000004e-05,
-     "target": 8.4532e-05,
-     "size": 3312355.084465055,
-     "deadline": 1798183006.2659364,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5736,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "KM",
-     "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
-     "side": 1,
-     "opened": 1798175988.2780316,
-     "entry": 0.0004648,
-     "stop": 0.00037184,
-     "target": 0.00065072,
-     "size": 430292.59896729776,
-     "deadline": 1798183188.2780316,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 5738,
@@ -81,25 +51,38 @@
      "size": 2078569.9438786115,
      "deadline": 1798187559.7435303,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5740,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "ULTRON",
+     "mint": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
+     "side": 1,
+     "opened": 1798183269.3957963,
+     "entry": 9.403e-05,
+     "stop": 7.5224e-05,
+     "target": 0.00013164199999999998,
+     "size": 2126980.750824205,
+     "deadline": 1798190469.3957965,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5740,
+ "next_id": 5741,
  "runs": 212,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798182900.5895112,
-  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798182900.5895112,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798182900.5895112,
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798183080.588836,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798183080.588836,
-  "seen:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": 1798183265.1248035,
-  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798183265.1248035,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798183447.1603088,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798183631.5510502,
   "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798183631.5510502,
-  "seen:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798183631.5510502
+  "seen:FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": 1798183631.5510502,
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798183990.1169672,
+  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798183990.1169672,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798184168.9782865,
+  "seen:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": 1798184168.9782865,
+  "control:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": 1798184169.3957999
  },
  "talks": {
   "2026-10-21": 109
@@ -140,10 +123,10 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798182365.1456506,
+  "t": 1798183268.9996262,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
-   "6 of the biggest crypto security questions this year (5h ago)",
+   "6 of the biggest crypto security questions this year (6h ago)",
    "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (13h ago)",
    "Butter Network urges users to revoke token approvals as exploit losses top $3 million (14h ago)",
    "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (15h ago)",
