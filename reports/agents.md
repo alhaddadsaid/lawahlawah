@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-25 05:07 UTC. Runs so far: 212. Model: claude-haiku-5-5.
+Updated 2026-12-25 05:19 UTC. Runs so far: 212. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5582 | 31 | -135785.43 | -189554.99 |
+| control | meme | 5584 | 31 | -135740.69 | -189531.91 |
 | control | macro | 129 | 47 | -919.03 | -1543.87 |
-| control | all | 5711 | 31 | -136704.46 | -191098.86 |
+| control | all | 5713 | 31 | -136659.72 | -191075.78 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD long at 1.07043, stop 1.06975, target 1.07147, opened 2026-12-25 02:00 UTC
-- control: KM long at 0.0005013, stop 0.00040104, target 0.00070182, opened 2026-12-25 03:19 UTC
 - control: three long at 0.0007715, stop 0.0006172, target 0.0010801, opened 2026-12-25 04:21 UTC
-- control: ZECT long at 0.0001781, stop 0.00014248, target 0.00024934, opened 2026-12-25 04:52 UTC
+- control: GOAT long at 6.038e-05, stop 4.8304e-05, target 8.4532e-05, opened 2026-12-25 05:16 UTC
+- control: KM long at 0.0004648, stop 0.00037184, target 0.00065072, opened 2026-12-25 05:19 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order KM REJECTED by guardrails: KM already open
+- 2026-12-25 05:19 UTC control: OPENED KM long at 0.0004648 (stop 0.00037184, target 0.00065072) - control: frozen v3 rules
 
