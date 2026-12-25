@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -127846.44627879812,
+   "cash": -127896.79110638432,
    "open": [
     {
      "id": 5784,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5789,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Fuku",
-     "mint": "297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump",
-     "side": 1,
-     "opened": 1798223350.2132616,
-     "entry": 5.249e-05,
-     "stop": 4.199200000000001e-05,
-     "target": 7.348600000000001e-05,
-     "size": 3810249.5713469232,
-     "deadline": 1798230550.2132618,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5790,
      "desk": "control",
      "market": "meme",
@@ -74,19 +59,6 @@
  "runs": 214,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798223885.476014,
-  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798223885.476014,
-  "seen:AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump": 1798223885.476014,
-  "seen:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": 1798223885.476014,
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798223885.476014,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798223885.476014,
-  "seen:9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump": 1798223885.476014,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798223885.476014,
-  "seen:EDrcdjC939ez8jycG5vpJDaY6s2uaVUTGFQFpxFBkSQ1": 1798224067.1218288,
-  "seen:BDsRoDNvjS2pCump26xbsdp7gwGeHCBJw54RZ5avpump": 1798224067.1218288,
-  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798224067.1218288,
-  "seen:3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": 1798224067.1218288,
-  "seen:297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump": 1798224067.1218288,
   "control:297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump": 1798224250.2132654,
   "seen:C7DtNC5fmaCBSwNivA1TPtVXD5RPHHdfbeX3y5Ytpump": 1798224431.6538477,
   "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798224431.6538477,
@@ -94,7 +66,16 @@
   "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798224613.0631683,
   "seen:8k6sxLsbdjkACLFWWmLYEcCTTHfb3j18BxMtDg1fpump": 1798224613.0631683,
   "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798224613.0631683,
-  "control:3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": 1798224613.1100953
+  "control:3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": 1798224613.1100953,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798224796.0864627,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798224796.0864627,
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798224796.0864627,
+  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798224796.0864627,
+  "seen:AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump": 1798224796.0864627,
+  "seen:9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump": 1798224796.0864627,
+  "seen:BDsRoDNvjS2pCump26xbsdp7gwGeHCBJw54RZ5avpump": 1798224977.504081,
+  "seen:3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": 1798224977.504081,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798224977.504081
  },
  "talks": {
   "2026-10-21": 109
@@ -135,16 +116,16 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798222985.5028844,
+  "t": 1798223896.1137533,
   "crypto": [
-   "Bitcoin went mainstream, but can it stay revolutionary? (0h ago)",
-   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (2h ago)",
+   "Bitcoin went mainstream, but can it stay revolutionary? (1h ago)",
+   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (3h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (5h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (9h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (10h ago)",
    "6 of the biggest crypto security questions this year (17h ago)",
-   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (24h ago)",
+   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (25h ago)",
    "Butter Network urges users to revoke token approvals as exploit losses top $3 million (25h ago)",
    "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (26h ago)"
   ],
@@ -179,5 +160,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798222804.016476
+ "last_macro_macro": 1798224077.5299132
 }
