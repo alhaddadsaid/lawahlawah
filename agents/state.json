@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -126416.61792158143,
+   "cash": -126447.71175258195,
    "open": [
-    {
-     "id": 5718,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "KM",
-     "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
-     "side": 1,
-     "opened": 1798161260.0244637,
-     "entry": 0.0005787,
-     "stop": 0.00046296000000000005,
-     "target": 0.00081018,
-     "size": 345602.2118541559,
-     "deadline": 1798168460.024464,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5719,
      "desk": "control",
@@ -66,29 +51,41 @@
      "size": 145384.95401031105,
      "deadline": 1798250406.1402059,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 5728,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "KM",
+     "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
+     "side": 1,
+     "opened": 1798168748.0176983,
+     "entry": 0.0005013,
+     "stop": 0.00040103999999999997,
+     "target": 0.0007018199999999999,
+     "size": 398962.6969878317,
+     "deadline": 1798175948.0176985,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5728,
+ "next_id": 5729,
  "runs": 211,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798168181.4084585,
-  "seen:3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump": 1798168366.5767279,
-  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798168366.5767279,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798168366.5767279,
-  "seen:DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump": 1798168550.7806277,
-  "seen:C945GjMr9HvdMJoe8HhkmV7qVZNsggzwiR3PeuyXpump": 1798168550.7806277,
-  "seen:8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump": 1798168550.7806277,
-  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798168550.7806277,
-  "seen:2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump": 1798168728.32264,
-  "seen:7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump": 1798168728.32264,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798168728.32264,
-  "control:FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump": 1798168728.3744547,
   "seen:FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump": 1798168910.8822021,
   "seen:Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": 1798168910.8822021,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798168910.8822021
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798168910.8822021,
+  "seen:eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump": 1798169091.9988964,
+  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798169276.1628296,
+  "seen:8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump": 1798169460.3666787,
+  "seen:C945GjMr9HvdMJoe8HhkmV7qVZNsggzwiR3PeuyXpump": 1798169460.3666787,
+  "seen:7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump": 1798169647.8752863,
+  "seen:Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump": 1798169647.8752863,
+  "seen:2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump": 1798169647.8752863,
+  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798169647.8752863,
+  "control:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798169648.0177014
  },
  "talks": {
   "2026-10-21": 109
@@ -129,11 +126,11 @@
  ],
  "last_review": 1798088999.3168986,
  "news": {
-  "t": 1798167650.807102,
+  "t": 1798168560.3934472,
   "crypto": [
    "6 of the biggest crypto security questions this year (1h ago)",
    "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (9h ago)",
-   "Butter Network urges users to revoke token approvals as exploit losses top $3 million (9h ago)",
+   "Butter Network urges users to revoke token approvals as exploit losses top $3 million (10h ago)",
    "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (11h ago)",
    "Here\u2019s what happened in crypto today (14h ago)",
    "Russia\u2019s largest bank Sberbank rolls out crypto trading (15h ago)",
@@ -173,5 +170,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798167466.6032128
+ "last_macro_macro": 1798168747.900784
 }
