@@ -66,29 +66,48 @@
      "size": 830564.7840531562,
      "deadline": 1798244386.357395,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5807,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "KM",
+     "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
+     "side": 1,
+     "opened": 1798237732.811533,
+     "entry": 0.0003936,
+     "stop": 0.00031488,
+     "target": 0.00055104,
+     "size": 508130.08130081295,
+     "deadline": 1798244932.8115332,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5807,
+ "next_id": 5808,
  "runs": 214,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798237360.5674772,
-  "seen:aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory": 1798237360.5674772,
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798237542.964395,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798237542.964395,
-  "seen:BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": 1798237542.964395,
-  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798237542.964395,
-  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798237542.964395,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798237723.3384855,
-  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798237723.3384855,
-  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798237723.3384855,
   "seen:HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde": 1798237904.9181929,
   "seen:6vUvKcTALixqaDBMdcNquJjrHuqG2nV48FQ7hgPvpump": 1798238086.270172,
   "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798238086.270172,
   "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798238086.270172,
-  "control:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798238086.3573985
+  "control:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798238086.3573985,
+  "seen:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798238264.9629264,
+  "seen:FuVCRSmx6veHczVg1i6pxWn2Ze86cYEWKsVtN55xpump": 1798238451.3506348,
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798238451.3506348,
+  "seen:7KYkazRiy2puXzuHNgE4HdCBpx4x9vVdjaKTrCWdpump": 1798238451.3506348,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798238451.3506348,
+  "seen:BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": 1798238451.3506348,
+  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798238451.3506348,
+  "seen:aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory": 1798238451.3506348,
+  "seen:RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE": 1798238632.7659912,
+  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798238632.7659912,
+  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798238632.7659912,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798238632.7659912,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798238632.7659912,
+  "control:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798238632.8115373
  },
  "talks": {
   "2026-10-21": 109
@@ -129,16 +148,16 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798236642.9919488,
+  "t": 1798237551.377074,
   "crypto": [
-   "Lido operator Launchnodes to exit Ethereum validators following security breach (0h ago)",
+   "Lido operator Launchnodes to exit Ethereum validators following security breach (1h ago)",
    "Bitcoin went mainstream, but can it stay revolutionary? (4h ago)",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (6h ago)",
    "Here\u2019s what happened in crypto today (9h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (9h ago)",
-   "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (12h ago)",
-   "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (13h ago)",
-   "6 of the biggest crypto security questions this year (20h ago)",
+   "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (13h ago)",
+   "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (14h ago)",
+   "6 of the biggest crypto security questions this year (21h ago)",
    "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (28h ago)",
    "Butter Network urges users to revoke token approvals as exploit losses top $3 million (29h ago)"
   ],
