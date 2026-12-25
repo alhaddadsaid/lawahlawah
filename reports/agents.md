@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-25 12:32 UTC. Runs so far: 213. Model: claude-haiku-5-5.
+Updated 2026-12-25 12:41 UTC. Runs so far: 213. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5612 | 31 | -136740.57 | -190793.33 |
+| control | meme | 5613 | 31 | -136793.99 | -190855.63 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5742 | 31 | -137519.78 | -192204.65 |
+| control | all | 5743 | 31 | -137573.2 | -192266.95 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Ladder long at 0.0001082, stop 8.656e-05, target 0.00015148, opened 2026-12-25 11:04 UTC
 - control: KEKMAS long at 0.0001696, stop 0.00013568, target 0.00023744, opened 2026-12-25 11:19 UTC
 - control: Grinch long at 0.0001387, stop 0.00011096, target 0.00019418, opened 2026-12-25 12:11 UTC
 - control: Jesus long at 0.0001621, stop 0.00012968, target 0.00022694, opened 2026-12-25 12:32 UTC
+- control: Ladder long at 8.619e-05, stop 6.8952e-05, target 0.000120666, opened 2026-12-25 12:35 UTC
+- control: RACCT long at 0.0001273, stop 0.00010184, target 0.00017822, opened 2026-12-25 12:41 UTC
 
 ## Team
 
@@ -33,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-25 12:32 UTC control: OPENED Jesus long at 0.0001621 (stop 0.00012968, target 0.00022694) - control: frozen v3 rules
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-25 12:41 UTC control: OPENED RACCT long at 0.0001273 (stop 0.00010184, target 0.00017822) - control: frozen v3 rules
 
