@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-25 15:45 UTC. Runs so far: 213. Model: claude-haiku-5-5.
+Updated 2026-12-25 15:56 UTC. Runs so far: 213. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5627 | 31 | -136976.76 | -191177.32 |
+| control | meme | 5628 | 31 | -137035.67 | -191244.98 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5757 | 31 | -137755.97 | -192588.64 |
+| control | all | 5758 | 31 | -137814.88 | -192656.3 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,6 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: KM long at 0.0005178, stop 0.00041424, target 0.00072492, opened 2026-12-25 14:15 UTC
 - control: three long at 0.0006703, stop 0.00053624, target 0.00093842, opened 2026-12-25 14:22 UTC
 - control: DSI long at 0.0002384, stop 0.00019072, target 0.00033376, opened 2026-12-25 14:46 UTC
+- control: BEAT long at 0.000278, stop 0.0002224, target 0.0003892, opened 2026-12-25 15:47 UTC
 
 ## Team
 
@@ -32,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Jesus (stop) P&L $-53.22 normal, $-62.11 pessimistic
+- control: order DSI REJECTED by guardrails: DSI already open
 
