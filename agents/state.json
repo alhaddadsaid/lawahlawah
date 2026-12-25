@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -127164.85882549737,
+   "cash": -127210.7416884006,
    "open": [
-    {
-     "id": 5750,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "KEKMAS",
-     "mint": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
-     "side": 1,
-     "opened": 1798190199.686471,
-     "entry": 0.0001612,
-     "stop": 0.00012895999999999999,
-     "target": 0.00022567999999999997,
-     "size": 1240694.789081886,
-     "deadline": 1798197399.686471,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5755,
      "desk": "control",
@@ -35,21 +20,6 @@
      "target": 0.0001596,
      "size": 1754385.9649122807,
      "deadline": 1798201684.4673157,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5756,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "STAMP",
-     "mint": "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v",
-     "side": 1,
-     "opened": 1798195940.237021,
-     "entry": 0.000104,
-     "stop": 8.32e-05,
-     "target": 0.0001456,
-     "size": 1923076.9230769232,
-     "deadline": 1798203140.2370212,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -81,30 +51,59 @@
      "size": 1848428.8354898337,
      "deadline": 1798203871.7408526,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5759,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "KEKMAS",
+     "mint": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
+     "side": 1,
+     "opened": 1798197581.6256216,
+     "entry": 0.0001696,
+     "stop": 0.00013568000000000003,
+     "target": 0.00023744,
+     "size": 1179245.283018868,
+     "deadline": 1798204781.6256218,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5760,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STAMP",
+     "mint": "DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v",
+     "side": 1,
+     "opened": 1798197763.6238995,
+     "entry": 7.502e-05,
+     "stop": 6.0016e-05,
+     "target": 0.000105028,
+     "size": 2665955.7451346307,
+     "deadline": 1798204963.6238997,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5759,
+ "next_id": 5761,
  "runs": 213,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798197205.8396854,
-  "seen:DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v": 1798197205.8396854,
-  "seen:3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": 1798197205.8396854,
-  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798197205.8396854,
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798197205.8396854,
-  "seen:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": 1798197205.8396854,
-  "seen:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": 1798197205.8396854,
-  "seen:4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump": 1798197205.8396854,
-  "control:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": 1798197206.1778698,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798197388.3863623,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798197571.6730857,
-  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798197571.6730857,
-  "control:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798197571.7408557,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798197753.7048113,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798197753.7048113,
-  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798197934.0255728
+  "seen:2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": 1798197934.0255728,
+  "seen:DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v": 1798198117.236927,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798198117.236927,
+  "seen:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": 1798198117.236927,
+  "seen:3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": 1798198117.236927,
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798198117.236927,
+  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798198117.236927,
+  "seen:4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump": 1798198117.236927,
+  "seen:ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": 1798198117.236927,
+  "seen:698g9dLh251WXE9jps5WLQUpRK5KxQQx6Bi3iUqJX8bX": 1798198299.4615586,
+  "control:4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump": 1798198481.625625,
+  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798198663.5792556,
+  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798198663.5792556,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798198663.5792556,
+  "control:DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v": 1798198663.6239026
  },
  "talks": {
   "2026-10-21": 109
@@ -145,14 +144,14 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798196305.8662877,
+  "t": 1798197217.2630875,
   "crypto": [
-   "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (1h ago)",
+   "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (2h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (2h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
    "6 of the biggest crypto security questions this year (9h ago)",
    "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (17h ago)",
-   "Butter Network urges users to revoke token approvals as exploit losses top $3 million (17h ago)",
+   "Butter Network urges users to revoke token approvals as exploit losses top $3 million (18h ago)",
    "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (19h ago)",
    "Russia\u2019s largest bank Sberbank rolls out crypto trading (23h ago)",
    "US Treasury finalizes rules for state oversight of stablecoins (24h ago)",
@@ -189,5 +188,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798196123.8275135
+ "last_macro_macro": 1798197399.487054
 }
