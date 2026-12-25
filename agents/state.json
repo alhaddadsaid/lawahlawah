@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -128052.15232255553,
+   "cash": -128164.90029735302,
    "open": [
     {
      "id": 5791,
@@ -66,34 +66,45 @@
      "size": 2727396.699849993,
      "deadline": 1798236191.7784638,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5798,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Ladder",
+     "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
+     "side": 1,
+     "opened": 1798229539.0304942,
+     "entry": 7.75e-05,
+     "stop": 6.2e-05,
+     "target": 0.0001085,
+     "size": 2580645.1612903224,
+     "deadline": 1798236739.0304945,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5797,
+ "next_id": 5799,
  "runs": 214,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CVR7YorPireQ4iXh3YUXtgN4bdNqPXS5hojZpFxNpump": 1798229347.16977,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798229347.16977,
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798229347.16977,
-  "seen:34WBuWvkoKeNeAvPyTTmYPZvtAXZcgWVpBUi1fNXpump": 1798229347.16977,
-  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798229347.16977,
-  "control:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": 1798229347.44759,
-  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798229527.3965824,
-  "seen:3Q936bguY615nQLvVKZH4xsTyxJTzCVTkW6V6aq5pump": 1798229710.315407,
-  "seen:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": 1798229710.315407,
-  "seen:C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump": 1798229710.315407,
-  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798229710.315407,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798229710.315407,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798229710.315407,
-  "seen:BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump": 1798229891.7024996,
-  "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798229891.7024996,
-  "seen:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": 1798229891.7024996,
-  "control:3Q936bguY615nQLvVKZH4xsTyxJTzCVTkW6V6aq5pump": 1798229891.7784686,
   "seen:AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump": 1798230073.3144875,
   "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798230073.3144875,
-  "control:AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump": 1798230073.4358814
+  "control:AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump": 1798230073.4358814,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798230253.54281,
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798230253.54281,
+  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798230253.54281,
+  "control:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": 1798230253.873162,
+  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798230438.9831624,
+  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798230438.9831624,
+  "control:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798230439.0304983,
+  "seen:3Q936bguY615nQLvVKZH4xsTyxJTzCVTkW6V6aq5pump": 1798230617.615091,
+  "seen:C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump": 1798230617.615091,
+  "seen:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": 1798230617.615091,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798230617.615091,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798230800.8953552,
+  "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798230800.8953552
  },
  "talks": {
   "2026-10-21": 109
@@ -134,18 +145,18 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798228447.1963763,
+  "t": 1798229353.5691288,
   "crypto": [
    "Bitcoin went mainstream, but can it stay revolutionary? (2h ago)",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (4h ago)",
-   "Here\u2019s what happened in crypto today (6h ago)",
-   "Coinbase confirms exploit on Christmas, says user funds safe (6h ago)",
+   "Here\u2019s what happened in crypto today (7h ago)",
+   "Coinbase confirms exploit on Christmas, says user funds safe (7h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (10h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (11h ago)",
    "6 of the biggest crypto security questions this year (18h ago)",
    "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (26h ago)",
-   "Butter Network urges users to revoke token approvals as exploit losses top $3 million (26h ago)",
-   "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (27h ago)"
+   "Butter Network urges users to revoke token approvals as exploit losses top $3 million (27h ago)",
+   "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks (28h ago)"
   ],
   "macro": [],
   "calendar": []
