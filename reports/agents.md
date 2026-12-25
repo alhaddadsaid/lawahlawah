@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-25 09:35 UTC. Runs so far: 212. Model: claude-haiku-5-5.
+Updated 2026-12-25 10:21 UTC. Runs so far: 213. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5599 | 31 | -136423.33 | -190350.89 |
+| control | meme | 5602 | 31 | -136403.57 | -190362.41 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5729 | 31 | -137202.54 | -191762.21 |
+| control | all | 5732 | 31 | -137182.78 | -191773.73 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: KM long at 0.0005915, stop 0.0004732, target 0.0008281, opened 2026-12-25 08:00 UTC
-- control: Grinch long at 0.0001699, stop 0.00013592, target 0.00023786, opened 2026-12-25 08:06 UTC
 - control: KEKMAS long at 0.0001612, stop 0.00012896, target 0.00022568, opened 2026-12-25 09:16 UTC
-- control: ULTRON long at 0.0001119, stop 8.952e-05, target 0.00015666, opened 2026-12-25 09:25 UTC
+- control: RACCT long at 0.0001078, stop 8.624e-05, target 0.00015092, opened 2026-12-25 10:15 UTC
+- control: ULTRON long at 0.0001609, stop 0.00012872, target 0.00022526, opened 2026-12-25 10:21 UTC
 
 ## Team
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-25 09:35 UTC
+- 2026-12-25 10:21 UTC control: OPENED ULTRON long at 0.0001609 (stop 0.00012872, target 0.00022526) - control: frozen v3 rules
 
