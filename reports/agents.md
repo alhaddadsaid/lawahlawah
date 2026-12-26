@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-26 00:32 UTC. Runs so far: 215. Model: claude-haiku-5-5.
+Updated 2026-12-26 00:41 UTC. Runs so far: 215. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5662 | 31 | -137716.06 | -192256.66 |
+| control | meme | 5663 | 31 | -137917.5 | -192463.19 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5792 | 31 | -138495.27 | -193667.98 |
+| control | all | 5793 | 31 | -138696.71 | -193874.51 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: MEMEMAS long at 9.518e-05, stop 7.6144e-05, target 0.000133252, opened 2026-12-25 23:38 UTC
 - control: JOB long at 0.0004665, stop 0.0003732, target 0.0006531, opened 2026-12-26 00:02 UTC
 - control: wobbles long at 9.187e-05, stop 7.3496e-05, target 0.000128618, opened 2026-12-26 00:08 UTC
-- control: STUPIDINU long at 8.855e-05, stop 7.084e-05, target 0.00012397, opened 2026-12-26 00:32 UTC
 
 ## Team
 
@@ -34,5 +33,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-26 00:32 UTC control: OPENED STUPIDINU long at 8.855e-05 (stop 7.084e-05, target 0.00012397) - control: frozen v3 rules
+- team: model call failed:  HTTP 401: invalid x-api-key
+- control: order MEMEMAS REJECTED by guardrails: MEMEMAS already open
 
