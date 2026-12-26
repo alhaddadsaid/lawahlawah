@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-26 05:41 UTC. Runs so far: 216. Model: claude-haiku-5-5.
+Updated 2026-12-26 05:54 UTC. Runs so far: 216. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5702 | 31 | -139009.53 | -193927.23 |
+| control | meme | 5703 | 31 | -139058.69 | -193985.39 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5832 | 31 | -139788.74 | -195338.55 |
+| control | all | 5833 | 31 | -139837.9 | -195396.71 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: NWB long at 7.203e-05, stop 5.7624e-05, target 0.000100842, opened 2026-12-26 05:17 UTC
 - control: Scanny long at 9.576e-05, stop 7.6608e-05, target 0.000134064, opened 2026-12-26 05:20 UTC
-- control: PEPE++ long at 5.039e-05, stop 4.0312e-05, target 7.0546e-05, opened 2026-12-26 05:26 UTC
 - control: three long at 0.0007183, stop 0.00057464, target 0.00100562, opened 2026-12-26 05:32 UTC
+- control: ZECT long at 0.000112, stop 8.96e-05, target 0.0001568, opened 2026-12-26 05:51 UTC
 
 ## Team
 
