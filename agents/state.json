@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -130330.59694796777,
+   "cash": -130313.55425609878,
    "open": [
     {
      "id": 5929,
@@ -36,36 +36,6 @@
      "size": 113378.68480725624,
      "deadline": 1798320953.8600442,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5935,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BLASTED",
-     "mint": "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump",
-     "side": 1,
-     "opened": 1798317053.9006689,
-     "entry": 6.137e-05,
-     "stop": 4.9096000000000006e-05,
-     "target": 8.591799999999999e-05,
-     "size": 3258921.297050676,
-     "deadline": 1798324253.900669,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5936,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "TELEPAD",
-     "mint": "Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump",
-     "side": 1,
-     "opened": 1798317424.566652,
-     "entry": 9.355e-05,
-     "stop": 7.484000000000001e-05,
-     "target": 0.00013096999999999997,
-     "size": 2137894.1742383754,
-     "deadline": 1798324624.5666523,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -74,25 +44,20 @@
  "runs": 218,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798317771.0186396,
-  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798317771.0186396,
-  "control:56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump": 1798317771.101509,
-  "seen:vrga6vZJdKeJ3Eau7TxisNLsgjGgymz8D6RNPjApump": 1798317953.8272998,
-  "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798317953.8272998,
-  "seen:63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": 1798317953.8272998,
-  "control:9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": 1798317953.900672,
-  "seen:EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump": 1798318135.8597672,
-  "seen:Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump": 1798318135.8597672,
-  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798318135.8597672,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798318135.8597672,
-  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798318323.8029125,
-  "seen:3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798318323.8029125,
-  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1798318323.8029125,
-  "control:Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump": 1798318324.566655,
   "seen:HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump": 1798318506.724663,
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798318506.724663,
   "seen:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798318506.724663,
-  "seen:9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": 1798318506.724663
+  "seen:9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": 1798318506.724663,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798318690.2159398,
+  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798318869.6861846,
+  "seen:EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump": 1798319057.382491,
+  "seen:Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump": 1798319057.382491,
+  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798319057.382491,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798319057.382491,
+  "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798319057.382491,
+  "seen:3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798319240.5170052,
+  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798319240.5170052,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798319240.5170052
  },
  "talks": {
   "2026-10-21": 109
@@ -133,7 +98,7 @@
  ],
  "last_review": 1798261896.7821438,
  "news": {
-  "t": 1798317423.8229878,
+  "t": 1798318340.5367928,
   "crypto": [
    "US crypto regulation: The year in review and what\u2019s at stake in 2027 (3h ago)",
    "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (9h ago)",
