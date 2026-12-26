@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-26 23:34 UTC. Runs so far: 219. Model: claude-haiku-5-5.
+Updated 2026-12-26 23:43 UTC. Runs so far: 219. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5797 | 31 | -139423.47 | -195304.93 |
+| control | meme | 5798 | 31 | -139355.47 | -195248.93 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5927 | 31 | -140202.68 | -196716.25 |
+| control | all | 5928 | 31 | -140134.68 | -196660.25 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: FlyTrader long at 8.177e-05, stop 6.5416e-05, target 0.000114478, opened 2026-12-26 22:14 UTC
 - control: $1 long at 0.00155, stop 0.00124, target 0.00217, opened 2026-12-26 22:33 UTC
 - control: JOB long at 0.0002381, stop 0.00019048, target 0.00033334, opened 2026-12-26 23:04 UTC
-- control: Hako long at 8.494e-05, stop 6.7952e-05, target 0.000118916, opened 2026-12-26 23:34 UTC
 
 ## Team
 
@@ -33,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-26 23:34 UTC control: OPENED Hako long at 8.494e-05 (stop 6.7952e-05, target 0.000118916) - control: frozen v3 rules
+- control: CLOSED Hako (target) P&L $68.0 normal, $56.0 pessimistic
 

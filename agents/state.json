@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -130202.55444172729,
+   "cash": -130134.55444172729,
    "open": [
     {
      "id": 5945,
@@ -51,21 +51,6 @@
      "size": 839983.2003359933,
      "deadline": 1798333446.023365,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5950,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Hako",
-     "mint": "89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump",
-     "side": 1,
-     "opened": 1798328074.2460642,
-     "entry": 8.494e-05,
-     "stop": 6.7952e-05,
-     "target": 0.00011891599999999998,
-     "size": 2354603.249352484,
-     "deadline": 1798335274.2460642,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -74,24 +59,21 @@
  "runs": 219,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798328242.8628168,
-  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798328242.8628168,
-  "seen:JBVy7zfgm9mRaCnwNtFusDHPtbb4ESQgpLwAFsU3eWrs": 1798328426.6517215,
-  "seen:77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": 1798328426.6517215,
-  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798328426.6517215,
-  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798328426.6517215,
-  "seen:G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump": 1798328609.5755935,
-  "seen:89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump": 1798328609.5755935,
-  "seen:9mUsvixt7axzYFNxux2ppM2VSBUm6P1wP9WyA1yCgato": 1798328609.5755935,
-  "seen:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798328609.5755935,
-  "seen:2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": 1798328609.5755935,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798328609.5755935,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798328792.0237436,
   "seen:5aXKxK2JM4cezktAzzwu6oSL1BtivLyJa1byCSeFfork": 1798328792.0237436,
   "seen:DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump": 1798328974.1965194,
   "seen:HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump": 1798328974.1965194,
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798328974.1965194,
-  "control:89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump": 1798328974.2460673
+  "control:89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump": 1798328974.2460673,
+  "seen:77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": 1798329339.6284828,
+  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798329339.6284828,
+  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798329339.6284828,
+  "seen:Chew93Me91QzPZ82mwudSxrF5REMSSLstk5RRNKnpump": 1798329522.4222558,
+  "seen:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798329522.4222558,
+  "seen:89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump": 1798329522.4222558,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798329522.4222558,
+  "seen:G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump": 1798329522.4222558,
+  "seen:2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": 1798329522.4222558
  },
  "talks": {
   "2026-10-21": 109
@@ -132,13 +114,13 @@
  ],
  "last_review": 1798261896.7821438,
  "news": {
-  "t": 1798327526.6739192,
+  "t": 1798328439.650348,
   "crypto": [
-   "US crypto regulation: The year in review and what\u2019s at stake in 2027 (5h ago)",
-   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (11h ago)",
+   "US crypto regulation: The year in review and what\u2019s at stake in 2027 (6h ago)",
+   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (12h ago)",
    "Lido operator Launchnodes to exit Ethereum validators following security breach (26h ago)",
-   "Bitcoin went mainstream, but can it stay revolutionary? (29h ago)",
-   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (31h ago)",
+   "Bitcoin went mainstream, but can it stay revolutionary? (30h ago)",
+   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (32h ago)",
    "Here\u2019s what happened in crypto today (34h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (34h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (38h ago)",
