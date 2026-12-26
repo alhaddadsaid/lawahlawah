@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -128696.59105532046,
+   "cash": -128628.59105532046,
    "open": [
     {
      "id": 5808,
@@ -20,21 +20,6 @@
      "target": 9.9554e-05,
      "size": 2812543.945999156,
      "deadline": 1798246758.639556,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5811,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "MEMEMAS",
-     "mint": "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump",
-     "side": 1,
-     "opened": 1798241886.8155587,
-     "entry": 9.518e-05,
-     "stop": 7.614400000000001e-05,
-     "target": 0.000133252,
-     "size": 2101281.781886951,
-     "deadline": 1798249086.8155591,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -66,29 +51,47 @@
      "size": 2176989.2239033417,
      "deadline": 1798250912.1422768,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5817,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PEPE++",
+     "mint": "5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump",
+     "side": 1,
+     "opened": 1798246081.8030825,
+     "entry": 0.0001123,
+     "stop": 8.984000000000001e-05,
+     "target": 0.00015722,
+     "size": 1780943.9002671414,
+     "deadline": 1798253281.8030827,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5817,
+ "next_id": 5818,
  "runs": 215,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": 1798245889.2516968,
-  "seen:9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump": 1798245889.2516968,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798245889.2516968,
-  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798245889.2516968,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798245889.2516968,
-  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798246070.0943367,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798246070.0943367,
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798246070.0943367,
-  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798246070.0943367,
-  "control:9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump": 1798246070.1495857,
-  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798246254.0802708,
-  "seen:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": 1798246254.0802708,
   "seen:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": 1798246435.9989192,
   "seen:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798246613.4263196,
-  "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798246613.4263196
+  "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798246613.4263196,
+  "seen:5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": 1798246802.2863545,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798246802.2863545,
+  "seen:PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m": 1798246802.2863545,
+  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798246802.2863545,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798246802.2863545,
+  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798246802.2863545,
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798246981.747472,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798246981.747472,
+  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798246981.747472,
+  "control:5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": 1798246981.8030865,
+  "seen:GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump": 1798247168.928816,
+  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798247168.928816,
+  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798247168.928816,
+  "seen:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": 1798247168.928816,
+  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798247168.928816
  },
  "talks": {
   "2026-10-21": 109
@@ -129,17 +132,17 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798244989.2745376,
+  "t": 1798245902.308897,
   "crypto": [
    "Lido operator Launchnodes to exit Ethereum validators following security breach (3h ago)",
-   "Bitcoin went mainstream, but can it stay revolutionary? (6h ago)",
-   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (8h ago)",
+   "Bitcoin went mainstream, but can it stay revolutionary? (7h ago)",
+   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (9h ago)",
    "Here\u2019s what happened in crypto today (11h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (11h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (15h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (16h ago)",
    "6 of the biggest crypto security questions this year (23h ago)",
-   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (30h ago)",
+   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (31h ago)",
    "Butter Network urges users to revoke token approvals as exploit losses top $3 million (31h ago)"
   ],
   "macro": [],
