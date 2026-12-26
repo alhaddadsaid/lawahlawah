@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -129214.64178892311,
+   "cash": -129328.44850987193,
    "open": [
     {
      "id": 5835,
@@ -23,59 +23,60 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5842,
+     "id": 5844,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Scanny",
+     "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
+     "side": 1,
+     "opened": 1798259590.6603217,
+     "entry": 8.604e-05,
+     "stop": 6.883200000000001e-05,
+     "target": 0.00012045599999999999,
+     "size": 2324500.2324500233,
+     "deadline": 1798266790.660322,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5845,
      "desk": "control",
      "market": "meme",
      "symbol": "ZECARD",
      "mint": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
      "side": 1,
-     "opened": 1798258317.066977,
-     "entry": 0.0002126,
-     "stop": 0.00017008000000000002,
-     "target": 0.00029763999999999995,
-     "size": 940733.7723424272,
-     "deadline": 1798265517.0669773,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5843,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SANT",
-     "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
-     "side": 1,
-     "opened": 1798259042.550848,
-     "entry": 8.79e-05,
-     "stop": 7.032e-05,
-     "target": 0.00012306,
-     "size": 2275312.8555176337,
-     "deadline": 1798266242.5508482,
+     "opened": 1798259769.3194425,
+     "entry": 0.0001679,
+     "stop": 0.00013432,
+     "target": 0.00023505999999999996,
+     "size": 1191185.2293031567,
+     "deadline": 1798266969.3194427,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5844,
+ "next_id": 5846,
  "runs": 215,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798259217.004695,
-  "seen:3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump": 1798259217.004695,
-  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798259217.004695,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798259217.004695,
-  "control:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798259217.0669806,
-  "seen:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798259393.1321144,
-  "seen:5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": 1798259393.1321144,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1798259393.1321144,
-  "seen:CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump": 1798259577.189161,
-  "seen:4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": 1798259577.189161,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798259577.189161,
-  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798259577.189161,
-  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798259577.189161,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798259759.4974668,
-  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798259759.4974668,
   "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798259942.466061,
-  "control:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798259942.5508516
+  "control:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798259942.5508516,
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798260125.0953157,
+  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798260125.0953157,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798260125.0953157,
+  "seen:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798260305.213989,
+  "seen:5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": 1798260305.213989,
+  "seen:3vet1mWpsgeibLdowiQHafNM9aNwu1LSNbgMUJoohTFv": 1798260490.292104,
+  "seen:4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump": 1798260490.292104,
+  "seen:CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump": 1798260490.292104,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798260490.292104,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798260490.292104,
+  "seen:B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump": 1798260490.292104,
+  "control:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798260490.6603253,
+  "seen:BY9LbL7H8bCF3GJku4VHMhGyd8KUvVf1D8oUaR9BjmX3": 1798260669.1138756,
+  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798260669.1138756,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798260669.1138756,
+  "control:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798260669.3194463
  },
  "talks": {
   "2026-10-21": 109
@@ -116,17 +117,17 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798258677.2116039,
+  "t": 1798259590.3147583,
   "crypto": [
-   "Lido operator Launchnodes to exit Ethereum validators following security breach (6h ago)",
-   "Bitcoin went mainstream, but can it stay revolutionary? (10h ago)",
+   "Lido operator Launchnodes to exit Ethereum validators following security breach (7h ago)",
+   "Bitcoin went mainstream, but can it stay revolutionary? (11h ago)",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (12h ago)",
    "Here\u2019s what happened in crypto today (15h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (15h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (19h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (20h ago)",
-   "6 of the biggest crypto security questions this year (26h ago)",
-   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (34h ago)",
+   "6 of the biggest crypto security questions this year (27h ago)",
+   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (35h ago)",
    "Butter Network urges users to revoke token approvals as exploit losses top $3 million (35h ago)"
   ],
   "macro": [],
@@ -160,5 +161,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798258493.1546001
+ "last_macro_macro": 1798259769.13584
 }

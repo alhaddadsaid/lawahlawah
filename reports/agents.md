@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-26 04:24 UTC. Runs so far: 215. Model: claude-haiku-5-5.
+Updated 2026-12-26 04:36 UTC. Runs so far: 215. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5691 | 31 | -138435.54 | -193255.13 |
+| control | meme | 5693 | 31 | -138549.35 | -193386.54 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5821 | 31 | -139214.75 | -194666.45 |
+| control | all | 5823 | 31 | -139328.56 | -194797.86 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: JOB long at 0.0003347, stop 0.00026776, target 0.00046858, opened 2026-12-26 03:20 UTC
-- control: ZECARD long at 0.0002126, stop 0.00017008, target 0.00029764, opened 2026-12-26 04:11 UTC
-- control: SANT long at 8.79e-05, stop 7.032e-05, target 0.00012306, opened 2026-12-26 04:24 UTC
+- control: Scanny long at 8.604e-05, stop 6.8832e-05, target 0.000120456, opened 2026-12-26 04:33 UTC
+- control: ZECARD long at 0.0001679, stop 0.00013432, target 0.00023506, opened 2026-12-26 04:36 UTC
 
 ## Team
 
@@ -32,5 +32,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-26 04:24 UTC control: OPENED SANT long at 8.79e-05 (stop 7.032e-05, target 0.00012306) - control: frozen v3 rules
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-26 04:36 UTC control: OPENED ZECARD long at 0.0001679 (stop 0.00013432, target 0.00023506) - control: frozen v3 rules
 
