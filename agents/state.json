@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -130358.45359844711,
+   "cash": -130346.99103027656,
    "open": [
-    {
-     "id": 5920,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Buckazoids",
-     "mint": "BQQzEvYT4knThhkSPBvSKBLg1LEczisWLhx5ydJipump",
-     "side": 1,
-     "opened": 1798308636.9334688,
-     "entry": 0.0002017,
-     "stop": 0.00016136000000000001,
-     "target": 0.00028238,
-     "size": 991571.641051066,
-     "deadline": 1798315836.9334693,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5926,
      "desk": "control",
@@ -74,25 +59,20 @@
  "runs": 218,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:FYXEJgKPg1FByQ6nkbsbfL9ePgZWqzkfeRjguFzBHQbZ": 1798315386.2523873,
-  "seen:Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump": 1798315386.2523873,
-  "seen:H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump": 1798315386.2523873,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798315386.2523873,
-  "seen:8jaMX83X8LXqgbaFpbjWAGPuEsoHSCryKtoRqLmSqFpv": 1798315568.4953785,
-  "seen:3BnTCKZrVReae2FzcPN14VKWtQrMRvjZzfuMvdBzpump": 1798315568.4953785,
-  "seen:3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798315568.4953785,
-  "seen:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798315753.4257565,
-  "seen:Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump": 1798315753.4257565,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798315753.4257565,
-  "seen:9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": 1798315753.4257565,
-  "seen:5kwuedgsAn3unbFv95Gg6sitjydpP17iMVATCUTQpump": 1798315753.4257565,
-  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798315753.4257565,
-  "control:9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": 1798315753.609022,
   "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798315936.5021603,
   "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798315936.5021603,
   "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798316118.73121,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798316118.73121,
-  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1798316118.73121
+  "seen:DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump": 1798316118.73121,
+  "seen:EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump": 1798316300.2864842,
+  "seen:Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump": 1798316300.2864842,
+  "seen:56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump": 1798316484.5777245,
+  "seen:3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798316484.5777245,
+  "seen:Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump": 1798316672.8267643,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798316672.8267643,
+  "seen:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798316672.8267643,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798316672.8267643,
+  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798316672.8267643
  },
  "talks": {
   "2026-10-21": 109
@@ -133,15 +113,15 @@
  ],
  "last_review": 1798261896.7821438,
  "news": {
-  "t": 1798314668.5148363,
+  "t": 1798315584.5974076,
   "crypto": [
    "US crypto regulation: The year in review and what\u2019s at stake in 2027 (2h ago)",
    "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (8h ago)",
    "Lido operator Launchnodes to exit Ethereum validators following security breach (22h ago)",
    "Bitcoin went mainstream, but can it stay revolutionary? (26h ago)",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (28h ago)",
-   "Here\u2019s what happened in crypto today (30h ago)",
-   "Coinbase confirms exploit on Christmas, says user funds safe (30h ago)",
+   "Here\u2019s what happened in crypto today (31h ago)",
+   "Coinbase confirms exploit on Christmas, says user funds safe (31h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (34h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (35h ago)",
    "6 of the biggest crypto security questions this year (42h ago)"
