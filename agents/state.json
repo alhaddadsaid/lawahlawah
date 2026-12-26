@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -130179.57451736738,
+   "cash": -130238.4059936905,
    "open": [
     {
      "id": 5902,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 5909,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Happyfeet",
-     "mint": "DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump",
-     "side": 1,
-     "opened": 1798302373.2915123,
-     "entry": 7.18e-05,
-     "stop": 5.744e-05,
-     "target": 0.00010051999999999999,
-     "size": 2785515.3203342617,
-     "deadline": 1798309573.2915125,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 5910,
      "desk": "control",
      "market": "meme",
@@ -81,32 +66,50 @@
      "size": 2093144.9502878073,
      "deadline": 1798309758.4025393,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5911,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Happyfeet",
+     "mint": "DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump",
+     "side": 1,
+     "opened": 1798304061.5480516,
+     "entry": 5.667e-05,
+     "stop": 4.5336e-05,
+     "target": 7.933799999999999e-05,
+     "size": 3529204.164460914,
+     "deadline": 1798311261.548052,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5911,
+ "next_id": 5912,
  "runs": 218,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:46425TvwWjCdWrnvPRNwFJUnehE19GKu6BS8i4dTS7vq": 1798303824.972826,
-  "seen:8bHRPhMpciDudYhbQ8q1p6LM73FNuhf7A8Cx5b2cpump": 1798304007.7612631,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798304007.7612631,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798304007.7612631,
-  "seen:EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": 1798304007.7612631,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798304007.7612631,
-  "seen:FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": 1798304007.7612631,
-  "seen:FYXEJgKPg1FByQ6nkbsbfL9ePgZWqzkfeRjguFzBHQbZ": 1798304233.2379634,
-  "seen:DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump": 1798304233.2379634,
-  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798304233.2379634,
-  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798304233.2379634,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798304233.2379634,
   "seen:9FLhYmBcX2oGLZ1HnHqWAhPH6DPV3SsWQKDTBBf7pump": 1798304415.609729,
   "seen:63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": 1798304415.609729,
   "seen:4CNTJBHypp8ojJknLXmQawYNWptDkmFgNVi7S2GjFRF6": 1798304598.2216017,
   "seen:EKwWFQ4CH5rBSRPLtryJgCpxdGtSMghK4XqTRR8Kpump": 1798304598.2216017,
   "seen:3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798304598.2216017,
-  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798304598.2216017
+  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798304598.2216017,
+  "seen:8Diib73abgkCifkcBAoDdPQKGkPuFXm1dtfhHze5d9Bu": 1798304779.0817902,
+  "seen:catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq": 1798304961.4728434,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798304961.4728434,
+  "seen:8bHRPhMpciDudYhbQ8q1p6LM73FNuhf7A8Cx5b2cpump": 1798304961.4728434,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798304961.4728434,
+  "seen:EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": 1798304961.4728434,
+  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798304961.4728434,
+  "control:DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump": 1798304961.548055,
+  "seen:FYXEJgKPg1FByQ6nkbsbfL9ePgZWqzkfeRjguFzBHQbZ": 1798305144.3329036,
+  "seen:8oE1gKmjuroYdxmxjuQso8j4JSV2ZqjhB9mfcoWi8Du9": 1798305144.3329036,
+  "seen:EdiJgWjGvRpwstGg64uPJCivXTs89WVYW2nLDNiXpump": 1798305144.3329036,
+  "seen:FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": 1798305144.3329036,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798305144.3329036,
+  "seen:DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump": 1798305144.3329036,
+  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798305144.3329036
  },
  "talks": {
   "2026-10-21": 109
