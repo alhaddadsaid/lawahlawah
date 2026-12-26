@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-26 06:06 UTC. Runs so far: 216. Model: claude-haiku-5-5.
+Updated 2026-12-26 06:15 UTC. Runs so far: 216. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: Scanny long at 9.576e-05, stop 7.6608e-05, target 0.000134064, opened 2026-12-26 05:20 UTC
 - control: three long at 0.0007183, stop 0.00057464, target 0.00100562, opened 2026-12-26 05:32 UTC
 - control: ZECT long at 0.000112, stop 8.96e-05, target 0.0001568, opened 2026-12-26 05:51 UTC
+- control: PEPE++ long at 5.888e-05, stop 4.7104e-05, target 8.2432e-05, opened 2026-12-26 06:09 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Scanny REJECTED by guardrails: Scanny already open
+- control: order JOB REJECTED by guardrails: desk already has the maximum open positions
 
