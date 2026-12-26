@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-26 05:17 UTC. Runs so far: 216. Model: claude-haiku-5-5.
+Updated 2026-12-26 05:26 UTC. Runs so far: 216. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5699 | 31 | -139021.63 | -193908.25 |
+| control | meme | 5701 | 31 | -139077.53 | -193983.23 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5829 | 31 | -139800.84 | -195319.57 |
+| control | all | 5831 | 31 | -139856.74 | -195394.55 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: JOB long at 0.0003347, stop 0.00026776, target 0.00046858, opened 2026-12-26 03:20 UTC
 - control: POLYBEAR long at 0.0002562, stop 0.00020496, target 0.00035868, opened 2026-12-26 04:57 UTC
-- control: JAMES long at 5.581e-05, stop 4.4648e-05, target 7.8134e-05, opened 2026-12-26 05:06 UTC
 - control: NWB long at 7.203e-05, stop 5.7624e-05, target 0.000100842, opened 2026-12-26 05:17 UTC
+- control: Scanny long at 9.576e-05, stop 7.6608e-05, target 0.000134064, opened 2026-12-26 05:20 UTC
+- control: PEPE++ long at 5.039e-05, stop 4.0312e-05, target 7.0546e-05, opened 2026-12-26 05:26 UTC
 
 ## Team
 
@@ -33,6 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- 2026-12-26 05:17 UTC control: OPENED NWB long at 7.203e-05 (stop 5.7624e-05, target 0.000100842) - control: frozen v3 rules
+- 2026-12-26 05:26 UTC control: OPENED PEPE++ long at 5.039e-05 (stop 4.0312e-05, target 7.0546e-05) - control: frozen v3 rules
 
