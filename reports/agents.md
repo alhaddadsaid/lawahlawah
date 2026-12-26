@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-26 15:37 UTC. Runs so far: 217. Model: claude-haiku-5-5.
+Updated 2026-12-26 15:46 UTC. Runs so far: 217. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5750 | 31 | -139436.03 | -194835.12 |
+| control | meme | 5752 | 31 | -139428.34 | -194848.14 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5880 | 31 | -140215.24 | -196246.44 |
+| control | all | 5882 | 31 | -140207.55 | -196259.46 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,8 +20,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: JOB long at 0.0002342, stop 0.00018736, target 0.00032788, opened 2026-12-26 14:15 UTC
 - control: ZECT long at 6.775e-05, stop 5.42e-05, target 9.485e-05, opened 2026-12-26 14:21 UTC
 - control: WLCCC long at 9.074e-05, stop 7.2592e-05, target 0.000127036, opened 2026-12-26 15:13 UTC
-- control: Pyon long at 0.0001006, stop 8.048e-05, target 0.00014084, opened 2026-12-26 15:16 UTC
 - control: FlyTrader long at 0.0001195, stop 9.56e-05, target 0.0001673, opened 2026-12-26 15:19 UTC
+- control: GOAT long at 0.0001235, stop 9.88e-05, target 0.0001729, opened 2026-12-26 15:46 UTC
 
 ## Team
 
@@ -34,6 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- control: order GOAT REJECTED by guardrails: desk already has the maximum open positions
+- 2026-12-26 15:46 UTC control: OPENED GOAT long at 0.0001235 (stop 9.88e-05, target 0.0001729) - control: frozen v3 rules
 
