@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-26 17:18 UTC. Runs so far: 218. Model: claude-haiku-5-5.
+Updated 2026-12-26 17:28 UTC. Runs so far: 218. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5759 | 31 | -139575.14 | -195062.98 |
+| control | meme | 5760 | 31 | -139624.15 | -195120.99 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5889 | 31 | -140354.35 | -196474.3 |
+| control | all | 5890 | 31 | -140403.36 | -196532.31 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: JOB long at 0.000245, stop 0.000196, target 0.000343, opened 2026-12-26 16:23 UTC
 - control: FlyTrader long at 9.555e-05, stop 7.644e-05, target 0.00013377, opened 2026-12-26 16:29 UTC
 - control: Scanny long at 0.0001218, stop 9.744e-05, target 0.00017052, opened 2026-12-26 17:00 UTC
-- control: DEX long at 7.323e-05, stop 5.8584e-05, target 0.000102522, opened 2026-12-26 17:15 UTC
 
 ## Team
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order JOB REJECTED by guardrails: desk already has the maximum open positions
+- control: CLOSED DEX (stop) P&L $-49.01 normal, $-58.01 pessimistic
 
