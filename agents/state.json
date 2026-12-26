@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -128385.53881202807,
+   "cash": -128474.84484469122,
    "open": [
-    {
-     "id": 5804,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "three",
-     "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-     "side": 1,
-     "opened": 1798235734.7331035,
-     "entry": 0.0007747,
-     "stop": 0.00061976,
-     "target": 0.00108458,
-     "size": 258164.45075513102,
-     "deadline": 1798242934.733104,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5807,
      "desk": "control",
@@ -66,31 +51,47 @@
      "size": 2101281.781886951,
      "deadline": 1798249086.8155591,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5814,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "JOB",
+     "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+     "side": 1,
+     "opened": 1798243346.4293745,
+     "entry": 0.0004665,
+     "stop": 0.0003732,
+     "target": 0.0006531,
+     "size": 428724.54448017146,
+     "deadline": 1798250546.4293747,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5812,
+ "next_id": 5815,
  "runs": 215,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7U9sWJGcbPCUoWjPoKDq6WMMmcsAhzB5hZq5S6Aypump": 1798242786.6262758,
-  "seen:4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": 1798242786.6262758,
-  "control:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": 1798242786.8155625,
-  "seen:j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump": 1798242968.7946544,
-  "seen:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798242968.7946544,
-  "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798242968.7946544,
-  "seen:BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": 1798243152.7058406,
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798243152.7058406,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798243152.7058406,
-  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798243152.7058406,
-  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798243152.7058406,
-  "seen:9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump": 1798243152.7058406,
-  "seen:6vUvKcTALixqaDBMdcNquJjrHuqG2nV48FQ7hgPvpump": 1798243335.0362093,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798243335.0362093,
-  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798243335.0362093,
   "seen:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": 1798243516.937908,
-  "seen:MzUxrgP4k6huTD415pA9bKzBA8BvCgyu15TfbEnpump": 1798243516.937908
+  "seen:MzUxrgP4k6huTD415pA9bKzBA8BvCgyu15TfbEnpump": 1798243516.937908,
+  "seen:8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": 1798243700.5787628,
+  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798243700.5787628,
+  "control:BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": 1798243700.6335661,
+  "seen:j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump": 1798243882.708042,
+  "seen:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798243882.708042,
+  "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798243882.708042,
+  "control:9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump": 1798243882.7625275,
+  "seen:9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump": 1798244064.8219755,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798244064.8219755,
+  "seen:5UnSyrNRGQg7pPXTC3vEFDirRK63uozayLyPqbHzpump": 1798244064.8219755,
+  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798244064.8219755,
+  "seen:BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": 1798244064.8219755,
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798244064.8219755,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798244246.3616467,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798244246.3616467,
+  "control:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798244246.4293783
  },
  "talks": {
   "2026-10-21": 109
@@ -131,7 +132,7 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798242252.7280571,
+  "t": 1798243164.844372,
   "crypto": [
    "Lido operator Launchnodes to exit Ethereum validators following security breach (2h ago)",
    "Bitcoin went mainstream, but can it stay revolutionary? (6h ago)",
@@ -175,5 +176,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798241886.6479957
+ "last_macro_macro": 1798243164.8438985
 }
