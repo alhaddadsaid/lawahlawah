@@ -32,6 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- control: order JOB REJECTED by guardrails: JOB already open
+## Run ended 2026-12-26 22:23 UTC
 
