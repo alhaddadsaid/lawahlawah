@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -130403.26061657038,
+   "cash": -130509.71918011137,
    "open": [
-    {
-     "id": 5906,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "GOAT",
-     "mint": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
-     "side": 1,
-     "opened": 1798300003.250634,
-     "entry": 0.0001235,
-     "stop": 9.880000000000002e-05,
-     "target": 0.00017289999999999997,
-     "size": 1619433.198380567,
-     "deadline": 1798307203.2506342,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5908,
      "desk": "control",
@@ -66,32 +51,47 @@
      "size": 1642036.1247947454,
      "deadline": 1798311628.8134143,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5914,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "$1",
+     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
+     "side": 1,
+     "opened": 1798306257.3804715,
+     "entry": 0.000931,
+     "stop": 0.0007448,
+     "target": 0.0013034,
+     "size": 214822.77121374867,
+     "deadline": 1798313457.3804717,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5914,
+ "next_id": 5916,
  "runs": 218,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:2iQeTpQt7AR72agxaZYcdKuxHs8D86aF6umyonUZPuuC": 1798306240.1540127,
-  "seen:FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump": 1798306240.1540127,
-  "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798306240.1540127,
-  "control:EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": 1798306240.2288868,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798306422.5191252,
-  "seen:3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798306422.5191252,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798306422.5191252,
-  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798306422.5191252,
-  "seen:FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump": 1798306607.776014,
-  "seen:DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump": 1798306607.776014,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798306607.776014,
   "seen:8bHRPhMpciDudYhbQ8q1p6LM73FNuhf7A8Cx5b2cpump": 1798306790.403667,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798306790.403667,
   "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798306790.403667,
   "seen:FYXEJgKPg1FByQ6nkbsbfL9ePgZWqzkfeRjguFzBHQbZ": 1798306973.055454,
   "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798306973.055454,
   "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798306973.055454,
-  "seen:EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": 1798306973.055454
+  "seen:EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": 1798306973.055454,
+  "seen:HKM7oPjuUUN9QNk9qWj9h5WcVGeEthtjyboL6rek4gxi": 1798307157.292732,
+  "seen:Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump": 1798307157.292732,
+  "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798307157.292732,
+  "control:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798307157.3804746,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798307335.7141528,
+  "seen:3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798307335.7141528,
+  "control:EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": 1798307336.2594593,
+  "seen:9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump": 1798307523.565013,
+  "seen:FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump": 1798307523.565013,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798307523.565013,
+  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798307523.565013
  },
  "talks": {
   "2026-10-21": 109
@@ -132,18 +132,18 @@
  ],
  "last_review": 1798261896.7821438,
  "news": {
-  "t": 1798305522.5385563,
+  "t": 1798306435.7334936,
   "crypto": [
-   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (5h ago)",
-   "Lido operator Launchnodes to exit Ethereum validators following security breach (19h ago)",
-   "Bitcoin went mainstream, but can it stay revolutionary? (23h ago)",
+   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (6h ago)",
+   "Lido operator Launchnodes to exit Ethereum validators following security breach (20h ago)",
+   "Bitcoin went mainstream, but can it stay revolutionary? (24h ago)",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (25h ago)",
    "Here\u2019s what happened in crypto today (28h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (28h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (32h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (33h ago)",
-   "6 of the biggest crypto security questions this year (39h ago)",
-   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (47h ago)"
+   "6 of the biggest crypto security questions this year (40h ago)",
+   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (48h ago)"
   ],
   "macro": [],
   "calendar": []
