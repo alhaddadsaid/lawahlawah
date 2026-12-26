@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -129730.95550409575,
+   "cash": -129656.28406663465,
    "open": [
-    {
-     "id": 5877,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "FlyTrader",
-     "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
-     "side": 1,
-     "opened": 1798284985.7842417,
-     "entry": 0.0001197,
-     "stop": 9.575999999999999e-05,
-     "target": 0.00016758,
-     "size": 1670843.776106934,
-     "deadline": 1798292185.784242,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5879,
      "desk": "control",
@@ -51,36 +36,6 @@
      "size": 581902.8222286878,
      "deadline": 1798293099.636718,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5883,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "unpaid",
-     "mint": "JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump",
-     "side": 1,
-     "opened": 1798288106.3439524,
-     "entry": 5.358e-05,
-     "stop": 4.2864e-05,
-     "target": 7.5012e-05,
-     "size": 3732736.095558044,
-     "deadline": 1798295306.3439527,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5884,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "zMeme",
-     "mint": "Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump",
-     "side": 1,
-     "opened": 1798288289.4082115,
-     "entry": 0.0001607,
-     "stop": 0.00012855999999999998,
-     "target": 0.00022497999999999998,
-     "size": 1244555.0715619165,
-     "deadline": 1798295489.4082115,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,26 +44,23 @@
  "runs": 217,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:FYXEJgKPg1FByQ6nkbsbfL9ePgZWqzkfeRjguFzBHQbZ": 1798288637.9179778,
-  "seen:JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump": 1798288637.9179778,
-  "seen:3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump": 1798288637.9179778,
-  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798288637.9179778,
-  "seen:6sFhi2Q5t2ZWbeccdJ897xTZnrv7Sgzr8bNH526F2KGH": 1798288822.695864,
-  "seen:EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": 1798288822.695864,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798288822.695864,
-  "seen:3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798289005.829927,
-  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798289005.829927,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798289005.829927,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798289005.829927,
-  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798289005.829927,
-  "control:JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump": 1798289006.3440003,
   "seen:Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump": 1798289189.3443553,
   "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1798289189.3443553,
   "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798289189.3443553,
   "control:Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump": 1798289189.4082148,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798289372.3568277,
   "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798289372.3568277,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798289372.3568277
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798289372.3568277,
+  "seen:FYXEJgKPg1FByQ6nkbsbfL9ePgZWqzkfeRjguFzBHQbZ": 1798289546.5728374,
+  "seen:JBfA7XS64uQ2dxY2MqMCCFSgsyoAnwBtPkFnSZ8Bpump": 1798289546.5728374,
+  "seen:5NPRPe1mKmwNwAur2jPDkXsSTwpZmVb3EmEVjYfLP9Bz": 1798289730.7438688,
+  "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798289730.7438688,
+  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798289917.444999,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798289917.444999,
+  "seen:3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": 1798289917.444999,
+  "seen:Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": 1798289917.444999,
+  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798289917.444999,
+  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798289917.444999
  },
  "talks": {
   "2026-10-21": 109
@@ -149,18 +101,18 @@
  ],
  "last_review": 1798261896.7821438,
  "news": {
-  "t": 1798288105.8539748,
+  "t": 1798289017.4694157,
   "crypto": [
-   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (0h ago)",
+   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (1h ago)",
    "Lido operator Launchnodes to exit Ethereum validators following security breach (15h ago)",
-   "Bitcoin went mainstream, but can it stay revolutionary? (18h ago)",
-   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (20h ago)",
+   "Bitcoin went mainstream, but can it stay revolutionary? (19h ago)",
+   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (21h ago)",
    "Here\u2019s what happened in crypto today (23h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (23h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (27h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (28h ago)",
    "6 of the biggest crypto security questions this year (35h ago)",
-   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (42h ago)"
+   "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (43h ago)"
   ],
   "macro": [],
   "calendar": []
