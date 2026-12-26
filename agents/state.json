@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -128474.84484469122,
+   "cash": -128495.14972274,
    "open": [
-    {
-     "id": 5807,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "KM",
-     "mint": "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42",
-     "side": 1,
-     "opened": 1798237732.811533,
-     "entry": 0.0003936,
-     "stop": 0.00031488,
-     "target": 0.00055104,
-     "size": 508130.08130081295,
-     "deadline": 1798244932.8115332,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5808,
      "desk": "control",
@@ -81,29 +66,49 @@
      "size": 2176989.2239033417,
      "deadline": 1798250912.1422768,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5816,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "STUPIDINU",
+     "mint": "9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump",
+     "side": 1,
+     "opened": 1798245170.1495824,
+     "entry": 8.855e-05,
+     "stop": 7.084e-05,
+     "target": 0.00012397,
+     "size": 2258610.9542631283,
+     "deadline": 1798252370.1495826,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5816,
+ "next_id": 5817,
  "runs": 215,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "control:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798244612.1422808,
-  "seen:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798244794.264722,
-  "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798244794.264722,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798244977.54311,
-  "seen:9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump": 1798244977.54311,
-  "seen:BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": 1798244977.54311,
-  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798244977.54311,
-  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798244977.54311,
-  "seen:HsEt8xFtr95HQqJCDhAPFyKF4BoWWMptdBZdjzN1pump": 1798245159.700993,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798245159.700993,
-  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798245159.700993,
   "seen:DvDVFpBbkwJPaoMcjAgsMD9ZdzJ7yzmpGXKrmDHKpump": 1798245341.6835122,
   "seen:tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": 1798245341.6835122,
   "seen:5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": 1798245341.6835122,
-  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798245341.6835122
+  "seen:FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": 1798245341.6835122,
+  "seen:G8GPqV87VZBTTSueNFujM9BKcHUPr1zPJbjpTuUhpump": 1798245525.576244,
+  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798245525.576244,
+  "seen:BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": 1798245707.4315681,
+  "seen:MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u": 1798245707.4315681,
+  "seen:J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump": 1798245707.4315681,
+  "seen:49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": 1798245707.4315681,
+  "seen:5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump": 1798245889.2516968,
+  "seen:9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump": 1798245889.2516968,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798245889.2516968,
+  "seen:8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": 1798245889.2516968,
+  "seen:699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": 1798245889.2516968,
+  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798246070.0943367,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798246070.0943367,
+  "seen:4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": 1798246070.0943367,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798246070.0943367,
+  "control:9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump": 1798246070.1495857
  },
  "talks": {
   "2026-10-21": 109
@@ -144,16 +149,16 @@
  ],
  "last_review": 1798175437.7188482,
  "news": {
-  "t": 1798244077.5658543,
+  "t": 1798244989.2745376,
   "crypto": [
-   "Lido operator Launchnodes to exit Ethereum validators following security breach (2h ago)",
+   "Lido operator Launchnodes to exit Ethereum validators following security breach (3h ago)",
    "Bitcoin went mainstream, but can it stay revolutionary? (6h ago)",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (8h ago)",
    "Here\u2019s what happened in crypto today (11h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (11h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (15h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (16h ago)",
-   "6 of the biggest crypto security questions this year (22h ago)",
+   "6 of the biggest crypto security questions this year (23h ago)",
    "AI advances put banks\u2019 quantum security plans on a 2027 fast track: Danny Ryan (30h ago)",
    "Butter Network urges users to revoke token approvals as exploit losses top $3 million (31h ago)"
   ],
