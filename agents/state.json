@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -130874.25352802497,
+   "cash": -130912.14096685042,
    "open": [
-    {
-     "id": 5997,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "JOB",
-     "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-     "side": 1,
-     "opened": 1798375896.6503546,
-     "entry": 0.0001839,
-     "stop": 0.00014712,
-     "target": 0.00025746,
-     "size": 1087547.580206634,
-     "deadline": 1798383096.6503549,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5998,
      "desk": "control",
@@ -36,29 +21,43 @@
      "size": 140350.87719298244,
      "deadline": 1798385283.485012,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6000,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "JOB",
+     "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+     "side": 1,
+     "opened": 1798383559.592085,
+     "entry": 0.0001583,
+     "stop": 0.00012664,
+     "target": 0.00022161999999999998,
+     "size": 1263423.8787113077,
+     "deadline": 1798390759.592085,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6000,
+ "next_id": 6001,
  "runs": 221,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798382999.8653696,
-  "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798382999.8653696,
-  "seen:BxTE4rUXAZa57ku6Kid4MYAh1YpgSyRZGoTiQsEsuasf": 1798383189.557022,
-  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798383189.557022,
-  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798383189.557022,
-  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798383189.557022,
-  "seen:vs1fPZghY8Kc3f1mmcTpL4Xori5XYRtFcUWFD2KfNDV": 1798383370.7833936,
-  "seen:3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump": 1798383370.7833936,
-  "seen:BmCQNYLzEchs5KEdeT7eEe3gYEqoBAx3N5LmGvGYpump": 1798383370.7833936,
-  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798383545.053762,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798383545.053762,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798383545.053762,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798383545.053762,
   "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798383727.6016815,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798383727.6016815
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798383727.6016815,
+  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798383911.4188693,
+  "seen:FRyWnX6mnjhLktRdbrsqfDVohQ6NhwC3iz8xm2hrpump": 1798383911.4188693,
+  "seen:3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump": 1798384277.3386762,
+  "seen:FVyzwoFdr5fLHnE4ZiWFAi2SxcTj6FLNjEcpGSYe8cGD": 1798384277.3386762,
+  "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798384277.3386762,
+  "seen:64ckcDFuB8jtJP8TuttJempNfscGY5x9UsHuQkoT2FT8": 1798384459.5310798,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798384459.5310798,
+  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798384459.5310798,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798384459.5310798,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798384459.5310798,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798384459.5310798,
+  "control:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798384459.592088
  },
  "talks": {
   "2026-10-21": 109
@@ -99,7 +98,7 @@
  ],
  "last_review": 1798348431.5354314,
  "news": {
-  "t": 1798382470.8061218,
+  "t": 1798383377.37075,
   "crypto": [
    "The West is building walls. Build your plan B first (1h ago)",
    "Bitcoin\u2019s government adoption came with a hefty price tag in 2026 (3h ago)",
