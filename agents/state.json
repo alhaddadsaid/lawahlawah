@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -130676.84016029311,
+   "cash": -130784.65295132436,
    "open": [
-    {
-     "id": 5990,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "$1",
-     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-     "side": 1,
-     "opened": 1798368417.9537528,
-     "entry": 0.00157,
-     "stop": 0.0012560000000000002,
-     "target": 0.0021980000000000003,
-     "size": 127388.53503184713,
-     "deadline": 1798375617.953753,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5991,
      "desk": "control",
@@ -66,21 +51,6 @@
      "size": 1725625.539257981,
      "deadline": 1798380359.7109854,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5996,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "BridgePad",
-     "mint": "6oC6iDrZ5E1q2VepEtfTCAuPWmSqjuUEZZJ1rqhNpump",
-     "side": 1,
-     "opened": 1798373518.6870112,
-     "entry": 6.128e-05,
-     "stop": 4.9024000000000004e-05,
-     "target": 8.579199999999998e-05,
-     "size": 3263707.571801567,
-     "deadline": 1798380718.6870112,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,15 +59,17 @@
  "runs": 221,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:F2Fhg2j21syVKM3ZpGE4vB5FNjHGrghPzqBCHcAyqyyZ": 1798375337.461278,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798375337.461278,
-  "seen:6oC6iDrZ5E1q2VepEtfTCAuPWmSqjuUEZZJ1rqhNpump": 1798375519.5655332,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798375519.5655332,
-  "seen:AXQBgRBPrbjpS2XMe6eWypByfLrgA2hXS2VrNs4oDr8t": 1798375519.5655332,
   "seen:QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump": 1798375700.60613,
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798375700.60613,
   "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798375700.60613,
-  "seen:4oK4We66cL9mXipabnqZXoQqAmTh8KRWM1vdLUs3Xmo9": 1798375882.7523487
+  "seen:4oK4We66cL9mXipabnqZXoQqAmTh8KRWM1vdLUs3Xmo9": 1798375882.7523487,
+  "seen:F2Fhg2j21syVKM3ZpGE4vB5FNjHGrghPzqBCHcAyqyyZ": 1798376249.0523777,
+  "seen:H7Y6D3BvSyqbqySruoD7PR5tifoJPggyoNavHKdSjKUT": 1798376249.0523777,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798376249.0523777,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798376249.0523777,
+  "seen:SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump": 1798376431.4641957,
+  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798376431.4641957,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798376431.4641957
  },
  "talks": {
   "2026-10-21": 109
@@ -138,14 +110,14 @@
  ],
  "last_review": 1798348431.5354314,
  "news": {
-  "t": 1798374251.111291,
+  "t": 1798375164.9947689,
   "crypto": [
-   "Bitcoin\u2019s government adoption came with a hefty price tag in 2026 (0h ago)",
-   "US crypto regulation: The year in review and what\u2019s at stake in 2027 (18h ago)",
-   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (24h ago)",
+   "Bitcoin\u2019s government adoption came with a hefty price tag in 2026 (1h ago)",
+   "US crypto regulation: The year in review and what\u2019s at stake in 2027 (19h ago)",
+   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (25h ago)",
    "Lido operator Launchnodes to exit Ethereum validators following security breach (39h ago)",
-   "Bitcoin went mainstream, but can it stay revolutionary? (42h ago)",
-   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (44h ago)",
+   "Bitcoin went mainstream, but can it stay revolutionary? (43h ago)",
+   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (45h ago)",
    "Here\u2019s what happened in crypto today (47h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (47h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (51h ago)",
