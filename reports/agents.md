@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-27 16:29 UTC. Runs so far: 222. Model: claude-haiku-5-5.
+Updated 2026-12-27 16:38 UTC. Runs so far: 222. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5856 | 31 | -140518.04 | -196976.53 |
+| control | meme | 5857 | 31 | -140573.93 | -197041.25 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5986 | 31 | -141297.25 | -198387.85 |
+| control | all | 5987 | 31 | -141353.14 | -198452.57 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,6 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: JOB long at 0.0001583, stop 0.00012664, target 0.00022162, opened 2026-12-27 14:59 UTC
 - control: $1 long at 0.001208, stop 0.0009664, target 0.0016912, opened 2026-12-27 15:26 UTC
 - control: Pyon long at 8.787e-05, stop 7.0296e-05, target 0.000123018, opened 2026-12-27 16:01 UTC
+- control: SI long at 8.511e-05, stop 6.8088e-05, target 0.000119154, opened 2026-12-27 16:38 UTC
 
 ## Team
 
@@ -32,6 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- control: order $1 REJECTED by guardrails: $1 already open
+- 2026-12-27 16:38 UTC control: OPENED SI long at 8.511e-05 (stop 6.8088e-05, target 0.000119154) - control: frozen v3 rules
 
