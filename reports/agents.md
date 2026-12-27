@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-27 19:01 UTC. Runs so far: 222. Model: claude-haiku-5-5.
+Updated 2026-12-27 19:11 UTC. Runs so far: 222. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5879 | 31 | -140591.91 | -197284.42 |
+| control | meme | 5881 | 31 | -140585.5 | -197298.69 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 6009 | 31 | -141371.12 | -198695.74 |
+| control | all | 6011 | 31 | -141364.71 | -198710.01 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: JOB long at 0.0001551, stop 0.00012408, target 0.00021714, opened 2026-12-27 18:10 UTC
 - control: $1 long at 0.001265, stop 0.001012, target 0.001771, opened 2026-12-27 18:13 UTC
-- control: minecat long at 0.0001081, stop 8.648e-05, target 0.00015134, opened 2026-12-27 18:55 UTC
+- control: clark long at 7.313e-05, stop 5.8504e-05, target 0.000102382, opened 2026-12-27 19:07 UTC
+- control: minecat long at 7.452e-05, stop 5.9616e-05, target 0.000104328, opened 2026-12-27 19:11 UTC
 
 ## Team
 
@@ -32,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order $1 REJECTED by guardrails: $1 already open
+- control: CLOSED PERC (target) P&L $68.0 normal, $56.0 pessimistic
 
