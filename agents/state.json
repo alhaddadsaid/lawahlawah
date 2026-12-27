@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -131360.55779868425,
+   "cash": -131417.4867870111,
    "open": [
     {
      "id": 6012,
@@ -53,46 +53,60 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6026,
+     "id": 6028,
      "desk": "control",
      "market": "meme",
-     "symbol": "Inufinite",
-     "mint": "CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump",
+     "symbol": "minecat",
+     "mint": "CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4",
      "side": 1,
-     "opened": 1798395741.862058,
-     "entry": 0.0001028,
-     "stop": 8.224000000000001e-05,
-     "target": 0.00014392,
-     "size": 1945525.2918287937,
-     "deadline": 1798402941.8620582,
+     "opened": 1798396650.8437834,
+     "entry": 0.0001584,
+     "stop": 0.00012672,
+     "target": 0.00022176,
+     "size": 1262626.2626262626,
+     "deadline": 1798403850.8437836,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6029,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "clark",
+     "mint": "DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump",
+     "side": 1,
+     "opened": 1798396835.9596243,
+     "entry": 6.138e-05,
+     "stop": 4.9104e-05,
+     "target": 8.593199999999999e-05,
+     "size": 3258390.355164549,
+     "deadline": 1798404035.9596245,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6028,
+ "next_id": 6030,
  "runs": 222,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump": 1798396462.055818,
-  "seen:DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump": 1798396462.055818,
-  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798396462.055818,
-  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798396462.055818,
-  "control:CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4": 1798396462.1046247,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798396641.7753236,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798396641.7753236,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798396641.7753236,
-  "control:CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump": 1798396641.8620615,
-  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798396822.771349,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798396822.771349,
-  "control:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798396822.825969,
   "seen:7GYGmWcPNgNTaYi3puyu5V8QKAq16L8xZ3fK56bXpump": 1798397007.373755,
   "seen:CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4": 1798397007.373755,
   "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798397007.373755,
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798397007.373755,
   "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798397007.373755,
   "seen:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798397192.0415475,
-  "seen:FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5": 1798397192.0415475
+  "seen:FUQZ1EdEe3o651p71hkjK7Vsf9PWMbs6h71ATXH5hCT5": 1798397192.0415475,
+  "seen:DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump": 1798397369.1125703,
+  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798397369.1125703,
+  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798397369.1125703,
+  "seen:CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump": 1798397369.1125703,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798397550.6897047,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798397550.6897047,
+  "control:CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4": 1798397550.843787,
+  "seen:7jRxJkjCtXVrL1E8KzfbNnWfqkmogqY8m6KcNDDjJDLK": 1798397735.910902,
+  "seen:2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": 1798397735.910902,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798397735.910902,
+  "control:DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump": 1798397735.9596276
  },
  "talks": {
   "2026-10-21": 109
@@ -177,5 +191,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798395376.7209225
+ "last_macro_macro": 1798396650.716083
 }
