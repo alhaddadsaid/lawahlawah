@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -130457.24105579722,
+   "cash": -130470.68172628686,
    "open": [
-    {
-     "id": 5979,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "JOB",
-     "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-     "side": 1,
-     "opened": 1798353899.9143314,
-     "entry": 0.0002267,
-     "stop": 0.00018136000000000004,
-     "target": 0.00031738,
-     "size": 882223.2024702249,
-     "deadline": 1798361099.9143317,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5985,
      "desk": "control",
@@ -36,22 +21,55 @@
      "size": 3082614.0567200985,
      "deadline": 1798367475.8051035,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5986,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "JOB",
+     "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+     "side": 1,
+     "opened": 1798361186.1397874,
+     "entry": 0.0002242,
+     "stop": 0.00017936000000000002,
+     "target": 0.00031388,
+     "size": 892060.6601248885,
+     "deadline": 1798368386.1397877,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5987,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "https",
+     "mint": "7sGdNQSvUGpahh6qyXB3g5gsdK9FAzZM299KyCXspump",
+     "side": 1,
+     "opened": 1798361552.7144482,
+     "entry": 0.0001285,
+     "stop": 0.0001028,
+     "target": 0.0001799,
+     "size": 1556420.233463035,
+     "deadline": 1798368752.7144485,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5986,
+ "next_id": 5988,
  "runs": 220,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798360990.8683722,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798360990.8683722,
-  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798361175.7241488,
-  "control:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798361175.8051064,
-  "seen:4bpvnswV335rNRTWsLnD5NHoDbPy8R4VsVHsNF2XvRqX": 1798361356.7253723,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798361356.7253723,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798361356.7253723,
-  "seen:svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump": 1798361537.9742758
+  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798361900.2564778,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798362086.0666757,
+  "control:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798362086.1397908,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798362269.9449222,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798362269.9449222,
+  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798362269.9449222,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798362269.9449222,
+  "seen:svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump": 1798362452.5568166,
+  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798362452.5568166,
+  "seen:7sGdNQSvUGpahh6qyXB3g5gsdK9FAzZM299KyCXspump": 1798362452.5568166,
+  "control:7sGdNQSvUGpahh6qyXB3g5gsdK9FAzZM299KyCXspump": 1798362452.714452
  },
  "talks": {
   "2026-10-21": 109
@@ -92,13 +110,13 @@
  ],
  "last_review": 1798348431.5354314,
  "news": {
-  "t": 1798360456.7493868,
+  "t": 1798361369.9693265,
   "crypto": [
    "US crypto regulation: The year in review and what\u2019s at stake in 2027 (15h ago)",
    "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (21h ago)",
    "Lido operator Launchnodes to exit Ethereum validators following security breach (35h ago)",
    "Bitcoin went mainstream, but can it stay revolutionary? (39h ago)",
-   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (40h ago)",
+   "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (41h ago)",
    "Here\u2019s what happened in crypto today (43h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (43h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (47h ago)",
@@ -136,5 +154,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798359729.8096344
+ "last_macro_macro": 1798361000.2810907
 }
