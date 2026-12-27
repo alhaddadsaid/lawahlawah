@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-27 05:29 UTC. Runs so far: 220. Model: claude-haiku-5-5.
+Updated 2026-12-27 05:38 UTC. Runs so far: 220. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5820 | 31 | -139642.0 | -195753.74 |
+| control | meme | 5821 | 31 | -139574.0 | -195697.74 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 5950 | 31 | -140421.21 | -197165.06 |
+| control | all | 5951 | 31 | -140353.21 | -197109.06 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: $1 long at 0.001738, stop 0.0013904, target 0.0024332, opened 2026-12-27 04:09 UTC
-- control: CatCursor long at 8.474e-05, stop 6.7792e-05, target 0.000118636, opened 2026-12-27 04:12 UTC
 - control: DEX long at 7.45e-05, stop 5.96e-05, target 0.0001043, opened 2026-12-27 04:28 UTC
 - control: DEXDATA long at 0.0001571, stop 0.00012568, target 0.00021994, opened 2026-12-27 04:40 UTC
 - control: JOB long at 0.0002065, stop 0.0001652, target 0.0002891, opened 2026-12-27 04:43 UTC
+- control: FlyTrader long at 9.922e-05, stop 7.9376e-05, target 0.000138908, opened 2026-12-27 05:35 UTC
 
 ## Team
 

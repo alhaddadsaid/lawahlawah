@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -130421.07149678085,
+   "cash": -130353.07149678085,
    "open": [
     {
      "id": 5969,
@@ -20,21 +20,6 @@
      "target": 0.0024332,
      "size": 115074.79861910242,
      "deadline": 1798351794.6458051,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 5970,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CatCursor",
-     "mint": "8nvb91gRtQXC73HpwTGSJu74iiCGsHQacApUtsrHpump",
-     "side": 1,
-     "opened": 1798344776.274176,
-     "entry": 8.474e-05,
-     "stop": 6.779200000000002e-05,
-     "target": 0.00011863600000000001,
-     "size": 2360160.490913382,
-     "deadline": 1798351976.2741764,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -81,29 +66,44 @@
      "size": 968523.0024213075,
      "deadline": 1798353794.7879822,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5975,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "FlyTrader",
+     "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+     "side": 1,
+     "opened": 1798349717.7998965,
+     "entry": 9.922e-05,
+     "stop": 7.937600000000001e-05,
+     "target": 0.000138908,
+     "size": 2015722.6365652087,
+     "deadline": 1798356917.7998967,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5975,
+ "next_id": 5976,
  "runs": 220,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798349520.0747495,
-  "seen:7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": 1798349520.0747495,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798349520.0747495,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798349705.1241221,
-  "seen:2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": 1798349705.1241221,
-  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798349705.1241221,
-  "seen:vN6b17dMKjHmfGSbjYYDDkAu4Zwf7fCREKpRcRayFhB": 1798349886.4406416,
-  "seen:Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump": 1798349886.4406416,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1798349886.4406416,
-  "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798349886.4406416,
   "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798350069.8245108,
   "seen:CLreQTLuMmv9Ha5GBWzZ8t1b2UrnuS5Q6ieUw95RWif4": 1798350069.8245108,
   "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798350069.8245108,
   "seen:DyjmPpP3RLwpacg6urdySNPQ1KwTnUexwkdpwDz7pump": 1798350251.382216,
-  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798350251.382216
+  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798350251.382216,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798350435.1246195,
+  "seen:8nvb91gRtQXC73HpwTGSJu74iiCGsHQacApUtsrHpump": 1798350617.7018049,
+  "seen:EazPeRMzT4fTu5nN6doXHqY8G26ayeQmfGd8GrC7pump": 1798350617.7018049,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798350617.7018049,
+  "seen:EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": 1798350617.7018049,
+  "control:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798350617.7999005,
+  "seen:G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump": 1798350799.6764278,
+  "seen:Ain8W577D5hBv4Cx56vCf1UCrx8RS19kTrTzFxyfpump": 1798350799.6764278,
+  "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798350799.6764278,
+  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798350799.6764278
  },
  "talks": {
   "2026-10-21": 109
@@ -144,18 +144,18 @@
  ],
  "last_review": 1798348431.5354314,
  "news": {
-  "t": 1798348620.0984886,
+  "t": 1798349535.1499293,
   "crypto": [
-   "US crypto regulation: The year in review and what\u2019s at stake in 2027 (11h ago)",
-   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (17h ago)",
-   "Lido operator Launchnodes to exit Ethereum validators following security breach (31h ago)",
-   "Bitcoin went mainstream, but can it stay revolutionary? (35h ago)",
+   "US crypto regulation: The year in review and what\u2019s at stake in 2027 (12h ago)",
+   "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (18h ago)",
+   "Lido operator Launchnodes to exit Ethereum validators following security breach (32h ago)",
+   "Bitcoin went mainstream, but can it stay revolutionary? (36h ago)",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (37h ago)",
    "Here\u2019s what happened in crypto today (40h ago)",
    "Coinbase confirms exploit on Christmas, says user funds safe (40h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (44h ago)",
    "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows (45h ago)",
-   "6 of the biggest crypto security questions this year (51h ago)"
+   "6 of the biggest crypto security questions this year (52h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -188,5 +188,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798348252.887691
+ "last_macro_macro": 1798349535.1492193
 }
