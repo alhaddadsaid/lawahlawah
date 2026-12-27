@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -130527.22063245947,
+   "cash": -130507.46673582289,
    "open": [
-    {
-     "id": 5953,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "$1",
-     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-     "side": 1,
-     "opened": 1798329720.7764297,
-     "entry": 0.001219,
-     "stop": 0.0009752000000000001,
-     "target": 0.0017066,
-     "size": 164068.90894175554,
-     "deadline": 1798336920.7764297,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5960,
      "desk": "control",
@@ -51,35 +36,47 @@
      "size": 3809523.8095238092,
      "deadline": 1798341671.9984343,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5964,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "$1",
+     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
+     "side": 1,
+     "opened": 1798337198.5262809,
+     "entry": 0.001425,
+     "stop": 0.0011400000000000002,
+     "target": 0.001995,
+     "size": 140350.87719298244,
+     "deadline": 1798344398.526281,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5964,
+ "next_id": 5965,
  "runs": 219,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump": 1798336648.3119879,
-  "seen:EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby": 1798336648.3119879,
-  "seen:77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": 1798336648.3119879,
-  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798336648.3119879,
-  "control:EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby": 1798336648.763277,
-  "seen:Aoych1uALZt8WP7P1q34fBf37roYJvzBtiAXQqNkpump": 1798336829.6851273,
-  "seen:2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": 1798336829.6851273,
-  "seen:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798336829.6851273,
-  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798336829.6851273,
-  "seen:8nvb91gRtQXC73HpwTGSJu74iiCGsHQacApUtsrHpump": 1798337009.0737753,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798337009.0737753,
-  "seen:DY8k9yaR5bbW9RKArynBocMkRC8eHQScFd4Ru4o9pump": 1798337194.9192526,
-  "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1798337194.9192526,
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798337372.5944724,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798337372.5944724
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798337372.5944724,
+  "seen:77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": 1798337553.778104,
+  "seen:Aoych1uALZt8WP7P1q34fBf37roYJvzBtiAXQqNkpump": 1798337734.146159,
+  "seen:2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": 1798337734.146159,
+  "seen:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798337734.146159,
+  "seen:8nvb91gRtQXC73HpwTGSJu74iiCGsHQacApUtsrHpump": 1798337915.6824882,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798337915.6824882,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798337915.6824882,
+  "seen:7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": 1798337915.6824882,
+  "seen:EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby": 1798338098.4466052,
+  "control:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798338098.5262845
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499537,
+ "ctrl_macro_hour": 499538,
  "team": [
   {
    "name": "Lead",
@@ -114,7 +111,7 @@
  ],
  "last_review": 1798261896.7821438,
  "news": {
-  "t": 1798335748.333615,
+  "t": 1798336653.8009753,
   "crypto": [
    "US crypto regulation: The year in review and what\u2019s at stake in 2027 (8h ago)",
    "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (14h ago)",
@@ -158,5 +155,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798335377.9273212
+ "last_macro_macro": 1798336653.8000934
 }
