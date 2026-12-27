@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -130429.94943206878,
+   "cash": -130430.36732371095,
    "open": [
-    {
-     "id": 5948,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "JOB",
-     "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-     "side": 1,
-     "opened": 1798326246.0233648,
-     "entry": 0.0002381,
-     "stop": 0.00019047999999999998,
-     "target": 0.00033333999999999995,
-     "size": 839983.2003359933,
-     "deadline": 1798333446.023365,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5953,
      "desk": "control",
@@ -51,38 +36,54 @@
      "size": 3828483.9203675343,
      "deadline": 1798339117.0189092,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5959,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "FlyTrader",
+     "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump",
+     "side": 1,
+     "opened": 1798333010.9390109,
+     "entry": 6.286e-05,
+     "stop": 5.0288000000000004e-05,
+     "target": 8.8004e-05,
+     "size": 3181673.560292714,
+     "deadline": 1798340210.9390109,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5959,
+ "next_id": 5960,
  "runs": 219,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": 1798332997.8467803,
-  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798332997.8467803,
-  "seen:E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1798332997.8467803,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798332997.8467803,
-  "seen:2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": 1798333175.783857,
-  "seen:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798333175.783857,
-  "seen:G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump": 1798333175.783857,
-  "seen:63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": 1798333175.783857,
-  "seen:4ByVM6U613yrc7EANV6G3f3Qg7ZueatnGohWx3QsBEES": 1798333364.2981486,
-  "seen:AUg8kooSSj1KD9LExHh9Z3tyW2PzTpUXa1qHLWycJaz7": 1798333364.2981486,
-  "seen:89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump": 1798333364.2981486,
-  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798333364.2981486,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798333364.2981486,
-  "control:7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump": 1798333364.3553228,
   "seen:7SqL35iVZWKK2kKQBMAZXekUYTFG59Wjz9gvUcQpump": 1798333727.8830428,
   "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798333727.8830428,
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798333727.8830428,
-  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798333727.8830428
+  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798333727.8830428,
+  "seen:3Fo8rmhfHeqhd1DydEpb7rFzFzPmvezJyNNHJ95ypump": 1798333910.5006783,
+  "seen:77jmiNVuizhaZeCeUpgqBicmg1U7sWxg5jDpUDqipump": 1798333910.5006783,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798333910.5006783,
+  "seen:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798333910.5006783,
+  "seen:EbbzMssyRya4DK25vS7pGuSTg9VFVFhXVCNvErkoCgrP": 1798333910.5006783,
+  "control:8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump": 1798333910.9390137,
+  "seen:7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": 1798334091.5946796,
+  "seen:2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump": 1798334091.5946796,
+  "seen:G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump": 1798334091.5946796,
+  "seen:dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": 1798334091.5946796,
+  "seen:63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": 1798334091.5946796,
+  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798334270.6309001,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798334270.6309001,
+  "seen:FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump": 1798334456.769713,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1798334456.769713
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499536,
+ "ctrl_macro_hour": 499537,
  "team": [
   {
    "name": "Lead",
@@ -117,7 +118,7 @@
  ],
  "last_review": 1798261896.7821438,
  "news": {
-  "t": 1798332097.8692565,
+  "t": 1798333010.5223558,
   "crypto": [
    "US crypto regulation: The year in review and what\u2019s at stake in 2027 (7h ago)",
    "EU\u2019s MiCA crypto register shows cracks 2 years after rollout (13h ago)",
