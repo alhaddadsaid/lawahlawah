@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -130912.14096685042,
+   "cash": -130961.5514931662,
    "open": [
-    {
-     "id": 5998,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "$1",
-     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-     "side": 1,
-     "opened": 1798378083.4850118,
-     "entry": 0.001425,
-     "stop": 0.0011400000000000002,
-     "target": 0.001995,
-     "size": 140350.87719298244,
-     "deadline": 1798385283.485012,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6000,
      "desk": "control",
@@ -36,29 +21,41 @@
      "size": 1263423.8787113077,
      "deadline": 1798390759.592085,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6001,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Burt",
+     "mint": "3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump",
+     "side": 1,
+     "opened": 1798384643.5867422,
+     "entry": 8.122e-05,
+     "stop": 6.4976e-05,
+     "target": 0.00011370799999999999,
+     "size": 2462447.672986949,
+     "deadline": 1798391843.5867426,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6001,
+ "next_id": 6002,
  "runs": 221,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump": 1798384277.3386762,
-  "seen:FVyzwoFdr5fLHnE4ZiWFAi2SxcTj6FLNjEcpGSYe8cGD": 1798384277.3386762,
-  "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798384277.3386762,
-  "seen:64ckcDFuB8jtJP8TuttJempNfscGY5x9UsHuQkoT2FT8": 1798384459.5310798,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798384459.5310798,
-  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798384459.5310798,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798384459.5310798,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798384459.5310798,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798384459.5310798,
-  "control:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798384459.592088,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798384642.4100635,
   "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798384824.6064773,
   "seen:4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": 1798384824.6064773,
   "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798384824.6064773,
-  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798385003.7464597
+  "seen:FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": 1798385003.7464597,
+  "seen:3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump": 1798385185.490258,
+  "seen:75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump": 1798385185.490258,
+  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798385366.1902556,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798385366.1902556,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798385366.1902556,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798385366.1902556,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798385543.5325437,
+  "control:3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump": 1798385543.5867448
  },
  "talks": {
   "2026-10-21": 109
@@ -99,7 +96,7 @@
  ],
  "last_review": 1798348431.5354314,
  "news": {
-  "t": 1798383377.37075,
+  "t": 1798384285.5121284,
   "crypto": [
    "The West is building walls. Build your plan B first (1h ago)",
    "Bitcoin\u2019s government adoption came with a hefty price tag in 2026 (3h ago)",
@@ -108,8 +105,8 @@
    "Lido operator Launchnodes to exit Ethereum validators following security breach (41h ago)",
    "Bitcoin went mainstream, but can it stay revolutionary? (45h ago)",
    "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in (47h ago)",
-   "Here\u2019s what happened in crypto today (49h ago)",
-   "Coinbase confirms exploit on Christmas, says user funds safe (49h ago)",
+   "Here\u2019s what happened in crypto today (50h ago)",
+   "Coinbase confirms exploit on Christmas, says user funds safe (50h ago)",
    "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds (53h ago)"
   ],
   "macro": [],
