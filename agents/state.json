@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -130784.65295132436,
+   "cash": -130812.1302927141,
    "open": [
-    {
-     "id": 5991,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "JOB",
-     "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-     "side": 1,
-     "opened": 1798368599.1238132,
-     "entry": 0.0001986,
-     "stop": 0.00015888000000000002,
-     "target": 0.00027803999999999996,
-     "size": 1007049.3454179255,
-     "deadline": 1798375799.1238134,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 5993,
      "desk": "control",
@@ -51,25 +36,39 @@
      "size": 1725625.539257981,
      "deadline": 1798380359.7109854,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 5997,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "JOB",
+     "mint": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+     "side": 1,
+     "opened": 1798375896.6503546,
+     "entry": 0.0001839,
+     "stop": 0.00014712,
+     "target": 0.00025746,
+     "size": 1087547.580206634,
+     "deadline": 1798383096.6503549,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 5997,
+ "next_id": 5998,
  "runs": 221,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump": 1798375700.60613,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798375700.60613,
-  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798375700.60613,
-  "seen:4oK4We66cL9mXipabnqZXoQqAmTh8KRWM1vdLUs3Xmo9": 1798375882.7523487,
-  "seen:F2Fhg2j21syVKM3ZpGE4vB5FNjHGrghPzqBCHcAyqyyZ": 1798376249.0523777,
-  "seen:H7Y6D3BvSyqbqySruoD7PR5tifoJPggyoNavHKdSjKUT": 1798376249.0523777,
-  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798376249.0523777,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798376249.0523777,
   "seen:SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump": 1798376431.4641957,
   "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798376431.4641957,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798376431.4641957
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798376431.4641957,
+  "seen:7k2HyQbTzbMDnF1Gwcter2gq6U6GUUnF91FtZm8D9m6p": 1798376615.8091564,
+  "seen:QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump": 1798376615.8091564,
+  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798376615.8091564,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798376615.8091564,
+  "control:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798376796.650357,
+  "seen:3xzT3hnGvF92mcJKLSRJLVYoSacj6CuPCRFsrDB7XbAa": 1798376976.429853,
+  "seen:9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": 1798377162.5296464
  },
  "talks": {
   "2026-10-21": 109
@@ -110,7 +109,7 @@
  ],
  "last_review": 1798348431.5354314,
  "news": {
-  "t": 1798375164.9947689,
+  "t": 1798376076.4518805,
   "crypto": [
    "Bitcoin\u2019s government adoption came with a hefty price tag in 2026 (1h ago)",
    "US crypto regulation: The year in review and what\u2019s at stake in 2027 (19h ago)",
@@ -154,5 +153,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798374982.7743165
+ "last_macro_macro": 1798376262.551484
 }
