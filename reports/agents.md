@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-28 21:30 UTC. Runs so far: 226. Model: claude-haiku-5-5.
+Updated 2026-12-28 21:36 UTC. Runs so far: 226. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5989 | 31 | -142528.57 | -200299.65 |
+| control | meme | 5991 | 31 | -142632.99 | -200421.91 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 6119 | 31 | -143307.78 | -201710.97 |
+| control | all | 6121 | 31 | -143412.2 | -201833.23 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GOLD short at 3610.7, stop 3622.98, target 3592.28, opened 2026-12-28 16:16 UTC
-- control: Hedwig long at 0.0001157, stop 9.256e-05, target 0.00016198, opened 2026-12-28 20:41 UTC
 - control: Punch long at 0.0008772, stop 0.00070176, target 0.00122808, opened 2026-12-28 21:03 UTC
-- control: PERC long at 8.3e-05, stop 6.64e-05, target 0.0001162, opened 2026-12-28 21:06 UTC
 - control: TAPP long at 0.0001671, stop 0.00013368, target 0.00023394, opened 2026-12-28 21:12 UTC
+- control: Hedwig long at 8.936e-05, stop 7.1488e-05, target 0.000125104, opened 2026-12-28 21:36 UTC
 
 ## Team
 
@@ -34,5 +33,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Hedwig REJECTED by guardrails: desk already has the maximum open positions
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-28 21:36 UTC control: OPENED Hedwig long at 8.936e-05 (stop 7.1488e-05, target 0.000125104) - control: frozen v3 rules
 
