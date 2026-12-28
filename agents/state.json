@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -132495.5024190902,
+   "cash": -132549.35300339738,
    "open": [
     {
      "id": 6084,
@@ -38,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6088,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PERC",
-     "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
-     "side": 1,
-     "opened": 1798434034.9936924,
-     "entry": 0.0001198,
-     "stop": 9.584e-05,
-     "target": 0.00016772,
-     "size": 1669449.081803005,
-     "deadline": 1798441234.9936926,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6089,
      "desk": "control",
      "market": "meme",
@@ -81,28 +66,47 @@
      "size": 1591089.8965791569,
      "deadline": 1798443583.1023934,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6091,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PERC",
+     "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
+     "side": 1,
+     "opened": 1798437114.1641977,
+     "entry": 9.702e-05,
+     "stop": 7.761600000000001e-05,
+     "target": 0.000135828,
+     "size": 2061430.6328592042,
+     "deadline": 1798444314.164198,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6091,
+ "next_id": 6092,
  "runs": 224,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798436554.7277496,
-  "seen:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": 1798436554.7277496,
-  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798436554.7277496,
-  "seen:7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": 1798436554.7277496,
-  "seen:SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump": 1798436739.5224915,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798436917.805673,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798437099.9085248,
-  "seen:CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": 1798437099.9085248,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798437099.9085248,
   "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798437283.0138955,
   "seen:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": 1798437283.0138955,
   "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798437283.0138955,
   "seen:58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ": 1798437283.0138955,
-  "control:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798437283.102397
+  "control:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798437283.102397,
+  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798437464.5850604,
+  "seen:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": 1798437464.5850604,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798437464.5850604,
+  "seen:9TeVGzDo5pUp6oDcA2ufrSN5CytwoJcdvKiAoCbepump": 1798437651.2489026,
+  "seen:2qWFggBEbDJmKyh2JWW6e1FFJbgUcaZMARWkm2JEpump": 1798437651.2489026,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798437651.2489026,
+  "seen:7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS": 1798437832.4702773,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798437832.4702773,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798437832.4702773,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798438014.1158636,
+  "seen:CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": 1798438014.1158636,
+  "seen:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798438014.1158636,
+  "control:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798438014.1642013
  },
  "talks": {
   "2026-10-21": 109
@@ -143,7 +147,7 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798436017.8329437,
+  "t": 1798436932.49702,
   "crypto": [
    "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high (1h ago)",
    "Bitcoin slips to $48.5K as Christmas rally loses steam again (2h ago)",
