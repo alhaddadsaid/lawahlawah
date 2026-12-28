@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-28 09:26 UTC. Runs so far: 225. Model: claude-haiku-5-5.
+Updated 2026-12-28 09:35 UTC. Runs so far: 225. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5953 | 31 | -142063.94 | -199477.72 |
+| control | meme | 5954 | 31 | -142114.58 | -199537.31 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 6083 | 31 | -142843.15 | -200889.04 |
+| control | all | 6084 | 31 | -142893.79 | -200948.63 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: $1 long at 0.0008399, stop 0.00067192, target 0.00117586, opened 2026-12-28 08:14 UTC
 - control: Hedwig long at 0.0001024, stop 8.192e-05, target 0.00014336, opened 2026-12-28 08:59 UTC
 - control: SAKURA  long at 0.0001753, stop 0.00014024, target 0.00024542, opened 2026-12-28 09:14 UTC
+- control: three long at 0.0006726, stop 0.00053808, target 0.00094164, opened 2026-12-28 09:32 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Punch (time) P&L $0.77 normal, $-9.51 pessimistic
+- control: order SAKURA  REJECTED by guardrails: desk already has the maximum open positions
 
