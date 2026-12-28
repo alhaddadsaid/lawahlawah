@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-28 17:02 UTC. Runs so far: 226. Model: claude-haiku-5-5.
+Updated 2026-12-28 17:14 UTC. Runs so far: 226. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5974 | 31 | -142105.24 | -199733.35 |
+| control | meme | 5975 | 31 | -142157.63 | -199794.65 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 6104 | 31 | -142884.45 | -201144.67 |
+| control | all | 6105 | 31 | -142936.84 | -201205.97 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: LOOKSMAX long at 0.0002312, stop 0.00018496, target 0.00032368, opened 2026-12-28 16:19 UTC
 - control: $1 long at 0.0007751, stop 0.00062008, target 0.00108514, opened 2026-12-28 16:31 UTC
 - control: CTO long at 7.197e-05, stop 5.7576e-05, target 0.000100758, opened 2026-12-28 16:40 UTC
-- control: PERC long at 0.0001288, stop 0.00010304, target 0.00018032, opened 2026-12-28 16:59 UTC
+- control: GEMBER long at 5.772e-05, stop 4.6176e-05, target 8.0808e-05, opened 2026-12-28 17:14 UTC
 
 ## Team
 
@@ -34,6 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order $1 REJECTED by guardrails: desk already has the maximum open positions
-- control: order GOLD REJECTED by guardrails: desk already has the maximum open positions
+- 2026-12-28 17:14 UTC control: OPENED GEMBER long at 5.772e-05 (stop 4.6176e-05, target 8.0808e-05) - control: frozen v3 rules
 
