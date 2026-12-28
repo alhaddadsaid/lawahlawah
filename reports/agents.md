@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-28 01:56 UTC. Runs so far: 223. Model: claude-haiku-5-5.
+Updated 2026-12-28 02:08 UTC. Runs so far: 223. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5916 | 31 | -141394.66 | -198446.1 |
+| control | meme | 5918 | 31 | -141531.46 | -198599.91 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 6046 | 31 | -142173.87 | -199857.42 |
+| control | all | 6048 | 31 | -142310.67 | -200011.23 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,7 +19,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: TAPP long at 0.0001584, stop 0.00012672, target 0.00022176, opened 2026-12-28 00:52 UTC
 - control: PERC long at 0.0001017, stop 8.136e-05, target 0.00014238, opened 2026-12-28 01:44 UTC
-- control: PCT long at 0.0001162, stop 9.296e-05, target 0.00016268, opened 2026-12-28 01:56 UTC
+- control: Quant long at 5.689e-05, stop 4.5512e-05, target 7.9646e-05, opened 2026-12-28 02:08 UTC
 
 ## Team
 
@@ -32,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-28 01:56 UTC control: OPENED PCT long at 0.0001162 (stop 9.296e-05, target 0.00016268) - control: frozen v3 rules
+- 2026-12-28 02:08 UTC control: OPENED Quant long at 5.689e-05 (stop 4.5512e-05, target 7.9646e-05) - control: frozen v3 rules
 
