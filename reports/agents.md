@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-28 01:07 UTC. Runs so far: 223. Model: claude-haiku-5-5.
+Updated 2026-12-28 01:14 UTC. Runs so far: 223. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5910 | 31 | -141239.68 | -198233.54 |
+| control | meme | 5912 | 31 | -141223.36 | -198238.16 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 6040 | 31 | -142018.89 | -199644.86 |
+| control | all | 6042 | 31 | -142002.57 | -199649.48 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,9 +19,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: $1 long at 0.0009011, stop 0.00072088, target 0.00126154, opened 2026-12-27 23:18 UTC
 - control: PERC long at 0.0001495, stop 0.0001196, target 0.0002093, opened 2026-12-28 00:00 UTC
-- control: MISO long at 7.13e-05, stop 5.704e-05, target 9.982e-05, opened 2026-12-28 00:49 UTC
 - control: TAPP long at 0.0001584, stop 0.00012672, target 0.00022176, opened 2026-12-28 00:52 UTC
-- control: GOLDRUSH long at 5.796e-05, stop 4.6368e-05, target 8.1144e-05, opened 2026-12-28 01:04 UTC
 
 ## Team
 
@@ -34,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order PERC REJECTED by guardrails: desk already has the maximum open positions
+- control: CLOSED MISO (target) P&L $68.0 normal, $56.0 pessimistic
 
