@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -133334.24653218454,
+   "cash": -133257.11055842065,
    "open": [
     {
      "id": 6122,
@@ -21,36 +21,6 @@
      "size": 8.144274551130376,
      "deadline": 1798560994.2009428,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 6136,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Punch",
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "side": 1,
-     "opened": 1798484469.9112065,
-     "entry": 0.0007928,
-     "stop": 0.00063424,
-     "target": 0.00110992,
-     "size": 252270.43390514632,
-     "deadline": 1798491669.9112067,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6138,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PERC",
-     "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
-     "side": 1,
-     "opened": 1798487948.769105,
-     "entry": 6.127e-05,
-     "stop": 4.9016000000000006e-05,
-     "target": 8.577799999999999e-05,
-     "size": 3264240.2480822587,
-     "deadline": 1798495148.769105,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 6139,
@@ -81,18 +51,44 @@
      "size": 1728608.470181504,
      "deadline": 1798497709.6530132,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6141,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Punch",
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "side": 1,
+     "opened": 1798491782.971954,
+     "entry": 0.0008772,
+     "stop": 0.00070176,
+     "target": 0.0012280799999999999,
+     "size": 227998.17601459188,
+     "deadline": 1798498982.9719543,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6142,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PERC",
+     "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
+     "side": 1,
+     "opened": 1798491968.9417799,
+     "entry": 8.3e-05,
+     "stop": 6.64e-05,
+     "target": 0.00011619999999999999,
+     "size": 2409638.5542168673,
+     "deadline": 1798499168.9417803,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6141,
+ "next_id": 6143,
  "runs": 226,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798491778.254117,
-  "seen:4C1jo59g5AUQuVig4tukwyHWL5kyszbYsD7h9CYEpump": 1798491961.110956,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798491961.110956,
-  "seen:EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump": 1798491961.110956,
   "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798492144.4718616,
   "seen:4XwWHmzfS9CgC2hYexmdLwLDaFKDToBDyLPhPt7spump": 1798492144.4718616,
   "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798492144.4718616,
@@ -102,7 +98,15 @@
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798492327.4020221,
   "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798492327.4020221,
   "seen:36HBSRQjXLGuoc413AMn4oSYxT6cbyLV3M2X1vwxpump": 1798492504.2028658,
-  "seen:5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump": 1798492504.2028658
+  "seen:5jn5vDMfbYxzV8T5pw35BMS4ohL4z23UJ9jF1N1Tpump": 1798492504.2028658,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798492682.8537047,
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798492682.9719574,
+  "seen:EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump": 1798492868.542281,
+  "seen:4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": 1798492868.542281,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798492868.542281,
+  "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1798492868.542281,
+  "seen:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798492868.542281,
+  "control:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798492868.941783
  },
  "talks": {
   "2026-10-21": 109
@@ -143,18 +147,18 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798491061.1358173,
+  "t": 1798491968.5671737,
   "crypto": [
+   "Aave approves up to $63M to settle Kelp exploit debt on Ethereum (0h ago)",
    "Ethereum L2 HPP to shut down mainnet, migrate to Base (1h ago)",
    "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (2h ago)",
    "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (4h ago)",
    "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (7h ago)",
    "Vietnam grants first crypto exchange license to SCEX (7h ago)",
-   "Here\u2019s what happened in crypto today (7h ago)",
+   "Here\u2019s what happened in crypto today (8h ago)",
    "South Korea plans quantum-risk checks for crypto listings in H2 2027 (8h ago)",
    "eCash warns Cashtab breach may have exposed users\u2019 seed phrases (9h ago)",
-   "Can crypto self-custody survive the next decade? (9h ago)",
-   "UK clarifies when 0.5% transfer tax applies to tokenized funds (9h ago)"
+   "Can crypto self-custody survive the next decade? (9h ago)"
   ],
   "macro": [],
   "calendar": []
