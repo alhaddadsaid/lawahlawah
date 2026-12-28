@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-28 10:51 UTC. Runs so far: 225. Model: claude-haiku-5-5.
+Updated 2026-12-28 11:00 UTC. Runs so far: 225. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5956 | 31 | -142117.15 | -199560.33 |
+| control | meme | 5957 | 31 | -142108.49 | -199562.15 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 6086 | 31 | -142896.36 | -200971.65 |
+| control | all | 6087 | 31 | -142887.7 | -200973.47 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Hedwig long at 0.0001024, stop 8.192e-05, target 0.00014336, opened 2026-12-28 08:59 UTC
 - control: SAKURA  long at 0.0001753, stop 0.00014024, target 0.00024542, opened 2026-12-28 09:14 UTC
 - control: three long at 0.0006726, stop 0.00053808, target 0.00094164, opened 2026-12-28 09:32 UTC
 - control: Pois long at 8.604e-05, stop 6.8832e-05, target 0.000120456, opened 2026-12-28 10:00 UTC
 - control: LOOKSMAX long at 0.0002677, stop 0.00021416, target 0.00037478, opened 2026-12-28 10:15 UTC
+- control: Hedwig long at 0.0001068, stop 8.544e-05, target 0.00014952, opened 2026-12-28 11:00 UTC
 
 ## Team
 
@@ -34,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order PCT REJECTED by guardrails: desk already has the maximum open positions
+- 2026-12-28 11:00 UTC control: OPENED Hedwig long at 0.0001068 (stop 8.544e-05, target 0.00014952) - control: frozen v3 rules
+- control: order GBPUSD REJECTED by guardrails: desk already has the maximum open positions
 
