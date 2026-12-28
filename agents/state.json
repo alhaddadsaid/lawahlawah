@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -133255.09432228727,
+   "cash": -133305.02188476463,
    "open": [
     {
      "id": 6122,
@@ -21,21 +21,6 @@
      "size": 8.144274551130376,
      "deadline": 1798560994.2009428,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 6131,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PERC",
-     "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
-     "side": 1,
-     "opened": 1798482460.7665305,
-     "entry": 8.283e-05,
-     "stop": 6.6264e-05,
-     "target": 0.000115962,
-     "size": 2414584.0878908606,
-     "deadline": 1798489660.7665308,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 6133,
@@ -89,22 +74,21 @@
  "runs": 226,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": 1798486292.7815182,
-  "seen:4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump": 1798486292.7815182,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798486292.7815182,
-  "seen:2nDJ8HXn6jAsP3eCQAgPeTvnducJg971CxaLc4rgvMBS": 1798486474.319738,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798486474.319738,
-  "seen:DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump": 1798486474.319738,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798486474.319738,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798486655.1552398,
-  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798486655.1552398,
-  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798486655.1552398,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798486655.1552398,
   "seen:GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump": 1798486837.1483567,
   "seen:4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": 1798486837.1483567,
   "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798486837.1483567,
   "seen:9MTVcwLaZ6eqgDaR2vLWRsZZ63Quou5owu7eiP34pump": 1798487017.25205,
-  "seen:8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump": 1798487017.25205
+  "seen:8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump": 1798487017.25205,
+  "seen:DWitS26cr6m8yeaT5JCHc7PQcUUYk7sUXmQBimSspump": 1798487201.7768068,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798487201.7768068,
+  "seen:4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump": 1798487201.7768068,
+  "seen:EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump": 1798487383.1309435,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798487383.1309435,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798487383.1309435,
+  "seen:DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump": 1798487383.1309435,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798487566.2733226,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1798487566.2733226,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798487566.2733226
  },
  "talks": {
   "2026-10-21": 109
@@ -145,17 +129,17 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798485574.3446312,
+  "t": 1798486483.1568797,
   "crypto": [
    "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (0h ago)",
    "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (3h ago)",
    "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (5h ago)",
    "Vietnam grants first crypto exchange license to SCEX (6h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
-   "South Korea plans quantum-risk checks for crypto listings in H2 2027 (6h ago)",
+   "South Korea plans quantum-risk checks for crypto listings in H2 2027 (7h ago)",
    "eCash warns Cashtab breach may have exposed users\u2019 seed phrases (7h ago)",
-   "Can crypto self-custody survive the next decade? (7h ago)",
-   "UK clarifies when 0.5% transfer tax applies to tokenized funds (7h ago)",
+   "Can crypto self-custody survive the next decade? (8h ago)",
+   "UK clarifies when 0.5% transfer tax applies to tokenized funds (8h ago)",
    "Nomura agrees to sell crypto subsidiary Laser Digital to Marex (8h ago)"
   ],
   "macro": [],
