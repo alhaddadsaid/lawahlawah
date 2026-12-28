@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -132837.51667701398,
+   "cash": -132878.7469064054,
    "open": [
-    {
-     "id": 6115,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "$1",
-     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-     "side": 1,
-     "opened": 1798460377.4608889,
-     "entry": 0.0009547,
-     "stop": 0.00076376,
-     "target": 0.0013365799999999998,
-     "size": 209489.89211270557,
-     "deadline": 1798467577.460889,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6116,
      "desk": "control",
@@ -81,30 +66,48 @@
      "size": 2503442.2330704723,
      "deadline": 1798473964.9150887,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6120,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Hedwig",
+     "mint": "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump",
+     "side": 1,
+     "opened": 1798467675.9794657,
+     "entry": 0.0001345,
+     "stop": 0.0001076,
+     "target": 0.00018829999999999997,
+     "size": 1486988.8475836432,
+     "deadline": 1798474875.979466,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6120,
+ "next_id": 6121,
  "runs": 225,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC": 1798467664.8620517,
-  "seen:E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1798467664.8620517,
-  "seen:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": 1798467664.8620517,
-  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798467664.8620517,
-  "control:E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1": 1798467664.915092,
-  "seen:J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump": 1798467846.4398208,
-  "seen:DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump": 1798467846.4398208,
-  "seen:3Ky4tHxpiaFrSwE3uM9Am4zTBCHf8rRU1LSrrp32pump": 1798467846.4398208,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798467846.4398208,
-  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798467846.4398208,
   "seen:4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": 1798468213.1443868,
   "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798468213.1443868,
   "seen:HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR": 1798468213.1443868,
   "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798468213.1443868,
   "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798468392.9784403,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798468392.9784403
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798468392.9784403,
+  "seen:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": 1798468575.9260187,
+  "seen:5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": 1798468575.9260187,
+  "seen:8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC": 1798468575.9260187,
+  "seen:G18agbiw2zebkVXC3mmiVRn18AnmmpP2io4pQKVUbSsw": 1798468575.9260187,
+  "control:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798468575.979469,
+  "seen:8Vc5s3QZkg73XfRs4yGsAKGkMHSVgLFA33BdxM4dAzWR": 1798468757.3659322,
+  "seen:DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump": 1798468757.3659322,
+  "seen:J86dCfsxyVZgYQCPTZuaSvxsdDw5QjTi7qnjSw98pump": 1798468757.3659322,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798468757.3659322,
+  "seen:3Ky4tHxpiaFrSwE3uM9Am4zTBCHf8rRU1LSrrp32pump": 1798468757.3659322,
+  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798468757.3659322,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798468938.7144794,
+  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798468938.7144794
  },
  "talks": {
   "2026-10-21": 109
@@ -145,18 +148,18 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798467126.469192,
+  "t": 1798468038.7417853,
   "crypto": [
-   "Vietnam grants first crypto exchange license to SCEX (0h ago)",
+   "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (0h ago)",
+   "Vietnam grants first crypto exchange license to SCEX (1h ago)",
    "Here\u2019s what happened in crypto today (1h ago)",
    "South Korea plans quantum-risk checks for crypto listings in H2 2027 (1h ago)",
    "eCash warns Cashtab breach may have exposed users\u2019 seed phrases (2h ago)",
    "Can crypto self-custody survive the next decade? (2h ago)",
-   "UK clarifies when 0.5% transfer tax applies to tokenized funds (2h ago)",
+   "UK clarifies when 0.5% transfer tax applies to tokenized funds (3h ago)",
    "Nomura agrees to sell crypto subsidiary Laser Digital to Marex (3h ago)",
    "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (4h ago)",
-   "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt (4h ago)",
-   "China warns of crypto mining malware targeting AI developers (6h ago)"
+   "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt (4h ago)"
   ],
   "macro": [],
   "calendar": []
