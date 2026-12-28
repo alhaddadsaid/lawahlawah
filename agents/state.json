@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -132911.7796960231,
+   "cash": -132843.7796960231,
    "open": [
-    {
-     "id": 6099,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PCT",
-     "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-     "side": 1,
-     "opened": 1798442402.8021762,
-     "entry": 0.0001035,
-     "stop": 8.28e-05,
-     "target": 0.00014489999999999997,
-     "size": 1932367.1497584542,
-     "deadline": 1798449602.8021765,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6100,
      "desk": "control",
@@ -81,24 +66,29 @@
      "size": 1953125.0,
      "deadline": 1798455564.4404287,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6106,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SAKURA ",
+     "mint": "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump",
+     "side": 1,
+     "opened": 1798449273.7730162,
+     "entry": 0.0001753,
+     "stop": 0.00014024,
+     "target": 0.00024542,
+     "size": 1140901.3120365087,
+     "deadline": 1798456473.773017,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6106,
+ "next_id": 6107,
  "runs": 225,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump": 1798448758.2867165,
-  "seen:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798448758.2867165,
-  "seen:4B2jJc8oWjbcBnw1oygRa16TDK15pjztBtt6FZiapump": 1798448939.596562,
-  "seen:CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": 1798448939.596562,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798448939.596562,
-  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798448939.596562,
-  "seen:BxU1vYufP8AREe9QMXN5GcYtSmEdYzGMYSDtBNrqYQoA": 1798449082.8609042,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798449082.8609042,
-  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798449264.391854,
-  "control:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798449264.4404323,
   "seen:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": 1798449445.735141,
   "seen:8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC": 1798449445.735141,
   "seen:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": 1798449445.735141,
@@ -106,7 +96,17 @@
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798449445.735141,
   "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798449445.735141,
   "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798449445.735141,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798449627.2837534
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798449627.2837534,
+  "seen:GVTwxM3G4ksqey9r5zfw8h73qRFdkghCPbTgUF2Apump": 1798449811.149606,
+  "seen:CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": 1798449992.5066535,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798449992.5066535,
+  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798449992.5066535,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798449992.5066535,
+  "seen:FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump": 1798449992.5066535,
+  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798449992.5066535,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798449992.5066535,
+  "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1798450173.7220109,
+  "control:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1798450173.7730207
  },
  "talks": {
   "2026-10-21": 109
@@ -147,12 +147,12 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798447858.3144722,
+  "t": 1798448911.1777315,
   "crypto": [
-   "China warns of crypto mining malware targeting AI developers (0h ago)",
+   "China warns of crypto mining malware targeting AI developers (1h ago)",
    "Here\u2019s what happened in crypto today (3h ago)",
    "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high (4h ago)",
-   "Bitcoin slips to $48.5K as Christmas rally loses steam again (5h ago)",
+   "Bitcoin slips to $48.5K as Christmas rally loses steam again (6h ago)",
    "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest (7h ago)",
    "The $10B question: Where is crypto safe after 2026? (15h ago)",
    "The West is building walls. Build your plan B first (19h ago)",
@@ -191,5 +191,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798447858.3140213
+ "last_macro_macro": 1798449092.5530589
 }
