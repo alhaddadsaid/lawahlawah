@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -133237.02188476463,
+   "cash": -133327.282564213,
    "open": [
     {
      "id": 6122,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6137,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "WAR",
-     "mint": "GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump",
-     "side": 1,
-     "opened": 1798487765.1813328,
-     "entry": 8.919e-05,
-     "stop": 7.1352e-05,
-     "target": 0.00012486599999999998,
-     "size": 2242403.8569346336,
-     "deadline": 1798494965.181333,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6138,
      "desk": "control",
      "market": "meme",
@@ -81,38 +66,55 @@
      "size": 3264240.2480822587,
      "deadline": 1798495148.769105,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6139,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Cheese",
+     "mint": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
+     "side": 1,
+     "opened": 1798488316.8401275,
+     "entry": 0.0001249,
+     "stop": 9.991999999999999e-05,
+     "target": 0.00017486,
+     "size": 1601281.0248198558,
+     "deadline": 1798495516.8401277,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6139,
+ "next_id": 6140,
  "runs": 226,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump": 1798488114.0464478,
-  "seen:4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump": 1798488114.0464478,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798488114.0464478,
-  "seen:EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump": 1798488298.9817271,
-  "seen:DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump": 1798488298.9817271,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798488298.9817271,
-  "seen:58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ": 1798488298.9817271,
-  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798488298.9817271,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798488482.4058123,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798488482.4058123,
-  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798488482.4058123,
-  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798488482.4058123,
   "seen:PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m": 1798488665.1227932,
   "control:GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump": 1798488665.181337,
   "seen:JCeg6MbyU5HxA86zg4Uc53BUTh6UKNyqeeoy98Popump": 1798488848.708894,
   "seen:8aebau6hqAnCeGrGLHQoNHcbQcMr2ref1HxoZ4VZpump": 1798488848.708894,
   "seen:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798488848.708894,
-  "control:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798488848.769108
+  "control:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798488848.769108,
+  "seen:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1798489033.0809984,
+  "seen:4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump": 1798489033.0809984,
+  "seen:GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump": 1798489033.0809984,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798489033.0809984,
+  "seen:GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": 1798489033.0809984,
+  "seen:EdBMQiQxegqZNSLsFQPHUdgQuxddeLRJ2CExPbLCpump": 1798489216.2770026,
+  "seen:H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": 1798489216.2770026,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798489216.2770026,
+  "control:5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": 1798489216.8401315,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798489399.0905085,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798489399.0905085,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798489399.0905085,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798489399.0905085,
+  "seen:XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4": 1798489399.0905085
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499579,
+ "ctrl_macro_hour": 499580,
  "team": [
   {
    "name": "Lead",
@@ -147,14 +149,14 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798487399.0063562,
+  "t": 1798488316.301931,
   "crypto": [
    "Ethereum L2 HPP to shut down mainnet, migrate to Base (0h ago)",
    "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (1h ago)",
    "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (3h ago)",
    "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (6h ago)",
    "Vietnam grants first crypto exchange license to SCEX (6h ago)",
-   "Here\u2019s what happened in crypto today (6h ago)",
+   "Here\u2019s what happened in crypto today (7h ago)",
    "South Korea plans quantum-risk checks for crypto listings in H2 2027 (7h ago)",
    "eCash warns Cashtab breach may have exposed users\u2019 seed phrases (8h ago)",
    "Can crypto self-custody survive the next decade? (8h ago)",
