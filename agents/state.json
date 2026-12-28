@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -132922.8580363486,
+   "cash": -132861.6529560348,
    "open": [
-    {
-     "id": 6110,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "LOOKSMAX",
-     "mint": "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump",
-     "side": 1,
-     "opened": 1798452915.844314,
-     "entry": 0.0002677,
-     "stop": 0.00021416000000000002,
-     "target": 0.00037477999999999996,
-     "size": 747104.9682480389,
-     "deadline": 1798460115.8443143,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6111,
      "desk": "control",
@@ -35,21 +20,6 @@
      "target": 0.00014952,
      "size": 1872659.1760299627,
      "deadline": 1798462850.0189304,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6112,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "CTO",
-     "mint": "8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC",
-     "side": 1,
-     "opened": 1798456559.6519938,
-     "entry": 0.0001226,
-     "stop": 9.808000000000001e-05,
-     "target": 0.00017164,
-     "size": 1631321.370309951,
-     "deadline": 1798463759.6519945,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -89,18 +59,25 @@
  "runs": 225,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": 1798459456.7943175,
-  "seen:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": 1798459456.7943175,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798459638.428163,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798459638.428163,
-  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798459638.428163,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798459820.1103086,
-  "seen:8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC": 1798459820.1103086,
-  "seen:CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": 1798460003.8304331,
-  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798460003.8304331,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798460003.8304331,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798460189.1407588,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798460189.2601938
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798460189.2601938,
+  "seen:GthrEEKZ9YcYMPDn9sUG1G9BwF4Crk8LKt6D7bsx3ndV": 1798460367.6016192,
+  "seen:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": 1798460367.6016192,
+  "seen:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": 1798460367.6016192,
+  "seen:9aJBiTbgEmkyqe94wBLf8pqxEVTGjhieNecaYFMxUyTL": 1798460551.044418,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798460551.044418,
+  "seen:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798460551.044418,
+  "seen:CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": 1798460551.044418,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798460551.044418,
+  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798460551.044418,
+  "seen:8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC": 1798460729.914121,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798460729.914121,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798460729.914121,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798460913.4898984,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798460913.4898984,
+  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798460913.4898984,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798460913.4898984,
+  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798460913.4898984
  },
  "talks": {
   "2026-10-21": 109
@@ -141,18 +118,18 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798458920.1380756,
+  "t": 1798459829.941142,
   "crypto": [
-   "Nomura agrees to sell crypto subsidiary Laser Digital to Marex (0h ago)",
-   "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (1h ago)",
+   "Can crypto self-custody survive the next decade? (0h ago)",
+   "UK clarifies when 0.5% transfer tax applies to tokenized funds (0h ago)",
+   "Nomura agrees to sell crypto subsidiary Laser Digital to Marex (1h ago)",
+   "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (2h ago)",
    "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt (2h ago)",
-   "China warns of crypto mining malware targeting AI developers (3h ago)",
+   "China warns of crypto mining malware targeting AI developers (4h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "No \u2018Merry Christmas\u2019 for crypto as holiday hacks hit record high (7h ago)",
-   "Bitcoin slips to $48.5K as Christmas rally loses steam again (8h ago)",
-   "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest (10h ago)",
-   "The $10B question: Where is crypto safe after 2026? (18h ago)",
-   "The West is building walls. Build your plan B first (22h ago)"
+   "Bitcoin slips to $48.5K as Christmas rally loses steam again (9h ago)",
+   "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest (10h ago)"
   ],
   "macro": [],
   "calendar": []
