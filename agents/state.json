@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -133031.67086666467,
+   "cash": -133104.97817361148,
    "open": [
     {
      "id": 6122,
@@ -23,21 +23,6 @@
      "thesis": "control: random direction"
     },
     {
-     "id": 6126,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "$1",
-     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-     "side": 1,
-     "opened": 1798475506.89817,
-     "entry": 0.0007751,
-     "stop": 0.0006200800000000002,
-     "target": 0.00108514,
-     "size": 258031.2217778351,
-     "deadline": 1798482706.8981705,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6127,
      "desk": "control",
      "market": "meme",
@@ -50,21 +35,6 @@
      "target": 0.000100758,
      "size": 2778935.667639294,
      "deadline": 1798483258.6095066,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6130,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SI",
-     "mint": "DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump",
-     "side": 1,
-     "opened": 1798479902.359895,
-     "entry": 0.0001245,
-     "stop": 9.96e-05,
-     "target": 0.00017429999999999998,
-     "size": 1606425.702811245,
-     "deadline": 1798487102.359895,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -81,32 +51,47 @@
      "size": 2414584.0878908606,
      "deadline": 1798489660.7665308,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6132,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "LITELOADERCC",
+     "mint": "448BLauyZz8SxTw9g2SofnC1aVNq63JiNeKjajqppump",
+     "side": 1,
+     "opened": 1798482830.2084975,
+     "entry": 5.638e-05,
+     "stop": 4.5104e-05,
+     "target": 7.8932e-05,
+     "size": 3547357.2188719404,
+     "deadline": 1798490030.2084978,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6132,
+ "next_id": 6133,
  "runs": 226,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:3ZNUv8iQkHNYEfxrpv7YzzL7xi8jKEgMsToNjWSqHbFF": 1798482631.4850643,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798482631.4850643,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798482815.6231847,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798482815.6231847,
-  "seen:CrMwppXm5kQEbXPGNH45ASkQyRbd7uonD8heVQsEbgSA": 1798482815.6231847,
-  "seen:DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump": 1798482815.6231847,
-  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798482815.6231847,
-  "seen:4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": 1798482997.651823,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798482997.651823,
-  "seen:GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": 1798482997.651823,
-  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798482997.651823,
   "seen:2xVhcbmqhH9WExQgfyYoMRKQBhidtqgJXszLZUKXY96N": 1798483180.6991246,
   "seen:GNxBmPpcVSodJVfo34WwVUKAzyNzNzsiS8VUW9jNpump": 1798483180.6991246,
   "seen:448BLauyZz8SxTw9g2SofnC1aVNq63JiNeKjajqppump": 1798483180.6991246,
   "seen:58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ": 1798483180.6991246,
   "seen:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798483180.6991246,
   "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798483360.6940753,
-  "control:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798483360.7665339
+  "control:2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": 1798483360.7665339,
+  "seen:76YkBDUjjZejatH6XX3eYAYuhzYoxP6bc9VowzNoyRPc": 1798483729.7251527,
+  "seen:7KysZqgjfDH59Geihwj6a58np4bVMD8S5J4Vk7NBpump": 1798483729.7251527,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798483729.7251527,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798483729.7251527,
+  "seen:DJNX6xDKPEfCcCcRTh5GFsdAsurBnH3KuYxNPMpcpump": 1798483729.7251527,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798483729.7251527,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798483729.7251527,
+  "control:448BLauyZz8SxTw9g2SofnC1aVNq63JiNeKjajqppump": 1798483730.2085013,
+  "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798483909.0335915,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798483909.0335915,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798483909.0335915
  },
  "talks": {
   "2026-10-21": 109
@@ -147,16 +132,16 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798481915.64807,
+  "t": 1798482829.7500818,
   "crypto": [
    "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (2h ago)",
    "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (4h ago)",
-   "Vietnam grants first crypto exchange license to SCEX (4h ago)",
+   "Vietnam grants first crypto exchange license to SCEX (5h ago)",
    "Here\u2019s what happened in crypto today (5h ago)",
-   "South Korea plans quantum-risk checks for crypto listings in H2 2027 (5h ago)",
+   "South Korea plans quantum-risk checks for crypto listings in H2 2027 (6h ago)",
    "eCash warns Cashtab breach may have exposed users\u2019 seed phrases (6h ago)",
-   "Can crypto self-custody survive the next decade? (6h ago)",
-   "UK clarifies when 0.5% transfer tax applies to tokenized funds (6h ago)",
+   "Can crypto self-custody survive the next decade? (7h ago)",
+   "UK clarifies when 0.5% transfer tax applies to tokenized funds (7h ago)",
    "Nomura agrees to sell crypto subsidiary Laser Digital to Marex (7h ago)",
    "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week (8h ago)"
   ],
