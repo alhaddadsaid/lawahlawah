@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -132242.51864398533,
+   "cash": -132277.91561703442,
    "open": [
-    {
-     "id": 6063,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "TAPP",
-     "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
-     "side": 1,
-     "opened": 1798419145.519711,
-     "entry": 0.0001584,
-     "stop": 0.00012672,
-     "target": 0.00022176,
-     "size": 1262626.2626262626,
-     "deadline": 1798426345.519711,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6067,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "PERC",
-     "mint": "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc",
-     "side": 1,
-     "opened": 1798422247.2802336,
-     "entry": 0.0001017,
-     "stop": 8.136000000000001e-05,
-     "target": 0.00014238,
-     "size": 1966568.3382497542,
-     "deadline": 1798429447.280234,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6071,
      "desk": "control",
@@ -81,22 +51,29 @@
      "size": 337666.7229444538,
      "deadline": 1798431458.9669929,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6074,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "POTTER",
+     "mint": "F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump",
+     "side": 1,
+     "opened": 1798426632.2651935,
+     "entry": 9.01e-05,
+     "stop": 7.208e-05,
+     "target": 0.00012613999999999998,
+     "size": 2219755.826859046,
+     "deadline": 1798433832.2651937,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6074,
+ "next_id": 6075,
  "runs": 223,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump": 1798426253.4018307,
-  "seen:81DNc1NQ3V2Xr7eLy8EAapmcT8ZYC5z59GHabaknACD3": 1798426253.4018307,
-  "seen:eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump": 1798426253.4018307,
-  "seen:BoTx8y9ynfdxf5ZjWtCoBVkff52qKA82ysaLU8ZM6d8T": 1798426253.4018307,
-  "seen:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": 1798426435.816927,
-  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798426435.816927,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798426619.1461604,
-  "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798426619.1461604,
   "seen:4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump": 1798426801.7501063,
   "seen:CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump": 1798426801.7501063,
   "seen:CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump": 1798426801.7501063,
@@ -106,7 +83,13 @@
   "seen:H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump": 1798426983.9091163,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798426983.9091163,
   "seen:GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump": 1798426983.9091163,
-  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798426983.9091163
+  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798426983.9091163,
+  "seen:F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump": 1798427167.6652217,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798427167.6652217,
+  "seen:Gz2GAi6dPxRTqCz6AEHJkTS2Ddohp4s4JAKtEgPwpump": 1798427349.7063043,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798427531.8006911,
+  "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798427531.8006911,
+  "control:F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump": 1798427532.265197
  },
  "talks": {
   "2026-10-21": 109
@@ -147,7 +130,7 @@
  ],
  "last_review": 1798348431.5354314,
  "news": {
-  "t": 1798425719.1691246,
+  "t": 1798426631.8243484,
   "crypto": [
    "Coinbase\u2019s Christmas exploit, Bitcoin\u2019s Santa rally: Hodler\u2019s Digest (1h ago)",
    "The $10B question: Where is crypto safe after 2026? (9h ago)",
