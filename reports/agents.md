@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-28 07:11 UTC. Runs so far: 224. Model: claude-haiku-5-5.
+Updated 2026-12-28 07:20 UTC. Runs so far: 224. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 5944 | 31 | -141925.03 | -199250.07 |
+| control | meme | 5946 | 31 | -142038.91 | -199381.54 |
 | control | macro | 130 | 47 | -779.21 | -1411.32 |
-| control | all | 6074 | 31 | -142704.24 | -200661.39 |
+| control | all | 6076 | 31 | -142818.12 | -200792.86 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,8 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: Hedwig long at 0.0001257, stop 0.00010056, target 0.00017598, opened 2026-12-28 05:39 UTC
 - control: LOOKSMAX long at 0.0002979, stop 0.00023832, target 0.00041706, opened 2026-12-28 06:43 UTC
-- control: SI long at 7.119e-05, stop 5.6952e-05, target 9.9666e-05, opened 2026-12-28 06:46 UTC
-- control: PCT long at 0.0001273, stop 0.00010184, target 0.00017822, opened 2026-12-28 07:04 UTC
+- control: TAPP long at 9.76e-05, stop 7.808e-05, target 0.00013664, opened 2026-12-28 07:17 UTC
+- control: PCT long at 0.0001035, stop 8.28e-05, target 0.0001449, opened 2026-12-28 07:20 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED PERC (stop) P&L $-62.36 normal, $-71.02 pessimistic
+- 2026-12-28 07:20 UTC control: OPENED PCT long at 0.0001035 (stop 8.28e-05, target 0.0001449) - control: frozen v3 rules
 
