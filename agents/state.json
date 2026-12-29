@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -134281.85847516308,
+   "cash": -134263.13858206137,
    "open": [
     {
      "id": 6214,
@@ -20,21 +20,6 @@
      "target": 0.00012369,
      "size": 2263723.825693265,
      "deadline": 1798575029.425499,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6217,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "WHOSRIGHT",
-     "mint": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
-     "side": 1,
-     "opened": 1798569651.65939,
-     "entry": 0.000103,
-     "stop": 8.24e-05,
-     "target": 0.00014419999999999998,
-     "size": 1941747.572815534,
-     "deadline": 1798576851.65939,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -85,24 +70,26 @@
    ]
   }
  },
- "next_id": 6221,
+ "next_id": 6222,
  "runs": 229,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798573109.3538947,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798573109.3538947,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798573109.3538947,
-  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1798573109.3538947,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798573109.8679218,
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798573293.099142,
-  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798573293.099142,
-  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798573293.099142,
-  "seen:7DpksZ6znU1t8BkwUWpovTVaiFRxKPA7CEfGRdFTpump": 1798573473.18421,
-  "seen:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798573473.18421,
-  "seen:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798573473.18421,
   "seen:29MW9FNDVg2NLF8vRpt7q6ob49xGU82vr7xM1efrpump": 1798573656.3474214,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798573656.3474214,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798573834.9280279
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798573834.9280279,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798574019.9360986,
+  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798574019.9360986,
+  "seen:FoCFovXWDAbCPUv29ME5ArQmQmD3QqKPwghFmWRMpump": 1798574019.9360986,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798574019.9360986,
+  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1798574019.9360986,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798574019.9360986,
+  "seen:EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": 1798574019.9360986,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798574019.9360986,
+  "seen:C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump": 1798574203.800717,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798574203.800717,
+  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798574203.800717,
+  "control:29MW9FNDVg2NLF8vRpt7q6ob49xGU82vr7xM1efrpump": 1798574203.9034095,
+  "seen:Fh7mLxtPAysdvHcMcJ37A3vc6WvBVh7JVDwxmwk6pump": 1798574387.3128958
  },
  "talks": {
   "2026-10-21": 109
@@ -143,22 +130,22 @@
  ],
  "last_review": 1798521364.0760021,
  "news": {
-  "t": 1798572209.377208,
+  "t": 1798573119.958871,
   "crypto": [
-   "Argentina rules out crypto payments for citizenship amid economic recession (0h ago)",
+   "Argentina rules out crypto payments for citizenship amid economic recession (1h ago)",
    "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack (2h ago)",
    "Bitcoin faces $45K downside risk as US Treasury yields climb (3h ago)",
-   "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO (4h ago)",
+   "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO (5h ago)",
    "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card (6h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers (7h ago)",
    "Kazakhstan adds mined Bitcoin to crypto reserve, minister says (7h ago)",
-   "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6% (8h ago)",
-   "Crypto\u2019s biggest market winners and losers of 2026 (8h ago)"
+   "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6% (9h ago)",
+   "Crypto\u2019s biggest market winners and losers of 2026 (9h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Meeting Minutes in 23.6h"
+   "USD FOMC Meeting Minutes in 23.4h"
   ]
  },
  "spend": {
