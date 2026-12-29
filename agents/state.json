@@ -66,28 +66,44 @@
      "size": 1826484.0182648401,
      "deadline": 1798547711.1000116,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6197,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "TAPP",
+     "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+     "side": 1,
+     "opened": 1798540683.0379367,
+     "entry": 0.000145,
+     "stop": 0.000116,
+     "target": 0.000203,
+     "size": 1379310.344827586,
+     "deadline": 1798547883.0379367,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6197,
+ "next_id": 6198,
  "runs": 228,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798540665.6727128,
-  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798540665.6727128,
-  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798540665.6727128,
-  "control:7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump": 1798540666.2891467,
-  "seen:8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X": 1798540851.1630998,
-  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798540851.1630998,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798540851.1630998,
-  "seen:tbyJpEkVBWeDEsCLmrctGvtKCPRpKWARdTnhysepump": 1798540851.1630998,
-  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798540851.1630998,
-  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798541216.5867257,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798541216.5867257,
-  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798541216.5867257,
   "seen:7qzK5t9mDaGPSj11MXeWr1p2bRbzrZrXMs7Hybtw2fL2": 1798541410.82161,
-  "control:tbyJpEkVBWeDEsCLmrctGvtKCPRpKWARdTnhysepump": 1798541411.1000152
+  "control:tbyJpEkVBWeDEsCLmrctGvtKCPRpKWARdTnhysepump": 1798541411.1000152,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798541582.2271152,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798541582.2271152,
+  "seen:7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump": 1798541582.2271152,
+  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798541582.2271152,
+  "control:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798541583.0379405,
+  "seen:8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X": 1798541763.9270623,
+  "seen:CN162nCPpq3DxPCyKLbAvEJeB1aCxsnVTEG4ZU8vpump": 1798541763.9270623,
+  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798541763.9270623,
+  "seen:tbyJpEkVBWeDEsCLmrctGvtKCPRpKWARdTnhysepump": 1798541763.9270623,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798541763.9270623,
+  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798541763.9270623,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798542124.0655236,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798542124.0655236
  },
  "talks": {
   "2026-10-21": 109
@@ -128,15 +144,15 @@
  ],
  "last_review": 1798521364.0760021,
  "news": {
-  "t": 1798539765.6921117,
+  "t": 1798540682.2458277,
   "crypto": [
    "Lido plans January governance vote for post-quantum staking transition (1h ago)",
    "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows (2h ago)",
-   "Coinbase hacker began prepping 19 months before attack: BitOK (5h ago)",
+   "Coinbase hacker began prepping 19 months before attack: BitOK (6h ago)",
    "Aave proposal seeks to accelerate $477M leveraged ETH unwind (10h ago)",
-   "Here\u2019s what happened in crypto today (12h ago)",
+   "Here\u2019s what happened in crypto today (13h ago)",
    "Bitget Wallet denies breach after discovery of fake AI agent tools (13h ago)",
-   "Aave approves up to $63M to settle Kelp exploit debt on Ethereum (13h ago)",
+   "Aave approves up to $63M to settle Kelp exploit debt on Ethereum (14h ago)",
    "Ethereum L2 HPP to shut down mainnet, migrate to Base (15h ago)",
    "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (15h ago)",
    "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (18h ago)"
