@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -133395.7909298672,
+   "cash": -133385.08804128398,
    "open": [
     {
      "id": 6146,
@@ -68,40 +68,42 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6152,
+     "id": 6154,
      "desk": "control",
      "market": "meme",
-     "symbol": "CLANK",
-     "mint": "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump",
+     "symbol": "GI",
+     "mint": "CNTsDXMvx34x4okzLTz7kRa8L2CdbpC3UvMsmc1jtgDS",
      "side": 1,
-     "opened": 1798508395.433318,
-     "entry": 6.543e-05,
-     "stop": 5.2344000000000006e-05,
-     "target": 9.160199999999998e-05,
-     "size": 3056701.818737582,
-     "deadline": 1798515595.4333181,
+     "opened": 1798510024.366364,
+     "entry": 8.474e-05,
+     "stop": 6.7792e-05,
+     "target": 0.000118636,
+     "size": 2360160.490913382,
+     "deadline": 1798517224.3663642,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6153,
+ "next_id": 6155,
  "runs": 227,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4J25bpU9TrD1AgFw1d8V2nu3BeF2mH4TaxDHydZGaUgW": 1798509477.9333136,
-  "seen:65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": 1798509477.9333136,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798509477.9333136,
-  "seen:HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": 1798509477.9333136,
-  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798509477.9333136,
-  "seen:5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": 1798509477.9333136,
-  "seen:8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC": 1798509477.9333136,
-  "seen:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": 1798509841.0657175,
-  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798509841.0657175,
-  "seen:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": 1798509841.0657175,
   "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798510201.5993938,
   "seen:CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ": 1798510201.5993938,
-  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798510201.5993938
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798510201.5993938,
+  "seen:CqLT6oq8YpnXxVRvmziBu1SHebRM5dLm87B5ZYLupump": 1798510380.858073,
+  "seen:5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": 1798510380.858073,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798510380.858073,
+  "seen:65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": 1798510380.858073,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798510380.858073,
+  "seen:HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": 1798510380.858073,
+  "seen:GvinAumT5sFyQGVXfSYqz6zb27nDqNBYYxEEFubV5LLk": 1798510561.3396385,
+  "control:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": 1798510561.5060625,
+  "seen:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": 1798510743.1190631,
+  "seen:CNTsDXMvx34x4okzLTz7kRa8L2CdbpC3UvMsmc1jtgDS": 1798510924.3119347,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798510924.3119347,
+  "control:CNTsDXMvx34x4okzLTz7kRa8L2CdbpC3UvMsmc1jtgDS": 1798510924.3663676
  },
  "talks": {
   "2026-10-21": 109
@@ -142,16 +144,16 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798508577.9595006,
+  "t": 1798509480.8839185,
   "crypto": [
-   "Aave proposal seeks to accelerate $477M leveraged ETH unwind (1h ago)",
+   "Aave proposal seeks to accelerate $477M leveraged ETH unwind (2h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
-   "Bitget Wallet denies breach after discovery of fake AI agent tools (4h ago)",
+   "Bitget Wallet denies breach after discovery of fake AI agent tools (5h ago)",
    "Aave approves up to $63M to settle Kelp exploit debt on Ethereum (5h ago)",
    "Ethereum L2 HPP to shut down mainnet, migrate to Base (6h ago)",
-   "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (6h ago)",
+   "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (7h ago)",
    "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (9h ago)",
-   "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (11h ago)",
+   "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (12h ago)",
    "Vietnam grants first crypto exchange license to SCEX (12h ago)",
    "South Korea plans quantum-risk checks for crypto listings in H2 2027 (13h ago)"
   ],
@@ -186,5 +188,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798508395.2978837
+ "last_macro_macro": 1798509661.3644986
 }
