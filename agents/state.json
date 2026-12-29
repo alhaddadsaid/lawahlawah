@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -134396.27065442302,
+   "cash": -134328.27065442302,
    "open": [
     {
      "id": 6198,
@@ -23,21 +23,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6200,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "HOGWARTS",
-     "mint": "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
-     "side": 1,
-     "opened": 1798546880.405804,
-     "entry": 0.000219,
-     "stop": 0.0001752,
-     "target": 0.0003066,
-     "size": 913242.0091324201,
-     "deadline": 1798554080.4058044,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6201,
      "desk": "control",
      "market": "meme",
@@ -51,33 +36,48 @@
      "size": 2160060.481693487,
      "deadline": 1798554265.3455837,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6202,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "$1",
+     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
+     "side": 1,
+     "opened": 1798548524.3700547,
+     "entry": 0.0008857,
+     "stop": 0.00070856,
+     "target": 0.00123998,
+     "size": 225810.09371118888,
+     "deadline": 1798555724.3700547,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6202,
+ "next_id": 6203,
  "runs": 228,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798547964.74845,
-  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798547964.74845,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798547964.74845,
-  "control:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": 1798547965.3455873,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798548141.8136365,
-  "seen:q426zwYDZKX3gDpCY1yGWZUM5a3yHgw1kUt15Rcpump": 1798548141.8136365,
-  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798548141.8136365,
-  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798548141.8136365,
-  "seen:yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump": 1798548330.7813854,
-  "seen:8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X": 1798548330.7813854,
-  "seen:2QxajXerLSTbvFRHqHFGYoJdqW1V6qSwVNqt9h9R3uDU": 1798548330.7813854,
-  "seen:7WxWaZnn6Ktgx6GuswjMFY5P3GQ2CiFn8tfKUY8LW9ST": 1798548330.7813854,
   "seen:H4EACjXvTQp2bJtHeEPUiDthYUCBoB3EnVxyeXPvXwdA": 1798548695.3082,
   "seen:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798548695.3082,
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798548695.3082,
   "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798548695.3082,
   "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798548695.3082,
   "seen:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": 1798548695.3082,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798548695.3082
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798548695.3082,
+  "seen:SdHHyepunt1cwoK2XcdLBEYJXLPz46k3RRXtorbpump": 1798548875.60001,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798548875.60001,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798548875.60001,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798548875.60001,
+  "seen:2G5NerMZFH7egEMz3vnSrvmhPt3dUMUcC6zUqdA3pump": 1798549061.9907522,
+  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798549061.9907522,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798549061.9907522,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798549242.9487123,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798549242.9487123,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798549424.2913895,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1798549424.2913895,
+  "control:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798549424.370058
  },
  "talks": {
   "2026-10-21": 109
@@ -118,17 +118,17 @@
  ],
  "last_review": 1798521364.0760021,
  "news": {
-  "t": 1798547064.768049,
+  "t": 1798547975.619661,
   "crypto": [
    "Kazakhstan adds mined Bitcoin to crypto reserve, minister says (0h ago)",
-   "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6% (1h ago)",
-   "Crypto\u2019s biggest market winners and losers of 2026 (1h ago)",
+   "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6% (2h ago)",
+   "Crypto\u2019s biggest market winners and losers of 2026 (2h ago)",
    "Putin signs law requiring crypto exchanges to withhold investor taxes (2h ago)",
    "Lido plans January governance vote for post-quantum staking transition (3h ago)",
    "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows (4h ago)",
-   "Coinbase hacker began prepping 19 months before attack: BitOK (7h ago)",
+   "Coinbase hacker began prepping 19 months before attack: BitOK (8h ago)",
    "Aave proposal seeks to accelerate $477M leveraged ETH unwind (12h ago)",
-   "Here\u2019s what happened in crypto today (14h ago)",
+   "Here\u2019s what happened in crypto today (15h ago)",
    "Bitget Wallet denies breach after discovery of fake AI agent tools (15h ago)"
   ],
   "macro": [],
@@ -162,5 +162,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798546880.2062316
+ "last_macro_macro": 1798548162.0110874
 }
