@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-29 18:13 UTC. Runs so far: 229. Model: claude-haiku-5-5.
+Updated 2026-12-29 18:23 UTC. Runs so far: 229. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6059 | 31 | -143465.91 | -201930.92 |
+| control | meme | 6061 | 31 | -143448.5 | -201934.47 |
 | control | macro | 133 | 47 | -887.14 | -1540.3 |
-| control | all | 6192 | 31 | -144353.05 | -203471.22 |
+| control | all | 6194 | 31 | -144335.64 | -203474.77 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: $1 long at 0.0008503, stop 0.00068024, target 0.00119042, opened 2026-12-29 17:21 UTC
-- control: ZEC long at 0.0001046, stop 8.368e-05, target 0.00014644, opened 2026-12-29 17:52 UTC
 - control: FIDEL long at 8.835e-05, stop 7.068e-05, target 0.00012369, opened 2026-12-29 18:10 UTC
 - control: MOLLOP long at 0.0001024, stop 8.192e-05, target 0.00014336, opened 2026-12-29 18:13 UTC
 
@@ -33,5 +32,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-29 18:13 UTC control: OPENED MOLLOP long at 0.0001024 (stop 8.192e-05, target 0.00014336) - control: frozen v3 rules
+- control: CLOSED ZEC (target) P&L $68.0 normal, $56.0 pessimistic
+- control: CLOSED BLUE (stop) P&L $-50.59 normal, $-59.55 pessimistic
 
