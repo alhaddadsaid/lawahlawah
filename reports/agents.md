@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-29 22:20 UTC. Runs so far: 229. Model: claude-haiku-5-5.
+Updated 2026-12-29 22:26 UTC. Runs so far: 229. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6078 | 31 | -143660.74 | -202315.61 |
+| control | meme | 6080 | 31 | -143681.66 | -202356.51 |
 | control | macro | 133 | 47 | -887.14 | -1540.3 |
-| control | all | 6211 | 31 | -144547.88 | -203855.91 |
+| control | all | 6213 | 31 | -144568.8 | -203896.81 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,8 +19,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: EURUSD long at 1.0627, stop 1.0614, target 1.06465, opened 2026-12-29 20:00 UTC
 - control: three long at 0.0007468, stop 0.00059744, target 0.00104552, opened 2026-12-29 22:08 UTC
-- control: MEME2027 long at 0.0001296, stop 0.00010368, target 0.00018144, opened 2026-12-29 22:17 UTC
-- control: 2028 long at 0.0001371, stop 0.00010968, target 0.00019194, opened 2026-12-29 22:20 UTC
+- control: mimbo long at 9.093e-05, stop 7.2744e-05, target 0.000127302, opened 2026-12-29 22:26 UTC
 
 ## Team
 
@@ -33,5 +32,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-29 22:20 UTC control: OPENED 2028 long at 0.0001371 (stop 0.00010968, target 0.00019194) - control: frozen v3 rules
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-29 22:26 UTC control: OPENED mimbo long at 9.093e-05 (stop 7.2744e-05, target 0.000127302) - control: frozen v3 rules
 
