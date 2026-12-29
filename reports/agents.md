@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-29 22:51 UTC. Runs so far: 229. Model: claude-haiku-5-5.
+Updated 2026-12-29 23:31 UTC. Runs so far: 230. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6081 | 31 | -143734.81 | -202418.55 |
+| control | meme | 6083 | 31 | -143727.08 | -202431.53 |
 | control | macro | 133 | 47 | -887.14 | -1540.3 |
-| control | all | 6214 | 31 | -144621.95 | -203958.85 |
+| control | all | 6216 | 31 | -144614.22 | -203971.83 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -19,9 +19,9 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 
 - control: EURUSD long at 1.0627, stop 1.0614, target 1.06465, opened 2026-12-29 20:00 UTC
 - control: three long at 0.0007468, stop 0.00059744, target 0.00104552, opened 2026-12-29 22:08 UTC
-- control: HOGWARTS long at 0.0002572, stop 0.00020576, target 0.00036008, opened 2026-12-29 22:35 UTC
-- control: 2028 long at 9.256e-05, stop 7.4048e-05, target 0.000129584, opened 2026-12-29 22:39 UTC
 - control: mimbo long at 8.246e-05, stop 6.5968e-05, target 0.000115444, opened 2026-12-29 22:48 UTC
+- control: HOGWARTS long at 0.0001887, stop 0.00015096, target 0.00026418, opened 2026-12-29 23:25 UTC
+- control: PsyopAnime long at 0.0006065, stop 0.0004852, target 0.0008491, opened 2026-12-29 23:28 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-29 22:51 UTC
+- control: order MEME2027 REJECTED by guardrails: desk already has the maximum open positions
 
