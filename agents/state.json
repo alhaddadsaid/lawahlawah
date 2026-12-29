@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -133797.25765409454,
+   "cash": -133818.60023103064,
    "open": [
-    {
-     "id": 6179,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "FUDEL",
-     "mint": "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump",
-     "side": 1,
-     "opened": 1798526489.1431758,
-     "entry": 5.914e-05,
-     "stop": 4.7312e-05,
-     "target": 8.279599999999998e-05,
-     "size": 3381805.884342239,
-     "deadline": 1798533689.143176,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6180,
      "desk": "control",
@@ -36,26 +21,44 @@
      "size": 215076.88998817076,
      "deadline": 1798538742.6544433,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6185,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Punch",
+     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+     "side": 1,
+     "opened": 1798533379.4364917,
+     "entry": 0.0009501,
+     "stop": 0.00076008,
+     "target": 0.0013301399999999998,
+     "size": 210504.1574571098,
+     "deadline": 1798540579.436492,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6185,
+ "next_id": 6186,
  "runs": 228,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X": 1798533361.1376953,
-  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798533361.1376953,
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798533361.1376953,
-  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798533361.1376953,
-  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798533541.194987,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798533541.194987,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798533541.194987,
   "seen:7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump": 1798533727.9107218,
   "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798533912.4829986,
   "seen:6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": 1798533912.4829986,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798534096.6388552,
-  "seen:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": 1798534096.6388552
+  "seen:6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump": 1798534096.6388552,
+  "seen:8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X": 1798534278.9685938,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798534278.9685938,
+  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798534278.9685938,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798534278.9685938,
+  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798534279.4364967,
+  "seen:tbyJpEkVBWeDEsCLmrctGvtKCPRpKWARdTnhysepump": 1798534460.6734586,
+  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798534460.6734586,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798534460.6734586,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798534460.6734586,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798534460.6734586
  },
  "talks": {
   "2026-10-21": 109
@@ -96,18 +99,18 @@
  ],
  "last_review": 1798521364.0760021,
  "news": {
-  "t": 1798532461.1578755,
+  "t": 1798533378.9880311,
   "crypto": [
-   "Coinbase hacker began prepping 19 months before attack: BitOK (3h ago)",
+   "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows (0h ago)",
+   "Coinbase hacker began prepping 19 months before attack: BitOK (4h ago)",
    "Aave proposal seeks to accelerate $477M leveraged ETH unwind (8h ago)",
-   "Here\u2019s what happened in crypto today (10h ago)",
+   "Here\u2019s what happened in crypto today (11h ago)",
    "Bitget Wallet denies breach after discovery of fake AI agent tools (11h ago)",
-   "Aave approves up to $63M to settle Kelp exploit debt on Ethereum (11h ago)",
+   "Aave approves up to $63M to settle Kelp exploit debt on Ethereum (12h ago)",
    "Ethereum L2 HPP to shut down mainnet, migrate to Base (13h ago)",
    "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (13h ago)",
    "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (16h ago)",
-   "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (18h ago)",
-   "Vietnam grants first crypto exchange license to SCEX (19h ago)"
+   "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (18h ago)"
   ],
   "macro": [],
   "calendar": []
