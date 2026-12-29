@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -133735.25085966432,
+   "cash": -133667.25085966432,
    "open": [
     {
      "id": 6146,
@@ -38,38 +38,42 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6167,
+     "id": 6168,
      "desk": "control",
      "market": "meme",
-     "symbol": "FUDEL",
-     "mint": "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump",
+     "symbol": "MOLLOP",
+     "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
      "side": 1,
-     "opened": 1798520837.054117,
-     "entry": 5.237e-05,
-     "stop": 4.1896e-05,
-     "target": 7.331799999999999e-05,
-     "size": 3818980.332251289,
-     "deadline": 1798528037.0541172,
+     "opened": 1798521364.2103035,
+     "entry": 7.534e-05,
+     "stop": 6.0272e-05,
+     "target": 0.00010547599999999999,
+     "size": 2654632.3334218212,
+     "deadline": 1798528564.2103038,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6169,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "warcoin",
+     "mint": "65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump",
+     "side": 1,
+     "opened": 1798521547.057282,
+     "entry": 9.701e-05,
+     "stop": 7.760799999999999e-05,
+     "target": 0.000135814,
+     "size": 2061643.129574271,
+     "deadline": 1798528747.0572822,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6168,
+ "next_id": 6170,
  "runs": 227,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": 1798520991.1070597,
-  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798520991.1070597,
-  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798520991.1070597,
-  "seen:DnRyWnsfufekGK6bgLfwGhpeYbNTj2XGZ6SxCqQpump": 1798521173.2776296,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798521173.2776296,
-  "control:65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": 1798521173.341725,
-  "seen:9BjDCfCkNVekVYAb3vLXM9ko4GtsonNiYGrAsTDu7pnk": 1798521375.5258057,
-  "seen:8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X": 1798521375.5258057,
-  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798521375.5258057,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798521375.5258057,
-  "seen:6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": 1798521375.5258057,
   "seen:D4qoWpaUXhk8aD6HwewAjNGmPY67hXzPmpG97Et9pump": 1798521556.255178,
   "seen:2PHvqrnEXDsSdQJjdsmYukbrGAP8G22t8UtMnTy2pump": 1798521556.255178,
   "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798521556.255178,
@@ -77,7 +81,23 @@
   "seen:8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump": 1798521736.9382968,
   "seen:65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": 1798521736.9382968,
   "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798521736.9382968,
-  "control:6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": 1798521737.0541205
+  "control:6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": 1798521737.0541205,
+  "seen:4HXTCtjoZhbLfggNWwc5D9zMUxnFHP9TkZLwfuQRQYjn": 1798521902.4367864,
+  "seen:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798521902.4367864,
+  "seen:HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": 1798521902.4367864,
+  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798521902.4367864,
+  "seen:7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump": 1798521902.4367864,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798522081.512043,
+  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798522081.512043,
+  "seen:2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": 1798522264.0506032,
+  "control:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798522264.2103071,
+  "seen:8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X": 1798522446.7409399,
+  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798522446.7409399,
+  "seen:6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": 1798522446.7409399,
+  "seen:CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump": 1798522446.7409399,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798522446.7409399,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798522446.7409399,
+  "control:65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": 1798522447.057285
  },
  "talks": {
   "2026-10-21": 109
@@ -116,20 +136,20 @@
    "instructions": "Before any trade, check the hypothesis against the journal and costs. Reject any idea without a pre-registered entry, stop, target, max hold and expected net edge. Track hit rate and net P&L per hypothesis."
   }
  ],
- "last_review": 1798434926.204352,
+ "last_review": 1798521364.0760021,
  "news": {
-  "t": 1798520475.5515366,
+  "t": 1798521546.7672324,
   "crypto": [
+   "Coinbase hacker probed crypto exchanges for 19 months before attack (0h ago)",
    "Aave proposal seeks to accelerate $477M leveraged ETH unwind (5h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
    "Bitget Wallet denies breach after discovery of fake AI agent tools (8h ago)",
    "Aave approves up to $63M to settle Kelp exploit debt on Ethereum (8h ago)",
-   "Ethereum L2 HPP to shut down mainnet, migrate to Base (9h ago)",
+   "Ethereum L2 HPP to shut down mainnet, migrate to Base (10h ago)",
    "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (10h ago)",
-   "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (12h ago)",
+   "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (13h ago)",
    "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (15h ago)",
-   "Vietnam grants first crypto exchange license to SCEX (15h ago)",
-   "South Korea plans quantum-risk checks for crypto listings in H2 2027 (16h ago)"
+   "Vietnam grants first crypto exchange license to SCEX (16h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -162,5 +182,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798519908.4171078
+ "last_macro_macro": 1798521181.536958
 }
