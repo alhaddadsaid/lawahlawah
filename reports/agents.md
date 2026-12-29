@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-29 06:41 UTC control: OPENED FUDEL long at 5.914e-05 (stop 4.7312e-05, target 8.2796e-05) - control: frozen v3 rules
+## Run ended 2026-12-29 06:41 UTC
 
