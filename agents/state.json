@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -133410.44004604637,
+   "cash": -133463.7909298672,
    "open": [
-    {
-     "id": 6122,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GOLD",
-     "mint": "",
-     "side": -1,
-     "opened": 1798474594.2009423,
-     "entry": 3610.699951171875,
-     "stop": 3622.978515625,
-     "target": 3592.2821044921875,
-     "size": 8.144274551130376,
-     "deadline": 1798560994.2009428,
-     "thesis": "control: random direction"
-    },
     {
      "id": 6146,
      "desk": "control",
@@ -53,24 +38,24 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6148,
+     "id": 6149,
      "desk": "control",
      "market": "meme",
-     "symbol": "CI",
-     "mint": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
+     "symbol": "SUCHIR",
+     "mint": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
      "side": 1,
-     "opened": 1798506386.1616755,
-     "entry": 9.776e-05,
-     "stop": 7.820800000000001e-05,
-     "target": 0.000136864,
-     "size": 2045826.5139116202,
-     "deadline": 1798513586.1616757,
+     "opened": 1798506566.3563788,
+     "entry": 7.502e-05,
+     "stop": 6.001600000000001e-05,
+     "target": 0.000105028,
+     "size": 2665955.7451346307,
+     "deadline": 1798513766.356379,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6149,
+ "next_id": 6150,
  "runs": 227,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
@@ -90,7 +75,10 @@
   "seen:EE9tNsaUG7R1puWzM928yh243Tb34ySQNSag4r7tpump": 1798507286.1128664,
   "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798507286.1128664,
   "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798507286.1128664,
-  "control:5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": 1798507286.1616783
+  "control:5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump": 1798507286.1616783,
+  "seen:HMY8J99FgBkSjQ5npg5fWD97t9fNEF2Tr5XAKDMkpump": 1798507466.25838,
+  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1798507466.25838,
+  "control:HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": 1798507466.3563821
  },
  "talks": {
   "2026-10-21": 109
