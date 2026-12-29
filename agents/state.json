@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -133520.30333030992,
+   "cash": -133570.83187751172,
    "open": [
     {
      "id": 6146,
@@ -68,36 +68,27 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6164,
+     "id": 6165,
      "desk": "control",
      "market": "meme",
-     "symbol": "NUKE",
-     "mint": "A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r",
+     "symbol": "AGI",
+     "mint": "GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump",
      "side": 1,
-     "opened": 1798518625.5333116,
-     "entry": 5.307e-05,
-     "stop": 4.2456e-05,
-     "target": 7.4298e-05,
-     "size": 3768607.499528924,
-     "deadline": 1798525825.5333118,
+     "opened": 1798519540.761937,
+     "entry": 7.428e-05,
+     "stop": 5.942400000000001e-05,
+     "target": 0.000103992,
+     "size": 2692514.8088314487,
+     "deadline": 1798526740.7619371,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6165,
+ "next_id": 6166,
  "runs": 227,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798519340.7047806,
-  "seen:A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r": 1798519340.7047806,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798519340.7047806,
-  "control:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798519340.7520893,
-  "seen:6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": 1798519525.0397718,
-  "seen:65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": 1798519525.0397718,
-  "seen:GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump": 1798519525.0397718,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798519525.0397718,
-  "control:A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r": 1798519525.5333145,
   "seen:2PHvqrnEXDsSdQJjdsmYukbrGAP8G22t8UtMnTy2pump": 1798519708.139811,
   "seen:BS9JYPgNFKt5DGF9aGXLjzdVVU9W1SWddYbrBP7Epump": 1798519708.139811,
   "seen:8AGvcAv5DjqMg9vtn7K9K1jRuQwvZXLR7drvCT5Mpump": 1798519891.298253,
@@ -106,7 +97,17 @@
   "seen:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798520073.6189222,
   "seen:H9jVnTLovCHBUZpm5u2TYz9ohUkXQVFkbFixqex9wtn": 1798520073.6189222,
   "seen:HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump": 1798520073.6189222,
-  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798520073.6189222
+  "seen:CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": 1798520073.6189222,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798520257.6635392,
+  "seen:9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump": 1798520257.6635392,
+  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798520440.3890405,
+  "seen:6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump": 1798520440.3890405,
+  "seen:EHcbu3xWQ98he9kwuumNi3ryfaUL9a4ZA33SL9LvdEz7": 1798520440.3890405,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798520440.3890405,
+  "seen:65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump": 1798520440.3890405,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798520440.3890405,
+  "seen:GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump": 1798520440.3890405,
+  "control:GhCoCJ1r2AuHgZvzn5zGBdH7UFfQfrfBuzyTcGT2pump": 1798520440.7619405
  },
  "talks": {
   "2026-10-21": 109
@@ -147,18 +148,18 @@
  ],
  "last_review": 1798434926.204352,
  "news": {
-  "t": 1798518625.0653322,
+  "t": 1798519540.4143572,
   "crypto": [
    "Aave proposal seeks to accelerate $477M leveraged ETH unwind (4h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
-   "Bitget Wallet denies breach after discovery of fake AI agent tools (7h ago)",
+   "Bitget Wallet denies breach after discovery of fake AI agent tools (8h ago)",
    "Aave approves up to $63M to settle Kelp exploit debt on Ethereum (8h ago)",
    "Ethereum L2 HPP to shut down mainnet, migrate to Base (9h ago)",
    "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses (9h ago)",
    "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks (12h ago)",
    "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares (14h ago)",
    "Vietnam grants first crypto exchange license to SCEX (15h ago)",
-   "South Korea plans quantum-risk checks for crypto listings in H2 2027 (15h ago)"
+   "South Korea plans quantum-risk checks for crypto listings in H2 2027 (16h ago)"
   ],
   "macro": [],
   "calendar": []
