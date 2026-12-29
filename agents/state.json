@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -134263.13858206137,
+   "cash": -134186.37797085595,
    "open": [
-    {
-     "id": 6214,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "FIDEL",
-     "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
-     "side": 1,
-     "opened": 1798567829.4254987,
-     "entry": 8.835e-05,
-     "stop": 7.068000000000001e-05,
-     "target": 0.00012369,
-     "size": 2263723.825693265,
-     "deadline": 1798575029.425499,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6218,
      "desk": "control",
@@ -81,28 +66,48 @@
      "size": 76919.88551142685,
      "deadline": 1798660804.3672261,
      "thesis": "control: random direction"
+    },
+    {
+     "id": 6224,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Qavvi",
+     "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
+     "side": 1,
+     "opened": 1798575318.4472156,
+     "entry": 0.000123,
+     "stop": 9.84e-05,
+     "target": 0.0001722,
+     "size": 1626016.2601626015,
+     "deadline": 1798582518.4472158,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6223,
+ "next_id": 6225,
  "runs": 229,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798574935.6146905,
-  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798574935.6146905,
-  "seen:5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": 1798574935.6146905,
-  "seen:5ie2HwBueD61CHJHSy7o6pW8441YSXEKai9pFDwLpump": 1798574935.6146905,
-  "seen:EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": 1798574935.6146905,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798574935.6146905,
-  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1798574935.6146905,
-  "seen:C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump": 1798575119.180433,
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798575119.180433,
-  "control:EURUSD": 1798575304.36723,
-  "seen:7DpksZ6znU1t8BkwUWpovTVaiFRxKPA7CEfGRdFTpump": 1798575487.3667865,
   "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798575668.9110732,
   "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798575668.9110732,
-  "seen:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798575668.9110732
+  "seen:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798575668.9110732,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798575845.3568413,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798575845.3568413,
+  "seen:EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": 1798575845.3568413,
+  "seen:C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump": 1798576033.6486332,
+  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798576033.6486332,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1798576033.6486332,
+  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1798576033.6486332,
+  "control:C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump": 1798576033.7134879,
+  "seen:Z7VPiaavgGe73ab7S9C6uEhT24WB8zGSXCL644p3HN7": 1798576218.2860568,
+  "seen:7F4SmCrgmiguiXbD3WZaurZgPRb6VX7Z2Bk2USerpump": 1798576218.2860568,
+  "seen:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798576218.2860568,
+  "control:F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": 1798576218.447219,
+  "seen:7DpksZ6znU1t8BkwUWpovTVaiFRxKPA7CEfGRdFTpump": 1798576402.921543,
+  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798576402.921543,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798576402.921543,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798576402.921543
  },
  "talks": {
   "2026-10-21": 109
@@ -143,14 +148,14 @@
  ],
  "last_review": 1798521364.0760021,
  "news": {
-  "t": 1798574035.637604,
+  "t": 1798574945.3794935,
   "crypto": [
    "Argentina rules out crypto payments for citizenship amid economic recession (1h ago)",
    "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack (2h ago)",
    "Bitcoin faces $45K downside risk as US Treasury yields climb (3h ago)",
    "Stablecoins are changing Wall Street\u2019s thinking on blockchains: Kraken co-CEO (5h ago)",
    "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card (6h ago)",
-   "Here\u2019s what happened in crypto today (6h ago)",
+   "Here\u2019s what happened in crypto today (7h ago)",
    "South Korea\u2019s FTC backs plan to let crypto exchanges hire market makers (7h ago)",
    "Kazakhstan adds mined Bitcoin to crypto reserve, minister says (8h ago)",
    "Bitcoin capital outflows hit \u2018record\u2019 pace as realized cap falls 6.6% (9h ago)",
@@ -158,7 +163,7 @@
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Meeting Minutes in 23.1h"
+   "USD FOMC Meeting Minutes in 22.8h"
   ]
  },
  "spend": {
@@ -189,5 +194,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798574219.2029662
+ "last_macro_macro": 1798575502.9443944
 }
