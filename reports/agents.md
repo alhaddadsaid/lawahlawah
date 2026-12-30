@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-30 04:17 UTC. Runs so far: 230. Model: claude-haiku-5-5.
+Updated 2026-12-30 04:26 UTC. Runs so far: 230. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,18 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6095 | 31 | -144302.55 | -203115.33 |
+| control | meme | 6098 | 31 | -144428.97 | -203269.29 |
 | control | macro | 133 | 47 | -887.14 | -1540.3 |
-| control | all | 6228 | 31 | -145189.69 | -204655.63 |
+| control | all | 6231 | 31 | -145316.11 | -204809.59 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD long at 1.0627, stop 1.0614, target 1.06465, opened 2026-12-29 20:00 UTC
-- control: OTC long at 0.001114, stop 0.0008912, target 0.0015596, opened 2026-12-30 02:25 UTC
 - control: HOGWARTS long at 0.0001495, stop 0.0001196, target 0.0002093, opened 2026-12-30 02:34 UTC
-- control: FUDEL long at 5.69e-05, stop 4.552e-05, target 7.966e-05, opened 2026-12-30 02:37 UTC
 - control: FIDEL long at 5.563e-05, stop 4.4504e-05, target 7.7882e-05, opened 2026-12-30 03:17 UTC
+- control: MEME2027 long at 6.595e-05, stop 5.276e-05, target 9.233e-05, opened 2026-12-30 04:26 UTC
 
 ## Team
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Dittmann REJECTED by guardrails: desk already has the maximum open positions
+- 2026-12-30 04:26 UTC control: OPENED MEME2027 long at 6.595e-05 (stop 5.276e-05, target 9.233e-05) - control: frozen v3 rules
 
