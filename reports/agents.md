@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-30 20:49 UTC. Runs so far: 233. Model: claude-haiku-5-5.
+Updated 2026-12-30 20:58 UTC. Runs so far: 233. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -10,17 +10,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
 | control | meme | 6159 | 31 | -145847.28 | -205276.88 |
-| control | macro | 135 | 46 | -1115.18 | -1778.59 |
-| control | all | 6294 | 31 | -146962.46 | -207055.47 |
+| control | macro | 136 | 46 | -1224.65 | -1892.72 |
+| control | all | 6295 | 31 | -147071.93 | -207169.6 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: GBPUSD long at 1.27108, stop 1.2698, target 1.27301, opened 2026-12-30 18:01 UTC
 - control: 2027 long at 6.798e-05, stop 5.4384e-05, target 9.5172e-05, opened 2026-12-30 19:05 UTC
 - control: $1 long at 0.001062, stop 0.0008496, target 0.0014868, opened 2026-12-30 19:14 UTC
 - control: LOOKSMAX long at 0.0002245, stop 0.0001796, target 0.0003143, opened 2026-12-30 20:49 UTC
+- control: 2028 long at 0.0001306, stop 0.00010448, target 0.00018284, opened 2026-12-30 20:52 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-30 20:49 UTC control: OPENED LOOKSMAX long at 0.0002245 (stop 0.0001796, target 0.0003143) - control: frozen v3 rules
+- control: CLOSED GBPUSD (stop) P&L $-109.47 normal, $-114.13 pessimistic
 

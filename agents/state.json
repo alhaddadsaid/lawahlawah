@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -136962.33071532712,
+   "cash": -137071.79772674525,
    "open": [
-    {
-     "id": 6306,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "GBPUSD",
-     "mint": "",
-     "side": 1,
-     "opened": 1798653711.7636178,
-     "entry": 1.2710840702056885,
-     "stop": 1.269798415047782,
-     "target": 1.2730125529425484,
-     "size": 77781.3548096595,
-     "deadline": 1798740111.7636182,
-     "thesis": "control: random direction"
-    },
     {
      "id": 6315,
      "desk": "control",
@@ -66,34 +51,50 @@
      "size": 890868.5968819598,
      "deadline": 1798670955.97269,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6318,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "2028",
+     "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+     "side": 1,
+     "opened": 1798663936.8885143,
+     "entry": 0.0001306,
+     "stop": 0.00010448,
+     "target": 0.00018284,
+     "size": 1531393.5681470137,
+     "deadline": 1798671136.8885145,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6318,
+ "next_id": 6319,
  "runs": 233,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": 1798664112.445863,
-  "seen:2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": 1798664112.445863,
-  "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798664112.445863,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798664112.445863,
-  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1798664112.445863,
-  "seen:A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump": 1798664112.445863,
-  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798664112.445863,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798664112.445863,
-  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1798664291.5496852,
-  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798664291.5496852,
-  "seen:4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 1798664291.5496852,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798664291.5496852,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798664291.5496852,
   "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1798664473.5457401,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798664473.5457401,
   "seen:7xbEjhSgKS1gv1CAhYFBsQ91Q7cpqTnj43gB8CmHpump": 1798664473.5457401,
   "seen:Hs2UqbwU8JH2dhrbsBX51m8jTT5xJLtGKN2HdZXGpxpo": 1798664655.9039185,
   "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798664655.9039185,
   "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798664655.9039185,
-  "control:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798664655.9726942
+  "control:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798664655.9726942,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798664836.7467675,
+  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798664836.7467675,
+  "control:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798664836.8885188,
+  "seen:2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": 1798665017.495863,
+  "seen:DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": 1798665017.495863,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1798665017.495863,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798665017.495863,
+  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798665017.495863,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798665017.495863,
+  "seen:A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump": 1798665017.495863,
+  "seen:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring": 1798665199.8209438,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798665199.8209438,
+  "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798665199.8209438,
+  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798665199.8209438
  },
  "talks": {
   "2026-10-21": 109
@@ -134,22 +135,22 @@
  ],
  "last_review": 1798610352.9601676,
  "news": {
-  "t": 1798663212.4723155,
+  "t": 1798664117.5210783,
   "crypto": [
    "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn (1h ago)",
    "New York overhauls stablecoin rules ahead of GENIUS Act rollout (1h ago)",
    "Ethereum researcher claims AI advance that could weaken crypto wallet security (2h ago)",
    "Bittensor co-founder pledges to repay users after $39M hack (2h ago)",
-   "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals (4h ago)",
+   "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals (5h ago)",
    "Bitcoin price tests $49K as markets brace for Fed minutes (5h ago)",
    "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks (7h ago)",
-   "Here\u2019s what happened in crypto today (7h ago)",
+   "Here\u2019s what happened in crypto today (8h ago)",
    "US judge freezes approvals for stock perps on Coinbase and Kalshi (8h ago)",
    "Would Bitcoin survive a zombie apocalypse? Big Questions (8h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Meeting Minutes was 1.7h"
+   "USD FOMC Meeting Minutes was 1.9h"
   ]
  },
  "spend": {
