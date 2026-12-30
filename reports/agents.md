@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-30 06:38 UTC. Runs so far: 231. Model: claude-haiku-5-5.
+Updated 2026-12-30 06:48 UTC. Runs so far: 231. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6108 | 31 | -144871.12 | -203802.67 |
+| control | meme | 6109 | 31 | -144926.59 | -203866.97 |
 | control | macro | 133 | 47 | -887.14 | -1540.3 |
-| control | all | 6241 | 31 | -145758.26 | -205342.97 |
+| control | all | 6242 | 31 | -145813.73 | -205407.27 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: EURUSD long at 1.0627, stop 1.0614, target 1.06465, opened 2026-12-29 20:00 UTC
 - control: Dittmann long at 0.0001185, stop 9.48e-05, target 0.0001659, opened 2026-12-30 06:17 UTC
 - control: 2028 long at 5.103e-05, stop 4.0824e-05, target 7.1442e-05, opened 2026-12-30 06:23 UTC
-- control: PCT long at 0.0001664, stop 0.00013312, target 0.00023296, opened 2026-12-30 06:26 UTC
 - control: MEME2027 long at 6.516e-05, stop 5.2128e-05, target 9.1224e-05, opened 2026-12-30 06:29 UTC
 
 ## Team
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order Max REJECTED by guardrails: desk already has the maximum open positions
+- control: CLOSED PCT (stop) P&L $-55.47 normal, $-64.3 pessimistic
 
