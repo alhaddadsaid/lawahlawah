@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -135886.2033788324,
+   "cash": -135937.64575058458,
    "open": [
     {
      "id": 6289,
@@ -36,37 +36,51 @@
      "size": 1582278.4810126582,
      "deadline": 1798647016.5710416,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6292,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "MM",
+     "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+     "side": 1,
+     "opened": 1798640368.0016565,
+     "entry": 7.467e-05,
+     "stop": 5.9736000000000005e-05,
+     "target": 0.000104538,
+     "size": 2678451.8548279093,
+     "deadline": 1798647568.0016565,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6291,
+ "next_id": 6293,
  "runs": 232,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:F6McxxKdXKkGDj91ATDdkW381BTVti5HSkD7oAitnFK3": 1798640165.0502691,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798640165.0502691,
-  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798640165.0502691,
-  "seen:J4CtARARVFrGiFLp6tVDLJNwAE3DEaeZSbxEgbZ8pump": 1798640165.0502691,
-  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798640165.0502691,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798640165.0502691,
-  "seen:8n4N46Ru4mfiUY24x4p3SeZ6kGsHzFvCqGEhZF2Apump": 1798640165.0502691,
-  "seen:HWrPSgKayVSYPD6oJMSQjTnXwwG1YDFrPiu16qfnpump": 1798640165.0502691,
-  "control:HWrPSgKayVSYPD6oJMSQjTnXwwG1YDFrPiu16qfnpump": 1798640165.9490256,
-  "seen:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798640349.7590077,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798640349.7590077,
-  "seen:a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump": 1798640349.7590077,
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798640349.7590077,
-  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798640349.7590077,
-  "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798640349.7590077,
-  "control:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798640349.8609424,
   "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798640532.4736938,
   "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798640532.4736938,
   "control:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798640532.571069,
   "seen:4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 1798640716.4680393,
   "seen:EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": 1798640716.4680393,
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798640716.4680393,
-  "control:4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 1798640716.571045
+  "control:4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 1798640716.571045,
+  "control:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798640898.752787,
+  "seen:HWrPSgKayVSYPD6oJMSQjTnXwwG1YDFrPiu16qfnpump": 1798641083.3662739,
+  "seen:J4CtARARVFrGiFLp6tVDLJNwAE3DEaeZSbxEgbZ8pump": 1798641083.3662739,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798641083.3662739,
+  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798641083.3662739,
+  "seen:Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump": 1798641083.3662739,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798641083.3662739,
+  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798641083.3662739,
+  "seen:4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": 1798641083.3662739,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798641267.9015229,
+  "seen:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798641267.9015229,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798641267.9015229,
+  "seen:SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump": 1798641267.9015229,
+  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798641267.9015229,
+  "control:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798641268.0016603
  },
  "talks": {
   "2026-10-21": 109
@@ -107,22 +121,22 @@
  ],
  "last_review": 1798610352.9601676,
  "news": {
-  "t": 1798639265.084955,
+  "t": 1798640183.3959446,
   "crypto": [
    "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks (0h ago)",
    "Here\u2019s what happened in crypto today (1h ago)",
    "US judge freezes approvals for stock perps on Coinbase and Kalshi (1h ago)",
    "Would Bitcoin survive a zombie apocalypse? Big Questions (1h ago)",
-   "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto (2h ago)",
+   "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto (3h ago)",
    "Three ways crypto could deepen its ties with Wall Street in 2027 (3h ago)",
    "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play (4h ago)",
    "Bittensor stops producing blocks amid suspected crypto exploit (4h ago)",
    "What EU crypto users need to know about the Jan. 1 tax deadline (6h ago)",
-   "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu (6h ago)"
+   "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu (7h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Meeting Minutes in 5.0h"
+   "USD FOMC Meeting Minutes in 4.7h"
   ]
  },
  "spend": {
