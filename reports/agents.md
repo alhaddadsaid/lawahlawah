@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-30 01:25 UTC. Runs so far: 230. Model: claude-haiku-5-5.
+Updated 2026-12-30 01:33 UTC. Runs so far: 230. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,18 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6089 | 31 | -144095.25 | -202851.8 |
+| control | meme | 6091 | 31 | -144171.0 | -202946.12 |
 | control | macro | 133 | 47 | -887.14 | -1540.3 |
-| control | all | 6222 | 31 | -144982.39 | -204392.1 |
+| control | all | 6224 | 31 | -145058.14 | -204486.42 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: EURUSD long at 1.0627, stop 1.0614, target 1.06465, opened 2026-12-29 20:00 UTC
-- control: PsyopAnime long at 0.0006065, stop 0.0004852, target 0.0008491, opened 2026-12-29 23:28 UTC
 - control: MEME2027 long at 0.0001223, stop 9.784e-05, target 0.00017122, opened 2026-12-30 00:11 UTC
 - control: FIDEL long at 7.306e-05, stop 5.8448e-05, target 0.000102284, opened 2026-12-30 01:06 UTC
+- control: HOGWARTS long at 0.0001828, stop 0.00014624, target 0.00025592, opened 2026-12-30 01:30 UTC
+- control: 2028 long at 9.726e-05, stop 7.7808e-05, target 0.000136164, opened 2026-12-30 01:33 UTC
 
 ## Team
 
@@ -33,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED HOGWARTS (time) P&L $-16.92 normal, $-26.75 pessimistic
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-30 01:33 UTC control: OPENED 2028 long at 9.726e-05 (stop 7.7808e-05, target 0.000136164) - control: frozen v3 rules
 
