@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -135315.9914465687,
+   "cash": -135298.9914465687,
    "open": [
     {
      "id": 6222,
@@ -21,21 +21,6 @@
      "size": 76919.88551142685,
      "deadline": 1798660804.3672261,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 6250,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "HOGWARTS",
-     "mint": "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump",
-     "side": 1,
-     "opened": 1798598058.2314997,
-     "entry": 0.0001495,
-     "stop": 0.00011960000000000001,
-     "target": 0.0002093,
-     "size": 1337792.6421404681,
-     "deadline": 1798605258.2315001,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 6252,
@@ -66,29 +51,48 @@
      "size": 3032600.454890068,
      "deadline": 1798612015.8579655,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6255,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Dittmann",
+     "mint": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
+     "side": 1,
+     "opened": 1798605552.2154624,
+     "entry": 7.905e-05,
+     "stop": 6.324e-05,
+     "target": 0.00011066999999999998,
+     "size": 2530044.2757748263,
+     "deadline": 1798612752.2154627,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6255,
+ "next_id": 6256,
  "runs": 230,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798604983.0110557,
-  "seen:CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798604983.0110557,
-  "seen:1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz": 1798604983.0110557,
-  "seen:7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump": 1798604983.0110557,
-  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798604983.0110557,
-  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798605169.6258643,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798605349.9715996,
-  "seen:DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": 1798605349.9715996,
-  "seen:9LoPCdBqHtujn6KqwmEomYPvVkr98eJTT5wrHeXTpump": 1798605349.9715996,
-  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798605533.6427658,
-  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798605533.6427658,
-  "control:CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798605533.8926866,
   "seen:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798605715.7916818,
   "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798605715.7916818,
-  "control:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798605715.8579688
+  "control:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798605715.8579688,
+  "seen:5EAqvgcdCbc2kufgCv3TXX5NSbVSxCHLFTcMr5yhqGi6": 1798605901.134527,
+  "seen:CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798605901.134527,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798605901.134527,
+  "seen:7SzhLVgRiohmfYVAjJFPBB2btXDnti1Dd6NTmH1mpump": 1798605901.134527,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798605901.134527,
+  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798605901.134527,
+  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798605901.134527,
+  "seen:kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": 1798606089.4020739,
+  "seen:GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump": 1798606089.4020739,
+  "seen:6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump": 1798606269.050265,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798606269.050265,
+  "seen:DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": 1798606269.050265,
+  "seen:EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": 1798606269.050265,
+  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798606452.132541,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798606452.132541,
+  "control:CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798606452.2154658
  },
  "talks": {
   "2026-10-21": 109
@@ -129,22 +133,22 @@
  ],
  "last_review": 1798521364.0760021,
  "news": {
-  "t": 1798604083.0358355,
+  "t": 1798605001.1579378,
   "crypto": [
-   "Coinbase confirms $87.5M loss from Christmas Day exploit (0h ago)",
-   "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents (2h ago)",
+   "Coinbase confirms $87.5M loss from Christmas Day exploit (1h ago)",
+   "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents (3h ago)",
    "21Shares to shutter 9 US crypto ETFs in January (5h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5% (6h ago)",
    "Polygon\u2019s $1T stablecoin year follows shift toward payments (6h ago)",
-   "Solana lender Save to shut down after exploit, citing AI security risks (6h ago)",
+   "Solana lender Save to shut down after exploit, citing AI security risks (7h ago)",
    "BitMart liquidators, founder clash over unauthorized crypto transfers (7h ago)",
    "Ethereum to pause attester slashing amid AI security concerns (8h ago)",
    "Argentina rules out crypto payments for citizenship amid economic recession (9h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Meeting Minutes in 14.8h"
+   "USD FOMC Meeting Minutes in 14.5h"
   ]
  },
  "spend": {
