@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -135815.61810646727,
+   "cash": -135873.51242631124,
    "open": [
     {
      "id": 6222,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6267,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Dittmann",
-     "mint": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
-     "side": 1,
-     "opened": 1798614181.1140056,
-     "entry": 8.204e-05,
-     "stop": 6.5632e-05,
-     "target": 0.00011485599999999999,
-     "size": 2437835.202340322,
-     "deadline": 1798621381.1140058,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6268,
      "desk": "control",
      "market": "meme",
@@ -89,18 +74,6 @@
  "runs": 231,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:5EAqvgcdCbc2kufgCv3TXX5NSbVSxCHLFTcMr5yhqGi6": 1798614716.188701,
-  "seen:EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": 1798614716.188701,
-  "seen:taoC6xyv2v8tDLcev4uaGUgV4vdQsWJrGft2kcBRrBY": 1798614896.5301533,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798614896.5301533,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798614896.5301533,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798614896.5301533,
-  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798614896.5301533,
-  "seen:CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798614896.5301533,
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1798615080.9508789,
-  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798615080.9508789,
-  "seen:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798615080.9508789,
-  "control:CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798615081.114009,
   "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798615266.5347188,
   "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798615266.5347188,
   "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798615266.5347188,
@@ -110,7 +83,19 @@
   "seen:CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump": 1798615448.6664767,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798615448.6664767,
   "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798615448.6664767,
-  "seen:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798615448.6664767
+  "seen:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798615448.6664767,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798615630.3995805,
+  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798615630.3995805,
+  "seen:GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": 1798615630.3995805,
+  "seen:s9BcNAm8saG41gBTJJguMZHaghvHaiTg3YrT6tCpump": 1798615811.7737865,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798615811.7737865,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798615811.7737865,
+  "seen:9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": 1798615811.7737865,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798615811.7737865,
+  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798615811.7737865,
+  "seen:XB4QxhQ9ZtkqGKQfTJYbHUMEqZNuEh3wzEdnRBbpump": 1798615991.3980978,
+  "seen:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798615991.3980978,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798615991.3980978
  },
  "talks": {
   "2026-10-21": 109
@@ -151,7 +136,7 @@
  ],
  "last_review": 1798610352.9601676,
  "news": {
-  "t": 1798613996.5483315,
+  "t": 1798614911.7921665,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
    "Coinbase confirms $87.5M loss from Christmas Day exploit (3h ago)",
@@ -161,12 +146,12 @@
    "Polygon\u2019s $1T stablecoin year follows shift toward payments (9h ago)",
    "Solana lender Save to shut down after exploit, citing AI security risks (9h ago)",
    "BitMart liquidators, founder clash over unauthorized crypto transfers (10h ago)",
-   "Ethereum to pause attester slashing amid AI security concerns (10h ago)",
+   "Ethereum to pause attester slashing amid AI security concerns (11h ago)",
    "Argentina rules out crypto payments for citizenship amid economic recession (12h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Meeting Minutes in 12.0h"
+   "USD FOMC Meeting Minutes in 11.7h"
   ]
  },
  "spend": {
