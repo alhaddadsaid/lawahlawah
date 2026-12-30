@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -136268.28444234267,
+   "cash": -136378.16743948744,
    "open": [
     {
      "id": 6294,
@@ -21,21 +21,6 @@
      "size": 225479.14317925592,
      "deadline": 1798648118.403914,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6298,
-     "desk": "control",
-     "market": "macro",
-     "symbol": "EURUSD",
-     "mint": "",
-     "side": 1,
-     "opened": 1798642926.4767764,
-     "entry": 1.0617965459823608,
-     "stop": 1.0610151972089494,
-     "target": 1.062968569142478,
-     "size": 127983.81901003735,
-     "deadline": 1798729326.476777,
-     "thesis": "control: random direction"
     },
     {
      "id": 6299,
@@ -89,25 +74,27 @@
  "runs": 232,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1798647473.306318,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798647473.306318,
-  "seen:7QquUqzW8XUN6DtpWRiEQLtidAzfocL21suzQQtUpump": 1798647473.306318,
-  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798647473.306318,
-  "seen:6vDQaNcX5Fc91uzkC2Q8NvXZDZbNi1Pp5ZmCE7BRgSid": 1798647473.306318,
-  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798647473.306318,
-  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798647473.306318,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798647473.306318,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798647654.0817761,
-  "seen:SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump": 1798647654.0817761,
-  "seen:4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 1798647654.0817761,
-  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798647654.0817761,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798647654.0817761,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798647654.0817761,
   "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798647832.4718297,
   "seen:Z7VPiaavgGe73ab7S9C6uEhT24WB8zGSXCL644p3HN7": 1798647832.4718297,
   "control:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798647832.7815104,
   "seen:9V255ZXtGpfCVkLe6YHX9B37vVNYc4WK6zCs1UBQUGZc": 1798648018.5603647,
-  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1798648018.5603647
+  "seen:DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump": 1798648018.5603647,
+  "seen:SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": 1798648199.9615073,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798648199.9615073,
+  "seen:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": 1798648402.382189,
+  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798648402.382189,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798648402.382189,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798648402.382189,
+  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798648402.382189,
+  "seen:4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": 1798648402.382189,
+  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798648402.382189,
+  "seen:8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump": 1798648585.803835,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798648585.803835,
+  "seen:4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 1798648585.803835,
+  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798648585.803835,
+  "seen:7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump": 1798648585.803835,
+  "seen:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": 1798648585.803835,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798648585.803835
  },
  "talks": {
   "2026-10-21": 109
@@ -148,22 +135,22 @@
  ],
  "last_review": 1798610352.9601676,
  "news": {
-  "t": 1798646573.3354337,
+  "t": 1798647502.4117808,
   "crypto": [
+   "Bitcoin price tests $49K as markets brace for Fed minutes (0h ago)",
    "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks (2h ago)",
    "Here\u2019s what happened in crypto today (3h ago)",
    "US judge freezes approvals for stock perps on Coinbase and Kalshi (3h ago)",
    "Would Bitcoin survive a zombie apocalypse? Big Questions (3h ago)",
-   "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto (4h ago)",
+   "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto (5h ago)",
    "Three ways crypto could deepen its ties with Wall Street in 2027 (5h ago)",
    "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play (6h ago)",
    "Bittensor stops producing blocks amid suspected crypto exploit (6h ago)",
-   "What EU crypto users need to know about the Jan. 1 tax deadline (8h ago)",
-   "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu (8h ago)"
+   "What EU crypto users need to know about the Jan. 1 tax deadline (8h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Meeting Minutes in 3.0h"
+   "USD FOMC Meeting Minutes in 2.7h"
   ]
  },
  "spend": {
