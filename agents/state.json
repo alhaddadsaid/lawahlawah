@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -135659.37451158158,
+   "cash": -135704.92948195682,
    "open": [
     {
      "id": 6222,
@@ -38,36 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6259,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Max",
-     "mint": "DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump",
-     "side": 1,
-     "opened": 1798610353.4824746,
-     "entry": 6.914e-05,
-     "stop": 5.531200000000001e-05,
-     "target": 9.679600000000001e-05,
-     "size": 2892681.515765114,
-     "deadline": 1798617553.4824748,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6260,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "DRIPNODE",
-     "mint": "5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump",
-     "side": 1,
-     "opened": 1798610539.696496,
-     "entry": 9.114e-05,
-     "stop": 7.2912e-05,
-     "target": 0.000127596,
-     "size": 2194426.157559798,
-     "deadline": 1798617739.696496,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6261,
      "desk": "control",
      "market": "meme",
@@ -81,32 +51,45 @@
      "size": 3042750.6465845127,
      "deadline": 1798617926.641335,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6262,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Dittmann",
+     "mint": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
+     "side": 1,
+     "opened": 1798611472.7911038,
+     "entry": 0.0001185,
+     "stop": 9.48e-05,
+     "target": 0.0001659,
+     "size": 1687763.713080169,
+     "deadline": 1798618672.791104,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6262,
+ "next_id": 6263,
  "runs": 231,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798611252.9399333,
-  "seen:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798611252.9399333,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798611252.9399333,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798611252.9399333,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798611252.9399333,
-  "seen:5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump": 1798611252.9399333,
-  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798611252.9399333,
-  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798611252.9399333,
-  "control:DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": 1798611253.482478,
-  "seen:EDTPYGQNG7oUAZCskkSnVY4tJqD75qoNBqhemFUiKL9V": 1798611439.6442199,
-  "seen:6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump": 1798611439.6442199,
-  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798611439.6442199,
-  "seen:DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": 1798611439.6442199,
-  "control:5QzSz4Cwxe3jfQ2r5hdo9GKVsaXX5m45TUhoXnj5pump": 1798611439.6965,
   "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798611626.5539904,
   "control:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798611626.6413383,
   "seen:5EAqvgcdCbc2kufgCv3TXX5NSbVSxCHLFTcMr5yhqGi6": 1798611801.78711,
-  "seen:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798611801.78711
+  "seen:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798611801.78711,
+  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798611992.7136374,
+  "seen:CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798612168.6307986,
+  "seen:6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump": 1798612168.6307986,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798612168.6307986,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798612168.6307986,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798612168.6307986,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798612168.6307986,
+  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798612168.6307986,
+  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798612168.6307986,
+  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798612372.739047,
+  "seen:DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump": 1798612372.739047,
+  "control:CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump": 1798612372.7911072
  },
  "talks": {
   "2026-10-21": 109
@@ -147,8 +130,9 @@
  ],
  "last_review": 1798610352.9601676,
  "news": {
-  "t": 1798610353.067448,
+  "t": 1798611268.6501048,
   "crypto": [
+   "Here\u2019s what happened in crypto today (0h ago)",
    "Coinbase confirms $87.5M loss from Christmas Day exploit (2h ago)",
    "Microsoft AI CEO calls for \u2018outright ban\u2019 on self-sustaining AI agents (4h ago)",
    "21Shares to shutter 9 US crypto ETFs in January (7h ago)",
@@ -156,13 +140,12 @@
    "Polygon\u2019s $1T stablecoin year follows shift toward payments (8h ago)",
    "Solana lender Save to shut down after exploit, citing AI security risks (8h ago)",
    "BitMart liquidators, founder clash over unauthorized crypto transfers (9h ago)",
-   "Ethereum to pause attester slashing amid AI security concerns (9h ago)",
-   "Argentina rules out crypto payments for citizenship amid economic recession (11h ago)",
-   "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack (12h ago)"
+   "Ethereum to pause attester slashing amid AI security concerns (10h ago)",
+   "Argentina rules out crypto payments for citizenship amid economic recession (11h ago)"
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Meeting Minutes in 13.0h"
+   "USD FOMC Meeting Minutes in 12.8h"
   ]
  },
  "spend": {
