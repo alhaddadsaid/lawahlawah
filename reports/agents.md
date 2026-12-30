@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-30 02:16 UTC. Runs so far: 230. Model: claude-haiku-5-5.
+Updated 2026-12-30 02:25 UTC. Runs so far: 230. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6092 | 31 | -144220.0 | -203004.12 |
+| control | meme | 6093 | 31 | -144272.2 | -203065.24 |
 | control | macro | 133 | 47 | -887.14 | -1540.3 |
-| control | all | 6225 | 31 | -145107.14 | -204544.42 |
+| control | all | 6226 | 31 | -145159.34 | -204605.54 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: EURUSD long at 1.0627, stop 1.0614, target 1.06465, opened 2026-12-29 20:00 UTC
 - control: FIDEL long at 7.306e-05, stop 5.8448e-05, target 0.000102284, opened 2026-12-30 01:06 UTC
 - control: HOGWARTS long at 0.0001828, stop 0.00014624, target 0.00025592, opened 2026-12-30 01:30 UTC
-- control: 2028 long at 9.726e-05, stop 7.7808e-05, target 0.000136164, opened 2026-12-30 01:33 UTC
+- control: OTC long at 0.001114, stop 0.0008912, target 0.0015596, opened 2026-12-30 02:25 UTC
 
 ## Team
 
@@ -33,6 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- team: model call failed:  HTTP 401: invalid x-api-key
-- control: order HOGWARTS REJECTED by guardrails: HOGWARTS already open
+- 2026-12-30 02:25 UTC control: OPENED OTC long at 0.001114 (stop 0.0008912, target 0.0015596) - control: frozen v3 rules
 
