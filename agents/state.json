@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -135709.46972879578,
+   "cash": -135763.54172784215,
    "open": [
     {
      "id": 6277,
@@ -51,31 +51,45 @@
      "size": 234852.04321277596,
      "deadline": 1798635436.8295634,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6282,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "VERITY",
+     "mint": "6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump",
+     "side": 1,
+     "opened": 1798628785.579497,
+     "entry": 9.577e-05,
+     "stop": 7.661600000000001e-05,
+     "target": 0.000134078,
+     "size": 2088336.6398663465,
+     "deadline": 1798635985.579497,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6282,
+ "next_id": 6284,
  "runs": 231,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798628586.6286118,
-  "seen:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798628586.6286118,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798628586.6286118,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798628771.5550156,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798628771.5550156,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798628771.5550156,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798628771.5550156,
-  "seen:5DegznQw38AjKDACB5PGExNtRbGNFiSPrNPNZSLKspoD": 1798628954.1767054,
-  "seen:KWmkC4XfvCMXPTYSam1ruM183eXFuLf6fzJk8bBpTJw": 1798628954.1767054,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798628954.1767054,
-  "control:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798628954.2258813,
-  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798629136.6522188,
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798629136.6522188,
-  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798629136.6522188,
-  "control:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798629136.8295658,
   "seen:6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump": 1798629319.27123,
-  "seen:EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": 1798629319.27123
+  "seen:EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX": 1798629319.27123,
+  "seen:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798629502.9087296,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798629502.9087296,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798629685.528218,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798629685.528218,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798629685.528218,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798629685.528218,
+  "seen:JAFqCQSpy5YinrsmixWSMaD7jTn4MytJRkyWvYPnY6ea": 1798629685.528218,
+  "control:6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump": 1798629685.5795002,
+  "seen:DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump": 1798629865.1188416,
+  "control:6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump": 1798629865.1856725,
+  "seen:GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump": 1798630049.8282506,
+  "seen:Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": 1798630049.8282506,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798630049.8282506,
+  "seen:BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump": 1798630049.8282506
  },
  "talks": {
   "2026-10-21": 109
@@ -116,9 +130,9 @@
  ],
  "last_review": 1798610352.9601676,
  "news": {
-  "t": 1798627686.6467352,
+  "t": 1798628602.9271383,
   "crypto": [
-   "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play (0h ago)",
+   "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play (1h ago)",
    "Bittensor stops producing blocks amid suspected crypto exploit (1h ago)",
    "What EU crypto users need to know about the Jan. 1 tax deadline (3h ago)",
    "South Korea blocks Naver Financial\u2019s bid for Upbit operator Dunamu (3h ago)",
@@ -131,7 +145,7 @@
   ],
   "macro": [],
   "calendar": [
-   "USD FOMC Meeting Minutes in 8.2h"
+   "USD FOMC Meeting Minutes in 7.9h"
   ]
  },
  "spend": {
