@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-30 11:43 UTC. Runs so far: 231. Model: claude-haiku-5-5.
+Updated 2026-12-30 14:10 UTC. Runs so far: 232. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,16 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6128 | 31 | -144828.47 | -203966.24 |
+| control | meme | 6135 | 31 | -144881.03 | -204089.24 |
 | control | macro | 134 | 46 | -1005.3 | -1662.31 |
-| control | all | 6262 | 31 | -145833.77 | -205628.55 |
+| control | all | 6269 | 31 | -145886.33 | -205751.55 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: 2028 long at 0.0001357, stop 0.00010856, target 0.00018998, opened 2026-12-30 09:59 UTC
-- control: $1 long at 0.0008516, stop 0.00068128, target 0.00119224, opened 2026-12-30 10:57 UTC
-- control: VERITY long at 8.759e-05, stop 7.0072e-05, target 0.000122626, opened 2026-12-30 11:24 UTC
-- control: Punch long at 0.0008233, stop 0.00065864, target 0.00115262, opened 2026-12-30 11:27 UTC
-- control: MEME2027 long at 8.507e-05, stop 6.8056e-05, target 0.000119098, opened 2026-12-30 11:30 UTC
+- control: MEME2027 long at 8.666e-05, stop 6.9328e-05, target 0.000121324, opened 2026-12-30 14:07 UTC
+- control: mimbo long at 0.0001264, stop 0.00010112, target 0.00017696, opened 2026-12-30 14:10 UTC
 
 ## Team
 
@@ -34,5 +31,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-## Run ended 2026-12-30 11:43 UTC
+- 2026-12-30 14:10 UTC control: OPENED mimbo long at 0.0001264 (stop 0.00010112, target 0.00017696) - control: frozen v3 rules
 
