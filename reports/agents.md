@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-31 20:05 UTC. Runs so far: 236. Model: claude-haiku-5-5.
+Updated 2026-12-31 20:17 UTC. Runs so far: 236. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6246 | 31 | -148133.02 | -208396.29 |
+| control | meme | 6248 | 31 | -148079.88 | -208365.03 |
 | control | macro | 138 | 45 | -1464.34 | -2142.73 |
-| control | all | 6384 | 31 | -149597.36 | -210539.02 |
+| control | all | 6386 | 31 | -149544.22 | -210507.76 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: $1 long at 0.001123, stop 0.0008984, target 0.0015722, opened 2026-12-31 18:09 UTC
-- control: RAT long at 8.623e-05, stop 6.8984e-05, target 0.000120722, opened 2026-12-31 18:28 UTC
 - control: JIMMY long at 0.0002833, stop 0.00022664, target 0.00039662, opened 2026-12-31 18:37 UTC
 - control: Cheese long at 8.806e-05, stop 7.0448e-05, target 0.000123284, opened 2026-12-31 18:52 UTC
 - control: Punch long at 0.00101, stop 0.000808, target 0.001414, opened 2026-12-31 18:55 UTC
+- control: GABL long at 0.0001185, stop 9.48e-05, target 0.0001659, opened 2026-12-31 20:14 UTC
+- control: RATTLE long at 9.412e-05, stop 7.5296e-05, target 0.000131768, opened 2026-12-31 20:17 UTC
 
 ## Team
 
@@ -34,5 +34,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order RAT REJECTED by guardrails: desk already has the maximum open positions
+- team: model call failed:  HTTP 401: invalid x-api-key
+- 2026-12-31 20:17 UTC control: OPENED RATTLE long at 9.412e-05 (stop 7.5296e-05, target 0.000131768) - control: frozen v3 rules
 
