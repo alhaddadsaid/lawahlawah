@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -139037.6663637694,
+   "cash": -139082.15893611865,
    "open": [
     {
      "id": 6382,
@@ -38,36 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6392,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "LUL",
-     "mint": "FmqoHuKuER7Yqa1LoSHzqQvjQMeyenGJymhyZjvUpump",
-     "side": 1,
-     "opened": 1798726901.1827102,
-     "entry": 5.521e-05,
-     "stop": 4.4168e-05,
-     "target": 7.7294e-05,
-     "size": 3622532.149972831,
-     "deadline": 1798734101.1827104,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6393,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "1",
-     "mint": "7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump",
-     "side": 1,
-     "opened": 1798727082.369493,
-     "entry": 5.131e-05,
-     "stop": 4.1048000000000004e-05,
-     "target": 7.1834e-05,
-     "size": 3897875.6577665173,
-     "deadline": 1798734282.3694932,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6394,
      "desk": "control",
      "market": "meme",
@@ -85,18 +55,10 @@
    ]
   }
  },
- "next_id": 6395,
+ "next_id": 6396,
  "runs": 235,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1798727436.4506898,
-  "seen:4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ": 1798727436.4506898,
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798727436.4506898,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798727619.8242455,
-  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798727619.8242455,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798727619.8242455,
-  "seen:DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump": 1798727619.8242455,
-  "seen:6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump": 1798727619.8242455,
   "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798727801.1207857,
   "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798727801.1207857,
   "seen:7r7WxYa7yxfgQ6WAQmwv2og15R5b9wPv5w5jn4e3pump": 1798727801.1207857,
@@ -108,7 +70,13 @@
   "seen:6YcKP3NMjUpGKZRDhCsf78YYYiMqM9qjXrcwrcQcSBQj": 1798728163.706748,
   "seen:HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump": 1798728163.706748,
   "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798728163.706748,
-  "control:4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ": 1798728163.8324106
+  "control:4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ": 1798728163.8324106,
+  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798728526.7286634,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798728526.7286634,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798728526.7286634,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798728526.7286634,
+  "seen:6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump": 1798728526.7286634,
+  "control:HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump": 1798728527.287928
  },
  "talks": {
   "2026-10-21": 109
@@ -149,7 +117,7 @@
  ],
  "last_review": 1798696862.4301622,
  "news": {
-  "t": 1798726719.8488483,
+  "t": 1798727626.75253,
   "crypto": [
    "Here\u2019s what happened in crypto today (0h ago)",
    "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (2h ago)",
@@ -193,5 +161,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798726355.1923287
+ "last_macro_macro": 1798727626.7521706
 }
