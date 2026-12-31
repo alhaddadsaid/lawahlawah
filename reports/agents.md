@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-31 21:18 UTC. Runs so far: 236. Model: claude-haiku-5-5.
+Updated 2026-12-31 21:30 UTC. Runs so far: 236. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED Optimi (stop) P&L $-50.84 normal, $-59.79 pessimistic
+- control: order RAT REJECTED by guardrails: RAT already open
 
