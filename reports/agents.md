@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-31 22:28 UTC. Runs so far: 236. Model: claude-haiku-5-5.
+Updated 2026-12-31 22:40 UTC. Runs so far: 236. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6257 | 31 | -148268.32 | -208640.95 |
+| control | meme | 6258 | 31 | -148337.76 | -208718.86 |
 | control | macro | 138 | 45 | -1464.34 | -2142.73 |
-| control | all | 6395 | 31 | -149732.66 | -210783.68 |
+| control | all | 6396 | 31 | -149802.1 | -210861.59 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -20,7 +20,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: $1 long at 0.00105, stop 0.00084, target 0.00147, opened 2026-12-31 20:47 UTC
 - control: RAT long at 0.000105, stop 8.4e-05, target 0.000147, opened 2026-12-31 21:03 UTC
 - control: Katniss long at 5.797e-05, stop 4.6376e-05, target 8.1158e-05, opened 2026-12-31 21:33 UTC
-- control: Optimi long at 0.000133, stop 0.0001064, target 0.0001862, opened 2026-12-31 22:22 UTC
+- control: Optimi long at 7.756e-05, stop 6.2048e-05, target 0.000108584, opened 2026-12-31 22:40 UTC
 
 ## Team
 
@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED GABL (stop) P&L $-60.67 normal, $-69.37 pessimistic
+- 2026-12-31 22:40 UTC control: OPENED Optimi long at 7.756e-05 (stop 6.2048e-05, target 0.000108584) - control: frozen v3 rules
 
