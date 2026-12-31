@@ -33,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED 2027 (stop) P&L $-59.0 normal, $-67.74 pessimistic
+## Run ended 2026-12-31 23:32 UTC
 
