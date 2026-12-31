@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-31 10:33 UTC. Runs so far: 235. Model: claude-haiku-5-5.
+Updated 2026-12-31 10:42 UTC. Runs so far: 235. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,19 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6208 | 31 | -147404.0 | -207296.22 |
+| control | meme | 6209 | 31 | -147455.59 | -207356.74 |
 | control | macro | 138 | 45 | -1464.34 | -2142.73 |
-| control | all | 6346 | 31 | -148868.34 | -209438.95 |
+| control | all | 6347 | 31 | -148919.93 | -209499.47 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: RAT long at 8.801e-05, stop 7.0408e-05, target 0.000123214, opened 2026-12-31 09:20 UTC
-- control: SOCK long at 6.724e-05, stop 5.3792e-05, target 9.4136e-05, opened 2026-12-31 09:27 UTC
 - control: Punch long at 0.001148, stop 0.0009184, target 0.0016072, opened 2026-12-31 09:36 UTC
 - control: PLUTO long at 6.96e-05, stop 5.568e-05, target 9.744e-05, opened 2026-12-31 09:51 UTC
 - control: PCT long at 0.0001264, stop 0.00010112, target 0.00017696, opened 2026-12-31 10:03 UTC
+- control: SOCK long at 5.169e-05, stop 4.1352e-05, target 7.2366e-05, opened 2026-12-31 10:42 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order PCT REJECTED by guardrails: desk already has the maximum open positions
+- 2026-12-31 10:42 UTC control: OPENED SOCK long at 5.169e-05 (stop 4.1352e-05, target 7.2366e-05) - control: frozen v3 rules
 
