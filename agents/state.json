@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -138847.82293258075,
+   "cash": -138868.18888019247,
    "open": [
-    {
-     "id": 6365,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "$1",
-     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-     "side": 1,
-     "opened": 1798703421.3981242,
-     "entry": 0.001298,
-     "stop": 0.0010383999999999999,
-     "target": 0.0018171999999999997,
-     "size": 154083.20493066258,
-     "deadline": 1798710621.3981245,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6366,
      "desk": "control",
@@ -66,30 +51,40 @@
      "size": 174216.02787456446,
      "deadline": 1798716966.906209,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6369,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PLUTO",
+     "mint": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
+     "side": 1,
+     "opened": 1798710684.7280343,
+     "entry": 6.96e-05,
+     "stop": 5.5679999999999995e-05,
+     "target": 9.743999999999999e-05,
+     "size": 2873563.2183908047,
+     "deadline": 1798717884.7280343,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6369,
+ "next_id": 6370,
  "runs": 235,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:aNUgcuMZmyA8vYJoshBn1vtRA8XqJb1zxoH4SMHpump": 1798710120.9449034,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798710120.9449034,
-  "control:DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump": 1798710121.0530107,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798710305.5940804,
-  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798710305.5940804,
-  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798710305.5940804,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798710305.5940804,
-  "seen:Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": 1798710305.5940804,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798710305.5940804,
-  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798710305.5940804,
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798710666.6733356,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798710666.6733356,
-  "seen:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798710666.6733356,
-  "control:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798710666.906212,
   "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798710851.4430494,
-  "seen:FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": 1798710851.4430494
+  "seen:FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": 1798710851.4430494,
+  "seen:9Hdoy4PCdnSi2rHhdqxh9df49Zr3qu6acWZQKoPxLgaq": 1798711031.6195126,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798711031.6195126,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798711214.8903668,
+  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798711214.8903668,
+  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798711214.8903668,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798711214.8903668,
+  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798711214.8903668,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798711584.662661,
+  "control:FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": 1798711584.728037
  },
  "talks": {
   "2026-10-21": 109
@@ -130,18 +125,18 @@
  ],
  "last_review": 1798696862.4301622,
  "news": {
-  "t": 1798709405.6204963,
+  "t": 1798710314.913068,
   "crypto": [
    "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 (1h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
-   "Bitcoin dev stands by Waystone compromise despite NSA warning (4h ago)",
-   "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (7h ago)",
+   "Bitcoin dev stands by Waystone compromise despite NSA warning (5h ago)",
+   "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (8h ago)",
    "NSA names cryptographic algorithms at risk from AI advances (10h ago)",
-   "Trump signs law banning war, death bets on US prediction markets: Report (11h ago)",
+   "Trump signs law banning war, death bets on US prediction markets: Report (12h ago)",
    "Fed officials float larger rate hikes as inflation progress stalls (12h ago)",
-   "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn (13h ago)",
+   "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn (14h ago)",
    "New York overhauls stablecoin rules ahead of GENIUS Act rollout (14h ago)",
-   "Ethereum researcher claims AI advance that could weaken crypto wallet security (14h ago)"
+   "Ethereum researcher claims AI advance that could weaken crypto wallet security (15h ago)"
   ],
   "macro": [],
   "calendar": []
