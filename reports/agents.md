@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-31 20:47 UTC. Runs so far: 236. Model: claude-haiku-5-5.
+Updated 2026-12-31 21:00 UTC. Runs so far: 236. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,14 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6251 | 31 | -148075.28 | -208391.32 |
+| control | meme | 6253 | 31 | -148094.14 | -208430.21 |
 | control | macro | 138 | 45 | -1464.34 | -2142.73 |
-| control | all | 6389 | 31 | -149539.62 | -210534.05 |
+| control | all | 6391 | 31 | -149558.48 | -210572.94 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
-- control: Cheese long at 8.806e-05, stop 7.0448e-05, target 0.000123284, opened 2026-12-31 18:52 UTC
-- control: Punch long at 0.00101, stop 0.000808, target 0.001414, opened 2026-12-31 18:55 UTC
 - control: RATTLE long at 9.412e-05, stop 7.5296e-05, target 0.000131768, opened 2026-12-31 20:17 UTC
 - control: GABL long at 9.506e-05, stop 7.6048e-05, target 0.000133084, opened 2026-12-31 20:38 UTC
 - control: $1 long at 0.00105, stop 0.00084, target 0.00147, opened 2026-12-31 20:47 UTC
@@ -34,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-31 20:47 UTC control: OPENED $1 long at 0.00105 (stop 0.00084, target 0.00147) - control: frozen v3 rules
+- team: model call failed:  HTTP 401: invalid x-api-key
 
