@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -138391.58355293603,
+   "cash": -138420.97911529258,
    "open": [
     {
      "id": 6319,
@@ -21,21 +21,6 @@
      "size": 74403.84181649653,
      "deadline": 1798750883.8312492,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 6344,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "$1",
-     "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
-     "side": 1,
-     "opened": 1798683697.01216,
-     "entry": 0.001307,
-     "stop": 0.0010456,
-     "target": 0.0018298,
-     "size": 153022.18821729152,
-     "deadline": 1798690897.0121603,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 6346,
@@ -89,22 +74,25 @@
  "runs": 234,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9fWgHxGG1cheoYmWRrhvGERnvJ7U8UQYMtmKvjSYuHEN": 1798690296.8522546,
-  "seen:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798690296.8522546,
-  "seen:6iZwErbkky5jvwTkbbKgJGTYEXTHSgrMK3eJhTnapump": 1798690477.3126092,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798690477.3126092,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798690656.5949275,
-  "seen:2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": 1798690656.5949275,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798690656.5949275,
-  "seen:Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": 1798690839.430893,
-  "seen:2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump": 1798690839.430893,
-  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798690839.430893,
   "seen:8Q2GxR8EqCRBtXQydsHYpZ41UpseasHX4tMX5XBppump": 1798691026.516635,
   "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798691026.516635,
   "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798691026.516635,
   "seen:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": 1798691026.516635,
   "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798691026.516635,
-  "control:2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump": 1798691026.7189415
+  "control:2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump": 1798691026.7189415,
+  "seen:B883dWmhR9phuhGazYCV8hfRJ1tRBbG9NCKk8KAvghHG": 1798691209.4175308,
+  "seen:3rCjCpQgspnsjya81bQtzYyNaX7QY6zUd5mrDf3g5Cvg": 1798691209.4175308,
+  "seen:7N1PUQibaywhj6TPNr2n1TzVuqHBJL19eTaT3MrPpump": 1798691209.4175308,
+  "seen:8AU2uxxuEWe2mHYmkR6P6Pj6VaBNFRF8Atxi8FYcpump": 1798691209.4175308,
+  "seen:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798691209.4175308,
+  "seen:6iZwErbkky5jvwTkbbKgJGTYEXTHSgrMK3eJhTnapump": 1798691391.8996973,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798691391.8996973,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798691585.577587,
+  "seen:2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": 1798691585.577587,
+  "seen:Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": 1798691757.1469169,
+  "seen:zPZeroW6crdUm26yDqf2VF5A2L3RJWhqTvBVGKQpump": 1798691757.1469169,
+  "seen:82vDw51LJra5AdPA4LZcLJT9gwrLWrokW715n83GPkSW": 1798691757.1469169,
+  "seen:2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump": 1798691757.1469169
  },
  "talks": {
   "2026-10-21": 109
@@ -145,15 +133,15 @@
  ],
  "last_review": 1798610352.9601676,
  "news": {
-  "t": 1798689756.6216545,
+  "t": 1798690685.6015124,
   "crypto": [
    "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (2h ago)",
    "US agencies name cryptographic algorithms at risk from AI advances (5h ago)",
    "Here\u2019s what happened in crypto today (6h ago)",
    "Trump signs law banning war, death bets on US prediction markets: Report (6h ago)",
-   "Fed officials float larger rate hikes as inflation progress stalls (6h ago)",
+   "Fed officials float larger rate hikes as inflation progress stalls (7h ago)",
    "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn (8h ago)",
-   "New York overhauls stablecoin rules ahead of GENIUS Act rollout (8h ago)",
+   "New York overhauls stablecoin rules ahead of GENIUS Act rollout (9h ago)",
    "Ethereum researcher claims AI advance that could weaken crypto wallet security (9h ago)",
    "Bittensor co-founder pledges to repay users after $39M hack (10h ago)",
    "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals (12h ago)"
