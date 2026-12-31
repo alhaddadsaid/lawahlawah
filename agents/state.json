@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -138585.7877743295,
+   "cash": -138604.98289628074,
    "open": [
     {
      "id": 6319,
@@ -21,21 +21,6 @@
      "size": 74403.84181649653,
      "deadline": 1798750883.8312492,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 6351,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Punch",
-     "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-     "side": 1,
-     "opened": 1798693028.5007026,
-     "entry": 0.00123,
-     "stop": 0.000984,
-     "target": 0.0017219999999999998,
-     "size": 162601.62601626015,
-     "deadline": 1798700228.5007029,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 6356,
@@ -89,22 +74,22 @@
  "runs": 234,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798699771.2488399,
-  "seen:6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump": 1798699771.2488399,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798699771.2488399,
-  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798699950.8001683,
-  "seen:DzSNrF9Exw8Ms72mbzY3QenXHFTvzpWRVAMFADWYjVri": 1798700136.4720182,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798700136.4720182,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798700136.4720182,
-  "seen:Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": 1798700136.4720182,
-  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1798700136.4720182,
-  "seen:4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 1798700136.4720182,
-  "control:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798700136.801152,
   "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798700317.8247042,
   "seen:CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump": 1798700317.8247042,
   "control:4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": 1798700317.8907337,
   "seen:EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": 1798700497.3059566,
-  "seen:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798700497.3059566
+  "seen:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798700497.3059566,
+  "seen:6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": 1798700681.8565903,
+  "seen:38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump": 1798700681.8565903,
+  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798700681.8565903,
+  "seen:CuTMJxhSa3HaRBXu4xQgd2aJNxK6CSM2DtfJZ7tiKMGv": 1798700860.01215,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798700860.01215,
+  "seen:Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": 1798701047.4749982,
+  "seen:6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump": 1798701047.4749982,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798701047.4749982,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798701047.4749982,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1798701047.4749982,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798701047.4749982
  },
  "talks": {
   "2026-10-21": 109
@@ -145,13 +130,13 @@
  ],
  "last_review": 1798696862.4301622,
  "news": {
-  "t": 1798699236.4959373,
+  "t": 1798700147.4988906,
   "crypto": [
    "Here\u2019s what happened in crypto today (1h ago)",
    "Bitcoin dev stands by Waystone compromise despite NSA warning (2h ago)",
-   "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (4h ago)",
+   "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (5h ago)",
    "NSA names cryptographic algorithms at risk from AI advances (7h ago)",
-   "Trump signs law banning war, death bets on US prediction markets: Report (8h ago)",
+   "Trump signs law banning war, death bets on US prediction markets: Report (9h ago)",
    "Fed officials float larger rate hikes as inflation progress stalls (9h ago)",
    "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn (11h ago)",
    "New York overhauls stablecoin rules ahead of GENIUS Act rollout (11h ago)",
