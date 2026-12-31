@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -138480.66706296528,
+   "cash": -138528.93740692805,
    "open": [
     {
      "id": 6319,
@@ -21,21 +21,6 @@
      "size": 74403.84181649653,
      "deadline": 1798750883.8312492,
      "thesis": "control: random direction"
-    },
-    {
-     "id": 6349,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "mimbo",
-     "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
-     "side": 1,
-     "opened": 1798691400.3907723,
-     "entry": 0.0001202,
-     "stop": 9.616e-05,
-     "target": 0.00016827999999999998,
-     "size": 1663893.510815308,
-     "deadline": 1798698600.3907726,
-     "thesis": "control: frozen v3 rules"
     },
     {
      "id": 6351,
@@ -85,23 +70,27 @@
    ]
   }
  },
- "next_id": 6358,
+ "next_id": 6359,
  "runs": 234,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6iZwErbkky5jvwTkbbKgJGTYEXTHSgrMK3eJhTnapump": 1798698307.6215737,
-  "seen:Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": 1798698307.6215737,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798698307.6215737,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798698307.6215737,
-  "seen:6EuTpUG8b79Fcwuxn27xsvZZZ5Q9nUAdyd8AzrKR8vpD": 1798698678.8106577,
-  "seen:HeLp6NuQkmYB4pYWo2zYs22mESHXPQYzXbB8n4V98jwC": 1798698678.8106577,
-  "seen:2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": 1798698678.8106577,
-  "control:2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": 1798698679.0339875,
-  "seen:BViFiXc1AqrTFjWwkxnZYi9kMPrDMGin8vkLHSdrv1Zm": 1798698858.932775,
-  "seen:6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump": 1798698858.932775,
-  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798698858.932775,
-  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798699040.3763902,
-  "control:Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": 1798699040.4221425
+  "seen:CuTMJxhSa3HaRBXu4xQgd2aJNxK6CSM2DtfJZ7tiKMGv": 1798699230.0298588,
+  "seen:Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6": 1798699230.0298588,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798699230.0298588,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798699230.0298588,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798699230.0298588,
+  "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1798699230.0298588,
+  "seen:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": 1798699230.0298588,
+  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798699412.2058191,
+  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798699412.2058191,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798699412.2058191,
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798699412.2058191,
+  "seen:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798699589.9519503,
+  "control:6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump": 1798699590.020017,
+  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798699771.2488399,
+  "seen:6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump": 1798699771.2488399,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798699771.2488399,
+  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798699950.8001683
  },
  "talks": {
   "2026-10-21": 109
@@ -142,14 +131,14 @@
  ],
  "last_review": 1798696862.4301622,
  "news": {
-  "t": 1798697407.6460462,
+  "t": 1798698330.0542746,
   "crypto": [
    "Here\u2019s what happened in crypto today (0h ago)",
    "Bitcoin dev stands by Waystone compromise despite NSA warning (1h ago)",
    "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (4h ago)",
    "NSA names cryptographic algorithms at risk from AI advances (7h ago)",
    "Trump signs law banning war, death bets on US prediction markets: Report (8h ago)",
-   "Fed officials float larger rate hikes as inflation progress stalls (8h ago)",
+   "Fed officials float larger rate hikes as inflation progress stalls (9h ago)",
    "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn (10h ago)",
    "New York overhauls stablecoin rules ahead of GENIUS Act rollout (11h ago)",
    "Ethereum researcher claims AI advance that could weaken crypto wallet security (11h ago)",
@@ -186,5 +175,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798697778.8341
+ "last_macro_macro": 1798699050.8236253
 }

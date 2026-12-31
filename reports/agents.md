@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-31 06:22 UTC. Runs so far: 234. Model: claude-haiku-5-5.
+Updated 2026-12-31 06:37 UTC. Runs so far: 234. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,16 +9,15 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6196 | 31 | -147129.4 | -206905.59 |
+| control | meme | 6198 | 31 | -147177.67 | -206973.13 |
 | control | macro | 137 | 45 | -1351.41 | -2025.34 |
-| control | all | 6333 | 31 | -148480.81 | -208930.93 |
+| control | all | 6335 | 31 | -148529.08 | -208998.47 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: GBPUSD long at 1.26995, stop 1.26861, target 1.27197, opened 2026-12-30 21:01 UTC
-- control: mimbo long at 0.0001202, stop 9.616e-05, target 0.00016828, opened 2026-12-31 04:30 UTC
 - control: Punch long at 0.00123, stop 0.000984, target 0.001722, opened 2026-12-31 04:57 UTC
 - control: PNN long at 4.977e-05, stop 3.9816e-05, target 6.9678e-05, opened 2026-12-31 06:16 UTC
 - control: YUTO long at 8.982e-05, stop 7.1856e-05, target 0.000125748, opened 2026-12-31 06:22 UTC
@@ -34,5 +33,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-31 06:22 UTC control: OPENED YUTO long at 8.982e-05 (stop 7.1856e-05, target 0.000125748) - control: frozen v3 rules
+- team: model call failed:  HTTP 401: invalid x-api-key
+- control: order YUTO REJECTED by guardrails: YUTO already open
 
