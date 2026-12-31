@@ -21,22 +21,44 @@
      "size": 153964.5881447267,
      "deadline": 1798723345.429534,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6380,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "PLUTO",
+     "mint": "FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi",
+     "side": 1,
+     "opened": 1798721980.1599889,
+     "entry": 6.213e-05,
+     "stop": 4.9704000000000004e-05,
+     "target": 8.6982e-05,
+     "size": 3219056.8163528084,
+     "deadline": 1798729180.1599894,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6381,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "RAT",
+     "mint": "3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump",
+     "side": 1,
+     "opened": 1798722161.6604414,
+     "entry": 0.0001164,
+     "stop": 9.312e-05,
+     "target": 0.00016296,
+     "size": 1718213.0584192441,
+     "deadline": 1798729361.6604416,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6380,
+ "next_id": 6382,
  "runs": 235,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump": 1798722153.4955695,
-  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798722153.4955695,
-  "seen:BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh": 1798722153.4955695,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798722153.4955695,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798722153.4955695,
-  "seen:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798722153.4955695,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798722153.4955695,
-  "seen:GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": 1798722153.4955695,
   "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798722334.865559,
   "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798722334.865559,
   "seen:4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ": 1798722334.865559,
@@ -46,7 +68,16 @@
   "seen:2ALBRvXAjbbSjC8YgfRq117jDUFrvqoajuxgbGQ8pump": 1798722516.0767148,
   "control:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798722516.1387007,
   "seen:HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump": 1798722697.429709,
-  "seen:FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": 1798722697.429709
+  "seen:FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": 1798722697.429709,
+  "control:FDbYvMrANjDs3DBeTe5x2Y84rANFasLRcQs5Gyyei9oi": 1798722880.159992,
+  "seen:6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump": 1798723061.2719223,
+  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798723061.2719223,
+  "seen:BKirAEGwnrH6w2n5xbZZN7H6MFQrp3x2JnpTDAYBtrnh": 1798723061.2719223,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798723061.2719223,
+  "seen:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798723061.2719223,
+  "seen:7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump": 1798723061.2719223,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798723061.2719223,
+  "control:3dCmpCZN7SZPenzih9JaR7x5kHJ8Qkmhndrm6zxYpump": 1798723061.660445
  },
  "talks": {
   "2026-10-21": 109
@@ -87,16 +118,16 @@
  ],
  "last_review": 1798696862.4301622,
  "news": {
-  "t": 1798721253.5182843,
+  "t": 1798722161.2965531,
   "crypto": [
    "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (0h ago)",
-   "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock (0h ago)",
-   "Bitcoin active addresses fall 11% in a week to lowest since 2019 (2h ago)",
+   "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock (1h ago)",
+   "Bitcoin active addresses fall 11% in a week to lowest since 2019 (3h ago)",
    "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 (4h ago)",
    "Here\u2019s what happened in crypto today (7h ago)",
    "Bitcoin dev stands by Waystone compromise despite NSA warning (8h ago)",
    "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (11h ago)",
-   "NSA names cryptographic algorithms at risk from AI advances (13h ago)",
+   "NSA names cryptographic algorithms at risk from AI advances (14h ago)",
    "Trump signs law banning war, death bets on US prediction markets: Report (15h ago)",
    "Fed officials float larger rate hikes as inflation progress stalls (15h ago)"
   ],
