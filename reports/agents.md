@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2026-12-31 00:22 UTC. Runs so far: 233. Model: claude-haiku-5-5.
+Updated 2026-12-31 00:23 UTC. Runs so far: 233. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6172 | 31 | -146331.76 | -205882.27 |
+| control | meme | 6173 | 31 | -146391.8 | -205951.02 |
 | control | macro | 136 | 46 | -1224.65 | -1892.72 |
-| control | all | 6308 | 31 | -147556.41 | -207774.99 |
+| control | all | 6309 | 31 | -147616.45 | -207843.74 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: $1 long at 0.001331, stop 0.0010648, target 0.0018634, opened 2026-12-30 22:57 UTC
 - control: SOCK long at 0.0001156, stop 9.248e-05, target 0.00016184, opened 2026-12-30 23:55 UTC
 - control: PAID long at 0.0008882, stop 0.00071056, target 0.00124348, opened 2026-12-31 00:10 UTC
-- control: CNN long at 0.0001, stop 8e-05, target 0.00014, opened 2026-12-31 00:22 UTC
 
 ## Team
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2026-12-31 00:22 UTC control: OPENED CNN long at 0.0001 (stop 8e-05, target 0.00014) - control: frozen v3 rules
+- control: CLOSED CNN (stop) P&L $-60.04 normal, $-68.75 pessimistic
 
