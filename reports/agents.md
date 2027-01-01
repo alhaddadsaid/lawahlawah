@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2027-01-01 06:49 UTC. Runs so far: 238. Model: claude-haiku-5-5.
+Updated 2027-01-01 06:56 UTC. Runs so far: 238. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,17 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6293 | 31 | -149187.03 | -209905.35 |
+| control | meme | 6294 | 31 | -149119.03 | -209849.35 |
 | control | macro | 138 | 45 | -1464.34 | -2142.73 |
-| control | all | 6431 | 31 | -150651.37 | -212048.08 |
+| control | all | 6432 | 31 | -150583.37 | -211992.08 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: faucet long at 0.0001359, stop 0.00010872, target 0.00019026, opened 2027-01-01 06:37 UTC
-- control: MARGARET long at 5.769e-05, stop 4.6152e-05, target 8.0766e-05, opened 2027-01-01 06:46 UTC
 - control: GI long at 7.425e-05, stop 5.94e-05, target 0.00010395, opened 2027-01-01 06:49 UTC
+- control: SF long at 0.0001629, stop 0.00013032, target 0.00022806, opened 2027-01-01 06:56 UTC
 
 ## Team
 
@@ -32,5 +32,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2027-01-01 06:49 UTC control: OPENED GI long at 7.425e-05 (stop 5.94e-05, target 0.00010395) - control: frozen v3 rules
+- control: CLOSED MARGARET (target) P&L $68.0 normal, $56.0 pessimistic
 
