@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -142611.60398209034,
+   "cash": -142712.88118643776,
    "open": [
     {
      "id": 6526,
@@ -20,21 +20,6 @@
      "target": 0.00125636,
      "size": 222866.05749944283,
      "deadline": 1798845226.1247313,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6529,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Opium",
-     "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
-     "side": 1,
-     "opened": 1798841542.9946504,
-     "entry": 6.71e-05,
-     "stop": 5.368000000000001e-05,
-     "target": 9.394000000000001e-05,
-     "size": 2980625.9314456033,
-     "deadline": 1798848742.9946506,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -53,21 +38,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6532,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "mimbo",
-     "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
-     "side": 1,
-     "opened": 1798843001.381588,
-     "entry": 0.0001093,
-     "stop": 8.743999999999999e-05,
-     "target": 0.00015302,
-     "size": 1829826.166514181,
-     "deadline": 1798850201.3815882,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6533,
      "desk": "control",
      "market": "meme",
@@ -81,23 +51,29 @@
      "size": 909090.9090909091,
      "deadline": 1798850382.8293602,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6534,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Misanthropic",
+     "mint": "AWQSXRxiNUGLj9moJMFhq2axqwu6Dqerp16ftj4FjLyG",
+     "side": 1,
+     "opened": 1798844637.790419,
+     "entry": 6.056e-05,
+     "stop": 4.844800000000001e-05,
+     "target": 8.4784e-05,
+     "size": 3302509.9075297224,
+     "deadline": 1798851837.7904193,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6534,
+ "next_id": 6535,
  "runs": 240,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1798844264.0145063,
-  "seen:BifQAmaWqigJEXmrGdz43a59QXZNVCvXsmPQxJiXpump": 1798844264.0145063,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798844264.0145063,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798844264.0145063,
-  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798844264.0145063,
-  "seen:5h743fxZqruLtC2BHHDQM25u5tKkhrVsX2kPVwVfpump": 1798844445.1378489,
-  "seen:6W9VjW84VfS9zmBNwvUUdi27gp4FgbeN9uUBRYJUpump": 1798844445.1378489,
-  "seen:6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump": 1798844445.1378489,
-  "seen:2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 1798844628.1043546,
   "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798844809.0984397,
   "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798844809.0984397,
   "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798844809.0984397,
@@ -106,13 +82,22 @@
   "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798844990.546328,
   "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798844990.546328,
   "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798844990.546328,
-  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798844990.546328
+  "seen:BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump": 1798844990.546328,
+  "seen:BifQAmaWqigJEXmrGdz43a59QXZNVCvXsmPQxJiXpump": 1798845174.5425193,
+  "seen:2a3h56nrvmazsszXV94mooazRw8kkcDpAuxwMFzSpump": 1798845174.5425193,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798845174.5425193,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798845174.5425193,
+  "seen:Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump": 1798845360.9431942,
+  "seen:AWQSXRxiNUGLj9moJMFhq2axqwu6Dqerp16ftj4FjLyG": 1798845360.9431942,
+  "seen:CExYSP82e9D4NnogT15BK4HTUDi6Ut7ArZYAT7Jipump": 1798845360.9431942,
+  "seen:6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump": 1798845360.9431942,
+  "control:AWQSXRxiNUGLj9moJMFhq2axqwu6Dqerp16ftj4FjLyG": 1798845537.7904234
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499678,
+ "ctrl_macro_hour": 499679,
  "team": [
   {
    "name": "Lead",
