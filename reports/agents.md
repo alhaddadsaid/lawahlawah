@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2027-01-01 11:45 UTC. Runs so far: 238. Model: claude-haiku-5-5.
+Updated 2027-01-01 11:53 UTC. Runs so far: 238. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,19 +9,17 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6322 | 31 | -149800.36 | -210800.4 |
+| control | meme | 6325 | 31 | -149832.36 | -210862.34 |
 | control | macro | 138 | 45 | -1464.34 | -2142.73 |
-| control | all | 6460 | 31 | -151264.7 | -212943.13 |
+| control | all | 6463 | 31 | -151296.7 | -213005.07 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
 ## Open positions
 
 - control: SF long at 0.0001224, stop 9.792e-05, target 0.00017136, opened 2027-01-01 10:10 UTC
-- control: pixel long at 0.000126, stop 0.0001008, target 0.0001764, opened 2027-01-01 10:50 UTC
 - control: faucet long at 0.0001418, stop 0.00011344, target 0.00019852, opened 2027-01-01 11:05 UTC
-- control: 齐夏 long at 8.823e-05, stop 7.0584e-05, target 0.000123522, opened 2027-01-01 11:36 UTC
-- control: FART long at 9.338e-05, stop 7.4704e-05, target 0.000130732, opened 2027-01-01 11:45 UTC
+- control: 齐夏 long at 7.599e-05, stop 6.0792e-05, target 0.000106386, opened 2027-01-01 11:51 UTC
 
 ## Team
 
@@ -34,5 +32,6 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2027-01-01 11:45 UTC control: OPENED FART long at 9.338e-05 (stop 7.4704e-05, target 0.000130732) - control: frozen v3 rules
+- control: CLOSED pixel (target) P&L $68.0 normal, $56.0 pessimistic
+- control: CLOSED FART (stop) P&L $-50.39 normal, $-59.35 pessimistic
 
