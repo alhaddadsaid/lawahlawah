@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -140971.13575191432,
+   "cash": -141033.1580121883,
    "open": [
     {
      "id": 6451,
@@ -53,21 +53,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6464,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "DEX",
-     "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump",
-     "side": 1,
-     "opened": 1798790592.6106527,
-     "entry": 8.76e-05,
-     "stop": 7.008e-05,
-     "target": 0.00012263999999999998,
-     "size": 2283105.02283105,
-     "deadline": 1798797792.610653,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6465,
      "desk": "control",
      "market": "meme",
@@ -81,33 +66,45 @@
      "size": 3799392.097264438,
      "deadline": 1798798154.9603407,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6466,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "SYDNEY",
+     "mint": "2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump",
+     "side": 1,
+     "opened": 1798791681.0400307,
+     "entry": 6.197e-05,
+     "stop": 4.957600000000001e-05,
+     "target": 8.6758e-05,
+     "size": 3227368.0813296754,
+     "deadline": 1798798881.040031,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6466,
+ "next_id": 6467,
  "runs": 238,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798791307.434564,
-  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798791307.434564,
-  "control:2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 1798791307.4999716,
-  "seen:2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump": 1798791492.0483036,
-  "seen:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump": 1798791492.0483036,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798791492.0483036,
-  "seen:GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump": 1798791492.0483036,
-  "control:2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump": 1798791492.610656,
-  "seen:2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 1798791673.7668147,
-  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798791673.7668147,
-  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798791673.7668147,
-  "seen:Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS": 1798791673.7668147,
   "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798791854.8950095,
   "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798791854.8950095,
   "seen:HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump": 1798791854.8950095,
   "control:GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump": 1798791854.9603443,
   "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798792036.086711,
   "seen:2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump": 1798792036.086711,
-  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798792036.086711
+  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798792036.086711,
+  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798792215.8726637,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798792215.8726637,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798792215.8726637,
+  "seen:EbPduxQhFfsmNDJcay3AZqxEUycR3hmNsmRAED279oku": 1798792397.3780074,
+  "seen:2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump": 1798792397.3780074,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798792397.3780074,
+  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798792580.974117,
+  "seen:2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 1798792580.974117,
+  "control:2JABX3mHJEhEQGnNcR8peWMBZfnKhETY2desWZvWpump": 1798792581.0400338
  },
  "talks": {
   "2026-10-21": 109
@@ -148,16 +145,16 @@
  ],
  "last_review": 1798785104.7644224,
  "news": {
-  "t": 1798790592.0717585,
+  "t": 1798791497.4111443,
   "crypto": [
    "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (14h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (15h ago)",
    "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (15h ago)",
    "Here\u2019s what happened in crypto today (18h ago)",
-   "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (19h ago)",
+   "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (20h ago)",
    "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock (20h ago)",
    "Bitcoin active addresses fall 11% in a week to lowest since 2019 (22h ago)",
-   "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 (23h ago)",
+   "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026 (24h ago)",
    "Bitcoin dev stands by Waystone compromise despite NSA warning (27h ago)",
    "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated (30h ago)"
   ],
@@ -192,5 +189,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798790223.9225068
+ "last_macro_macro": 1798791497.4084964
 }
