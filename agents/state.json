@@ -51,25 +51,29 @@
      "size": 1055408.9709762533,
      "deadline": 1798831255.408993,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6505,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "DEX",
+     "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump",
+     "side": 1,
+     "opened": 1798824418.6179605,
+     "entry": 5.88e-05,
+     "stop": 4.7040000000000004e-05,
+     "target": 8.232e-05,
+     "size": 3401360.544217687,
+     "deadline": 1798831618.6179607,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6505,
+ "next_id": 6506,
  "runs": 239,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798824231.971144,
-  "control:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798824232.1605449,
-  "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798824411.2938523,
-  "seen:F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW": 1798824411.2938523,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798824411.2938523,
-  "seen:DTZJdzvBkmfVXv1JhL6wUC68k2ktnCXHYG6dz4ACS984": 1798824593.5749013,
-  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798824593.5749013,
-  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798824593.5749013,
-  "seen:2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 1798824593.5749013,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798824593.5749013,
-  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798824593.5749013,
   "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798824774.694252,
   "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798824774.694252,
   "control:DTZJdzvBkmfVXv1JhL6wUC68k2ktnCXHYG6dz4ACS984": 1798824774.7733145,
@@ -77,7 +81,17 @@
   "seen:FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump": 1798824955.32889,
   "seen:EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": 1798824955.32889,
   "seen:57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump": 1798824955.32889,
-  "control:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798824955.408996
+  "control:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798824955.408996,
+  "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798825136.0791311,
+  "seen:2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump": 1798825136.0791311,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798825136.0791311,
+  "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798825318.5338514,
+  "seen:F7zuCoxhVNgKNfD1FJPmnDSKRXqvnkGFE7r72m7kR9SW": 1798825318.5338514,
+  "control:2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump": 1798825318.6179636,
+  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798825499.1917343,
+  "seen:GVJaaUt3arbBNsAioFm9Y528hqnxwTvR7gGvSADGpump": 1798825499.1917343,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798825499.1917343,
+  "seen:2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 1798825499.1917343
  },
  "talks": {
   "2026-10-21": 109
@@ -118,8 +132,9 @@
  ],
  "last_review": 1798785104.7644224,
  "news": {
-  "t": 1798823693.5980935,
+  "t": 1798824599.2155757,
   "crypto": [
+   "Where crypto\u2019s biggest predictions went wrong in 2026 (0h ago)",
    "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (1h ago)",
    "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (4h ago)",
    "Here\u2019s what happened in crypto today (4h ago)",
@@ -127,9 +142,8 @@
    "Relay halts services as 2027 kicks off with suspected $11M exploit (6h ago)",
    "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (23h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (24h ago)",
-   "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (24h ago)",
-   "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (29h ago)",
-   "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock (29h ago)"
+   "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (25h ago)",
+   "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (29h ago)"
   ],
   "macro": [],
   "calendar": []
@@ -162,5 +176,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798823331.9942398
+ "last_macro_macro": 1798824599.2151885
 }
