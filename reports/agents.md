@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2027-01-01 02:03 UTC. Runs so far: 237. Model: claude-haiku-5-5.
+Updated 2027-01-01 02:21 UTC. Runs so far: 237. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -21,6 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: Punch long at 0.0009456, stop 0.00075648, target 0.00132384, opened 2027-01-01 01:08 UTC
 - control: GABL long at 5.746e-05, stop 4.5968e-05, target 8.0444e-05, opened 2027-01-01 01:51 UTC
 - control: faucet long at 0.0001401, stop 0.00011208, target 0.00019614, opened 2027-01-01 02:03 UTC
+- control: SF long at 4.737e-05, stop 3.7896e-05, target 6.6318e-05, opened 2027-01-01 02:15 UTC
 
 ## Team
 
@@ -33,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: CLOSED SF (stop) P&L $-77.2 normal, $-85.48 pessimistic
+- team: model call failed:  HTTP 401: invalid x-api-key
 
