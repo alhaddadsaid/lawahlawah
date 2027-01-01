@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -142107.5921612091,
+   "cash": -142221.79361351504,
    "open": [
-    {
-     "id": 6510,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "SF",
-     "mint": "Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS",
-     "side": 1,
-     "opened": 1798829314.3376052,
-     "entry": 0.0001519,
-     "stop": 0.00012152000000000002,
-     "target": 0.00021266,
-     "size": 1316655.6945358787,
-     "deadline": 1798836514.3376055,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6519,
      "desk": "control",
@@ -66,25 +51,29 @@
      "size": 3783579.2659856225,
      "deadline": 1798842323.8047926,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6523,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Opium",
+     "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+     "side": 1,
+     "opened": 1798835487.5089738,
+     "entry": 0.0001286,
+     "stop": 0.00010288000000000002,
+     "target": 0.00018004,
+     "size": 1555209.9533437013,
+     "deadline": 1798842687.508974,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6522,
+ "next_id": 6524,
  "runs": 239,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798835298.2143664,
-  "seen:6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump": 1798835298.2143664,
-  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798835298.2143664,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798835298.2143664,
-  "seen:2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 1798835298.2143664,
-  "seen:6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump": 1798835480.61926,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798835480.61926,
-  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798835661.907244,
-  "seen:FZXd8D9hZye3SvxH9hGoGM5fakwUCgfcXc2DJbcvpnf5": 1798835661.907244,
-  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798835661.907244,
-  "control:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798835662.0944927,
   "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798835843.05415,
   "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798835843.05415,
   "seen:EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": 1798835843.05415,
@@ -92,7 +81,19 @@
   "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798836023.7355397,
   "seen:Gkd2dqivLFGB1qgBA15wYCukmiddcPhPSc5N7KnYpump": 1798836023.7355397,
   "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798836023.7355397,
-  "control:Gkd2dqivLFGB1qgBA15wYCukmiddcPhPSc5N7KnYpump": 1798836023.8047955
+  "control:Gkd2dqivLFGB1qgBA15wYCukmiddcPhPSc5N7KnYpump": 1798836023.8047955,
+  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798836206.1896813,
+  "seen:6v5tQ1GXJ7gB9zBzMRpsHnTcYDw6b3sFTnSWZGm6pump": 1798836206.1896813,
+  "seen:2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump": 1798836206.1896813,
+  "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798836206.1896813,
+  "control:EHUK2zbKeDSX3L5nJdHrRUx6Lm6Ruf2kH2mmd1azCMQe": 1798836206.266718,
+  "seen:GNZ2hQrauRygBK7xi7oyw2mpq5qvafi4zyVPHkddpump": 1798836387.0616455,
+  "seen:6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump": 1798836387.0616455,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798836387.0616455,
+  "control:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798836387.5089784,
+  "seen:FZXd8D9hZye3SvxH9hGoGM5fakwUCgfcXc2DJbcvpnf5": 1798836568.8799329,
+  "seen:FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump": 1798836568.8799329,
+  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798836568.8799329
  },
  "talks": {
   "2026-10-21": 109
@@ -133,7 +134,7 @@
  ],
  "last_review": 1798785104.7644224,
  "news": {
-  "t": 1798834580.6434078,
+  "t": 1798835487.085634,
   "crypto": [
    "Where crypto\u2019s biggest predictions went wrong in 2026 (3h ago)",
    "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (4h ago)",
@@ -141,9 +142,9 @@
    "Here\u2019s what happened in crypto today (7h ago)",
    "Bitcoin starts 2027 below $50K as economist warns of familiar risks (8h ago)",
    "Relay halts services as 2027 kicks off with suspected $11M exploit (9h ago)",
-   "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (26h ago)",
+   "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (27h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (27h ago)",
-   "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (27h ago)",
+   "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (28h ago)",
    "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (32h ago)"
   ],
   "macro": [],
