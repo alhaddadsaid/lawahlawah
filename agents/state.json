@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -140369.5053333438,
+   "cash": -140334.13622339617,
    "open": [
-    {
-     "id": 6428,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "20267",
-     "mint": "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump",
-     "side": 1,
-     "opened": 1798763168.5036044,
-     "entry": 0.0001146,
-     "stop": 9.168e-05,
-     "target": 0.00016043999999999997,
-     "size": 1745200.6980802794,
-     "deadline": 1798770368.5036047,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6432,
      "desk": "control",
@@ -68,42 +53,40 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6441,
+     "id": 6442,
      "desk": "control",
      "market": "meme",
      "symbol": "SF",
      "mint": "Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY",
      "side": 1,
-     "opened": 1798769730.8969388,
-     "entry": 4.737e-05,
-     "stop": 3.7896000000000004e-05,
-     "target": 6.6318e-05,
-     "size": 4222081.486172683,
-     "deadline": 1798776930.8969388,
+     "opened": 1798770658.5321238,
+     "entry": 9.968e-05,
+     "stop": 7.974399999999999e-05,
+     "target": 0.00013955199999999998,
+     "size": 2006420.5457463886,
+     "deadline": 1798777858.532124,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6442,
+ "next_id": 6443,
  "runs": 237,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798770265.8907454,
-  "seen:2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump": 1798770265.8907454,
-  "seen:VRupYDkiWKKu3v27SzaDMAWoY6QVK9dd2DRjzCQpump": 1798770451.8809054,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798770451.8809054,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798770451.8809054,
-  "seen:Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY": 1798770630.4301534,
-  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798770630.4301534,
-  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798770630.4301534,
-  "control:Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY": 1798770630.8969421,
   "seen:HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": 1798770820.8881488,
   "seen:HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump": 1798770820.8881488,
   "seen:Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump": 1798770820.8881488,
   "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798770820.8881488,
   "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798770820.8881488,
-  "seen:Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS": 1798770999.02594
+  "seen:Dw6jWCK37paFMkwtN6A3sw8vLHRB3aL6ZCmXMXUg8eSS": 1798770999.02594,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798771368.9971154,
+  "seen:Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY": 1798771558.0955977,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798771558.0955977,
+  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798771558.0955977,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798771558.0955977,
+  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798771558.0955977,
+  "control:Dyh9LVDTHzvV5WLTNNGvrVQSZLZAkrCU3JPXXKpjwqKY": 1798771558.532127
  },
  "talks": {
   "2026-10-21": 109
@@ -144,11 +127,11 @@
  ],
  "last_review": 1798696862.4301622,
  "news": {
-  "t": 1798769730.4530952,
+  "t": 1798770658.1188638,
   "crypto": [
-   "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (8h ago)",
+   "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (9h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (9h ago)",
-   "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (9h ago)",
+   "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (10h ago)",
    "Here\u2019s what happened in crypto today (12h ago)",
    "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (14h ago)",
    "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock (14h ago)",
