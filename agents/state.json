@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -143922.8956624464,
+   "cash": -143854.8956624464,
    "open": [
     {
      "id": 6572,
@@ -20,21 +20,6 @@
      "target": 0.00010493,
      "size": 2668445.63042028,
      "deadline": 1798866783.6066523,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6575,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "$LEANBOY",
-     "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-     "side": 1,
-     "opened": 1798863369.5298383,
-     "entry": 0.0001233,
-     "stop": 9.863999999999999e-05,
-     "target": 0.00017261999999999998,
-     "size": 1622060.0162206003,
-     "deadline": 1798870569.5298386,
      "thesis": "control: frozen v3 rules"
     },
     {
@@ -66,32 +51,68 @@
      "size": 882223.2024702249,
      "deadline": 1798871659.4875083,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6580,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "LM",
+     "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+     "side": 1,
+     "opened": 1798865546.0364892,
+     "entry": 0.0001106,
+     "stop": 8.848e-05,
+     "target": 0.00015484,
+     "size": 1808318.2640144664,
+     "deadline": 1798872746.0364895,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6581,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "FAUCAT",
+     "mint": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
+     "side": 1,
+     "opened": 1798866093.4409084,
+     "entry": 7.9e-05,
+     "stop": 6.32e-05,
+     "target": 0.00011059999999999999,
+     "size": 2531645.5696202535,
+     "deadline": 1798873293.4409084,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6580,
+ "next_id": 6582,
  "runs": 241,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798865540.1377125,
-  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798865540.1377125,
-  "seen:Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump": 1798865720.830782,
-  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798865720.830782,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798865720.830782,
-  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798865720.830782,
-  "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798865720.830782,
-  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798865903.431733,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798865903.431733,
-  "seen:FZXd8D9hZye3SvxH9hGoGM5fakwUCgfcXc2DJbcvpnf5": 1798865903.431733,
-  "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798866084.1489155,
-  "seen:CpPJtLootKBo5ZDAhP3vgxQeqryGxen11a87QvaHpump": 1798866084.1489155,
-  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798866084.1489155,
-  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798866084.1489155,
-  "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798866084.1489155,
   "seen:6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": 1798866264.6653035,
   "seen:83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump": 1798866264.6653035,
-  "seen:5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump": 1798866264.6653035
+  "seen:5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump": 1798866264.6653035,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798866445.9786415,
+  "seen:NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": 1798866445.9786415,
+  "control:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798866446.0364928,
+  "seen:HCwqDATns3x55XPuvPMR5bDosvkLX1LzLzkRqacupump": 1798866631.6966257,
+  "seen:5trzWn43Kayn37yJTDFH9icBJQbxDftTqCxaFuvysLuW": 1798866631.6966257,
+  "seen:8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump": 1798866631.6966257,
+  "seen:Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump": 1798866631.6966257,
+  "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798866631.6966257,
+  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798866631.6966257,
+  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798866631.6966257,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798866812.5470724,
+  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798866812.5470724,
+  "seen:63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9": 1798866812.5470724,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798866812.5470724,
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798866812.5470724,
+  "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798866993.358953,
+  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798866993.358953,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798866993.358953,
+  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798866993.358953,
+  "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798866993.358953,
+  "control:83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump": 1798866993.4409118
  },
  "talks": {
   "2026-10-21": 109
@@ -132,13 +153,13 @@
  ],
  "last_review": 1798785104.7644224,
  "news": {
-  "t": 1798865003.4506552,
+  "t": 1798865912.5657766,
   "crypto": [
-   "Where crypto\u2019s biggest predictions went wrong in 2026 (11h ago)",
-   "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (12h ago)",
+   "Where crypto\u2019s biggest predictions went wrong in 2026 (12h ago)",
+   "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (13h ago)",
    "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (15h ago)",
    "Here\u2019s what happened in crypto today (15h ago)",
-   "Bitcoin starts 2027 below $50K as economist warns of familiar risks (16h ago)",
+   "Bitcoin starts 2027 below $50K as economist warns of familiar risks (17h ago)",
    "Relay halts services as 2027 kicks off with suspected $11M exploit (17h ago)",
    "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (35h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (35h ago)",
