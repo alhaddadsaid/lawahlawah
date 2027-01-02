@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -144287.0013965675,
+   "cash": -144283.50179828148,
    "open": [
-    {
-     "id": 6578,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Opium",
-     "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
-     "side": 1,
-     "opened": 1798863914.7936137,
-     "entry": 7.468e-05,
-     "stop": 5.9744e-05,
-     "target": 0.00010455199999999998,
-     "size": 2678093.197643278,
-     "deadline": 1798871114.793614,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6579,
      "desk": "control",
@@ -66,26 +51,47 @@
      "size": 2394062.7244433803,
      "deadline": 1798876213.3941228,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6588,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "$LEANBOY",
+     "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+     "side": 1,
+     "opened": 1798871380.2501628,
+     "entry": 0.000155,
+     "stop": 0.000124,
+     "target": 0.000217,
+     "size": 1290322.5806451612,
+     "deadline": 1798878580.2501633,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6588,
+ "next_id": 6589,
  "runs": 241,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798870819.138171,
-  "seen:3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump": 1798871001.3705623,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798871001.3705623,
-  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798871182.123707,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798871182.123707,
-  "control:3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump": 1798871182.1718802,
-  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798871366.1335344,
-  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798871366.1335344,
-  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798871366.1335344,
   "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798871547.4361186,
   "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798871547.4361186,
-  "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798871547.4361186
+  "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798871547.4361186,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798871730.3745563,
+  "seen:8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump": 1798871730.3745563,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798871730.3745563,
+  "seen:3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump": 1798871914.3827238,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798871914.3827238,
+  "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798871914.3827238,
+  "seen:ALtE7HnpnuHh6QrPs9kBb71nzaW9LkgeHa75nbNaSgZF": 1798872099.7250032,
+  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798872099.7250032,
+  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798872099.7250032,
+  "seen:2DunC7MASvdSqZ19pEbKXJKfFeMM2kHiYDjdvAF3WSZ4": 1798872279.9744506,
+  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798872279.9744506,
+  "seen:CpHUr5YaZPKQNRnit7ThVFJLcAyQyBy9Y3x1cEKeHTkW": 1798872279.9744506,
+  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798872279.9744506,
+  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798872279.9744506,
+  "control:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798872280.250166
  },
  "talks": {
   "2026-10-21": 109
@@ -126,7 +132,7 @@
  ],
  "last_review": 1798785104.7644224,
  "news": {
-  "t": 1798870466.1525393,
+  "t": 1798871379.993327,
   "crypto": [
    "Where crypto\u2019s biggest predictions went wrong in 2026 (13h ago)",
    "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (14h ago)",
@@ -136,7 +142,7 @@
    "Relay halts services as 2027 kicks off with suspected $11M exploit (19h ago)",
    "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (36h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (37h ago)",
-   "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (37h ago)",
+   "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (38h ago)",
    "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (42h ago)"
   ],
   "macro": [],
