@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -143631.07666818026,
+   "cash": -143612.2393618632,
    "open": [
-    {
-     "id": 6549,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "2027",
-     "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-     "side": 1,
-     "opened": 1798849013.1901104,
-     "entry": 0.0001678,
-     "stop": 0.00013424000000000002,
-     "target": 0.00023492,
-     "size": 1191895.1132300356,
-     "deadline": 1798856213.1901107,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6550,
      "desk": "control",
@@ -81,21 +66,29 @@
      "size": 2994011.976047904,
      "deadline": 1798860589.60503,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6561,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "$LEANBOY",
+     "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+     "side": 1,
+     "opened": 1798855032.7774875,
+     "entry": 0.0001202,
+     "stop": 9.616e-05,
+     "target": 0.00016827999999999998,
+     "size": 1663893.510815308,
+     "deadline": 1798862232.7774878,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6560,
+ "next_id": 6562,
  "runs": 240,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798854652.333616,
-  "seen:EbrZRbPwrYwnuHtYPEzTv79MffgUhbi1dtBHeNLipump": 1798854835.5599103,
-  "seen:CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump": 1798854835.5599103,
-  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798854835.5599103,
-  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798854835.5599103,
-  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798854835.5599103,
-  "seen:412ECWXN3jGbd1kn8ck7eeupWttkmrFkNm9JqfAzpump": 1798855014.4271934,
   "seen:EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump": 1798855200.8696666,
   "seen:Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump": 1798855200.8696666,
   "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798855200.8696666,
@@ -105,7 +98,16 @@
   "seen:GvV7sFu6FHJsSVXfpG7xqFnWar3c7YkcC74rqe7Bpump": 1798855382.1670663,
   "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798855382.1670663,
   "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798855382.1670663,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798855382.1670663
+  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798855382.1670663,
+  "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798855563.922797,
+  "control:Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump": 1798855563.9887822,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798855750.2709415,
+  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798855750.2709415,
+  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798855750.2709415,
+  "seen:7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump": 1798855750.2709415,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798855750.2709415,
+  "seen:412ECWXN3jGbd1kn8ck7eeupWttkmrFkNm9JqfAzpump": 1798855932.6845229,
+  "control:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798855932.7774918
  },
  "talks": {
   "2026-10-21": 109
@@ -146,13 +148,13 @@
  ],
  "last_review": 1798785104.7644224,
  "news": {
-  "t": 1798853935.5824645,
+  "t": 1798854850.2932708,
   "crypto": [
-   "Where crypto\u2019s biggest predictions went wrong in 2026 (8h ago)",
-   "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (9h ago)",
+   "Where crypto\u2019s biggest predictions went wrong in 2026 (9h ago)",
+   "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (10h ago)",
    "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (12h ago)",
    "Here\u2019s what happened in crypto today (12h ago)",
-   "Bitcoin starts 2027 below $50K as economist warns of familiar risks (13h ago)",
+   "Bitcoin starts 2027 below $50K as economist warns of familiar risks (14h ago)",
    "Relay halts services as 2027 kicks off with suspected $11M exploit (14h ago)",
    "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (32h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (32h ago)",
