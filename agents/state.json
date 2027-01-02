@@ -5,23 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -143751.58808519068,
+   "cash": -143615.58808519068,
    "open": [
-    {
-     "id": 6563,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "$LEANBOY",
-     "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-     "side": 1,
-     "opened": 1798856487.5942523,
-     "entry": 9.381e-05,
-     "stop": 7.504800000000002e-05,
-     "target": 0.00013133399999999999,
-     "size": 2131968.8732544505,
-     "deadline": 1798863687.5942526,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6572,
      "desk": "control",
@@ -38,21 +23,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6573,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "WAR",
-     "mint": "Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump",
-     "side": 1,
-     "opened": 1798860676.6921287,
-     "entry": 5.072e-05,
-     "stop": 4.0576000000000006e-05,
-     "target": 7.1008e-05,
-     "size": 3943217.665615142,
-     "deadline": 1798867876.6921291,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6574,
      "desk": "control",
      "market": "meme",
@@ -66,26 +36,44 @@
      "size": 1488095.2380952383,
      "deadline": 1798870023.3019848,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6575,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "$LEANBOY",
+     "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+     "side": 1,
+     "opened": 1798863369.5298383,
+     "entry": 0.0001233,
+     "stop": 9.863999999999999e-05,
+     "target": 0.00017261999999999998,
+     "size": 1622060.0162206003,
+     "deadline": 1798870569.5298386,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6576,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "FAUCAT",
+     "mint": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
+     "side": 1,
+     "opened": 1798863550.8438756,
+     "entry": 7.342e-05,
+     "stop": 5.8736e-05,
+     "target": 0.00010278799999999999,
+     "size": 2724053.3914464726,
+     "deadline": 1798870750.843876,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6575,
+ "next_id": 6577,
  "runs": 241,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798863173.92956,
-  "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798863173.92956,
-  "seen:6kNonN7U2xEm5z3PumSHF3RTcnomZxbogCtQzn4kpump": 1798863173.92956,
-  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798863173.92956,
-  "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798863173.92956,
-  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798863173.92956,
-  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798863173.92956,
-  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798863354.9779072,
-  "seen:FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": 1798863354.9779072,
-  "seen:83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump": 1798863536.8193645,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798863536.8193645,
-  "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798863536.8193645,
   "seen:Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump": 1798863723.1221762,
   "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798863723.1221762,
   "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798863723.1221762,
@@ -93,7 +81,20 @@
   "control:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798863723.3019881,
   "seen:Atm5RWhLaTbmCL8Zv4eRBSof1qrRF95hGtaqjjZvpump": 1798863902.911788,
   "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798863902.911788,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798863902.911788
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798863902.911788,
+  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798864083.8573227,
+  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798864083.8573227,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798864083.8573227,
+  "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798864269.442637,
+  "seen:BHgnPKRCfHAeWneP81sfFaHuEofcr8JJh34jvVmpump": 1798864269.442637,
+  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798864269.442637,
+  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798864269.442637,
+  "control:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798864269.5298424,
+  "seen:85jVHF5L3GZjt7pQeQsgWh1XXryPUJZUQiiXttFSpump": 1798864450.7954392,
+  "seen:EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": 1798864450.7954392,
+  "seen:83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump": 1798864450.7954392,
+  "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798864450.7954392,
+  "control:83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump": 1798864450.843878
  },
  "talks": {
   "2026-10-21": 109
@@ -134,18 +135,18 @@
  ],
  "last_review": 1798785104.7644224,
  "news": {
-  "t": 1798862273.9498835,
+  "t": 1798863183.875956,
   "crypto": [
    "Where crypto\u2019s biggest predictions went wrong in 2026 (11h ago)",
    "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (12h ago)",
-   "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (14h ago)",
-   "Here\u2019s what happened in crypto today (14h ago)",
+   "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (15h ago)",
+   "Here\u2019s what happened in crypto today (15h ago)",
    "Bitcoin starts 2027 below $50K as economist warns of familiar risks (16h ago)",
    "Relay halts services as 2027 kicks off with suspected $11M exploit (16h ago)",
    "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (34h ago)",
-   "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (34h ago)",
+   "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (35h ago)",
    "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (35h ago)",
-   "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (39h ago)"
+   "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (40h ago)"
   ],
   "macro": [],
   "calendar": []
