@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -144600.36351194532,
+   "cash": -144520.17160443089,
    "open": [
     {
      "id": 6607,
@@ -23,36 +23,6 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6609,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Greg",
-     "mint": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
-     "side": 1,
-     "opened": 1798890818.0552888,
-     "entry": 8.65e-05,
-     "stop": 6.92e-05,
-     "target": 0.00012109999999999999,
-     "size": 2312138.7283236994,
-     "deadline": 1798898018.055289,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6610,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "LM",
-     "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
-     "side": 1,
-     "opened": 1798891185.2174911,
-     "entry": 9.55e-05,
-     "stop": 7.640000000000001e-05,
-     "target": 0.0001337,
-     "size": 2094240.837696335,
-     "deadline": 1798898385.2174914,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
      "id": 6611,
      "desk": "control",
      "market": "meme",
@@ -66,28 +36,49 @@
      "size": 2436350.3471799246,
      "deadline": 1798899843.9493923,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6613,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "CINDERWAKE",
+     "mint": "4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump",
+     "side": 1,
+     "opened": 1798893381.0862288,
+     "entry": 0.0001053,
+     "stop": 8.424e-05,
+     "target": 0.00014742,
+     "size": 1899335.232668566,
+     "deadline": 1798900581.086229,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6612,
+ "next_id": 6614,
  "runs": 242,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798892996.446641,
-  "seen:4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump": 1798893177.9412274,
-  "seen:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798893177.9412274,
-  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798893177.9412274,
-  "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798893177.9412274,
-  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798893361.0211043,
-  "seen:H6pRfWT57jpkKW8hmbWF4UF95ktYcmhbj11sr8r2pump": 1798893361.0211043,
   "seen:8XzzZzmdyrcDdvgxEGbAtY5qvoZJ23JGeKYAPC7FDHdM": 1798893543.8276021,
   "seen:7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump": 1798893543.8276021,
   "seen:HdVJUnFwxZJcisPvwdTySuU56Hoqs4FXboSbsmJrzCnc": 1798893543.8276021,
   "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798893543.8276021,
   "control:4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump": 1798893543.9493961,
   "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798893726.2732236,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798893726.2732236
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798893726.2732236,
+  "control:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798893910.8729818,
+  "seen:UPbnDbiQXM39ZKdWc7UpgR2yErxZY8rUwdubn89pump": 1798894098.4485931,
+  "seen:4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump": 1798894098.4485931,
+  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798894098.4485931,
+  "seen:4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump": 1798894098.4485931,
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798894098.4485931,
+  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798894098.4485931,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798894098.4485931,
+  "seen:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798894098.4485931,
+  "seen:3LWHLbg8s7RM4WeVqW7aSou1a6kicCp1kCgiNGp7pump": 1798894280.965383,
+  "seen:8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump": 1798894280.965383,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798894280.965383,
+  "control:4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump": 1798894281.0862327
  },
  "talks": {
   "2026-10-21": 109
@@ -128,9 +119,9 @@
  ],
  "last_review": 1798871560.9120705,
  "news": {
-  "t": 1798892277.9664626,
+  "t": 1798893198.4741163,
   "crypto": [
-   "December crypto hack losses fall 25% to $206M, PeckShield says (3h ago)",
+   "December crypto hack losses fall 25% to $206M, PeckShield says (4h ago)",
    "China proposes AI law requiring companies to keep systems under control (5h ago)",
    "Where crypto\u2019s biggest predictions went wrong in 2026 (19h ago)",
    "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (20h ago)",
@@ -138,7 +129,7 @@
    "Here\u2019s what happened in crypto today (23h ago)",
    "Bitcoin starts 2027 below $50K as economist warns of familiar risks (24h ago)",
    "Relay halts services as 2027 kicks off with suspected $11M exploit (25h ago)",
-   "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (42h ago)",
+   "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (43h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (43h ago)"
   ],
   "macro": [],
