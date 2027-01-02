@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2027-01-02 08:30 UTC. Runs so far: 241. Model: claude-haiku-5-5.
+Updated 2027-01-02 08:43 UTC. Runs so far: 241. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6436 | 31 | -152946.24 | -215034.84 |
+| control | meme | 6437 | 31 | -153001.68 | -215099.12 |
 | control | macro | 138 | 45 | -1464.34 | -2142.73 |
-| control | all | 6574 | 31 | -154410.58 | -217177.57 |
+| control | all | 6575 | 31 | -154466.02 | -217241.85 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,6 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: LM long at 0.000131, stop 0.0001048, target 0.0001834, opened 2027-01-02 06:53 UTC
 - control: Opium long at 8.354e-05, stop 6.6832e-05, target 0.000116956, opened 2027-01-02 08:00 UTC
 - control: DIABLO long at 0.0002204, stop 0.00017632, target 0.00030856, opened 2027-01-02 08:03 UTC
-- control: CINDERWAKE long at 6.561e-05, stop 5.2488e-05, target 9.1854e-05, opened 2027-01-02 08:30 UTC
 
 ## Team
 
@@ -34,5 +33,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- 2027-01-02 08:30 UTC control: OPENED CINDERWAKE long at 6.561e-05 (stop 5.2488e-05, target 9.1854e-05) - control: frozen v3 rules
+- control: CLOSED CINDERWAKE (stop) P&L $-55.44 normal, $-64.28 pessimistic
 
