@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -143513.6228425853,
+   "cash": -143571.9467980504,
    "open": [
     {
      "id": 6549,
@@ -51,33 +51,63 @@
      "size": 2827254.735651682,
      "deadline": 1798858037.7721844,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6556,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "faucet",
+     "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+     "side": 1,
+     "opened": 1798852296.5025156,
+     "entry": 9.24e-05,
+     "stop": 7.392e-05,
+     "target": 0.00012936,
+     "size": 2164502.164502165,
+     "deadline": 1798859496.5025156,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6558,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Opium",
+     "mint": "AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump",
+     "side": 1,
+     "opened": 1798852659.979137,
+     "entry": 6.789e-05,
+     "stop": 5.4312000000000004e-05,
+     "target": 9.504600000000001e-05,
+     "size": 2945941.9649432907,
+     "deadline": 1798859859.9791372,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6556,
+ "next_id": 6559,
  "runs": 240,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1798852102.9303067,
-  "seen:PresTj4Yc2bAR197Er7wz4UUKSfqt6FryBEdAriBoQB": 1798852102.9303067,
-  "seen:CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump": 1798852102.9303067,
-  "seen:7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1798852102.9303067,
-  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798852102.9303067,
-  "control:uoGmpEGmFyZHB28MmSRnEbtnr2peM45fV9UCmwhpump": 1798852103.5439882,
-  "seen:9A8T2uJEXhr66gLrXo8sjsWiguMEEUhw1eRAnbF9x22w": 1798852285.151636,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798852285.151636,
-  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798852285.151636,
-  "seen:XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4": 1798852285.151636,
-  "seen:7evK4UwQ8qvZb8dqEcycTBLBNkKFT9Ah1Ai1TMAMDJ7j": 1798852285.151636,
-  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798852285.151636,
-  "seen:Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump": 1798852469.1116457,
-  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798852469.1116457,
-  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798852469.1116457,
-  "seen:Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump": 1798852649.2177222,
   "seen:E4LGPw8ARkeBbcbtT4u25JjGtsWsn1BWcMbMkHFJpump": 1798852830.7478964,
   "seen:8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump": 1798852830.7478964,
-  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798852830.7478964
+  "seen:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": 1798852830.7478964,
+  "seen:CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump": 1798853014.834579,
+  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798853014.834579,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798853014.834579,
+  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1798853014.834579,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798853196.4293709,
+  "seen:7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": 1798853196.4293709,
+  "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798853196.4293709,
+  "seen:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798853196.4293709,
+  "control:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": 1798853196.5025191,
+  "seen:Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump": 1798853377.8103588,
+  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798853377.8103588,
+  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798853377.8103588,
+  "control:Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump": 1798853377.8817263,
+  "seen:Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump": 1798853559.6699433,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798853559.6699433,
+  "control:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798853559.9791408
  },
  "talks": {
   "2026-10-21": 109
@@ -118,16 +148,16 @@
  ],
  "last_review": 1798785104.7644224,
  "news": {
-  "t": 1798851202.954526,
+  "t": 1798852114.85862,
   "crypto": [
    "Where crypto\u2019s biggest predictions went wrong in 2026 (8h ago)",
    "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (9h ago)",
-   "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (11h ago)",
-   "Here\u2019s what happened in crypto today (11h ago)",
+   "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (12h ago)",
+   "Here\u2019s what happened in crypto today (12h ago)",
    "Bitcoin starts 2027 below $50K as economist warns of familiar risks (13h ago)",
    "Relay halts services as 2027 kicks off with suspected $11M exploit (13h ago)",
    "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (31h ago)",
-   "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (31h ago)",
+   "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (32h ago)",
    "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk (32h ago)",
    "A serial hacker? Bittensor attacker\u2019s wallets linked to 19 incidents (36h ago)"
   ],
@@ -162,5 +192,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798851385.1778872
+ "last_macro_macro": 1798852659.693498
 }
