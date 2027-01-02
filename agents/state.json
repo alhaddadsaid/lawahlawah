@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -144488.59123093289,
+   "cash": -144558.54776667018,
    "open": [
     {
      "id": 6595,
@@ -38,47 +38,62 @@
      "thesis": "control: frozen v3 rules"
     },
     {
-     "id": 6599,
+     "id": 6600,
      "desk": "control",
      "market": "meme",
      "symbol": "Greg",
      "mint": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
      "side": 1,
-     "opened": 1798879566.0875213,
-     "entry": 9.318e-05,
-     "stop": 7.454400000000001e-05,
-     "target": 0.000130452,
-     "size": 2146383.34406525,
-     "deadline": 1798886766.0875216,
+     "opened": 1798880487.8311207,
+     "entry": 6.443e-05,
+     "stop": 5.1544000000000007e-05,
+     "target": 9.0202e-05,
+     "size": 3104144.0322830975,
+     "deadline": 1798887687.831121,
+     "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6601,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "LM",
+     "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
+     "side": 1,
+     "opened": 1798880667.3019216,
+     "entry": 0.0001209,
+     "stop": 9.672e-05,
+     "target": 0.00016926,
+     "size": 1654259.718775848,
+     "deadline": 1798887867.3019218,
      "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6600,
+ "next_id": 6602,
  "runs": 241,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:Agne7J18exq23mUenNYEEZkHQgYSuRheMa3npQ32Bkd3": 1798880107.0337958,
-  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798880107.0337958,
-  "seen:4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump": 1798880286.4667726,
-  "seen:6gh8b2mqUrVb6Ew8Mwt89tNyN9keCDNstzT5cdp5pump": 1798880286.4667726,
-  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798880465.7977006,
-  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798880465.7977006,
-  "control:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798880466.087525,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798880650.715266,
-  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798880650.715266,
   "seen:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798880836.7877178,
   "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798880836.7877178,
   "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798880836.7877178,
   "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798880836.7877178,
-  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798880836.7877178
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798880836.7877178,
+  "seen:zPZeroW6crdUm26yDqf2VF5A2L3RJWhqTvBVGKQpump": 1798881022.3315418,
+  "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798881022.3315418,
+  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798881387.548164,
+  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798881387.548164,
+  "control:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798881387.831124,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798881567.1330988,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798881567.1330988,
+  "seen:5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump": 1798881567.1330988,
+  "control:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798881567.301925
  },
  "talks": {
   "2026-10-21": 109
  },
  "last_macro_talk": 1792560429.490425,
- "ctrl_macro_hour": 499679,
+ "ctrl_macro_hour": 499689,
  "team": [
   {
    "name": "Lead",
@@ -113,14 +128,14 @@
  ],
  "last_review": 1798871560.9120705,
  "news": {
-  "t": 1798879565.816969,
+  "t": 1798880487.5670602,
   "crypto": [
-   "China proposes AI law requiring companies to keep systems under control (1h ago)",
+   "China proposes AI law requiring companies to keep systems under control (2h ago)",
    "Where crypto\u2019s biggest predictions went wrong in 2026 (16h ago)",
    "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (17h ago)",
    "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (19h ago)",
-   "Here\u2019s what happened in crypto today (19h ago)",
-   "Bitcoin starts 2027 below $50K as economist warns of familiar risks (20h ago)",
+   "Here\u2019s what happened in crypto today (20h ago)",
+   "Bitcoin starts 2027 below $50K as economist warns of familiar risks (21h ago)",
    "Relay halts services as 2027 kicks off with suspected $11M exploit (21h ago)",
    "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (39h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (39h ago)",
@@ -157,5 +172,5 @@
   "2026-10-29 09:45 UTC [macro] 09:45 flat. GBPUSD 1.33097 above 1.3274 trigger; USD GDP (3.2% fcst) and Core PCE (0.3%) in ~2.9h, ECB rate/statement/presser in ~3.7-4.2h. Watch: GBPUSD short only on closed 1h bar < 1.3274 after the data window; entry "
  ],
  "reviewed_streak_at": 19,
- "last_macro_macro": 1798879386.4857
+ "last_macro_macro": 1798880667.151572
 }
