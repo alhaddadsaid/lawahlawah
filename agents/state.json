@@ -5,7 +5,7 @@
    "open": []
   },
   "control": {
-   "cash": -144530.73715425108,
+   "cash": -144512.97227901116,
    "open": [
     {
      "id": 6607,
@@ -51,36 +51,6 @@
      "size": 2171552.6601520088,
      "deadline": 1798901313.463073,
      "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6618,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "Bool",
-     "mint": "4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump",
-     "side": 1,
-     "opened": 1798895393.2296946,
-     "entry": 8.552e-05,
-     "stop": 6.8416e-05,
-     "target": 0.00011972799999999998,
-     "size": 2338634.237605239,
-     "deadline": 1798902593.229695,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6619,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "GROKBOY",
-     "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
-     "side": 1,
-     "opened": 1798896308.4982064,
-     "entry": 5.21e-05,
-     "stop": 4.168e-05,
-     "target": 7.294e-05,
-     "size": 3838771.593090211,
-     "deadline": 1798903508.4982066,
-     "thesis": "control: frozen v3 rules"
     }
    ]
   }
@@ -89,23 +59,21 @@
  "runs": 242,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798896477.5102162,
-  "seen:7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump": 1798896477.5102162,
-  "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798896477.5102162,
-  "seen:3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump": 1798896664.4191809,
-  "seen:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump": 1798896664.4191809,
-  "seen:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": 1798896664.4191809,
-  "seen:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798896843.4661832,
-  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798896843.4661832,
-  "seen:4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump": 1798896843.4661832,
-  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798896843.4661832,
-  "seen:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump": 1798897029.3447943,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798897029.3447943,
   "seen:8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump": 1798897208.1321685,
   "seen:BpeeDo1k9eCTnp7kftrY1y1pLu3DTqv7dWGWkQ9BBwUc": 1798897208.1321685,
   "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798897208.1321685,
   "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798897208.1321685,
-  "control:3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump": 1798897208.4982107
+  "control:3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump": 1798897208.4982107,
+  "seen:7orVKPoKvmxwCGPkV1NBb9VSDMxvj28cZWaR4icspump": 1798897392.512217,
+  "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798897392.512217,
+  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798897392.512217,
+  "seen:2MorrwUZmQAm6Kdf9xoNuxQSWHtAQtHnAR3rEjCrpump": 1798897753.970931,
+  "seen:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798897753.970931,
+  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798897753.970931,
+  "seen:4hNTcywjsx59GrTdwGScB1Lp2njHmo69FkEzntv9pump": 1798897753.970931,
+  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798897753.970931,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798897941.987421,
+  "seen:4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump": 1798897941.987421
  },
  "talks": {
   "2026-10-21": 109
@@ -146,9 +114,9 @@
  ],
  "last_review": 1798871560.9120705,
  "news": {
-  "t": 1798895943.491803,
+  "t": 1798896853.9962635,
   "crypto": [
-   "December crypto hack losses fall 25% to $206M, PeckShield says (4h ago)",
+   "December crypto hack losses fall 25% to $206M, PeckShield says (5h ago)",
    "China proposes AI law requiring companies to keep systems under control (6h ago)",
    "Where crypto\u2019s biggest predictions went wrong in 2026 (20h ago)",
    "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (21h ago)",
@@ -156,7 +124,7 @@
    "Here\u2019s what happened in crypto today (24h ago)",
    "Bitcoin starts 2027 below $50K as economist warns of familiar risks (25h ago)",
    "Relay halts services as 2027 kicks off with suspected $11M exploit (26h ago)",
-   "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (43h ago)",
+   "Crypto\u2019s New Year\u2019s resolutions: What industry leaders want to see in 2027 (44h ago)",
    "Bitcoin battles for $50K as US stocks fall in last 2026 trading session (44h ago)"
   ],
   "macro": [],
