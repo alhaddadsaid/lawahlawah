@@ -1,6 +1,6 @@
 # Agent desk (paper trading)
 
-Updated 2027-01-02 02:06 UTC. Runs so far: 240. Model: claude-haiku-5-5.
+Updated 2027-01-02 02:18 UTC. Runs so far: 240. Model: claude-haiku-5-5.
 
 Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimistic) per side. Team desk: experimental, no strategy rules, sizes up to 10% (gold/forex with 10x leverage). Control desk: frozen v3 memecoin rules ($200 per trade) and random gold/forex trades risking $100.
 
@@ -9,9 +9,9 @@ Money is paper, $10,000 per desk. Memecoin costs 2.5% (normal) and 5% (pessimist
 | team | meme | 15 | 60 | -344.86 | -383.02 |
 | team | macro | 4 | 0 | -15.18 | -15.5 |
 | team | all | 19 | 47 | -360.04 | -398.52 |
-| control | meme | 6399 | 31 | -152148.02 | -213877.62 |
+| control | meme | 6400 | 31 | -152197.2 | -213935.79 |
 | control | macro | 138 | 45 | -1464.34 | -2142.73 |
-| control | all | 6537 | 31 | -153612.36 | -216020.35 |
+| control | all | 6538 | 31 | -153661.54 | -216078.52 |
 
 Verdict: too early, 19 of 50 team trades needed before judging.
 
@@ -21,7 +21,7 @@ Verdict: too early, 19 of 50 team trades needed before judging.
 - control: MARGARET long at 7.074e-05, stop 5.6592e-05, target 9.9036e-05, opened 2027-01-02 00:47 UTC
 - control: Opium long at 6.789e-05, stop 5.4312e-05, target 9.5046e-05, opened 2027-01-02 01:17 UTC
 - control: faucet long at 6.68e-05, stop 5.344e-05, target 9.352e-05, opened 2027-01-02 01:29 UTC
-- control: $LEANBOY long at 0.0001202, stop 9.616e-05, target 0.00016828, opened 2027-01-02 01:57 UTC
+- control: WAR long at 0.0001223, stop 9.784e-05, target 0.00017122, opened 2027-01-02 02:15 UTC
 
 ## Team
 
@@ -34,5 +34,5 @@ API spend today: $0.00 (cap $3, aiming for about $1.50)
 
 ## Last run
 
-- control: order 2027 REJECTED by guardrails: desk already has the maximum open positions
+- control: order $LEANBOY REJECTED by guardrails: desk already has the maximum open positions
 
