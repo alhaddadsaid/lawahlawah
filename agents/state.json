@@ -5,38 +5,8 @@
    "open": []
   },
   "control": {
-   "cash": -144465.88685201597,
+   "cash": -144488.59123093289,
    "open": [
-    {
-     "id": 6590,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "MARGARET",
-     "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
-     "side": 1,
-     "opened": 1798872466.674427,
-     "entry": 6.737e-05,
-     "stop": 5.3896e-05,
-     "target": 9.4318e-05,
-     "size": 2968680.42155262,
-     "deadline": 1798879666.674427,
-     "thesis": "control: frozen v3 rules"
-    },
-    {
-     "id": 6591,
-     "desk": "control",
-     "market": "meme",
-     "symbol": "LM",
-     "mint": "H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump",
-     "side": 1,
-     "opened": 1798872831.3343306,
-     "entry": 0.000131,
-     "stop": 0.00010480000000000001,
-     "target": 0.0001834,
-     "size": 1526717.5572519084,
-     "deadline": 1798880031.3343308,
-     "thesis": "control: frozen v3 rules"
-    },
     {
      "id": 6595,
      "desk": "control",
@@ -66,29 +36,43 @@
      "size": 907441.0163339383,
      "deadline": 1798884214.1121671,
      "thesis": "control: frozen v3 rules"
+    },
+    {
+     "id": 6599,
+     "desk": "control",
+     "market": "meme",
+     "symbol": "Greg",
+     "mint": "29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump",
+     "side": 1,
+     "opened": 1798879566.0875213,
+     "entry": 9.318e-05,
+     "stop": 7.454400000000001e-05,
+     "target": 0.000130452,
+     "size": 2146383.34406525,
+     "deadline": 1798886766.0875216,
+     "thesis": "control: frozen v3 rules"
     }
    ]
   }
  },
- "next_id": 6599,
+ "next_id": 6600,
  "runs": 241,
  "created": "2026-10-20 13:54 UTC",
  "cool": {
-  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798879558.9495428,
-  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798879558.9495428,
-  "seen:AS24AUzStMTyKCf5vVpVYAMefQL7bxvLpSB4gTQBpump": 1798879558.9495428,
-  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798879558.9495428,
-  "control:4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump": 1798879559.2440593,
-  "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798879743.1886864,
-  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798879743.1886864,
-  "seen:H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump": 1798879743.1886864,
-  "seen:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798879923.1542547,
-  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798879923.1542547,
-  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798879923.1542547,
   "seen:Agne7J18exq23mUenNYEEZkHQgYSuRheMa3npQ32Bkd3": 1798880107.0337958,
   "seen:Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump": 1798880107.0337958,
   "seen:4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump": 1798880286.4667726,
-  "seen:6gh8b2mqUrVb6Ew8Mwt89tNyN9keCDNstzT5cdp5pump": 1798880286.4667726
+  "seen:6gh8b2mqUrVb6Ew8Mwt89tNyN9keCDNstzT5cdp5pump": 1798880286.4667726,
+  "seen:A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": 1798880465.7977006,
+  "seen:4q8Vxw6gJvGbH7wuGsYVppEiCPfJ6KKvBhD2Vvd2pump": 1798880465.7977006,
+  "control:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798880466.087525,
+  "seen:kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": 1798880650.715266,
+  "seen:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": 1798880650.715266,
+  "seen:29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump": 1798880836.7877178,
+  "seen:8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump": 1798880836.7877178,
+  "seen:61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": 1798880836.7877178,
+  "seen:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": 1798880836.7877178,
+  "seen:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": 1798880836.7877178
  },
  "talks": {
   "2026-10-21": 109
@@ -129,11 +113,11 @@
  ],
  "last_review": 1798871560.9120705,
  "news": {
-  "t": 1798878658.9685252,
+  "t": 1798879565.816969,
   "crypto": [
    "China proposes AI law requiring companies to keep systems under control (1h ago)",
-   "Where crypto\u2019s biggest predictions went wrong in 2026 (15h ago)",
-   "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (16h ago)",
+   "Where crypto\u2019s biggest predictions went wrong in 2026 (16h ago)",
+   "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry (17h ago)",
    "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B (19h ago)",
    "Here\u2019s what happened in crypto today (19h ago)",
    "Bitcoin starts 2027 below $50K as economist warns of familiar risks (20h ago)",
